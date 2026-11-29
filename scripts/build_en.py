@@ -27,6 +27,14 @@ SEO_EN = '''<!-- SEO:start -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="es_ES">
+<meta property="og:image" content="https://narcowatch.org/assets/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="NarcoWatch: map of air, sea and land drug trafficking routes in Central America, the Caribbean and Guyana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://narcowatch.org/assets/og-en.png">
+<meta name="twitter:image:alt" content="NarcoWatch: map of air, sea and land drug trafficking routes in Central America, the Caribbean and Guyana">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {"@type":"WebSite","@id":"https://narcowatch.org/#website","url":"https://narcowatch.org/","name":"NarcoWatch","inLanguage":["es","en"],"description":"Independent open-source observatory of drug trafficking in Central America, the Caribbean and Guyana."},
