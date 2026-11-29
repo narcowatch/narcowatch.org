@@ -15,6 +15,7 @@ const CFG = require('./config.js');
 const BASE = CFG.base;
 const OUT = path.join(ROOT, CFG.out);
 const PDF_DIR = path.join(ROOT, 'db', 'pdf');
+const CSS = fs.readFileSync(path.join(__dirname, 'platform.css'), 'utf8'); // si cambia el diseño, se rehacen los PDF
 const REPS = JSON.parse(fs.readFileSync(path.join(ROOT, 'db', 'reports.json'), 'utf8'));
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.woff2': 'font/woff2', '.svg': 'image/svg+xml', '.png': 'image/png' };
 
@@ -56,7 +57,7 @@ async function main() {
       if (!fs.existsSync(html)) continue;
       // huella del contenido del informe (sin el enlace al PDF, que cambia entre construcciones)
       const art = (fs.readFileSync(html, 'utf8').match(/<article[\s\S]*?<\/article>/) || [''])[0].replace(/<a class="btn" href="[^"]*\.pdf" download>[^<]*<\/a> ?/g, '');
-      const hash = crypto.createHash('sha1').update(art).digest('hex');
+      const hash = crypto.createHash('sha1').update(art).update(CSS).digest('hex');
       if (idx[name] === hash && fs.existsSync(path.join(PDF_DIR, name))) { kept++; continue; }
       await page.goto(`http://127.0.0.1:${port}${BASE}/${L}/reports/${r.id}/`, { waitUntil: 'networkidle' });
       await page.emulateMedia({ media: 'print' });
