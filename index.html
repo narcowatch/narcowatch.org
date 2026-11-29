@@ -3,15 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>NarcoWatch</title>
-<meta name="description" content="Observatorio independiente del narcotráfico en Centroamérica, el Caribe y Guyana, basado en fuentes abiertas. / Independent open-source observatory of drug trafficking in Central America, the Caribbean and Guyana.">
-<meta property="og:title" content="NarcoWatch">
-<meta property="og:description" content="Observatorio independiente del narcotráfico en Centroamérica, el Caribe y Guyana · Independent drug trafficking observatory for Central America, the Caribbean and Guyana">
+<!-- SEO:start -->
+<title>NarcoWatch · Observatorio del narcotráfico en Centroamérica, el Caribe y Guyana</title>
+<meta name="description" content="Observatorio independiente del narcotráfico en Centroamérica, el Caribe y Guyana: rutas aéreas, marítimas y terrestres, pistas clandestinas, operaciones antidrogas y efecto globo hacia Brasil, con fuentes abiertas citadas.">
+<link rel="canonical" href="https://narcowatch.org/">
+<link rel="alternate" hreflang="es" href="https://narcowatch.org/">
+<link rel="alternate" hreflang="en" href="https://narcowatch.org/en/">
+<link rel="alternate" hreflang="x-default" href="https://narcowatch.org/">
+<meta property="og:site_name" content="NarcoWatch">
+<meta property="og:title" content="NarcoWatch · Observatorio del narcotráfico en Centroamérica, el Caribe y Guyana">
+<meta property="og:description" content="Rutas aéreas, marítimas y terrestres, pistas clandestinas y operaciones antidrogas, con fuentes abiertas citadas.">
 <meta property="og:url" content="https://narcowatch.org/">
 <meta property="og:type" content="website">
-<link rel="canonical" href="https://narcowatch.org/">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/styles.css">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"WebSite","@id":"https://narcowatch.org/#website","url":"https://narcowatch.org/","name":"NarcoWatch","inLanguage":["es","en"],"description":"Observatorio independiente del narcotráfico en Centroamérica, el Caribe y Guyana basado en fuentes abiertas."},
+ {"@type":"Organization","@id":"https://narcowatch.org/#org","name":"NarcoWatch","url":"https://narcowatch.org/","email":"contacto@narcowatch.org","logo":"https://narcowatch.org/assets/favicon.svg"},
+ {"@type":"Dataset","name":"NarcoWatch: casos, rutas, pistas clandestinas y operaciones antidrogas en Centroamérica, el Caribe y Guyana","description":"Registro de incautaciones de cocaína clasificadas por vía (aérea, marítima y terrestre), rutas descritas por las fuentes, pistas clandestinas destruidas u inutilizadas, operaciones antidrogas con países y agencias involucradas, e informes semanales sobre Guyana. Cada registro enlaza a su fuente abierta.","url":"https://narcowatch.org/","inLanguage":["es","en"],"isAccessibleForFree":true,"keywords":["narcotráfico","cocaína","Guyana","Centroamérica","Caribe","pistas clandestinas","incautaciones","drug trafficking","Caribbean","Central America"],"creator":{"@id":"https://narcowatch.org/#org"},"spatialCoverage":{"@type":"Place","name":"Centroamérica, el Caribe, Guyana, Venezuela, Colombia y norte de Brasil"},"temporalCoverage":"2021/..","distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://narcowatch.org/data/eventos.json"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://narcowatch.org/data/operaciones.json"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://narcowatch.org/data/pistas_reportes.json"}]}
+]}
+</script>
+<!-- SEO:end -->
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Saltar al contenido</a>
@@ -30,8 +45,8 @@
       <a href="#registro" data-i18n="nav_cases">Casos</a>
     </nav>
     <div class="lang" role="group" aria-label="Idioma / Language">
-      <button type="button" data-lang="es" aria-pressed="true">ES</button>
-      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <a href="/" hreflang="es" lang="es" data-lang="es" aria-current="true">ES</a>
+      <a href="/en/" hreflang="en" lang="en" data-lang="en">EN</a>
     </div>
   </div>
 </header>
@@ -189,14 +204,14 @@
 <footer class="foot">
   <div class="wrap foot-in">
     <p><b>NarcoWatch</b> · <span data-i18n="foot1">Observatorio independiente, sin afiliación a ningún gobierno ni organismo oficial.</span></p>
-    <p class="foot-links"><a href="privacidad.html" id="link-privacy" data-i18n="privacy">Política de privacidad</a><span><span data-i18n="contact">Contacto</span>: <a href="mailto:contacto@narcowatch.org">contacto@narcowatch.org</a></span></p>
+    <p class="foot-links"><a href="/privacidad" id="link-privacy" data-i18n="privacy">Política de privacidad</a><span><span data-i18n="contact">Contacto</span>: <a href="mailto:contacto@narcowatch.org">contacto@narcowatch.org</a></span></p>
     <p class="note" data-i18n="foot2">La información proviene de fuentes abiertas citadas en cada dato. No publicamos datos personales de particulares. Mapa base: Natural Earth (dominio público). Gráficos: D3 (licencia ISC). Tipografías: IBM Plex y Fraunces (licencia OFL).</p>
   </div>
 </footer>
 
 <div class="tt" id="tt" hidden></div>
-<script src="assets/d3.v7.9.0.min.js"></script>
-<script src="assets/i18n.js"></script>
-<script src="assets/app.js"></script>
+<script src="/assets/d3.v7.9.0.min.js"></script>
+<script src="/assets/i18n.js"></script>
+<script src="/assets/app.js"></script>
 </body>
 </html>

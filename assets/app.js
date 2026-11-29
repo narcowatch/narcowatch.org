@@ -27,19 +27,15 @@
 
   // ---------- language ----------
   function initLang() {
-    let l = null;
-    try { l = localStorage.getItem('nw-lang'); } catch (e) {}
-    const h = location.hash.replace('#', '');
-    if (h === 'en' || h === 'es') l = h;
-    if (!l) l = (navigator.language || 'es').toLowerCase().startsWith('es') ? 'es' : 'en';
-    state.lang = l;
+    // Cada página fija su idioma: / es español y /en/ es inglés.
+    state.lang = document.documentElement.lang === 'en' ? 'en' : 'es';
   }
   function applyStatic() {
     document.documentElement.lang = state.lang;
     document.querySelectorAll('[data-i18n]').forEach((n) => { const v = t(n.getAttribute('data-i18n')); if (typeof v === 'string') n.textContent = v; });
     document.querySelectorAll('[data-i18n-html]').forEach((n) => { const v = t(n.getAttribute('data-i18n-html')); if (typeof v === 'string') n.innerHTML = v; }); // trusted strings from i18n.js only
-    document.querySelectorAll('.lang button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === state.lang)));
-    const lp = $('#link-privacy'); if (lp) lp.href = 'privacidad.html#' + state.lang;
+    document.querySelectorAll('.lang [data-lang]').forEach((b) => { if (b.dataset.lang === state.lang) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+    const lp = $('#link-privacy'); if (lp) lp.href = '/privacidad#' + state.lang;
     const m = $('#method'); m.replaceChildren(...t('method').map((x) => el('li', null, x)));
   }
 
@@ -61,7 +57,7 @@
     $('#sel-pais').addEventListener('change', (e) => { state.pais = e.target.value; render(); });
     $('#sel-anio').addEventListener('change', (e) => { state.anio = e.target.value; render(); });
     $('#btn-reset').addEventListener('click', () => { state.modo = state.pais = state.anio = ''; render(); });
-    document.querySelectorAll('.lang button').forEach((b) => b.addEventListener('click', () => { state.lang = b.dataset.lang; try { localStorage.setItem('nw-lang', state.lang); } catch (e) {} applyStatic(); render(); }));
+    document.querySelectorAll('.lang [data-lang]').forEach((b) => b.addEventListener('click', () => { try { localStorage.setItem('nw-lang', b.dataset.lang); } catch (e) {} }));
     let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(renderCharts, 150); });
   }
 
@@ -258,7 +254,7 @@
     initLang(); applyStatic(); wire();
     const names = ['eventos', 'rutas', 'incautaciones', 'pistas_serie', 'guyana_canu', 'decisiones', 'pistas_reportes', 'operaciones', 'informes', 'meta'];
     try {
-      const res = await Promise.all([...names.map((n) => fetch(`data/${n}.json`).then((r) => { if (!r.ok) throw new Error(n); return r.json(); })), fetch('data/region.geo.json').then((r) => r.json())]);
+      const res = await Promise.all([...names.map((n) => fetch(`/data/${n}.json`).then((r) => { if (!r.ok) throw new Error(n); return r.json(); })), fetch('/data/region.geo.json').then((r) => r.json())]);
       D = {}; names.forEach((n, i) => { D[n] = res[i]; }); D.geo = res[names.length];
       render();
     } catch (e) {

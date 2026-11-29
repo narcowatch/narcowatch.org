@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- SEO:start -->
+<title>NarcoWatch · Drug trafficking observatory for Central America, the Caribbean and Guyana</title>
+<meta name="description" content="Independent drug trafficking observatory for Central America, the Caribbean and Guyana: air, sea and land routes, clandestine airstrips, counter-narcotics operations and the balloon effect towards Brazil, with cited open sources.">
+<link rel="canonical" href="https://narcowatch.org/en/">
+<link rel="alternate" hreflang="es" href="https://narcowatch.org/">
+<link rel="alternate" hreflang="en" href="https://narcowatch.org/en/">
+<link rel="alternate" hreflang="x-default" href="https://narcowatch.org/">
+<meta property="og:site_name" content="NarcoWatch">
+<meta property="og:title" content="NarcoWatch · Drug trafficking observatory for Central America, the Caribbean and Guyana">
+<meta property="og:description" content="Air, sea and land routes, clandestine airstrips and counter-narcotics operations, with cited open sources.">
+<meta property="og:url" content="https://narcowatch.org/en/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"WebSite","@id":"https://narcowatch.org/#website","url":"https://narcowatch.org/","name":"NarcoWatch","inLanguage":["es","en"],"description":"Independent open-source observatory of drug trafficking in Central America, the Caribbean and Guyana."},
+ {"@type":"Organization","@id":"https://narcowatch.org/#org","name":"NarcoWatch","url":"https://narcowatch.org/","email":"contacto@narcowatch.org","logo":"https://narcowatch.org/assets/favicon.svg"},
+ {"@type":"Dataset","name":"NarcoWatch: seizures, routes, clandestine airstrips and counter-narcotics operations in Central America, the Caribbean and Guyana","description":"Log of cocaine seizures classified by route (air, sea and land), routes described by sources, clandestine airstrips destroyed or disabled, counter-narcotics operations with the countries and agencies involved, and weekly reports on Guyana. Every record links to its open source.","url":"https://narcowatch.org/en/","inLanguage":["es","en"],"isAccessibleForFree":true,"keywords":["drug trafficking","cocaine","Guyana","Central America","Caribbean","clandestine airstrips","seizures","narcotráfico"],"creator":{"@id":"https://narcowatch.org/#org"},"spatialCoverage":{"@type":"Place","name":"Central America, the Caribbean, Guyana, Venezuela, Colombia and northern Brazil"},"temporalCoverage":"2021/..","distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://narcowatch.org/data/eventos.json"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://narcowatch.org/data/operaciones.json"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://narcowatch.org/data/pistas_reportes.json"}]}
+]}
+</script>
+<!-- SEO:end -->
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top" aria-label="NarcoWatch">
+      <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 13h20M13 1.5c4 3.5 4 19.5 0 23M13 1.5c-4 3.5-4 19.5 0 23" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".55"/><circle cx="18" cy="9" r="2.4" fill="var(--accent)"/></svg>
+      <span>NarcoWatch</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#mapa" data-i18n="nav_map">Map</a>
+      <a href="#guyana">Guyana</a>
+      <a href="#globo" data-i18n="nav_balloon">Balloon effect</a>
+      <a href="#pistas" data-i18n="nav_strips">Airstrips</a>
+      <a href="#operaciones" data-i18n="nav_ops">Operations</a>
+      <a href="#registro" data-i18n="nav_cases">Cases</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <a href="/" hreflang="es" lang="es" data-lang="es">ES</a>
+      <a href="/en/" hreflang="en" lang="en" data-lang="en" aria-current="true">EN</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="eyebrow">Central America · Caribbean · Guyana · links to Brazil</p>
+      <h1 data-i18n="title">Independent drug trafficking observatory</h1>
+      <p class="lede" id="lede"></p>
+      <p class="meta"><span data-i18n="updated">Updated</span> <b id="updated">—</b> · <span data-i18n="independent">Independent and unofficial. Open sources only.</span></p>
+    </div>
+  </section>
+
+  <div class="filters-bar">
+    <div class="wrap filters" role="group" aria-label="Filters">
+      <div class="field">
+        <span class="lbl" data-i18n="f_mode">Route</span>
+        <div class="chips" id="chips-modo">
+          <button type="button" data-modo="" aria-pressed="true" data-i18n="all_f">All</button>
+          <button type="button" data-modo="Aéreo" aria-pressed="false" data-i18n="m_air">Air</button>
+          <button type="button" data-modo="Marítimo" aria-pressed="false" data-i18n="m_sea">Maritime</button>
+          <button type="button" data-modo="Terrestre" aria-pressed="false" data-i18n="m_land">Land</button>
+        </div>
+      </div>
+      <div class="field">
+        <label class="lbl" for="sel-pais" data-i18n="f_country">Country</label>
+        <select id="sel-pais"></select>
+      </div>
+      <div class="field">
+        <label class="lbl" for="sel-anio" data-i18n="f_year">Year</label>
+        <select id="sel-anio"></select>
+      </div>
+      <button type="button" class="btn" id="btn-reset" data-i18n="reset">Clear filters</button>
+    </div>
+  </div>
+
+  <div class="wrap stack">
+    <section id="modalidades" class="sec">
+      <h2 data-i18n="h_modes">Documented cases by transport route</h2>
+      <div class="kpis" id="kpis"></div>
+      <p class="note" data-i18n="kpi_note">Sum of the cases documented by this observatory under the chosen filters, not national seizure totals.</p>
+    </section>
+
+    <section id="mapa" class="sec">
+      <h2 data-i18n="h_map">Map of routes and airstrips</h2>
+      <div class="legend" id="legend"></div>
+      <div class="map" id="map"></div>
+      <p class="note" data-i18n="map_note">A sketch of the routes sources describe, not exact paths. Tap a route or an ✕ to see details and the source.</p>
+    </section>
+
+    <section id="guyana" class="sec panel">
+      <p class="eyebrow" data-i18n="focus">Focus</p>
+      <h2 data-i18n="h_guyana">Guyana: the bridge between Venezuela, the Caribbean and Europe</h2>
+      <div class="report" id="report"></div>
+      <div class="grid2">
+        <div class="sec">
+          <h3 data-i18n="h_guy_cases">Documented cases</h3>
+          <p class="note" id="guy-sum"></p>
+          <ul class="timeline" id="guy-list"></ul>
+        </div>
+        <div class="sec">
+          <h3 data-i18n="h_canu">CANU cumulative tally for 2026</h3>
+          <p class="note" id="canu-note"></p>
+          <div class="chart" id="chart-canu"></div>
+        </div>
+      </div>
+      <div class="cols3">
+        <div><h3 data-i18n="m_air">Air</h3><p class="note" data-i18n="guy_air">Flights from Colombia and Venezuela land on illegal strips in the interior, mainly in Region 1 (Barima-Waini) and Essequibo. The drugs are stored in jungle bunkers.</p></div>
+        <div><h3 data-i18n="guy_sea_h">Maritime and river</h3><p class="note" data-i18n="guy_sea">The main route enters from Delta Amacuro in Venezuela. Semi-submersibles and cargo ships leave the coast for Trinidad and Tobago, Europe and West Africa.</p></div>
+        <div><h3 data-i18n="m_land">Land</h3><p class="note" data-i18n="guy_land">The border with Venezuela is porous and disputed. Towards Brazil, the Bonfim–Lethem crossing only records minor cases.</p></div>
+      </div>
+    </section>
+
+    <section id="globo" class="sec">
+      <p class="eyebrow" data-i18n="nav_balloon">Balloon effect</p>
+      <h2 data-i18n="h_balloon">When Venezuela is squeezed, the route moves to Guyana and Brazil</h2>
+      <p class="prose" data-i18n="balloon_intro">The balloon effect describes how pressure on one route pushes trafficking onto another. Since September 2025, US strikes on boats and the operation in Venezuela have partly closed the maritime exit from northern Venezuela. Sources record networks shifting east and south. Brazil is included only when its cases connect with Colombia, Venezuela, Guyana, Suriname, the Caribbean or Central America.</p>
+      <ol class="flow">
+        <li><span class="step" data-i18n="b1k">Pressure</span><b data-i18n="b1t">Venezuelan Caribbean</b><span class="note" data-i18n="b1d">Boat strikes, port and flight surveillance, the January 2026 operation.</span></li>
+        <li><span class="step" data-i18n="b2k">Diversion</span><b data-i18n="b2t">Guyana and Suriname</b><span class="note" data-i18n="b2d">More flights to interior strips and departures from the coast to Trinidad and Europe.</span></li>
+        <li><span class="step" data-i18n="b3k">New corridor</span><b data-i18n="b3t">Northern Brazil</b><span class="note" data-i18n="b3d">Small planes to Roraima, crossings at Pacaraima and onward shipping through Amapá via Suriname.</span></li>
+        <li><span class="step" data-i18n="b4k">Exit</span><b data-i18n="b4t">Atlantic</b><span class="note" data-i18n="b4d">From Brazil and Suriname to Europe and West Africa.</span></li>
+      </ol>
+      <div class="grid2">
+        <div class="sec"><h3 data-i18n="h_decisions">Operational decisions and responses</h3><ul class="steps" id="decisions"></ul></div>
+        <div class="sec"><h3 data-i18n="h_brazil">Brazil cases linked to the region</h3><ul class="timeline" id="bra-list"></ul>
+          <h3 data-i18n="h_signals">Signals to watch</h3>
+          <ul class="bullets">
+            <li data-i18n="s1">More aircraft from Venezuela intercepted by the Brazilian Air Force in Roraima.</li>
+            <li data-i18n="s2">Large seizures at the Bonfim–Lethem crossing, which today only sees minor cases.</li>
+            <li data-i18n="s3">Shipments from Suriname to Amapá and Atlantic departures from northern Brazilian ports.</li>
+            <li data-i18n="s4">Fewer maritime cases off northern Venezuela while cases in Guyana and Brazil rise.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="note warn" data-i18n="balloon_warn">This is a working hypothesis backed by sources, not a measurement. With so few public cases it is impossible to calculate how much trafficking moved.</p>
+    </section>
+
+    <div class="grid2">
+      <section id="tendencia" class="sec">
+        <h2 data-i18n="h_trend">National cocaine seizures: previous year vs latest</h2>
+        <p class="note" data-i18n="trend_note">Tonnes per year, all routes combined. Grey: previous year; colour: latest year.</p>
+        <div class="chart" id="chart-paises"></div>
+      </section>
+      <section id="serie-pistas" class="sec">
+        <h2 data-i18n="h_strip_series">Airstrips destroyed in Honduras and Guatemala, 2021–2024</h2>
+        <p class="note" data-i18n="strip_series_note">Comparable series. The dotted 2024 segment covers January to April only.</p>
+        <div class="chart" id="chart-pistas"></div>
+      </section>
+    </div>
+
+    <section id="pistas" class="sec">
+      <p class="eyebrow" data-i18n="m_air">Air</p>
+      <h2 data-i18n="h_strips">Clandestine airstrips destroyed or disabled</h2>
+      <p class="prose" data-i18n="strips_intro">Each country reports differently: yearly totals, cumulative figures for a government, or results of one operation. That is why the figures are not added up. Illegal-mining strips on Yanomami land (Brazil) are flagged separately because sources do not link them to cocaine.</p>
+      <div class="cards" id="strip-cards"></div>
+      <div class="tablewrap"><table id="tbl-pistas"><thead><tr>
+        <th data-i18n="c_date">Date</th><th data-i18n="f_country">Country</th><th data-i18n="c_zone">Area</th><th class="num" data-i18n="c_strips">Strips</th><th data-i18n="c_action">Action</th><th data-i18n="c_period">Period</th><th data-i18n="c_agencies">Who acted</th><th data-i18n="c_reason">Reason</th><th data-i18n="c_source">Source</th>
+      </tr></thead><tbody></tbody></table></div>
+    </section>
+
+    <section id="operaciones" class="sec">
+      <p class="eyebrow" data-i18n="nav_ops">Operations</p>
+      <h2 data-i18n="h_ops">Recent counter-narcotics operations</h2>
+      <p class="prose" id="ops-sum"></p>
+      <ul class="ops" id="ops"></ul>
+      <p class="note" data-i18n="ops_note">We found no open-source results for the 2025 and 2026 editions of the multinational naval campaign Orion. FANB (Venezuela) figures are official and not independently verified.</p>
+    </section>
+
+    <section id="analisis" class="sec">
+      <h2 data-i18n="h_analysis">Analysis and trends</h2>
+      <ul class="bullets findings">
+        <li data-i18n-html="a1"></li><li data-i18n-html="a2"></li><li data-i18n-html="a3"></li><li data-i18n-html="a4"></li><li data-i18n-html="a5"></li>
+      </ul>
+      <p class="note warn" data-i18n="analysis_warn">Seizures measure police activity as much as trafficking. A drop may come from fewer controls or from new routes.</p>
+    </section>
+
+    <section id="registro" class="sec">
+      <h2 data-i18n="h_cases">Case log</h2>
+      <div class="tablewrap"><table id="tbl-casos"><thead><tr>
+        <th data-i18n="c_date">Date</th><th data-i18n="f_country">Country</th><th data-i18n="f_mode">Route</th><th data-i18n="c_case">Case</th><th class="num">Kg</th><th data-i18n="c_source">Source</th>
+      </tr></thead><tbody></tbody></table></div>
+    </section>
+
+    <section id="metodologia" class="sec">
+      <details>
+        <summary data-i18n="h_method">Methodology, sources and limitations</summary>
+        <ul class="bullets" id="method"></ul>
+      </details>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p><b>NarcoWatch</b> · <span data-i18n="foot1">Independent observatory, not affiliated with any government or official body.</span></p>
+    <p class="foot-links"><a href="/privacidad#en" id="link-privacy" data-i18n="privacy">Privacy policy</a><span><span data-i18n="contact">Contact</span>: <a href="mailto:contacto@narcowatch.org">contacto@narcowatch.org</a></span></p>
+    <p class="note" data-i18n="foot2">Information comes from open sources cited with each data point. We do not publish personal data about private individuals. Base map: Natural Earth (public domain). Charts: D3 (ISC licence). Fonts: IBM Plex and Fraunces (OFL licence).</p>
+  </div>
+</footer>
+
+<div class="tt" id="tt" hidden></div>
+<script src="/assets/d3.v7.9.0.min.js"></script>
+<script src="/assets/i18n.js"></script>
+<script src="/assets/app.js"></script>
+</body>
+</html>

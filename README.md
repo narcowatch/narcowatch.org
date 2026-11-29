@@ -25,3 +25,14 @@ Luego abrir http://localhost:8000.
 ## Actualización de datos
 
 Los datos nuevos se proponen a diario mediante una búsqueda automática en fuentes abiertas y una persona los revisa antes de publicarlos.
+
+## Versión en inglés y buscadores
+
+- `/` es la versión en español y `/en/` la versión en inglés. `en/index.html` se genera desde `index.html` y `assets/i18n.js`:
+
+```bash
+python3 -I scripts/build_en.py
+```
+
+  Ejecútalo después de cualquier cambio en `index.html` o en los textos de `assets/i18n.js`.
+- `sitemap.xml` y `robots.txt` indican a los buscadores qué páginas indexar.
