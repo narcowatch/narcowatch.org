@@ -178,3 +178,15 @@ code#perma { word-break: break-all; }
   body { background: #fff; } .record { border: 0; padding: 0; } a { color: inherit; }
 }
 [hidden] { display: none !important; }
+/* operaciones: más espacio para el nombre y los resultados */
+.ops-table { table-layout: auto; }
+.ops-table td.op-name { width: 50%; min-width: 300px; }
+@media (min-width: 1000px) { .ops-table td.op-name { min-width: 400px; } }
+.ops-table td:nth-child(3) { max-width: 120px; }
+.ops-table .op-id { display: inline-block; font-size: .72rem; color: var(--muted); margin-left: 4px; white-space: nowrap; }
+.ops-table td.op-ag { font-size: .82rem; color: var(--secondary); min-width: 130px; max-width: 170px; }
+.ops-table td.op-src { font-size: .82rem; min-width: 130px; }
+.ops-table td.op-src { width: 130px; }
+.ops-table td.op-src .badge { display: table; margin-bottom: 3px; white-space: normal; line-height: 1.35; padding-block: 1px; }
+.ops-table td.op-src br { display: none; }
+[hidden] { display: none !important; }
