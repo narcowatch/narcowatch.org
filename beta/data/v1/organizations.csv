@@ -1,0 +1,33 @@
+﻿id,nombre_es,nombre_en,iso3,tipo,tipo_en
+dea,DEA (Administración para el Control de Drogas de EE.UU.),DEA (US Drug Enforcement Administration),USA,agencia,agency
+jiatf-sur,JIATF-Sur (Fuerza de Tarea Conjunta Interagencial Sur),JIATF-South (Joint Interagency Task Force South),USA,militar,military
+southcom,Comando Sur de EE.UU.,US Southern Command,USA,militar,military
+uscg,Guardia Costera de EE.UU.,US Coast Guard,USA,militar,military
+ice,ICE / HSI (EE.UU.),ICE / HSI (US),USA,agencia,agency
+canu,CANU (Unidad Antinarcóticos de Aduanas de Guyana),CANU (Guyana Customs Anti-Narcotics Unit),GUY,aduana,customs
+gdf,Fuerza de Defensa de Guyana,Guyana Defence Force,GUY,militar,military
+fanb,FANB (Fuerza Armada Nacional Bolivariana),FANB (Venezuelan Armed Forces),VEN,militar,military
+pf-brasil,Policía Federal de Brasil,Brazilian Federal Police,BRA,policía,police
+fab,Fuerza Aérea Brasileña (FAB),Brazilian Air Force (FAB),BRA,militar,military
+ff-aa-brasil,Fuerzas Armadas de Brasil,Brazilian Armed Forces,BRA,militar,military
+senan,SENAN (Servicio Nacional Aeronaval de Panamá),SENAN (Panama National Aeronaval Service),PAN,policía,police
+oij,OIJ (Organismo de Investigación Judicial de Costa Rica),OIJ (Costa Rica Judicial Investigation Agency),CRI,policía,police
+fuerza-publica-cr,Fuerza Pública de Costa Rica,Costa Rica Fuerza Pública (police),CRI,policía,police
+guardacostas-cr,Servicio Nacional de Guardacostas de Costa Rica,Costa Rica Coast Guard,CRI,policía,police
+mp-cr,Ministerio Público de Costa Rica,Costa Rica Public Prosecutor's Office,CRI,fiscalía,prosecutor
+policia-hn,Policía Nacional de Honduras,Honduran National Police,HND,policía,police
+fescco,FESCCO (Fiscalía contra el Crimen Organizado de Honduras),FESCCO (Honduran Organized Crime Prosecutor's Office),HND,fiscalía,prosecutor
+ffaa-hn,Fuerzas Armadas de Honduras / FUSINA,Honduran Armed Forces / FUSINA,HND,militar,military
+ejercito-gt,Ejército y Ministerio de la Defensa de Guatemala,Guatemalan Army and Ministry of Defense,GTM,militar,military
+bdf,Fuerza de Defensa de Belice,Belize Defence Force,BLZ,militar,military
+policia-bz,Policía de Belice,Belize Police Department,BLZ,policía,police
+jioc-bz,Centro Conjunto de Inteligencia de Belice (JIOC),Belize Joint Intelligence Operations Centre (JIOC),BLZ,inteligencia,intelligence
+jdf,Fuerza de Defensa de Jamaica (Guardia Costera),Jamaica Defence Force (Coast Guard),JAM,militar,military
+jca,Agencia de Aduanas de Jamaica,Jamaica Customs Agency,JAM,aduana,customs
+dncd,"DNCD (Dirección Nacional de Control de Drogas, Rep. Dominicana)",DNCD (Dominican National Drug Control Directorate),DOM,policía,police
+armada-rd,Armada de República Dominicana,Dominican Navy,DOM,militar,military
+policia-col,Policía Nacional de Colombia,Colombian National Police,COL,policía,police
+armada-col,Armada de Colombia,Colombian Navy,COL,militar,military
+armada-ecu,Armada del Ecuador,Ecuadorian Navy,ECU,militar,military
+marina-nl,Marina Real de los Países Bajos,Royal Netherlands Navy,NLD,militar,military
+usaf,Fuerza Aérea de EE.UU.,US Air Force,USA,militar,military

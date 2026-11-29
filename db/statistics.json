@@ -1,0 +1,637 @@
+[
+ {
+  "id": "ST-E08",
+  "tipo": "incautacion_anual_via",
+  "pais": "Guatemala",
+  "iso3": "GTM",
+  "anio": 2023,
+  "modalidad": "Aéreo",
+  "sustancia": "cocaína",
+  "valor": 938,
+  "unidad": "kg",
+  "descripcion_es": "Cocaína decomisada en llegadas por vía aérea durante 2023 (en 2024 no hubo)",
+  "descripcion_en": "Cocaine seized from air arrivals during 2023 (none in 2024)",
+  "fuentes": [
+   "S-050ba58490"
+  ],
+  "legacy_id": "E08",
+  "nota_es": "Total anual reportado, no un caso individual.",
+  "nota_en": "Reported annual total, not an individual case."
+ },
+ {
+  "id": "ST-P01",
+  "tipo": "pistas_reporte",
+  "pais": "Guatemala",
+  "iso3": "GTM",
+  "fecha": "2024",
+  "lat": 16.6,
+  "lon": -90.2,
+  "valor": 7,
+  "unidad": "pistas",
+  "zona_es": "Nacional (sobre todo Petén)",
+  "zona_en": "National (mostly Petén)",
+  "accion_es": "Desmanteladas",
+  "accion_en": "Dismantled",
+  "periodo_es": "Año 2024",
+  "periodo_en": "2024 total",
+  "motivo": "Narcotráfico",
+  "motivo_en": "Drug trafficking",
+  "narco": true,
+  "instituciones": [
+   "ejercito-gt"
+  ],
+  "agencias_es": "Ejército de Guatemala",
+  "agencias_en": "Guatemalan Army",
+  "operacion": "",
+  "nota_es": "Total anual reportado",
+  "nota_en": "Annual total reported",
+  "fuentes": [
+   "S-abf4fbb705"
+  ],
+  "legacy_id": "P01"
+ },
+ {
+  "id": "ST-P02",
+  "tipo": "pistas_reporte",
+  "pais": "Guatemala",
+  "iso3": "GTM",
+  "fecha": "2025-01",
+  "lat": 17.1,
+  "lon": -89.9,
+  "valor": 3,
+  "unidad": "pistas",
+  "zona_es": "Petén",
+  "zona_en": "Petén",
+  "accion_es": "Destruidas",
+  "accion_en": "Destroyed",
+  "periodo_es": "Primeras de 2025",
+  "periodo_en": "First of 2025",
+  "motivo": "Narcotráfico",
+  "motivo_en": "Drug trafficking",
+  "narco": true,
+  "instituciones": [
+   "ejercito-gt"
+  ],
+  "agencias_es": "Ejército de Guatemala (Cuerpo de Ingenieros)",
+  "agencias_en": "Guatemalan Army (Engineers Corps)",
+  "operacion": "",
+  "nota_es": "Excavación y explosiones controladas",
+  "nota_en": "Excavation and controlled explosions",
+  "fuentes": [
+   "S-a8a8a0a64d"
+  ],
+  "legacy_id": "P02"
+ },
+ {
+  "id": "ST-P03",
+  "tipo": "pistas_reporte",
+  "pais": "Guatemala",
+  "iso3": "GTM",
+  "fecha": "2026-07",
+  "lat": 16.3,
+  "lon": -90.6,
+  "valor": 16,
+  "unidad": "pistas",
+  "zona_es": "Nacional",
+  "zona_en": "National",
+  "accion_es": "Inhabilitadas",
+  "accion_en": "Disabled",
+  "periodo_es": "Acumulado de la administración actual (desde 2024)",
+  "periodo_en": "Cumulative under current administration (since 2024)",
+  "motivo": "Narcotráfico",
+  "motivo_en": "Drug trafficking",
+  "narco": true,
+  "instituciones": [
+   "ejercito-gt"
+  ],
+  "agencias_es": "Ministerio de la Defensa",
+  "agencias_en": "Ministry of Defense",
+  "operacion": "",
+  "nota_es": "Cifra presentada por el ministro de Defensa",
+  "nota_en": "Figure presented by the Defense Minister",
+  "fuentes": [
+   "S-2a30e87e3b"
+  ],
+  "legacy_id": "P03"
+ },
+ {
+  "id": "ST-P04",
+  "tipo": "pistas_reporte",
+  "pais": "Honduras",
+  "iso3": "HND",
+  "fecha": "2026",
+  "lat": 15.3,
+  "lon": -84.6,
+  "valor": 11,
+  "unidad": "pistas",
+  "zona_es": "Varios departamentos (5 en abril)",
+  "zona_en": "Several departments (5 in April)",
+  "accion_es": "Inhabilitadas",
+  "accion_en": "Disabled",
+  "periodo_es": "Acumulado del año según FUSINA",
+  "periodo_en": "Year-to-date per FUSINA",
+  "motivo": "Narcotráfico",
+  "motivo_en": "Drug trafficking",
+  "narco": true,
+  "instituciones": [
+   "ffaa-hn"
+  ],
+  "agencias_es": "FUSINA - Fuerzas Armadas de Honduras",
+  "agencias_en": "FUSINA - Honduran Armed Forces",
+  "operacion": "",
+  "nota_es": "La fecha de la nota no es del todo clara; verificar",
+  "nota_en": "Article date not fully clear; verify",
+  "fuentes": [
+   "S-3d6c0399f6"
+  ],
+  "legacy_id": "P04"
+ },
+ {
+  "id": "ST-P05",
+  "tipo": "pistas_reporte",
+  "pais": "Venezuela",
+  "iso3": "VEN",
+  "fecha": "2025-03",
+  "lat": 7.1,
+  "lon": -69.4,
+  "valor": 1,
+  "unidad": "pistas",
+  "zona_es": "Apure",
+  "zona_en": "Apure",
+  "accion_es": "Inutilizada",
+  "accion_en": "Disabled",
+  "periodo_es": "Operativo puntual",
+  "periodo_en": "Single operation",
+  "motivo": "Narcotráfico",
+  "motivo_en": "Drug trafficking",
+  "narco": true,
+  "instituciones": [
+   "fanb"
+  ],
+  "agencias_es": "FANB",
+  "agencias_en": "FANB",
+  "operacion": "",
+  "nota_es": "También inutilizó dos aeronaves y un campamento logístico",
+  "nota_en": "Two aircraft and a logistics camp also disabled",
+  "fuentes": [
+   "S-8e79787599"
+  ],
+  "legacy_id": "P05"
+ },
+ {
+  "id": "ST-P06",
+  "tipo": "pistas_reporte",
+  "pais": "Venezuela",
+  "iso3": "VEN",
+  "fecha": "2026",
+  "lat": 8.9,
+  "lon": -72.6,
+  "valor": 15,
+  "unidad": "pistas",
+  "zona_es": "Zona Binacional 1 (Zulia y Táchira)",
+  "zona_en": "Binational Zone 1 (Zulia and Táchira)",
+  "accion_es": "Neutralizadas",
+  "accion_en": "Neutralized",
+  "periodo_es": "Balance de la operación",
+  "periodo_en": "Operation total",
+  "motivo": "Narcotráfico",
+  "motivo_en": "Drug trafficking",
+  "narco": true,
+  "instituciones": [
+   "fanb"
+  ],
+  "agencias_es": "FANB",
+  "agencias_en": "FANB",
+  "operacion": "Relámpago del Catatumbo",
+  "nota_es": "Además 8 campamentos destruidos y 298 detenidos; cifra oficial no verificada",
+  "nota_en": "Also 8 camps destroyed and 298 detained; official figure not verified",
+  "fuentes": [
+   "S-e135e75d43"
+  ],
+  "legacy_id": "P06"
+ },
+ {
+  "id": "ST-P07",
+  "tipo": "pistas_reporte",
+  "pais": "Venezuela",
+  "iso3": "VEN",
+  "fecha": "2026",
+  "lat": 4.05,
+  "lon": -67.7,
+  "valor": 2,
+  "unidad": "pistas",
+  "zona_es": "Amazonas (Atabapo)",
+  "zona_en": "Amazonas (Atabapo)",
+  "accion_es": "Neutralizadas",
+  "accion_en": "Neutralized",
+  "periodo_es": "Balance de la operación",
+  "periodo_en": "Operation total",
+  "motivo": "Narcotráfico y minería ilegal",
+  "motivo_en": "Drug trafficking and illegal mining",
+  "narco": true,
+  "instituciones": [
+   "fanb"
+  ],
+  "agencias_es": "FANB",
+  "agencias_en": "FANB",
+  "operacion": "Neblina 2026",
+  "nota_es": "Además 3 aeronaves destruidas",
+  "nota_en": "Also 3 aircraft destroyed",
+  "fuentes": [
+   "S-98c3a7e0bc"
+  ],
+  "legacy_id": "P07"
+ },
+ {
+  "id": "ST-P08",
+  "tipo": "pistas_reporte",
+  "pais": "Venezuela",
+  "iso3": "VEN",
+  "fecha": "2026-11",
+  "lat": 6.9,
+  "lon": -68.8,
+  "valor": null,
+  "unidad": "pistas",
+  "zona_es": "Apure",
+  "zona_en": "Apure",
+  "accion_es": "Despliegue anunciado",
+  "accion_en": "Deployment announced",
+  "periodo_es": "Sin cifras aún",
+  "periodo_en": "No figures yet",
+  "motivo": "Narcotráfico",
+  "motivo_en": "Drug trafficking",
+  "narco": true,
+  "instituciones": [
+   "fanb"
+  ],
+  "agencias_es": "FANB",
+  "agencias_en": "FANB",
+  "operacion": "",
+  "nota_es": "Despliegue para desmantelar campamentos y pistas clandestinas",
+  "nota_en": "Deployment to dismantle camps and clandestine airstrips",
+  "fuentes": [
+   "S-9e79ef690d"
+  ],
+  "legacy_id": "P08"
+ },
+ {
+  "id": "ST-P09",
+  "tipo": "pistas_reporte",
+  "pais": "Brasil",
+  "iso3": "BRA",
+  "fecha": "2026-06",
+  "lat": 3.2,
+  "lon": -63,
+  "valor": 6,
+  "unidad": "pistas",
+  "zona_es": "Roraima (Terra Yanomami)",
+  "zona_en": "Roraima (Yanomami land)",
+  "accion_es": "Destruidas",
+  "accion_en": "Destroyed",
+  "periodo_es": "Operación puntual",
+  "periodo_en": "Single operation",
+  "motivo": "Minería ilegal",
+  "motivo_en": "Illegal mining",
+  "narco": false,
+  "instituciones": [
+   "ff-aa-brasil"
+  ],
+  "agencias_es": "Fuerzas Armadas y Comando Conjunto Catrimani II",
+  "agencias_en": "Armed Forces and Catrimani II Joint Command",
+  "operacion": "Flecha Noturna V",
+  "nota_es": "Pistas del garimpo; no se reporta vínculo con cocaína",
+  "nota_en": "Illegal-mining strips; no link to cocaine reported",
+  "fuentes": [
+   "S-5f1a9c2f45"
+  ],
+  "legacy_id": "P09"
+ },
+ {
+  "id": "ST-P10",
+  "tipo": "pistas_reporte",
+  "pais": "Belice",
+  "iso3": "BLZ",
+  "fecha": "2025-07",
+  "lat": 17.4,
+  "lon": -88.8,
+  "valor": null,
+  "unidad": "pistas",
+  "zona_es": "Todo el país",
+  "zona_en": "Nationwide",
+  "accion_es": "Capacidad nueva",
+  "accion_en": "New capability",
+  "periodo_es": "Entrenamiento",
+  "periodo_en": "Training",
+  "motivo": "Narcotráfico",
+  "motivo_en": "Drug trafficking",
+  "narco": true,
+  "instituciones": [
+   "bdf",
+   "usaf"
+  ],
+  "agencias_es": "Fuerza de Defensa de Belice y Fuerza Aérea de EE.UU. (571st MSAS)",
+  "agencias_en": "Belize Defence Force and US Air Force (571st MSAS)",
+  "operacion": "",
+  "nota_es": "Lanzamiento aéreo de fertilizante para inutilizar pistas con menos riesgo para el personal",
+  "nota_en": "Fertilizer airdrops to disable strips with less risk to personnel",
+  "fuentes": [
+   "S-61d913fe2e"
+  ],
+  "legacy_id": "P10"
+ },
+ {
+  "id": "ST-INC-PAN-2024",
+  "tipo": "incautacion_anual",
+  "pais": "Panamá",
+  "iso3": "PAN",
+  "anio": 2024,
+  "sustancia": "cocaína",
+  "valor": 99.3,
+  "unidad": "t",
+  "nota_es": "",
+  "fuentes": [
+   "S-79c2d5d335"
+  ]
+ },
+ {
+  "id": "ST-INC-PAN-2025",
+  "tipo": "incautacion_anual",
+  "pais": "Panamá",
+  "iso3": "PAN",
+  "anio": 2025,
+  "sustancia": "cocaína",
+  "valor": 97,
+  "unidad": "t",
+  "nota_es": "",
+  "fuentes": [
+   "S-79c2d5d335"
+  ]
+ },
+ {
+  "id": "ST-INC-DOM-2024",
+  "tipo": "incautacion_anual",
+  "pais": "República Dominicana",
+  "iso3": "DOM",
+  "anio": 2024,
+  "sustancia": "cocaína",
+  "valor": 37.7,
+  "unidad": "t",
+  "nota_es": "Récord",
+  "fuentes": [
+   "S-79c2d5d335"
+  ]
+ },
+ {
+  "id": "ST-INC-DOM-2025",
+  "tipo": "incautacion_anual",
+  "pais": "República Dominicana",
+  "iso3": "DOM",
+  "anio": 2025,
+  "sustancia": "cocaína",
+  "valor": 19.6,
+  "unidad": "t",
+  "nota_es": "",
+  "fuentes": [
+   "S-79c2d5d335"
+  ]
+ },
+ {
+  "id": "ST-INC-CRI-2023",
+  "tipo": "incautacion_anual",
+  "pais": "Costa Rica",
+  "iso3": "CRI",
+  "anio": 2023,
+  "sustancia": "cocaína",
+  "valor": 21.4,
+  "unidad": "t",
+  "nota_es": "",
+  "fuentes": [
+   "S-adaff1c683"
+  ]
+ },
+ {
+  "id": "ST-INC-CRI-2024",
+  "tipo": "incautacion_anual",
+  "pais": "Costa Rica",
+  "iso3": "CRI",
+  "anio": 2024,
+  "sustancia": "cocaína",
+  "valor": 27,
+  "unidad": "t",
+  "nota_es": "",
+  "fuentes": [
+   "S-adaff1c683"
+  ]
+ },
+ {
+  "id": "ST-INC-GTM-2024",
+  "tipo": "incautacion_anual",
+  "pais": "Guatemala",
+  "iso3": "GTM",
+  "anio": 2024,
+  "sustancia": "cocaína",
+  "valor": 18.3,
+  "unidad": "t",
+  "nota_es": "Derivado de la caída de 45.9% reportada para 2025",
+  "fuentes": [
+   "S-79c2d5d335"
+  ]
+ },
+ {
+  "id": "ST-INC-GTM-2025",
+  "tipo": "incautacion_anual",
+  "pais": "Guatemala",
+  "iso3": "GTM",
+  "anio": 2025,
+  "sustancia": "cocaína",
+  "valor": 9.9,
+  "unidad": "t",
+  "nota_es": "",
+  "fuentes": [
+   "S-79c2d5d335"
+  ]
+ },
+ {
+  "id": "ST-INC-HND-2024",
+  "tipo": "incautacion_anual",
+  "pais": "Honduras",
+  "iso3": "HND",
+  "anio": 2024,
+  "sustancia": "cocaína",
+  "valor": 26,
+  "unidad": "t",
+  "nota_es": "",
+  "fuentes": [
+   "S-79c2d5d335"
+  ]
+ },
+ {
+  "id": "ST-INC-HND-2025",
+  "tipo": "incautacion_anual",
+  "pais": "Honduras",
+  "iso3": "HND",
+  "anio": 2025,
+  "sustancia": "cocaína",
+  "valor": 1.6,
+  "unidad": "t",
+  "nota_es": "Cifra de las FF.AA.; tomar con cautela",
+  "fuentes": [
+   "S-79c2d5d335"
+  ]
+ },
+ {
+  "id": "ST-PIS-HND-2021",
+  "tipo": "pistas_serie",
+  "pais": "Honduras",
+  "iso3": "HND",
+  "anio": 2021,
+  "valor": 25,
+  "unidad": "pistas",
+  "parcial": false,
+  "fuentes": [
+   "S-050ba58490"
+  ]
+ },
+ {
+  "id": "ST-PIS-HND-2022",
+  "tipo": "pistas_serie",
+  "pais": "Honduras",
+  "iso3": "HND",
+  "anio": 2022,
+  "valor": 9,
+  "unidad": "pistas",
+  "parcial": false,
+  "fuentes": [
+   "S-050ba58490"
+  ]
+ },
+ {
+  "id": "ST-PIS-HND-2023",
+  "tipo": "pistas_serie",
+  "pais": "Honduras",
+  "iso3": "HND",
+  "anio": 2023,
+  "valor": 8,
+  "unidad": "pistas",
+  "parcial": false,
+  "fuentes": [
+   "S-050ba58490"
+  ]
+ },
+ {
+  "id": "ST-PIS-HND-2024",
+  "tipo": "pistas_serie",
+  "pais": "Honduras",
+  "iso3": "HND",
+  "anio": 2024,
+  "valor": 2,
+  "unidad": "pistas",
+  "parcial": true,
+  "fuentes": [
+   "S-050ba58490"
+  ]
+ },
+ {
+  "id": "ST-PIS-GTM-2021",
+  "tipo": "pistas_serie",
+  "pais": "Guatemala",
+  "iso3": "GTM",
+  "anio": 2021,
+  "valor": 22,
+  "unidad": "pistas",
+  "parcial": false,
+  "fuentes": [
+   "S-050ba58490"
+  ]
+ },
+ {
+  "id": "ST-PIS-GTM-2022",
+  "tipo": "pistas_serie",
+  "pais": "Guatemala",
+  "iso3": "GTM",
+  "anio": 2022,
+  "valor": 15,
+  "unidad": "pistas",
+  "parcial": false,
+  "fuentes": [
+   "S-050ba58490"
+  ]
+ },
+ {
+  "id": "ST-PIS-GTM-2023",
+  "tipo": "pistas_serie",
+  "pais": "Guatemala",
+  "iso3": "GTM",
+  "anio": 2023,
+  "valor": 12,
+  "unidad": "pistas",
+  "parcial": false,
+  "fuentes": [
+   "S-050ba58490"
+  ]
+ },
+ {
+  "id": "ST-PIS-GTM-2024",
+  "tipo": "pistas_serie",
+  "pais": "Guatemala",
+  "iso3": "GTM",
+  "anio": 2024,
+  "valor": 1,
+  "unidad": "pistas",
+  "parcial": true,
+  "fuentes": [
+   "S-050ba58490"
+  ]
+ },
+ {
+  "id": "ST-CANU-2026-1",
+  "tipo": "balance_institucional",
+  "pais": "Guyana",
+  "iso3": "GUY",
+  "periodo_es": "Ene–mar 2026",
+  "periodo_en": "Jan–Mar 2026",
+  "valor": 371.24,
+  "unidad": "kg (todas las drogas)",
+  "cocaina_kg": 113.01,
+  "instituciones": [
+   "canu"
+  ],
+  "fuentes": [
+   "S-f7970ace1c"
+  ]
+ },
+ {
+  "id": "ST-CANU-2026-2",
+  "tipo": "balance_institucional",
+  "pais": "Guyana",
+  "iso3": "GUY",
+  "periodo_es": "Ene–jun 2026",
+  "periodo_en": "Jan–Jun 2026",
+  "valor": 519.49,
+  "unidad": "kg (todas las drogas)",
+  "cocaina_kg": null,
+  "instituciones": [
+   "canu"
+  ],
+  "fuentes": [
+   "S-be524b0834"
+  ]
+ },
+ {
+  "id": "ST-CANU-2026-3",
+  "tipo": "balance_institucional",
+  "pais": "Guyana",
+  "iso3": "GUY",
+  "periodo_es": "Ene–ago 2026",
+  "periodo_en": "Jan–Aug 2026",
+  "valor": 673,
+  "unidad": "kg (todas las drogas)",
+  "cocaina_kg": null,
+  "instituciones": [
+   "canu"
+  ],
+  "fuentes": [
+   "S-28a62a04a1"
+  ]
+ }
+]

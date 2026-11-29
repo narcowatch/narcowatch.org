@@ -1,0 +1,634 @@
+{
+ "meta": {
+  "nombre": "NarcoWatch",
+  "version": "2026.11.27",
+  "generado": "2026-11-29T18:42:51.423Z",
+  "cobertura": [
+   "2024-03",
+   "2026-11"
+  ],
+  "licencia": "CC-BY-4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "cita": "NarcoWatch (narcowatch.org)",
+  "conjunto": "operations",
+  "registros": 14
+ },
+ "data": [
+  {
+   "id": "NW-OP-BRA-2025-0001",
+   "legacy_id": "O13",
+   "nombre_es": "Operação 14 BIS",
+   "nombre_en": "Operation 14 BIS",
+   "fecha": "2025-11-12",
+   "fecha_publicacion": "2026-11-25",
+   "paises": [
+    "Brasil",
+    "Venezuela",
+    "Guyana",
+    "Surinam"
+   ],
+   "iso3": [
+    "BRA",
+    "VEN",
+    "GUY",
+    "SUR"
+   ],
+   "instituciones": [
+    "pf-brasil"
+   ],
+   "agencias_es": [
+    "Policía Federal de Brasil"
+   ],
+   "agencias_en": [
+    "Brazilian Federal Police"
+   ],
+   "zona_es": "Roraima",
+   "zona_en": "Roraima",
+   "modalidad": "Aéreo",
+   "resultados_es": "Red de avionetas desarticulada; 1.382 kg de cocaína y 7.700 kg de skunk incautados en la investigación",
+   "resultados_en": "Small-plane network dismantled; 1,382 kg of cocaine and 7,700 kg of skunk seized during the investigation",
+   "cantidad": 1382,
+   "unidad": "kg",
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-40dbd5ca92"
+   ],
+   "incidente_relacionado": "NW-BRA-2025-0001",
+   "cuenta_en_estadisticas": false,
+   "estado_editorial": "publicado",
+   "verificacion": "fuente_unica"
+  },
+  {
+   "id": "NW-OP-DOM-2026-0001",
+   "legacy_id": "O06",
+   "nombre_es": "Operación en el Caribe",
+   "nombre_en": "Caribbean operation",
+   "fecha": "2026",
+   "fecha_publicacion": "2026-11-25",
+   "paises": [
+    "República Dominicana",
+    "Países Bajos",
+    "EE.UU."
+   ],
+   "iso3": [
+    "DOM",
+    "NLD",
+    "USA"
+   ],
+   "instituciones": [
+    "armada-rd",
+    "jiatf-sur",
+    "marina-nl"
+   ],
+   "agencias_es": [
+    "Armada de República Dominicana",
+    "Marina de los Países Bajos",
+    "JIATF-Sur"
+   ],
+   "agencias_en": [
+    "Dominican Navy",
+    "Royal Netherlands Navy",
+    "JIATF-South"
+   ],
+   "zona_es": "Caribe",
+   "zona_en": "Caribbean",
+   "modalidad": "Marítimo",
+   "resultados_es": "Operación coordinada contra redes de narcotráfico",
+   "resultados_en": "Coordinated operation against trafficking networks",
+   "cantidad": 587,
+   "unidad": "kg",
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-bfa3447bd8"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "fuente_unica"
+  },
+  {
+   "id": "NW-OP-VEN-2026-0001",
+   "legacy_id": "O11",
+   "nombre_es": "Relámpago del Catatumbo",
+   "nombre_en": "Relámpago del Catatumbo",
+   "fecha": "2026",
+   "fecha_publicacion": "2026-11-25",
+   "paises": [
+    "Venezuela"
+   ],
+   "iso3": [
+    "VEN"
+   ],
+   "instituciones": [
+    "fanb"
+   ],
+   "agencias_es": [
+    "FANB"
+   ],
+   "agencias_en": [
+    "FANB"
+   ],
+   "zona_es": "Zulia y Táchira (frontera con Colombia)",
+   "zona_en": "Zulia and Táchira (Colombian border)",
+   "modalidad": "Terrestre",
+   "resultados_es": "15 pistas neutralizadas; 8 campamentos destruidos y 298 detenidos según la FANB",
+   "resultados_en": "15 strips neutralized; 8 camps destroyed and 298 detained according to FANB",
+   "cantidad": null,
+   "unidad": null,
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-e135e75d43"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "fuente_unica"
+  },
+  {
+   "id": "NW-OP-JAM-2026-0001",
+   "legacy_id": "O12",
+   "nombre_es": "Interceptación en Treasure Beach",
+   "nombre_en": "Treasure Beach interception",
+   "fecha": "2026-03",
+   "fecha_publicacion": "2026-11-25",
+   "paises": [
+    "Jamaica"
+   ],
+   "iso3": [
+    "JAM"
+   ],
+   "instituciones": [
+    "jdf"
+   ],
+   "agencias_es": [
+    "Fuerza de Defensa de Jamaica (Guardia Costera)"
+   ],
+   "agencias_en": [
+    "Jamaica Defence Force (Coast Guard)"
+   ],
+   "zona_es": "St Elizabeth",
+   "zona_en": "St Elizabeth",
+   "modalidad": "Marítimo",
+   "resultados_es": "Lancha rápida con más de 2.500 kg y tres detenidos",
+   "resultados_en": "Go-fast boat with more than 2,500 kg and three detained",
+   "cantidad": 2500,
+   "unidad": "kg",
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-e5b262b897"
+   ],
+   "incidente_relacionado": "NW-JAM-2026-0001",
+   "cuenta_en_estadisticas": false,
+   "estado_editorial": "publicado",
+   "verificacion": "fuente_unica"
+  },
+  {
+   "id": "NW-OP-VEN-2026-0002",
+   "legacy_id": "O10",
+   "nombre_es": "Derribo de aeronave en Apure",
+   "nombre_en": "Aircraft downed in Apure",
+   "fecha": "2026-03-27",
+   "fecha_publicacion": "2026-11-25",
+   "paises": [
+    "Venezuela"
+   ],
+   "iso3": [
+    "VEN"
+   ],
+   "instituciones": [
+    "fanb"
+   ],
+   "agencias_es": [
+    "FANB"
+   ],
+   "agencias_en": [
+    "FANB"
+   ],
+   "zona_es": "Apure",
+   "zona_en": "Apure",
+   "modalidad": "Aéreo",
+   "resultados_es": "Aeronave no autorizada derribada durante un operativo antidrogas",
+   "resultados_en": "Unauthorized aircraft shot down during a counter-drug operation",
+   "cantidad": null,
+   "unidad": null,
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-56abb11f55"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "fuente_unica"
+  },
+  {
+   "id": "NW-OP-BLZ-2026-0001",
+   "legacy_id": "O09",
+   "nombre_es": "Interceptación de avioneta en Belice",
+   "nombre_en": "Aircraft interception in Belize",
+   "fecha": "2026-04-10",
+   "fecha_publicacion": "2026-11-25",
+   "paises": [
+    "Belice",
+    "EE.UU."
+   ],
+   "iso3": [
+    "BLZ",
+    "USA"
+   ],
+   "instituciones": [
+    "bdf",
+    "jiatf-sur",
+    "jioc-bz",
+    "policia-bz"
+   ],
+   "agencias_es": [
+    "Centro Conjunto de Inteligencia (JIOC)",
+    "Policía de Belice",
+    "Fuerza de Defensa de Belice",
+    "Guardacostas",
+    "Aduanas",
+    "JIATF-Sur"
+   ],
+   "agencias_en": [
+    "Joint Intelligence Operations Centre (JIOC)",
+    "Belize Police",
+    "Belize Defence Force",
+    "Coast Guard",
+    "Customs",
+    "JIATF-South"
+   ],
+   "zona_es": "Norte de Belice",
+   "zona_en": "Northern Belize",
+   "modalidad": "Aéreo",
+   "resultados_es": "Operación en tres fases con vigilancia de pistas conocidas y clandestinas; Cessna asegurada y cuatro detenidos",
+   "resultados_en": "Three-phase operation watching known and clandestine landing sites; Cessna seized and four detained",
+   "cantidad": 551,
+   "unidad": "kg",
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-687f3afecc"
+   ],
+   "incidente_relacionado": "NW-BLZ-2026-0001",
+   "cuenta_en_estadisticas": false,
+   "estado_editorial": "publicado",
+   "verificacion": "fuente_unica"
+  },
+  {
+   "id": "NW-OP-DOM-2026-0002",
+   "legacy_id": "O08",
+   "nombre_es": "Interdicción frente a Pedernales",
+   "nombre_en": "Interdiction off Pedernales",
+   "fecha": "2026-04-17",
+   "fecha_publicacion": "2026-11-25",
+   "paises": [
+    "República Dominicana",
+    "EE.UU."
+   ],
+   "iso3": [
+    "DOM",
+    "USA"
+   ],
+   "instituciones": [
+    "armada-rd",
+    "dea",
+    "dncd",
+    "jiatf-sur"
+   ],
+   "agencias_es": [
+    "DNCD",
+    "Armada de República Dominicana",
+    "JIATF-Sur",
+    "DEA"
+   ],
+   "agencias_en": [
+    "DNCD",
+    "Dominican Navy",
+    "JIATF-South",
+    "DEA"
+   ],
+   "zona_es": "Pedernales (sur de La Española)",
+   "zona_en": "Pedernales (southern Hispaniola)",
+   "modalidad": "Marítimo",
+   "resultados_es": "Lancha interceptada; peso confirmado por el INACIF y ocho detenidos después",
+   "resultados_en": "Boat intercepted; weight confirmed by INACIF and eight people detained later",
+   "cantidad": 1708,
+   "unidad": "kg",
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-b2765ab268"
+   ],
+   "incidente_relacionado": "NW-DOM-2026-0002",
+   "cuenta_en_estadisticas": false,
+   "estado_editorial": "publicado",
+   "verificacion": "fuente_unica"
+  },
+  {
+   "id": "NW-OP-VEN-2026-0003",
+   "legacy_id": "O07",
+   "nombre_es": "Operación Southern Spear (balance)",
+   "nombre_en": "Operation Southern Spear (tally)",
+   "fecha": "2026-06-21",
+   "fecha_publicacion": "2026-11-25",
+   "paises": [
+    "EE.UU.",
+    "Venezuela",
+    "Colombia"
+   ],
+   "iso3": [
+    "USA",
+    "VEN",
+    "COL"
+   ],
+   "instituciones": [
+    "southcom"
+   ],
+   "agencias_es": [
+    "Comando Sur de EE.UU.",
+    "Joint Task Force Southern Spear"
+   ],
+   "agencias_en": [
+    "US Southern Command",
+    "Joint Task Force Southern Spear"
+   ],
+   "zona_es": "Caribe y Pacífico",
+   "zona_en": "Caribbean and Pacific",
+   "modalidad": "Marítimo",
+   "resultados_es": "66 ataques contra embarcaciones con 215 muertos y 9 sobrevivientes desde septiembre de 2025; sin cifras de droga",
+   "resultados_en": "66 strikes on vessels with 215 dead and 9 survivors since September 2025; no drug figures",
+   "cantidad": null,
+   "unidad": null,
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-adcc4241c3"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "fuente_unica"
+  },
+  {
+   "id": "NW-OP-ECU-2026-0001",
+   "legacy_id": "O04",
+   "nombre_es": "Interdicción en el Pacífico",
+   "nombre_en": "Pacific interdiction",
+   "fecha": "2026-07",
+   "fecha_publicacion": "2026-11-25",
+   "paises": [
+    "Ecuador",
+    "Colombia",
+    "EE.UU."
+   ],
+   "iso3": [
+    "ECU",
+    "COL",
+    "USA"
+   ],
+   "instituciones": [
+    "armada-col",
+    "armada-ecu",
+    "dea",
+    "jiatf-sur"
+   ],
+   "agencias_es": [
+    "JIATF-Sur",
+    "Armada del Ecuador",
+    "Armada de Colombia",
+    "DEA"
+   ],
+   "agencias_en": [
+    "JIATF-South",
+    "Ecuadorian Navy",
+    "Colombian Navy",
+    "DEA"
+   ],
+   "zona_es": "Pacífico oriental rumbo a México",
+   "zona_en": "Eastern Pacific bound for Mexico",
+   "modalidad": "Marítimo",
+   "resultados_es": "Dos lanchas rápidas detectadas por un avión de patrulla de SOUTHCOM; la mayor incautación marítima del año en Ecuador",
+   "resultados_en": "Two go-fast boats detected by a SOUTHCOM patrol aircraft; the largest maritime seizure of the year in Ecuador",
+   "cantidad": 2728,
+   "unidad": "kg",
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-936a054d61"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "fuente_unica"
+  },
+  {
+   "id": "NW-OP-CRI-2026-0001",
+   "legacy_id": "O05",
+   "nombre_es": "Operaciones frente a Costa Rica",
+   "nombre_en": "Operations off Costa Rica",
+   "fecha": "2026-07",
+   "fecha_publicacion": "2026-11-25",
+   "paises": [
+    "Costa Rica",
+    "Colombia",
+    "EE.UU."
+   ],
+   "iso3": [
+    "CRI",
+    "COL",
+    "USA"
+   ],
+   "instituciones": [
+    "armada-col",
+    "guardacostas-cr",
+    "jiatf-sur"
+   ],
+   "agencias_es": [
+    "Guardacostas de Costa Rica",
+    "Armada de Colombia",
+    "JIATF-Sur"
+   ],
+   "agencias_en": [
+    "Costa Rica Coast Guard",
+    "Colombian Navy",
+    "JIATF-South"
+   ],
+   "zona_es": "Golfito y Cabo Blanco (Pacífico)",
+   "zona_en": "Golfito and Cabo Blanco (Pacific)",
+   "modalidad": "Marítimo",
+   "resultados_es": "Cooperación trinacional; Costa Rica multiplicó sus decomisos en 2026",
+   "resultados_en": "Three-nation cooperation; Costa Rica multiplied its seizures in 2026",
+   "cantidad": 2650,
+   "unidad": "kg",
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-73e3d07637"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "fuente_unica"
+  },
+  {
+   "id": "NW-OP-HND-2026-0001",
+   "legacy_id": "O03",
+   "nombre_es": "Erradicación de coca en Honduras",
+   "nombre_en": "Coca eradication in Honduras",
+   "fecha": "2026-10",
+   "fecha_publicacion": "2026-11-25",
+   "paises": [
+    "Honduras"
+   ],
+   "iso3": [
+    "HND"
+   ],
+   "instituciones": [
+    "ffaa-hn"
+   ],
+   "agencias_es": [
+    "Fuerzas Armadas de Honduras"
+   ],
+   "agencias_en": [
+    "Honduran Armed Forces"
+   ],
+   "zona_es": "Colón y otros departamentos",
+   "zona_en": "Colón and other departments",
+   "modalidad": "Terrestre",
+   "resultados_es": "62 plantaciones con más de 950.000 arbustos de coca y 13 laboratorios artesanales destruidos en 2026",
+   "resultados_en": "62 plantations with more than 950,000 coca bushes and 13 makeshift labs destroyed in 2026",
+   "cantidad": null,
+   "unidad": null,
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-6e655fd4a7"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "fuente_unica"
+  },
+  {
+   "id": "NW-OP-HND-2026-0002",
+   "legacy_id": "O02",
+   "nombre_es": "Decomiso en Tela",
+   "nombre_en": "Seizure in Tela",
+   "fecha": "2026-11-20",
+   "fecha_publicacion": "2026-11-25",
+   "paises": [
+    "Honduras",
+    "EE.UU."
+   ],
+   "iso3": [
+    "HND",
+    "USA"
+   ],
+   "instituciones": [
+    "dea",
+    "policia-hn"
+   ],
+   "agencias_es": [
+    "Autoridades de Honduras",
+    "DEA"
+   ],
+   "agencias_en": [
+    "Honduran authorities",
+    "DEA"
+   ],
+   "zona_es": "Tela (Atlántida) costa Caribe",
+   "zona_en": "Tela (Atlántida), Caribbean coast",
+   "modalidad": "Sin precisar",
+   "resultados_es": "Más de media tonelada de cocaína; la DEA destacó la cooperación (otras fuentes dicen 557 kg)",
+   "resultados_en": "More than half a tonne of cocaine; DEA highlighted the cooperation (other sources say 557 kg)",
+   "cantidad": 500,
+   "unidad": "kg",
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-27af5a74cb"
+   ],
+   "incidente_relacionado": "NW-HND-2026-0001",
+   "cuenta_en_estadisticas": false,
+   "estado_editorial": "publicado",
+   "verificacion": "fuente_unica"
+  },
+  {
+   "id": "NW-OP-COL-2026-0001",
+   "legacy_id": "O01",
+   "nombre_es": "Operación Terra",
+   "nombre_en": "Operation Terra",
+   "fecha": "2026-11-21",
+   "fecha_publicacion": "2026-11-25",
+   "paises": [
+    "Colombia",
+    "EE.UU."
+   ],
+   "iso3": [
+    "COL",
+    "USA"
+   ],
+   "instituciones": [
+    "dea",
+    "policia-col"
+   ],
+   "agencias_es": [
+    "Policía Nacional de Colombia",
+    "DEA"
+   ],
+   "agencias_en": [
+    "Colombian National Police",
+    "DEA"
+   ],
+   "zona_es": "Dibulla (La Guajira) costa Caribe",
+   "zona_en": "Dibulla (La Guajira), Caribbean coast",
+   "modalidad": "Terrestre",
+   "resultados_es": "3 toneladas de cocaína del Clan del Golfo ocultas en una bodega junto al mar con destino a EE.UU.",
+   "resultados_en": "3 tonnes of Clan del Golfo cocaine hidden in a seaside warehouse bound for the US",
+   "cantidad": 3000,
+   "unidad": "kg",
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-6c7467ece8"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "fuente_unica"
+  },
+  {
+   "id": "NW-OP-CRI-2026-0002",
+   "legacy_id": "R-o-20261126-caso-norte",
+   "nombre_es": "Caso Norte (OIJ)",
+   "nombre_en": "Caso Norte (OIJ)",
+   "fecha": "2026-11-24",
+   "fecha_publicacion": "2026-11-25",
+   "paises": [
+    "Costa Rica"
+   ],
+   "iso3": [
+    "CRI"
+   ],
+   "instituciones": [
+    "mp-cr",
+    "oij"
+   ],
+   "agencias_es": [
+    "OIJ",
+    "Ministerio Público de Costa Rica"
+   ],
+   "agencias_en": [
+    "OIJ (Judicial Investigation Agency)",
+    "Costa Rica Public Prosecutor's Office"
+   ],
+   "zona_es": "Los Chiles, Coto Brus, Corredores y Cartago; ruta del sur de Costa Rica por carretera a Los Chiles y a Nicaragua por pasos rurales",
+   "zona_en": "Los Chiles, Coto Brus, Corredores and Cartago; road route from southern Costa Rica to Los Chiles and into Nicaragua through rural crossings",
+   "modalidad": "Terrestre",
+   "resultados_es": "24 allanamientos y 12 detenidos, entre ellos una funcionaria judicial de Los Chiles; la red enviaba cocaína a Nicaragua y traía ketamina. Los medios no coinciden en el volumen movido (10 kg en total o 100 kg al mes); no se informa decomiso. Basado solo en resúmenes de prensa.",
+   "resultados_en": "24 raids and 12 arrests, including a court employee in Los Chiles; the network sent cocaine to Nicaragua and brought back ketamine. Media disagree on the volume moved (10 kg in total or 100 kg a month); no seizure reported. Based on press summaries only.",
+   "cantidad": null,
+   "unidad": null,
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-07b2ef1666"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "basado_en_resumen"
+  }
+ ]
+}

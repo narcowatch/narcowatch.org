@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /scripts/
 Disallow: /prueba/
+Disallow: /beta/
 
 Sitemap: https://narcowatch.org/sitemap.xml

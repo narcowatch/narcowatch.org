@@ -1,0 +1,236 @@
+{
+ "meta": {
+  "nombre": "NarcoWatch",
+  "version": "2026.11.27",
+  "generado": "2026-11-29T18:42:51.423Z",
+  "cobertura": [
+   "2024-03",
+   "2026-11"
+  ],
+  "licencia": "CC-BY-4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "cita": "NarcoWatch (narcowatch.org)",
+  "conjunto": "countries",
+  "registros": 16
+ },
+ "data": [
+  {
+   "iso3": "GUY",
+   "slug": "guyana",
+   "nombre_es": "Guyana",
+   "nombre_en": "Guyana",
+   "region": "Guayanas",
+   "region_en": "The Guianas",
+   "centroide": [
+    -58.9,
+    5.2
+   ],
+   "perfil_es": null,
+   "perfil_en": null
+  },
+  {
+   "iso3": "SUR",
+   "slug": "suriname",
+   "nombre_es": "Surinam",
+   "nombre_en": "Suriname",
+   "region": "Guayanas",
+   "region_en": "The Guianas",
+   "centroide": [
+    -55.9,
+    4.1
+   ],
+   "perfil_es": null,
+   "perfil_en": null
+  },
+  {
+   "iso3": "VEN",
+   "slug": "venezuela",
+   "nombre_es": "Venezuela",
+   "nombre_en": "Venezuela",
+   "region": "Sudamérica",
+   "region_en": "South America",
+   "centroide": [
+    -66.6,
+    7.1
+   ],
+   "perfil_es": null,
+   "perfil_en": null
+  },
+  {
+   "iso3": "COL",
+   "slug": "colombia",
+   "nombre_es": "Colombia",
+   "nombre_en": "Colombia",
+   "region": "Sudamérica",
+   "region_en": "South America",
+   "centroide": [
+    -74.3,
+    5.5
+   ],
+   "perfil_es": null,
+   "perfil_en": null
+  },
+  {
+   "iso3": "BRA",
+   "slug": "brazil",
+   "nombre_es": "Brasil",
+   "nombre_en": "Brazil",
+   "region": "Sudamérica",
+   "region_en": "South America",
+   "centroide": [
+    -60.7,
+    2.8
+   ],
+   "perfil_es": null,
+   "perfil_en": null
+  },
+  {
+   "iso3": "ECU",
+   "slug": "ecuador",
+   "nombre_es": "Ecuador",
+   "nombre_en": "Ecuador",
+   "region": "Sudamérica",
+   "region_en": "South America",
+   "centroide": [
+    -78.5,
+    -1.5
+   ],
+   "perfil_es": null,
+   "perfil_en": null
+  },
+  {
+   "iso3": "PAN",
+   "slug": "panama",
+   "nombre_es": "Panamá",
+   "nombre_en": "Panama",
+   "region": "Centroamérica",
+   "region_en": "Central America",
+   "centroide": [
+    -80.1,
+    8.6
+   ],
+   "perfil_es": null,
+   "perfil_en": null
+  },
+  {
+   "iso3": "CRI",
+   "slug": "costa-rica",
+   "nombre_es": "Costa Rica",
+   "nombre_en": "Costa Rica",
+   "region": "Centroamérica",
+   "region_en": "Central America",
+   "centroide": [
+    -84.1,
+    9.9
+   ],
+   "perfil_es": null,
+   "perfil_en": null
+  },
+  {
+   "iso3": "HND",
+   "slug": "honduras",
+   "nombre_es": "Honduras",
+   "nombre_en": "Honduras",
+   "region": "Centroamérica",
+   "region_en": "Central America",
+   "centroide": [
+    -86.6,
+    14.8
+   ],
+   "perfil_es": null,
+   "perfil_en": null
+  },
+  {
+   "iso3": "GTM",
+   "slug": "guatemala",
+   "nombre_es": "Guatemala",
+   "nombre_en": "Guatemala",
+   "region": "Centroamérica",
+   "region_en": "Central America",
+   "centroide": [
+    -90.4,
+    15.6
+   ],
+   "perfil_es": null,
+   "perfil_en": null
+  },
+  {
+   "iso3": "BLZ",
+   "slug": "belize",
+   "nombre_es": "Belice",
+   "nombre_en": "Belize",
+   "region": "Centroamérica",
+   "region_en": "Central America",
+   "centroide": [
+    -88.6,
+    17.2
+   ],
+   "perfil_es": null,
+   "perfil_en": null
+  },
+  {
+   "iso3": "JAM",
+   "slug": "jamaica",
+   "nombre_es": "Jamaica",
+   "nombre_en": "Jamaica",
+   "region": "Caribe",
+   "region_en": "Caribbean",
+   "centroide": [
+    -77.3,
+    18.1
+   ],
+   "perfil_es": null,
+   "perfil_en": null
+  },
+  {
+   "iso3": "HTI",
+   "slug": "haiti",
+   "nombre_es": "Haití",
+   "nombre_en": "Haiti",
+   "region": "Caribe",
+   "region_en": "Caribbean",
+   "centroide": [
+    -72.6,
+    19
+   ],
+   "perfil_es": null,
+   "perfil_en": null
+  },
+  {
+   "iso3": "DOM",
+   "slug": "dominican-republic",
+   "nombre_es": "República Dominicana",
+   "nombre_en": "Dominican Republic",
+   "region": "Caribe",
+   "region_en": "Caribbean",
+   "centroide": [
+    -70.3,
+    18.8
+   ],
+   "perfil_es": null,
+   "perfil_en": null
+  },
+  {
+   "iso3": "USA",
+   "slug": "united-states",
+   "nombre_es": "EE.UU.",
+   "nombre_en": "United States",
+   "region": "Norteamérica",
+   "region_en": "North America",
+   "centroide": null,
+   "perfil_es": null,
+   "perfil_en": null
+  },
+  {
+   "iso3": "NLD",
+   "slug": "netherlands",
+   "nombre_es": "Países Bajos",
+   "nombre_en": "Netherlands",
+   "region": "Europa",
+   "region_en": "Europe",
+   "centroide": null,
+   "perfil_es": null,
+   "perfil_en": null
+  }
+ ]
+}

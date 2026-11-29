@@ -1,0 +1,697 @@
+[
+ {
+  "id": "NW-GUY-2024-0001",
+  "legacy_id": "E01",
+  "titulo_es": "Semisumergible con 2.370 kg interceptado frente a la costa de Guyana",
+  "titulo_en": "Semi-submersible with 2,370 kg intercepted off the coast of Guyana",
+  "fecha_evento": "2024-03",
+  "fecha_publicacion": "2026-11-25",
+  "fecha_actualizacion": "2026-11-25",
+  "pais": "Guyana",
+  "iso3": "GUY",
+  "region": "Guayanas",
+  "modalidad": "Marítimo",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": 2370,
+  "unidad": "kg",
+  "destino": "Sin informar",
+  "resumen_es": "Semisumergible interceptado a ~150 millas de la costa (DEA/JIATF-S/CANU/USCG)",
+  "resumen_en": "Semi-submersible intercepted ~150 miles off the coast (DEA/JIATF-S/CANU/USCG)",
+  "instituciones": [
+   "dea",
+   "jiatf-sur",
+   "uscg",
+   "canu"
+  ],
+  "fuentes": [
+   "S-4c0e38ef61"
+  ],
+  "verificacion": "fuente_unica",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "La fuente no informa el destino de la droga."
+  ],
+  "limitaciones_en": [
+   "The source does not report the drug's destination."
+  ],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-GUY-2024-0002",
+  "legacy_id": "E02",
+  "titulo_es": "4.400 kg ocultos junto a una pista ilegal en Matthews Ridge, Guyana",
+  "titulo_en": "4,400 kg hidden next to an illegal airstrip at Matthews Ridge, Guyana",
+  "fecha_evento": "2024-08",
+  "fecha_publicacion": "2026-11-25",
+  "fecha_actualizacion": "2026-11-25",
+  "pais": "Guyana",
+  "iso3": "GUY",
+  "region": "Guayanas",
+  "modalidad": "Aéreo",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": 4400,
+  "unidad": "kg",
+  "destino": "Europa",
+  "resumen_es": "Cocaína oculta cerca de una pista ilegal en Matthews Ridge (Región 1 Barima-Waini)",
+  "resumen_en": "Cocaine hidden near an illegal airstrip at Matthews Ridge (Region 1, Barima-Waini)",
+  "instituciones": [
+   "ice"
+  ],
+  "fuentes": [
+   "S-48d376a528",
+   "S-ed148eba3b"
+  ],
+  "verificacion": "varias_fuentes",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [],
+  "limitaciones_en": [],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-PAN-2025-0001",
+  "legacy_id": "E05",
+  "titulo_es": "Remolcador con 13.500 kg rumbo a EE.UU. incautado por Panamá",
+  "titulo_en": "Tugboat with 13,500 kg bound for the US seized by Panama",
+  "fecha_evento": "2025",
+  "fecha_publicacion": "2026-11-25",
+  "fecha_actualizacion": "2026-11-25",
+  "pais": "Panamá",
+  "iso3": "PAN",
+  "region": "Centroamérica",
+  "modalidad": "Marítimo",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": 13500,
+  "unidad": "kg",
+  "destino": "EE.UU.",
+  "resumen_es": "Remolcador procedente de Colombia con destino a EE.UU.",
+  "resumen_en": "Tugboat from Colombia bound for the United States",
+  "instituciones": [],
+  "fuentes": [
+   "S-79c2d5d335"
+  ],
+  "verificacion": "fuente_unica",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [],
+  "limitaciones_en": [],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-CRI-2025-0001",
+  "legacy_id": "E06",
+  "titulo_es": "312 kg en un vehículo cerca de la frontera de Costa Rica con Panamá",
+  "titulo_en": "312 kg in a vehicle near Costa Rica's border with Panama",
+  "fecha_evento": "2025",
+  "fecha_publicacion": "2026-11-25",
+  "fecha_actualizacion": "2026-11-25",
+  "pais": "Costa Rica",
+  "iso3": "CRI",
+  "region": "Centroamérica",
+  "modalidad": "Terrestre",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": 312,
+  "unidad": "kg",
+  "destino": "Sin informar",
+  "resumen_es": "Vehículo interceptado en Mariposa (Canoas) cerca de la frontera con Panamá",
+  "resumen_en": "Vehicle stopped in Mariposa (Canoas) near the Panama border",
+  "instituciones": [],
+  "fuentes": [
+   "S-00536bc261"
+  ],
+  "verificacion": "fuente_unica",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "La fuente no informa el destino de la droga."
+  ],
+  "limitaciones_en": [
+   "The source does not report the drug's destination."
+  ],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-GUY-2025-0001",
+  "legacy_id": "E03",
+  "titulo_es": "Buque salido de Guyana con 182 kg interceptado en Trinidad y Tobago",
+  "titulo_en": "Ship from Guyana with 182 kg intercepted in Trinidad and Tobago",
+  "fecha_evento": "2025-03",
+  "fecha_publicacion": "2026-11-25",
+  "fecha_actualizacion": "2026-11-25",
+  "pais": "Guyana",
+  "iso3": "GUY",
+  "region": "Guayanas",
+  "modalidad": "Marítimo",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": 182,
+  "unidad": "kg",
+  "destino": "Sin informar",
+  "resumen_es": "Buque de carga salido de Guyana interceptado en aguas de Trinidad y Tobago",
+  "resumen_en": "Cargo vessel that left Guyana intercepted in Trinidad and Tobago waters",
+  "instituciones": [],
+  "fuentes": [
+   "S-a9f8b4a677"
+  ],
+  "verificacion": "fuente_unica",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "La fuente no informa el destino de la droga."
+  ],
+  "limitaciones_en": [
+   "The source does not report the drug's destination."
+  ],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-PAN-2025-0002",
+  "legacy_id": "E07",
+  "titulo_es": "400 paquetes de droga cerca de la frontera de Panamá con Costa Rica",
+  "titulo_en": "400 drug packages near Panama's border with Costa Rica",
+  "fecha_evento": "2025-06",
+  "fecha_publicacion": "2026-11-25",
+  "fecha_actualizacion": "2026-11-25",
+  "pais": "Panamá",
+  "iso3": "PAN",
+  "region": "Centroamérica",
+  "modalidad": "Terrestre",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": null,
+  "unidad": null,
+  "destino": "Sin informar",
+  "resumen_es": "400 paquetes de droga incautados cerca de la frontera con Costa Rica (sin peso publicado)",
+  "resumen_en": "400 drug packages seized near the Costa Rica border (no weight published)",
+  "instituciones": [],
+  "fuentes": [
+   "S-cd9419d1ef"
+  ],
+  "verificacion": "fuente_unica",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "La fuente no publica el peso.",
+   "La fuente no informa el destino de la droga."
+  ],
+  "limitaciones_en": [
+   "The source does not publish the weight.",
+   "The source does not report the drug's destination."
+  ],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-HTI-2025-0001",
+  "legacy_id": "E04",
+  "titulo_es": "1.045 kg frente a Isla Tortuga, la mayor incautación de Haití en tres décadas",
+  "titulo_en": "1,045 kg off Tortuga Island, Haiti's largest seizure in three decades",
+  "fecha_evento": "2025-07",
+  "fecha_publicacion": "2026-11-25",
+  "fecha_actualizacion": "2026-11-25",
+  "pais": "Haití",
+  "iso3": "HTI",
+  "region": "Caribe",
+  "modalidad": "Marítimo",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": 1045,
+  "unidad": "kg",
+  "destino": "Sin informar",
+  "resumen_es": "Incautación frente a Isla Tortuga: la mayor en más de tres décadas",
+  "resumen_en": "Seizure off Tortuga Island: the largest in more than three decades",
+  "instituciones": [],
+  "fuentes": [
+   "S-b1ae7f3bf4"
+  ],
+  "verificacion": "fuente_unica",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "La fuente no informa el destino de la droga."
+  ],
+  "limitaciones_en": [
+   "The source does not report the drug's destination."
+  ],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-BRA-2025-0001",
+  "legacy_id": "E14",
+  "titulo_es": "Operação 14 BIS: red de avionetas entre Roraima y Venezuela",
+  "titulo_en": "Operation 14 BIS: small-plane network between Roraima and Venezuela",
+  "fecha_evento": "2025-11",
+  "fecha_publicacion": "2026-11-25",
+  "fecha_actualizacion": "2026-11-25",
+  "pais": "Brasil",
+  "iso3": "BRA",
+  "region": "Sudamérica",
+  "modalidad": "Aéreo",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": 1382,
+  "unidad": "kg",
+  "destino": "Sin informar",
+  "resumen_es": "Operação 14 BIS de la Policía Federal: red de avionetas entre Roraima y Venezuela con conexiones en Guyana y Surinam; 1.382 kg de cocaína incautados durante la investigación",
+  "resumen_en": "Federal Police Operation 14 BIS: small-plane network between Roraima and Venezuela with links to Guyana and Suriname; 1,382 kg seized during the investigation",
+  "instituciones": [
+   "pf-brasil"
+  ],
+  "fuentes": [
+   "S-40dbd5ca92"
+  ],
+  "verificacion": "fuente_unica",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "La fuente no informa el destino de la droga."
+  ],
+  "limitaciones_en": [
+   "The source does not report the drug's destination."
+  ],
+  "operaciones_relacionadas": [
+   "NW-OP-BRA-2025-0001"
+  ],
+  "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-DOM-2026-0001",
+  "legacy_id": "E12",
+  "titulo_es": "Más de 2.000 kg en una embarcación frente a Baní, República Dominicana",
+  "titulo_en": "Over 2,000 kg on a vessel off Baní, Dominican Republic",
+  "fecha_evento": "2026-02",
+  "fecha_publicacion": "2026-11-25",
+  "fecha_actualizacion": "2026-11-25",
+  "pais": "República Dominicana",
+  "iso3": "DOM",
+  "region": "Caribe",
+  "modalidad": "Marítimo",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": 2000,
+  "unidad": "kg",
+  "destino": "Sin informar",
+  "resumen_es": "Más de dos toneladas en embarcación frente a las costas de Baní",
+  "resumen_en": "More than two tonnes on a vessel off the coast of Baní",
+  "instituciones": [],
+  "fuentes": [
+   "S-add649d882"
+  ],
+  "verificacion": "fuente_unica",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "La fuente no informa el destino de la droga."
+  ],
+  "limitaciones_en": [
+   "The source does not report the drug's destination."
+  ],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-JAM-2026-0001",
+  "legacy_id": "E09",
+  "titulo_es": "Lancha rápida con 2.500 kg interceptada frente a Treasure Beach, Jamaica",
+  "titulo_en": "Go-fast boat with 2,500 kg intercepted off Treasure Beach, Jamaica",
+  "fecha_evento": "2026-03",
+  "fecha_publicacion": "2026-11-25",
+  "fecha_actualizacion": "2026-11-25",
+  "pais": "Jamaica",
+  "iso3": "JAM",
+  "region": "Caribe",
+  "modalidad": "Marítimo",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": 2500,
+  "unidad": "kg",
+  "destino": "Sin informar",
+  "resumen_es": "Lancha rápida interceptada por la Guardia Costera frente a Treasure Beach (St Elizabeth)",
+  "resumen_en": "Go-fast boat intercepted by the Coast Guard off Treasure Beach (St Elizabeth)",
+  "instituciones": [
+   "jdf"
+  ],
+  "fuentes": [
+   "S-e5b262b897"
+  ],
+  "verificacion": "fuente_unica",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "La fuente no informa el destino de la droga."
+  ],
+  "limitaciones_en": [
+   "The source does not report the drug's destination."
+  ],
+  "operaciones_relacionadas": [
+   "NW-OP-JAM-2026-0001"
+  ],
+  "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-BLZ-2026-0001",
+  "legacy_id": "E11",
+  "titulo_es": "Avioneta con 551 kg interceptada en el norte de Belice",
+  "titulo_en": "Light aircraft with 551 kg intercepted in northern Belize",
+  "fecha_evento": "2026-04",
+  "fecha_publicacion": "2026-11-25",
+  "fecha_actualizacion": "2026-11-25",
+  "pais": "Belice",
+  "iso3": "BLZ",
+  "region": "Centroamérica",
+  "modalidad": "Aéreo",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": 551,
+  "unidad": "kg",
+  "destino": "Sin informar",
+  "resumen_es": "Avioneta Cessna interceptada en el norte del país cerca de la frontera con México (otra fuente reporta ~1.200 kg)",
+  "resumen_en": "Cessna aircraft intercepted in northern Belize near the Mexican border (another source reports ~1,200 kg)",
+  "instituciones": [],
+  "fuentes": [
+   "S-6aa0a733f3",
+   "S-687f3afecc"
+  ],
+  "verificacion": "varias_fuentes",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "Las fuentes difieren en la cifra; se usa la menor u oficial.",
+   "La fuente no informa el destino de la droga."
+  ],
+  "limitaciones_en": [
+   "Sources differ on the figure; the lower or official one is used.",
+   "The source does not report the drug's destination."
+  ],
+  "operaciones_relacionadas": [
+   "NW-OP-BLZ-2026-0001"
+  ],
+  "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-DOM-2026-0002",
+  "legacy_id": "E13",
+  "titulo_es": "Lancha con 1.708 kg interceptada frente a Pedernales, República Dominicana",
+  "titulo_en": "Boat with 1,708 kg intercepted off Pedernales, Dominican Republic",
+  "fecha_evento": "2026-04",
+  "fecha_publicacion": "2026-11-25",
+  "fecha_actualizacion": "2026-11-25",
+  "pais": "República Dominicana",
+  "iso3": "DOM",
+  "region": "Caribe",
+  "modalidad": "Marítimo",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": 1708,
+  "unidad": "kg",
+  "destino": "Sin informar",
+  "resumen_es": "Lancha interceptada frente a Pedernales con apoyo de JIATF-Sur y DEA",
+  "resumen_en": "Boat intercepted off Pedernales with support from JIATF-South and DEA",
+  "instituciones": [
+   "dea",
+   "jiatf-sur"
+  ],
+  "fuentes": [
+   "S-b2765ab268"
+  ],
+  "verificacion": "fuente_unica",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "La fuente no informa el destino de la droga."
+  ],
+  "limitaciones_en": [
+   "The source does not report the drug's destination."
+  ],
+  "operaciones_relacionadas": [
+   "NW-OP-DOM-2026-0002"
+  ],
+  "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-BRA-2026-0001",
+  "legacy_id": "E15",
+  "titulo_es": "Aeronave llegada desde Venezuela interceptada en Roraima",
+  "titulo_en": "Aircraft from Venezuela intercepted in Roraima",
+  "fecha_evento": "2026-05",
+  "fecha_publicacion": "2026-11-25",
+  "fecha_actualizacion": "2026-11-25",
+  "pais": "Brasil",
+  "iso3": "BRA",
+  "region": "Sudamérica",
+  "modalidad": "Aéreo",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": null,
+  "unidad": null,
+  "destino": "Sin informar",
+  "resumen_es": "La Fuerza Aérea intercepta una aeronave llegada desde Venezuela que acuatizó en un río de Roraima (peso no publicado)",
+  "resumen_en": "Air Force intercepts an aircraft from Venezuela that landed on a river in Roraima (weight not published)",
+  "instituciones": [
+   "fab"
+  ],
+  "fuentes": [
+   "S-8051df7810"
+  ],
+  "verificacion": "fuente_unica",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "La fuente no publica el peso.",
+   "La fuente no informa el destino de la droga."
+  ],
+  "limitaciones_en": [
+   "The source does not publish the weight.",
+   "The source does not report the drug's destination."
+  ],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-JAM-2026-0002",
+  "legacy_id": "E10",
+  "titulo_es": "2.000 kg en contenedores del puerto de Kingston rumbo a España y Florida",
+  "titulo_en": "2,000 kg in Kingston port containers bound for Spain and Florida",
+  "fecha_evento": "2026-08",
+  "fecha_publicacion": "2026-11-25",
+  "fecha_actualizacion": "2026-11-25",
+  "pais": "Jamaica",
+  "iso3": "JAM",
+  "region": "Caribe",
+  "modalidad": "Marítimo",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": 2000,
+  "unidad": "kg",
+  "destino": "EE.UU. y Europa",
+  "resumen_es": "Contenedores en el puerto de Kingston (KFTL) con destino a España y Florida",
+  "resumen_en": "Containers at Kingston port (KFTL) bound for Spain and Florida",
+  "instituciones": [
+   "jca"
+  ],
+  "fuentes": [
+   "S-1cc89e0176"
+  ],
+  "verificacion": "fuente_unica",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [],
+  "limitaciones_en": [],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-PAN-2026-0001",
+  "legacy_id": "R-6kqtw19sd46c9coryj3p",
+  "titulo_es": "600 paquetes en un contenedor rumbo a Londres en Colón, Panamá",
+  "titulo_en": "600 packages in a London-bound container in Colón, Panama",
+  "fecha_evento": "2026-11",
+  "fecha_publicacion": "2026-11-27",
+  "fecha_actualizacion": "2026-11-27",
+  "pais": "Panamá",
+  "iso3": "PAN",
+  "region": "Centroamérica",
+  "modalidad": "Marítimo",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": null,
+  "unidad": null,
+  "destino": "Europa",
+  "resumen_es": "El SENAN halla 600 paquetes de presunta droga en un contenedor en una terminal portuaria de Colón, procedente de Guayaquil y con destino a Londres. La fuente no precisa el tipo de droga ni el peso. Basado solo en resúmenes de prensa.",
+  "resumen_en": "Panama's SENAN finds 600 packages of suspected drugs in a container at a port terminal in Colón, shipped from Guayaquil and bound for London. The source does not specify the type of drug or the weight. Based on press summaries only.",
+  "instituciones": [
+   "senan"
+  ],
+  "fuentes": [
+   "S-5412098ed9"
+  ],
+  "verificacion": "basado_en_resumen",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "La fuente no publica el peso.",
+   "Basado solo en resúmenes de prensa; no se pudo consultar la nota completa."
+  ],
+  "limitaciones_en": [
+   "The source does not publish the weight.",
+   "Based only on press summaries; the full article could not be consulted."
+  ],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-CRI-2026-0001",
+  "legacy_id": "R-c-20261126-orotina",
+  "titulo_es": "410 kg en un carro abandonado tras un choque en Orotina, Costa Rica",
+  "titulo_en": "410 kg in a car abandoned after a crash in Orotina, Costa Rica",
+  "fecha_evento": "2026-11",
+  "fecha_publicacion": "2026-11-26",
+  "fecha_actualizacion": "2026-11-26",
+  "pais": "Costa Rica",
+  "iso3": "CRI",
+  "region": "Centroamérica",
+  "modalidad": "Terrestre",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": 410,
+  "unidad": "kg",
+  "destino": "Sin informar",
+  "resumen_es": "El OIJ halla cocaína en un carro abandonado tras un choque en San Jerónimo de Orotina (Alajuela) el 23 de noviembre; se investiga un posible robo de droga entre bandas. CR Prensa reporta 410 kg y otros medios 412 (se usa la menor). Sin detenidos. Basado solo en resúmenes de prensa.",
+  "resumen_en": "Costa Rica's OIJ finds cocaine in a car abandoned after a crash in San Jerónimo de Orotina (Alajuela) on 23 November; a possible theft of drugs between gangs is under investigation. CR Prensa reports 410 kg and other outlets 412 (the lower figure is used). No arrests. Based on press summaries only.",
+  "instituciones": [
+   "oij"
+  ],
+  "fuentes": [
+   "S-175b233658"
+  ],
+  "verificacion": "basado_en_resumen",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "Basado solo en resúmenes de prensa; no se pudo consultar la nota completa.",
+   "Las fuentes difieren en la cifra; se usa la menor u oficial.",
+   "La fuente no informa el destino de la droga."
+  ],
+  "limitaciones_en": [
+   "Based only on press summaries; the full article could not be consulted.",
+   "Sources differ on the figure; the lower or official one is used.",
+   "The source does not report the drug's destination."
+  ],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-HND-2026-0001",
+  "legacy_id": "R-grm5lhg3l3foh1oarrk7",
+  "titulo_es": "557 kg ocultos en un camión en Tela, Honduras",
+  "titulo_en": "557 kg hidden in a truck in Tela, Honduras",
+  "fecha_evento": "2026-11",
+  "fecha_publicacion": "2026-11-27",
+  "fecha_actualizacion": "2026-11-27",
+  "pais": "Honduras",
+  "iso3": "HND",
+  "region": "Centroamérica",
+  "modalidad": "Terrestre",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": 557,
+  "unidad": "kg",
+  "destino": "Sin informar",
+  "resumen_es": "La Policía y la FESCCO, con apoyo de la DEA, hallan cocaína oculta en un camión en una finca de Planes de Hicaque, Tela (Atlántida). La Policía informó 582 paquetes y la DEA 557 kg (se usa la cifra menor). Basado solo en resúmenes de prensa.",
+  "resumen_en": "Honduran Police and FESCCO prosecutors, supported by the DEA, find cocaine hidden in a truck on a farm in Planes de Hicaque, Tela (Atlántida). Police reported 582 packages and the DEA 557 kg (the lower figure is used). Based on press summaries only.",
+  "instituciones": [
+   "dea",
+   "policia-hn",
+   "fescco"
+  ],
+  "fuentes": [
+   "S-5ceb34bedd",
+   "S-27af5a74cb"
+  ],
+  "verificacion": "basado_en_resumen",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "Basado solo en resúmenes de prensa; no se pudo consultar la nota completa.",
+   "Las fuentes difieren en la cifra; se usa la menor u oficial.",
+   "La fuente no informa el destino de la droga."
+  ],
+  "limitaciones_en": [
+   "Based only on press summaries; the full article could not be consulted.",
+   "Sources differ on the figure; the lower or official one is used.",
+   "The source does not report the drug's destination."
+  ],
+  "operaciones_relacionadas": [
+   "NW-OP-HND-2026-0002"
+  ],
+  "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-CRI-2026-0002",
+  "legacy_id": "R-wuffb0ohqww2crkugm19",
+  "titulo_es": "100 kg en un control de carretera en La Cruz, Costa Rica",
+  "titulo_en": "100 kg at a road checkpoint in La Cruz, Costa Rica",
+  "fecha_evento": "2026-11",
+  "fecha_publicacion": "2026-11-27",
+  "fecha_actualizacion": "2026-11-27",
+  "pais": "Costa Rica",
+  "iso3": "CRI",
+  "region": "Centroamérica",
+  "modalidad": "Terrestre",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": 100,
+  "unidad": "kg",
+  "destino": "Sin informar",
+  "resumen_es": "La Fuerza Pública decomisa unos 100 kg de cocaína en un vehículo durante un control de carretera en La Cruz, Guanacaste, cerca de la frontera con Nicaragua. Cifra aproximada según la nota. Basado solo en el titular y el resumen.",
+  "resumen_en": "Costa Rica's Fuerza Pública seizes about 100 kg of cocaine from a vehicle at a road checkpoint in La Cruz, Guanacaste, near the Nicaraguan border. Approximate figure according to the report. Based on the headline and summary only.",
+  "instituciones": [
+   "fuerza-publica-cr"
+  ],
+  "fuentes": [
+   "S-463a78dcd2"
+  ],
+  "verificacion": "basado_en_resumen",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "Basado solo en resúmenes de prensa; no se pudo consultar la nota completa.",
+   "La fuente no informa el destino de la droga."
+  ],
+  "limitaciones_en": [
+   "Based only on press summaries; the full article could not be consulted.",
+   "The source does not report the drug's destination."
+  ],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-CRI-2026-0003",
+  "legacy_id": "R-xnw25u3zjluxfdy4zrg8",
+  "titulo_es": "550 kg en dos operativos marítimos en Costa Rica",
+  "titulo_en": "550 kg in two maritime operations in Costa Rica",
+  "fecha_evento": "2026-11",
+  "fecha_publicacion": "2026-11-27",
+  "fecha_actualizacion": "2026-11-27",
+  "pais": "Costa Rica",
+  "iso3": "CRI",
+  "region": "Centroamérica",
+  "modalidad": "Marítimo",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": 550,
+  "unidad": "kg",
+  "destino": "Sin informar",
+  "resumen_es": "Autoridades de Costa Rica decomisan 550 kg de cocaína en dos operativos marítimos, con 8 detenidos; un resumen menciona el Pacífico Sur y el apoyo de un avión de EE.UU. Basado solo en el titular; lugar exacto sin confirmar.",
+  "resumen_en": "Costa Rican authorities seize 550 kg of cocaine in two maritime operations, with 8 people detained; one summary mentions the South Pacific and support from a US aircraft. Based on the headline only; exact location unconfirmed.",
+  "instituciones": [],
+  "fuentes": [
+   "S-5189b79a83"
+  ],
+  "verificacion": "basado_en_resumen",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "Basado solo en resúmenes de prensa; no se pudo consultar la nota completa.",
+   "La fuente no informa el destino de la droga."
+  ],
+  "limitaciones_en": [
+   "Based only on press summaries; the full article could not be consulted.",
+   "The source does not report the drug's destination."
+  ],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
+ }
+]

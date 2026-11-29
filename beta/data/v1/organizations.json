@@ -1,0 +1,274 @@
+{
+ "meta": {
+  "nombre": "NarcoWatch",
+  "version": "2026.11.27",
+  "generado": "2026-11-29T18:42:51.423Z",
+  "cobertura": [
+   "2024-03",
+   "2026-11"
+  ],
+  "licencia": "CC-BY-4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "cita": "NarcoWatch (narcowatch.org)",
+  "conjunto": "organizations",
+  "registros": 32
+ },
+ "data": [
+  {
+   "id": "dea",
+   "nombre_es": "DEA (Administración para el Control de Drogas de EE.UU.)",
+   "nombre_en": "DEA (US Drug Enforcement Administration)",
+   "iso3": "USA",
+   "tipo": "agencia",
+   "tipo_en": "agency"
+  },
+  {
+   "id": "jiatf-sur",
+   "nombre_es": "JIATF-Sur (Fuerza de Tarea Conjunta Interagencial Sur)",
+   "nombre_en": "JIATF-South (Joint Interagency Task Force South)",
+   "iso3": "USA",
+   "tipo": "militar",
+   "tipo_en": "military"
+  },
+  {
+   "id": "southcom",
+   "nombre_es": "Comando Sur de EE.UU.",
+   "nombre_en": "US Southern Command",
+   "iso3": "USA",
+   "tipo": "militar",
+   "tipo_en": "military"
+  },
+  {
+   "id": "uscg",
+   "nombre_es": "Guardia Costera de EE.UU.",
+   "nombre_en": "US Coast Guard",
+   "iso3": "USA",
+   "tipo": "militar",
+   "tipo_en": "military"
+  },
+  {
+   "id": "ice",
+   "nombre_es": "ICE / HSI (EE.UU.)",
+   "nombre_en": "ICE / HSI (US)",
+   "iso3": "USA",
+   "tipo": "agencia",
+   "tipo_en": "agency"
+  },
+  {
+   "id": "canu",
+   "nombre_es": "CANU (Unidad Antinarcóticos de Aduanas de Guyana)",
+   "nombre_en": "CANU (Guyana Customs Anti-Narcotics Unit)",
+   "iso3": "GUY",
+   "tipo": "aduana",
+   "tipo_en": "customs"
+  },
+  {
+   "id": "gdf",
+   "nombre_es": "Fuerza de Defensa de Guyana",
+   "nombre_en": "Guyana Defence Force",
+   "iso3": "GUY",
+   "tipo": "militar",
+   "tipo_en": "military"
+  },
+  {
+   "id": "fanb",
+   "nombre_es": "FANB (Fuerza Armada Nacional Bolivariana)",
+   "nombre_en": "FANB (Venezuelan Armed Forces)",
+   "iso3": "VEN",
+   "tipo": "militar",
+   "tipo_en": "military"
+  },
+  {
+   "id": "pf-brasil",
+   "nombre_es": "Policía Federal de Brasil",
+   "nombre_en": "Brazilian Federal Police",
+   "iso3": "BRA",
+   "tipo": "policía",
+   "tipo_en": "police"
+  },
+  {
+   "id": "fab",
+   "nombre_es": "Fuerza Aérea Brasileña (FAB)",
+   "nombre_en": "Brazilian Air Force (FAB)",
+   "iso3": "BRA",
+   "tipo": "militar",
+   "tipo_en": "military"
+  },
+  {
+   "id": "ff-aa-brasil",
+   "nombre_es": "Fuerzas Armadas de Brasil",
+   "nombre_en": "Brazilian Armed Forces",
+   "iso3": "BRA",
+   "tipo": "militar",
+   "tipo_en": "military"
+  },
+  {
+   "id": "senan",
+   "nombre_es": "SENAN (Servicio Nacional Aeronaval de Panamá)",
+   "nombre_en": "SENAN (Panama National Aeronaval Service)",
+   "iso3": "PAN",
+   "tipo": "policía",
+   "tipo_en": "police"
+  },
+  {
+   "id": "oij",
+   "nombre_es": "OIJ (Organismo de Investigación Judicial de Costa Rica)",
+   "nombre_en": "OIJ (Costa Rica Judicial Investigation Agency)",
+   "iso3": "CRI",
+   "tipo": "policía",
+   "tipo_en": "police"
+  },
+  {
+   "id": "fuerza-publica-cr",
+   "nombre_es": "Fuerza Pública de Costa Rica",
+   "nombre_en": "Costa Rica Fuerza Pública (police)",
+   "iso3": "CRI",
+   "tipo": "policía",
+   "tipo_en": "police"
+  },
+  {
+   "id": "guardacostas-cr",
+   "nombre_es": "Servicio Nacional de Guardacostas de Costa Rica",
+   "nombre_en": "Costa Rica Coast Guard",
+   "iso3": "CRI",
+   "tipo": "policía",
+   "tipo_en": "police"
+  },
+  {
+   "id": "mp-cr",
+   "nombre_es": "Ministerio Público de Costa Rica",
+   "nombre_en": "Costa Rica Public Prosecutor's Office",
+   "iso3": "CRI",
+   "tipo": "fiscalía",
+   "tipo_en": "prosecutor"
+  },
+  {
+   "id": "policia-hn",
+   "nombre_es": "Policía Nacional de Honduras",
+   "nombre_en": "Honduran National Police",
+   "iso3": "HND",
+   "tipo": "policía",
+   "tipo_en": "police"
+  },
+  {
+   "id": "fescco",
+   "nombre_es": "FESCCO (Fiscalía contra el Crimen Organizado de Honduras)",
+   "nombre_en": "FESCCO (Honduran Organized Crime Prosecutor's Office)",
+   "iso3": "HND",
+   "tipo": "fiscalía",
+   "tipo_en": "prosecutor"
+  },
+  {
+   "id": "ffaa-hn",
+   "nombre_es": "Fuerzas Armadas de Honduras / FUSINA",
+   "nombre_en": "Honduran Armed Forces / FUSINA",
+   "iso3": "HND",
+   "tipo": "militar",
+   "tipo_en": "military"
+  },
+  {
+   "id": "ejercito-gt",
+   "nombre_es": "Ejército y Ministerio de la Defensa de Guatemala",
+   "nombre_en": "Guatemalan Army and Ministry of Defense",
+   "iso3": "GTM",
+   "tipo": "militar",
+   "tipo_en": "military"
+  },
+  {
+   "id": "bdf",
+   "nombre_es": "Fuerza de Defensa de Belice",
+   "nombre_en": "Belize Defence Force",
+   "iso3": "BLZ",
+   "tipo": "militar",
+   "tipo_en": "military"
+  },
+  {
+   "id": "policia-bz",
+   "nombre_es": "Policía de Belice",
+   "nombre_en": "Belize Police Department",
+   "iso3": "BLZ",
+   "tipo": "policía",
+   "tipo_en": "police"
+  },
+  {
+   "id": "jioc-bz",
+   "nombre_es": "Centro Conjunto de Inteligencia de Belice (JIOC)",
+   "nombre_en": "Belize Joint Intelligence Operations Centre (JIOC)",
+   "iso3": "BLZ",
+   "tipo": "inteligencia",
+   "tipo_en": "intelligence"
+  },
+  {
+   "id": "jdf",
+   "nombre_es": "Fuerza de Defensa de Jamaica (Guardia Costera)",
+   "nombre_en": "Jamaica Defence Force (Coast Guard)",
+   "iso3": "JAM",
+   "tipo": "militar",
+   "tipo_en": "military"
+  },
+  {
+   "id": "jca",
+   "nombre_es": "Agencia de Aduanas de Jamaica",
+   "nombre_en": "Jamaica Customs Agency",
+   "iso3": "JAM",
+   "tipo": "aduana",
+   "tipo_en": "customs"
+  },
+  {
+   "id": "dncd",
+   "nombre_es": "DNCD (Dirección Nacional de Control de Drogas, Rep. Dominicana)",
+   "nombre_en": "DNCD (Dominican National Drug Control Directorate)",
+   "iso3": "DOM",
+   "tipo": "policía",
+   "tipo_en": "police"
+  },
+  {
+   "id": "armada-rd",
+   "nombre_es": "Armada de República Dominicana",
+   "nombre_en": "Dominican Navy",
+   "iso3": "DOM",
+   "tipo": "militar",
+   "tipo_en": "military"
+  },
+  {
+   "id": "policia-col",
+   "nombre_es": "Policía Nacional de Colombia",
+   "nombre_en": "Colombian National Police",
+   "iso3": "COL",
+   "tipo": "policía",
+   "tipo_en": "police"
+  },
+  {
+   "id": "armada-col",
+   "nombre_es": "Armada de Colombia",
+   "nombre_en": "Colombian Navy",
+   "iso3": "COL",
+   "tipo": "militar",
+   "tipo_en": "military"
+  },
+  {
+   "id": "armada-ecu",
+   "nombre_es": "Armada del Ecuador",
+   "nombre_en": "Ecuadorian Navy",
+   "iso3": "ECU",
+   "tipo": "militar",
+   "tipo_en": "military"
+  },
+  {
+   "id": "marina-nl",
+   "nombre_es": "Marina Real de los Países Bajos",
+   "nombre_en": "Royal Netherlands Navy",
+   "iso3": "NLD",
+   "tipo": "militar",
+   "tipo_en": "military"
+  },
+  {
+   "id": "usaf",
+   "nombre_es": "Fuerza Aérea de EE.UU.",
+   "nombre_en": "US Air Force",
+   "iso3": "USA",
+   "tipo": "militar",
+   "tipo_en": "military"
+  }
+ ]
+}
