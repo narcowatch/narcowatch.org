@@ -8,6 +8,8 @@ const fs = require('fs');
 const path = require('path');
 const d3 = require('../../assets/d3.v7.9.0.min.js');
 const S = require('./strings.js');
+const { writeXlsx } = require('./xlsx.js');
+const DICTIONARY = require('./dictionary.js');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const BASE = process.env.NW_BASE ?? '/beta';
@@ -144,13 +146,97 @@ function mapSvg(L, opts = {}) {
   return `<svg viewBox="0 0 ${W} ${H}" class="map-svg" role="img" aria-labelledby="${opts.id || 'map'}-t"><title id="${opts.id || 'map'}-t">${esc(opts.label || S[L].map_h)}</title>${land}<g class="routes">${routes}</g>${bubbles}<g>${strips}</g></svg>`;
 }
 
-// ---------- gráfico de barras horizontal (SVG) ----------
+// ---------- gráficos (SVG generado en el servidor, con metadatos completos) ----------
+const CH = {
+  es: { units: 'Unidades', period: 'Periodo', universe: 'Universo', source: 'Fuente', updated: 'Actualizado', notes: 'Notas', dl: 'Descargar datos del gráfico (CSV)', table: 'Ver como tabla', nw: 'Base de datos NarcoWatch' },
+  en: { units: 'Units', period: 'Period', universe: 'Universe', source: 'Source', updated: 'Updated', notes: 'Notes', dl: 'Download chart data (CSV)', table: 'View as table', nw: 'NarcoWatch database' },
+};
+function chartCsv(L, id, head, rows) {
+  const cell = (x) => { if (x == null) return ''; const s = String(x); return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
+  write(`data/v1/charts/${id}-${L}.csv`, '﻿' + [head.join(','), ...rows.map((r) => r.map(cell).join(','))].join('\r\n') + '\r\n');
+  return `${BASE}/data/v1/charts/${id}-${L}.csv`;
+}
+function figure(L, o, svg, csvHead, csvRows) {
+  const C = CH[L];
+  const href = chartCsv(L, o.id, csvHead, csvRows);
+  const tbl = `<details class="alt"><summary>${C.table}</summary><div class="tbl"><table><thead><tr>${csvHead.map((h, i) => `<th${i ? ' class="num"' : ''}>${esc(h)}</th>`).join('')}</tr></thead><tbody>${csvRows.map((r) => `<tr>${r.map((v, i) => `<td${i ? ' class="num"' : ''}>${esc(typeof v === 'number' ? nf(L, v, 1) : v ?? '')}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details>`;
+  const meta = [[C.units, esc(o.units)], [C.period, esc(o.period)], [C.universe, esc(o.universe)], [C.source, o.source || esc(C.nw)], [C.updated, esc(fmtDate(L, REF))]];
+  return `<figure class="chart" id="g-${esc(o.id)}"><figcaption><b>${esc(o.title)}</b></figcaption>${svg}
+<dl class="chart-meta">${meta.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>${o.notes ? `<p class="fig-note"><b>${C.notes}:</b> ${o.notes}</p>` : ''}
+<p class="fig-dl"><a href="${href}" download>${C.dl}</a></p>${tbl}</figure>`;
+}
 function barChart(L, o) {
-  const rows = o.rows, W = 640, rowH = 30, ml = o.ml || 170, mr = 90, H = rows.length * rowH + 8;
+  const rows = o.rows, W = 640, rowH = 30, ml = o.ml || 170, H = rows.length * rowH + 8;
+  const mr = Math.max(90, ...rows.map((r) => String(r.txt ?? nf(L, r.v)).length * 7.6 + 12));
   const max = Math.max(1, ...rows.map((r) => r.v || 0)); const x = (v) => ml + (W - ml - mr) * (v / max);
-  const bars = rows.map((r, i) => `<g transform="translate(0,${i * rowH + 4})"><text x="${ml - 8}" y="${rowH / 2 + 4}" text-anchor="end" class="lbl">${esc(r.label)}</text><rect x="${ml}" y="5" height="${rowH - 12}" width="${Math.max(1, x(r.v || 0) - ml).toFixed(1)}" class="bar${r.cls ? ' ' + r.cls : ''}"/><text x="${(x(r.v || 0) + 6).toFixed(1)}" y="${rowH / 2 + 4}" class="val">${esc(r.txt ?? nf(L, r.v))}</text></g>`).join('');
-  const tbl = `<details class="alt"><summary>${L === 'es' ? 'Ver como tabla' : 'View as table'}</summary><table><thead><tr><th>${esc(o.c1)}</th><th class="num">${esc(o.c2)}</th></tr></thead><tbody>${rows.map((r) => `<tr><td>${esc(r.label)}</td><td class="num">${esc(r.txt ?? nf(L, r.v))}</td></tr>`).join('')}</tbody></table></details>`;
-  return `<figure class="chart"><figcaption><b>${esc(o.title)}</b><span>${esc(o.meta)}</span></figcaption><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.title)}">${bars}</svg>${tbl}<p class="fig-note">${o.note}</p></figure>`;
+  const bars = rows.map((r, i) => `<g transform="translate(0,${i * rowH + 4})"><text x="${ml - 8}" y="${rowH / 2 + 4}" text-anchor="end" class="lbl">${esc(r.label)}</text><rect x="${ml}" y="5" height="${rowH - 12}" width="${Math.max(r.v ? 1 : 0, x(r.v || 0) - ml).toFixed(1)}" class="bar${r.cls ? ' ' + r.cls : ''}"/><text x="${(x(r.v || 0) + 6).toFixed(1)}" y="${rowH / 2 + 4}" class="val">${esc(r.txt ?? nf(L, r.v))}</text></g>`).join('');
+  const svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.title)}">${bars}</svg>`;
+  return figure(L, o, svg, [o.c1, o.c2], rows.map((r) => [r.label, r.v]));
+}
+function columnChart(L, o) {
+  const rows = o.rows, W = 680, H = 240, ml = 44, mr = 10, mt = 14, mb = 40;
+  const max = Math.max(1, ...rows.map((r) => r.v || 0));
+  const y = d3.scaleLinear().domain([0, max]).nice(4).range([H - mb, mt]);
+  const bw = (W - ml - mr) / rows.length;
+  const every = Math.ceil(rows.length / 12);
+  const grid = y.ticks(4).map((t) => `<g><line x1="${ml}" x2="${W - mr}" y1="${y(t).toFixed(1)}" y2="${y(t).toFixed(1)}" class="grid"/><text x="${ml - 6}" y="${(y(t) + 4).toFixed(1)}" text-anchor="end" class="axis">${esc(nf(L, t))}</text></g>`).join('');
+  const cols = rows.map((r, i) => { const x0 = ml + i * bw; const h = (H - mb) - y(r.v || 0); return `<g><rect x="${(x0 + bw * 0.15).toFixed(1)}" y="${y(r.v || 0).toFixed(1)}" width="${(bw * 0.7).toFixed(1)}" height="${Math.max(0, h).toFixed(1)}" class="bar${o.cls ? ' ' + o.cls : ''}"><title>${esc(`${r.label}: ${nf(L, r.v)} ${o.unitShort || ''}`)}</title></rect>${i % every === 0 ? `<text x="${(x0 + bw / 2).toFixed(1)}" y="${H - mb + 16}" text-anchor="middle" class="axis">${esc(r.short || r.label)}</text>` : ''}</g>`; }).join('');
+  const svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.title)}">${grid}<line x1="${ml}" x2="${W - mr}" y1="${H - mb}" y2="${H - mb}" class="base"/>${cols}</svg>`;
+  return figure(L, o, svg, [o.c1, o.c2], rows.map((r) => [r.label, r.v]));
+}
+
+// ---------- estadísticas para la página de análisis ----------
+function statsSection(L) {
+  const T = S[L], es = L === 'es';
+  const counted = INC.filter((r) => r.cuenta_en_estadisticas);
+  const withKg = counted.filter((r) => r.cantidad != null);
+  const monthPrec = counted.filter((r) => /^\d{4}-\d{2}/.test(r.fecha_evento));
+  const yearOnly = counted.length - monthPrec.length;
+  // meses desde el primer registro con mes hasta el mes de referencia
+  const first = monthPrec.map((r) => r.fecha_evento.slice(0, 7)).sort()[0];
+  const months = []; { let [y, m] = first.split('-').map(Number); const [ey, em] = REF.slice(0, 7).split('-').map(Number); while (y < ey || (y === ey && m <= em)) { months.push(`${y}-${String(m).padStart(2, '0')}`); m++; if (m > 12) { m = 1; y++; } } }
+  const mLabel = (k) => new Intl.DateTimeFormat(es ? 'es' : 'en-GB', { month: 'short', year: '2-digit', timeZone: 'UTC' }).format(new Date(k + '-15T00:00:00Z'));
+  const nCases = months.map((k) => ({ label: k, short: mLabel(k), v: monthPrec.filter((r) => r.fecha_evento.startsWith(k)).length }));
+  const nKg = months.map((k) => ({ label: k, short: mLabel(k), v: monthPrec.filter((r) => r.fecha_evento.startsWith(k) && r.cantidad != null).reduce((s, r) => s + r.cantidad, 0) }));
+  const univ = es ? 'Casos individuales registrados por NarcoWatch (no totales nacionales); se excluyen las operaciones que repiten un caso.' : 'Individual incidents recorded by NarcoWatch (not national totals); operations repeating an incident are excluded.';
+  const noteMonth = es ? `${yearOnly} ${yearOnly === 1 ? 'caso tiene' : 'casos tienen'} solo el año como fecha y no aparecen en la serie mensual. Un mes sin barra significa cero casos registrados, no ausencia de datos oficiales.` : `${yearOnly} ${yearOnly === 1 ? 'incident has' : 'incidents have'} only a year as date and are not in the monthly series. A month without a bar means zero recorded incidents, not missing official data.`;
+  const per = `${mLabel(months[0])} – ${mLabel(months[months.length - 1])}`;
+  const years = [...new Set(counted.map((r) => r.fecha_evento.slice(0, 4)))].sort();
+  const byYear = years.map((y) => ({ label: y, v: counted.filter((r) => r.fecha_evento.startsWith(y)).length }));
+  const byYearKg = years.map((y) => ({ label: y, v: withKg.filter((r) => r.fecha_evento.startsWith(y)).reduce((s, r) => s + r.cantidad, 0), txt: `${nf(L, withKg.filter((r) => r.fecha_evento.startsWith(y)).reduce((s, r) => s + r.cantidad, 0))} kg` }));
+  // comparación entre periodos equivalentes: enero hasta el mes de referencia de cada año
+  const refM = REF.slice(5, 7), refMonthName = new Intl.DateTimeFormat(es ? 'es' : 'en-GB', { month: 'short', timeZone: 'UTC' }).format(new Date(`2000-${refM}-15T00:00:00Z`));
+  const cmpYears = years.filter((y) => +y >= +REF.slice(0, 4) - 2);
+  const inYtd = (r, y) => r.fecha_evento.startsWith(y + '-') && r.fecha_evento.slice(5, 7) <= refM;
+  const ytdN = cmpYears.map((y) => ({ label: `${es ? 'ene' : 'Jan'}–${refMonthName} ${y}`, v: counted.filter((r) => inYtd(r, y)).length }));
+  const ytdKg = cmpYears.map((y) => { const v = withKg.filter((r) => inYtd(r, y)).reduce((s, r) => s + r.cantidad, 0); return { label: `${es ? 'ene' : 'Jan'}–${refMonthName} ${y}`, v, txt: `${nf(L, v)} kg` }; });
+  // países
+  const isos = [...new Set(counted.map((r) => r.iso3))];
+  const byC = isos.map((i) => ({ label: cByIso(L, i), v: withKg.filter((r) => r.iso3 === i).reduce((s, r) => s + r.cantidad, 0), n: counted.filter((r) => r.iso3 === i).length })).sort((a, b) => b.v - a.v);
+  // modalidad y sustancia
+  const byMode = MODES.map((m) => { const v = withKg.filter((r) => r.modalidad === m).reduce((s, r) => s + r.cantidad, 0); return { label: T.modes[m], v, cls: 'm-' + slugMode(m) }; });
+  const totKg = byMode.reduce((s, r) => s + r.v, 0); byMode.forEach((r) => { r.txt = `${nf(L, r.v)} kg (${totKg ? Math.round(r.v / totKg * 100) : 0}%)`; });
+  const subs = [...new Set(withKg.map((r) => r.sustancia))].map((s) => { const v = withKg.filter((r) => r.sustancia === s).reduce((a, r) => a + r.cantidad, 0); return { label: T.substances[s] || s, v, txt: `${nf(L, v)} kg (${totKg ? Math.round(v / totKg * 100) : 0}%)` }; });
+  // operaciones
+  const opsKg = OPS.filter((o) => o.cantidad != null).sort((a, b) => b.cantidad - a.cantidad).map((o) => ({ label: `${loc(o, 'nombre', L)}`, v: o.cantidad, txt: `${nf(L, o.cantidad)} kg${o.cuenta_en_estadisticas ? '' : ' *'}`, cls: o.cuenta_en_estadisticas ? '' : 'est' }));
+  const agCount = {}; OPS.forEach((o) => o.instituciones.forEach((i) => { agCount[i] = (agCount[i] || 0) + 1; }));
+  const byAg = Object.entries(agCount).sort((a, b) => b[1] - a[1]).slice(0, 10).map(([i, n]) => ({ label: loc(ORG[i], 'nombre', L).replace(/\s*\(.*\)$/, ''), v: n }));
+  const src = (s) => s;
+  const nwSrc = `${esc(CH[L].nw)} · <a href="${BASE}/data/v1/incidents.csv">incidents.csv</a>`;
+  const opSrc = `${esc(CH[L].nw)} · <a href="${BASE}/data/v1/operations.csv">operations.csv</a>`;
+  return `<section class="sec" id="estadisticas"><h2>${es ? 'Estadísticas' : 'Statistics'}</h2>
+<p class="note">${esc(es ? 'Cada gráfico indica su universo y su periodo. Los totales nacionales oficiales se muestran en los perfiles de país y no se mezclan con la suma de casos.' : 'Each chart states its universe and period. Official national totals are shown on country profiles and are not mixed with the sum of incidents.')}</p>
+<div class="charts-grid">
+${columnChart(L, { id: 'casos-mensuales', title: es ? 'Evolución mensual de casos registrados' : 'Monthly evolution of recorded incidents', units: es ? 'Número de casos' : 'Number of incidents', unitShort: es ? 'casos' : 'incidents', period: per, universe: univ, source: nwSrc, notes: esc(noteMonth), rows: nCases, c1: es ? 'Mes' : 'Month', c2: es ? 'Casos' : 'Incidents' })}
+${columnChart(L, { id: 'kg-mensual', title: es ? 'Evolución mensual de la cocaína incautada registrada' : 'Monthly evolution of recorded cocaine seized', units: 'kg', unitShort: 'kg', period: per, universe: univ, source: nwSrc, notes: esc(noteMonth + (es ? ' Solo casos con peso publicado.' : ' Only incidents with a published weight.')), rows: nKg, c1: es ? 'Mes' : 'Month', c2: 'kg', cls: 'm-sea' })}
+${barChart(L, { id: 'anual', title: es ? 'Evolución anual: cocaína incautada registrada' : 'Annual evolution: recorded cocaine seized', units: 'kg', period: `${years[0]}–${years[years.length - 1]}`, universe: univ, source: nwSrc, notes: esc(es ? `Casos por año: ${byYear.map((r) => `${r.label}: ${r.v}`).join(', ')}. El año en curso está incompleto.` : `Incidents per year: ${byYear.map((r) => `${r.label}: ${r.v}`).join(', ')}. The current year is incomplete.`), rows: byYearKg, c1: es ? 'Año' : 'Year', c2: 'kg', ml: 60 })}
+${barChart(L, { id: 'periodos-equivalentes', title: es ? `Comparación entre periodos equivalentes (enero–${refMonthName})` : `Comparison of equivalent periods (January–${refMonthName})`, units: 'kg', period: ytdKg.map((r) => r.label).join(' · '), universe: univ, source: nwSrc, notes: esc(es ? `Casos: ${ytdN.map((r) => `${r.label}: ${r.v}`).join('; ')}. Se excluyen los casos con fecha solo anual. Las diferencias reflejan también cuánto se documentó cada año, no solo cuánto se traficó.` : `Incidents: ${ytdN.map((r) => `${r.label}: ${r.v}`).join('; ')}. Incidents dated only by year are excluded. Differences also reflect how much was documented each year, not only how much was trafficked.`), rows: ytdKg, c1: es ? 'Periodo' : 'Period', c2: 'kg', ml: 140 })}
+${barChart(L, { id: 'paises', title: es ? 'Comparación entre países: cocaína incautada registrada' : 'Country comparison: recorded cocaine seized', units: 'kg', period: es ? 'Todo el registro' : 'Full record', universe: univ, source: nwSrc, notes: esc(es ? `Número de casos: ${byC.map((r) => `${r.label} ${r.n}`).join(', ')}. No refleja el total nacional de cada país.` : `Number of incidents: ${byC.map((r) => `${r.label} ${r.n}`).join(', ')}. It does not reflect each country's national total.`), rows: byC.map((r) => ({ label: r.label, v: r.v, txt: `${nf(L, r.v)} kg` })), c1: es ? 'País' : 'Country', c2: 'kg', ml: 150 })}
+${barChart(L, { id: 'modalidad', title: es ? 'Distribución por modalidad de transporte' : 'Distribution by transport mode', units: es ? 'kg y % del total' : 'kg and % of total', period: es ? 'Todo el registro' : 'Full record', universe: univ, source: nwSrc, notes: esc(es ? 'Solo casos con peso publicado.' : 'Only incidents with a published weight.'), rows: byMode, c1: es ? 'Vía' : 'Route', c2: 'kg', ml: 90 })}
+${barChart(L, { id: 'sustancia', title: es ? 'Distribución por sustancia' : 'Distribution by substance', units: es ? 'kg y % del total' : 'kg and % of total', period: es ? 'Todo el registro' : 'Full record', universe: univ, source: nwSrc, notes: esc(es ? 'Por ahora el observatorio registra solo cocaína; el campo sustancia permite ampliar la cobertura.' : 'For now the observatory records cocaine only; the substance field allows wider coverage later.'), rows: subs, c1: es ? 'Sustancia' : 'Substance', c2: 'kg', ml: 90 })}
+${barChart(L, { id: 'operaciones-kg', title: es ? 'Resultados públicos de operaciones: cocaína incautada' : 'Public results of operations: cocaine seized', units: 'kg', period: `${OPS.map((o) => o.fecha).sort()[0].slice(0, 7)} – ${OPS.map((o) => o.fecha).sort().slice(-1)[0].slice(0, 7)}`, universe: es ? 'Operaciones con cifra de cocaína publicada.' : 'Operations with a published cocaine figure.', source: opSrc, notes: esc(es ? '* Operación que describe un caso ya registrado: se muestra aquí, pero no se suma en los indicadores generales.' : '* Operation describing an incident already recorded: shown here but not counted in the general indicators.'), rows: opsKg, c1: es ? 'Operación' : 'Operation', c2: 'kg', ml: 230 })}
+${barChart(L, { id: 'operaciones-agencias', title: es ? 'Participación de instituciones en operaciones' : 'Agency participation in operations', units: es ? 'Número de operaciones' : 'Number of operations', period: es ? 'Todo el registro' : 'Full record', universe: es ? 'Operaciones registradas; una operación cuenta para cada institución participante.' : 'Recorded operations; one operation counts for each participating agency.', source: opSrc, notes: esc(es ? 'Las 10 instituciones con más participaciones.' : 'The 10 agencies with most participations.'), rows: byAg, c1: es ? 'Institución' : 'Agency', c2: es ? 'Operaciones' : 'Operations', ml: 230 })}
+</div></section>`;
 }
 
 // ---------- piezas ----------
@@ -329,7 +415,7 @@ function pageCountry(L, c) {
   const prof = c[`perfil_${L}`] || {};
   const sec = (h, html) => `<section class="sec"><h2>${esc(h)}</h2>${html}</section>`;
   const pending = `<p class="nd">${esc(T.c_pending)}</p>`;
-  const annualChart = annual.length ? barChart(L, { title: T.c_annual, meta: `${annual[0].anio}–${annual[annual.length - 1].anio} · ${T.t}`, rows: annual.map((s) => ({ label: String(s.anio), v: s.valor, txt: `${nf(L, s.valor, 1)} t` })), c1: L === 'es' ? 'Año' : 'Year', c2: 't', ml: 60, note: `${esc(T.c_annual_note)} ${L === 'es' ? 'Fuente' : 'Source'}: ${annual.map((s) => extLink(SRC[s.fuentes[0]]?.url, SRC[s.fuentes[0]]?.nombre)).filter((v, i, a) => a.indexOf(v) === i).join(', ')}. ${L === 'es' ? 'Actualizado' : 'Updated'}: ${esc(fmtDate(L, REF))}.` }) : '';
+  const annualChart = annual.length ? barChart(L, { id: `anual-${c.slug}`, title: T.c_annual, units: L === 'es' ? 'toneladas' : 'tonnes', period: `${annual[0].anio}–${annual[annual.length - 1].anio}`, universe: L === 'es' ? 'Total nacional oficial de cocaína incautada, todas las vías.' : 'Official national total of cocaine seized, all routes.', source: [...new Set(annual.map((s) => extLink(SRC[s.fuentes[0]]?.url, SRC[s.fuentes[0]]?.nombre)))].join(', '), notes: esc(T.c_annual_note + (annual.some((s) => s.nota_es) ? ' ' + annual.filter((s) => s.nota_es).map((s) => `${s.anio}: ${s.nota_es}`).join(' ') : '')), rows: annual.map((s) => ({ label: String(s.anio), v: s.valor, txt: `${nf(L, s.valor, 1)} t` })), c1: L === 'es' ? 'Año' : 'Year', c2: 't', ml: 60 }) : '';
   const body = `<nav class="crumbs" aria-label="breadcrumb"><a href="${u(L, '/countries/')}">${esc(T.nav['/countries/'])}</a> / ${esc(name)}</nav>
 <h1 class="h1">${esc(name)}</h1><p class="dim">${esc(L === 'es' ? c.region : c.region_en)}</p>
 <div class="two country-top"><div>
@@ -353,7 +439,7 @@ function pageModes(L) {
   const counted = INC.filter((r) => r.cuenta_en_estadisticas);
   const rows = MODES.map((m) => { const x = counted.filter((r) => r.modalidad === m); return { m, n: x.length, kg: x.filter((r) => r.cantidad != null).reduce((s, r) => s + r.cantidad, 0) }; });
   const tot = rows.reduce((s, r) => s + r.kg, 0);
-  const chart = barChart(L, { title: T.m_share, meta: `${L === 'es' ? 'Todo el registro' : 'Full record'} · kg · ${L === 'es' ? 'casos con peso publicado' : 'incidents with a published weight'}`, rows: rows.map((r) => ({ label: T.modes[r.m], v: r.kg, txt: `${nf(L, r.kg)} kg (${tot ? Math.round(r.kg / tot * 100) : 0}%)`, cls: 'm-' + slugMode(r.m) })), c1: T.col.mode, c2: 'kg', ml: 90, note: `${L === 'es' ? 'Universo: casos individuales registrados por NarcoWatch; las operaciones enlazadas a un caso no se suman dos veces. Fuente: base de datos NarcoWatch' : 'Universe: individual incidents recorded by NarcoWatch; operations linked to an incident are not counted twice. Source: NarcoWatch database'}. ${L === 'es' ? 'Actualizado' : 'Updated'}: ${esc(fmtDate(L, REF))}. <a href="${BASE}/data/v1/incidents.csv">${L === 'es' ? 'Descargar datos' : 'Download data'}</a>.` });
+  const chart = barChart(L, { id: 'modos-peso', title: T.m_share, units: L === 'es' ? 'kg y % del total' : 'kg and % of total', period: L === 'es' ? 'Todo el registro' : 'Full record', universe: L === 'es' ? 'Casos individuales con peso publicado; las operaciones enlazadas a un caso no se suman dos veces.' : 'Individual incidents with a published weight; operations linked to an incident are not counted twice.', source: `${esc(CH[L].nw)} · <a href="${BASE}/data/v1/incidents.csv">incidents.csv</a>`, rows: rows.map((r) => ({ label: T.modes[r.m], v: r.kg, txt: `${nf(L, r.kg)} kg (${tot ? Math.round(r.kg / tot * 100) : 0}%)`, cls: 'm-' + slugMode(r.m) })), c1: T.col.mode, c2: 'kg', ml: 90 });
   const per = MODES.map((m) => {
     const rs = RUTAS.filter((r) => r.modalidad === m);
     const inc = counted.filter((r) => r.modalidad === m).sort((a, b) => (toDate(b.fecha_evento) || 0) - (toDate(a.fecha_evento) || 0));
@@ -393,14 +479,16 @@ function pageAnalysis(L) {
   counted.forEach((r) => { const p = PRECIOS.precios.find((x) => x.region === r.destino); if (p) { by[r.destino] = by[r.destino] || { kg: 0, v: 0 }; by[r.destino].kg += r.cantidad; by[r.destino].v += r.cantidad * p.usd_kg; } else { est.kg += r.cantidad; est.v += r.cantidad * PRECIOS.promedio.usd_kg; } });
   const total = Object.values(by).reduce((s, x) => s + x.v, 0) + est.v;
   const valRows = [...PRECIOS.precios.filter((p) => by[p.region]).map((p) => ({ label: `${L === 'es' ? p.region : p.region_en} (${nf(L, by[p.region].kg)} kg)`, v: by[p.region].v, txt: usdShort(L, by[p.region].v) })), { label: `${L === 'es' ? 'Sin destino o mixto' : 'No or mixed destination'} (${nf(L, est.kg)} kg)`, v: est.v, txt: usdShort(L, est.v), cls: 'est' }];
-  const chart = barChart(L, { title: T.an_value_h, meta: `${L === 'es' ? 'Todo el registro · US$' : 'Full record · USD'}`, rows: valRows, c1: L === 'es' ? 'Destino' : 'Destination', c2: 'US$', ml: 230, note: `${esc(T.value_note)} ${L === 'es' ? 'Total' : 'Total'}: <b>${esc(usdShort(L, total))}</b>. ${L === 'es' ? 'Precios' : 'Prices'}: ${PRECIOS.precios.map((p) => `${esc(L === 'es' ? p.region : p.region_en)} ${nf(L, p.usd_kg)} US$/kg (${extLink(p.url, p.fuente)})`).join('; ')}. ${L === 'es' ? 'Promedio' : 'Average'}: ${nf(L, PRECIOS.promedio.usd_kg)} US$/kg — ${esc(loc(PRECIOS.promedio, 'razon', L))}` });
+  const chart = barChart(L, { id: 'valor-destino', title: T.an_value_h, units: 'US$', period: L === 'es' ? 'Todo el registro' : 'Full record', universe: L === 'es' ? 'Casos individuales con peso publicado.' : 'Individual incidents with a published weight.', source: PRECIOS.precios.map((p) => `${esc(L === 'es' ? p.region : p.region_en)}: ${extLink(p.url, p.fuente)}`).join('; '), notes: `${esc(T.value_note)} Total: <b>${esc(usdShort(L, total))}</b>. ${L === 'es' ? 'Precios' : 'Prices'} (US$/kg): ${PRECIOS.precios.map((p) => `${esc(L === 'es' ? p.region : p.region_en)} ${nf(L, p.usd_kg)}`).join('; ')}; ${L === 'es' ? 'promedio' : 'average'} ${nf(L, PRECIOS.promedio.usd_kg)}. ${esc(loc(PRECIOS.promedio, 'razon', L))}`, rows: valRows, c1: L === 'es' ? 'Destino' : 'Destination', c2: 'US$', ml: 230 });
   const tl = DECS.slice().sort((a, b) => a.orden - b.orden).map((d) => `<li><span class="mono">${esc(d.fecha)}</span> <b>${esc(loc(d, 'actor', L))}</b>: ${esc(loc(d, 'hecho', L))} ${extLink(d.url, d.fuente)}</li>`).join('');
   const body = `<h1 class="h1">${esc(T.an_h)}</h1><p class="lead">${esc(T.an_intro)}</p>
+<nav class="toc" aria-label="${L === 'es' ? 'En esta página' : 'On this page'}"><a href="#globo">${esc(T.an_balloon_h)}</a> · <a href="#valor">${esc(T.an_value_h)}</a> · <a href="#estadisticas">${L === 'es' ? 'Estadísticas' : 'Statistics'}</a></nav>
 <article class="sec article" id="globo"><h2>${esc(T.an_balloon_h)}</h2>
 <p class="label-fact">${esc(T.fact_label)}</p><ol class="hist">${tl}</ol>
 <p class="label-an">${esc(T.analysis_label)}</p><p>${esc(L === 'es' ? 'La presión sobre la salida marítima del norte de Venezuela desde septiembre de 2025 coincide en el tiempo con más vuelos hacia pistas del interior de Guyana y de Roraima (Brasil), con la desarticulación de una red aérea entre Brasil, Venezuela, Guyana y Surinam, y con un corredor señalado por Amapá vía Surinam.' : 'Pressure on the maritime exit from northern Venezuela since September 2025 coincides with more flights to interior airstrips in Guyana and Roraima (Brazil), the dismantling of an air network linking Brazil, Venezuela, Guyana and Suriname, and a corridor reported through Amapá via Suriname.')}</p>
 <p class="label-hyp">${esc(T.hypothesis_label)}</p><p>${esc(L === 'es' ? 'Las redes desplazan parte del tráfico hacia el este y el sur (efecto globo). Con los pocos casos públicos disponibles no es posible medir cuánto volumen se desplazó; la hipótesis se contrastará con nuevos registros en Roraima, Bonfim–Lethem y Amapá.' : 'Networks are shifting part of the traffic east and south (balloon effect). With the few public cases available it is not possible to measure how much volume moved; the hypothesis will be tested against new records in Roraima, Bonfim–Lethem and Amapá.')}</p></article>
-<article class="sec article" id="valor">${chart}</article>`;
+<article class="sec article" id="valor">${chart}</article>
+${statsSection(L)}`;
   return layout(L, { path: '/analysis/', section: '/analysis/', title: T.an_h, body });
 }
 
@@ -435,6 +523,26 @@ function writeData() {
     write(`data/${v}/${k}.csv`, '\ufeff' + [cols.join(','), ...rows.map((r) => cols.map((c) => csvCell(r[c])).join(','))].join('\r\n') + '\r\n');
   }
   write(`data/${v}/datapackage.json`, JSON.stringify({ ...meta, resources: Object.entries(sets).map(([k, rows]) => ({ name: k, path: `${k}.csv`, format: 'csv', encoding: 'utf-8', registros: rows.length })) }, null, 1));
+  // diccionario de datos
+  const dictRows = Object.entries(DICTIONARY).flatMap(([k, d]) => d.vars.map((x) => ({ conjunto: k, variable: x[0], tipo: x[1], descripcion_es: x[2], descripcion_en: x[3] })));
+  write(`data/${v}/dictionary.json`, JSON.stringify({ meta, conjuntos: Object.fromEntries(Object.entries(DICTIONARY).map(([k, d]) => [k, { descripcion_es: d.es, descripcion_en: d.en }])), variables: dictRows }, null, 1));
+  write(`data/${v}/dictionary.csv`, '\ufeff' + ['conjunto,variable,tipo,descripcion_es,descripcion_en', ...dictRows.map((r) => [r.conjunto, r.variable, r.tipo, r.descripcion_es, r.descripcion_en].map(csvCell).join(','))].join('\r\n') + '\r\n');
+  // libro XLSX con todos los conjuntos, metadatos y diccionario
+  const sheet = (name, rows) => { const cols = [...new Set(rows.flatMap((r) => Object.keys(r)))]; return { name, header: true, rows: [cols, ...rows.map((r) => cols.map((c) => r[c]))], widths: cols.map((c) => Math.min(60, Math.max(10, c.length + 2, ...rows.slice(0, 50).map((r) => String(Array.isArray(r[c]) ? r[c].join('; ') : r[c] ?? '').length * 0.9)))) }; };
+  const readme = { name: 'LEAME README', rows: [['NarcoWatch — datos abiertos / open data'], [], ['Versión / Version', meta.version], ['Generado / Generated', meta.generado], ['Cobertura / Coverage', meta.cobertura.join(' – ')], ['Licencia / Licence', 'CC BY 4.0 — ' + meta.licencia_url], ['Cita / Credit', meta.cita], ['Fuente de cada registro / Source of each record', 'Columna fuentes → hoja sources / fuentes column → sources sheet'], [], ['Hoja / Sheet', 'Descripción', 'Description', 'Registros / Records'], ...Object.entries(sets).map(([k, r]) => [k, DICTIONARY[k]?.es || '', DICTIONARY[k]?.en || '', r.length])], widths: [28, 70, 70, 16] };
+  const xlsx = writeXlsx([readme, ...Object.entries(sets).map(([k, r]) => sheet(k, r)), sheet('dictionary', dictRows)], { title: 'NarcoWatch ' + meta.version, created: meta.generado.replace(/\.\d+Z$/, 'Z') });
+  fs.mkdirSync(path.join(OUT, 'data', v), { recursive: true }); fs.writeFileSync(path.join(OUT, 'data', v, 'narcowatch.xlsx'), xlsx);
+  // API de solo lectura: agregados estables
+  const counted = INC.filter((r) => r.cuenta_en_estadisticas);
+  const agg = (keyFn) => { const o = {}; counted.forEach((r) => { const k = keyFn(r); if (!k) return; o[k] = o[k] || { casos: 0, kg: 0, casos_sin_peso: 0 }; o[k].casos++; if (r.cantidad != null) o[k].kg += r.cantidad; else o[k].casos_sin_peso++; }); return o; };
+  const api = {
+    'summary': { meta, casos: counted.length, kg: counted.reduce((s, r) => s + (r.cantidad || 0), 0), operaciones: OPS.length, operaciones_contadas_aparte: OPS.filter((o) => o.cuenta_en_estadisticas).length, paises: [...new Set(counted.map((r) => r.iso3))].length },
+    'by-country': { meta, datos: agg((r) => r.iso3) },
+    'by-month': { meta, nota: 'Solo casos con fecha de mes; los casos con fecha solo anual están en by-year.', datos: agg((r) => /^\d{4}-\d{2}/.test(r.fecha_evento) ? r.fecha_evento.slice(0, 7) : null) },
+    'by-year': { meta, datos: agg((r) => r.fecha_evento.slice(0, 4)) },
+    'by-mode': { meta, datos: agg((r) => r.modalidad) },
+  };
+  for (const [k, o] of Object.entries(api)) write(`data/${v}/api/${k}.json`, JSON.stringify(o, null, 1));
   return { meta, sets };
 }
 
@@ -442,13 +550,17 @@ function pageData(L, info) {
   const T = S[L];
   const { meta, sets } = info;
   const rows = Object.entries(sets).map(([k, r]) => `<tr><td class="mono">${esc(k)}</td><td class="num">${r.length}</td><td><a href="${BASE}/data/v1/${k}.csv" download>CSV</a> · <a href="${BASE}/data/v1/${k}.json">JSON</a></td></tr>`).join('');
-  const dict = DICT.incidents.map(([v, t, es, en]) => `<tr><td class="mono">${esc(v)}</td><td>${esc(t)}</td><td>${esc(L === 'es' ? es : en)}</td></tr>`).join('');
+  const dict = Object.entries(DICTIONARY).map(([k, d]) => `<details class="dict"${k === 'incidents' ? ' open' : ''}><summary><span class="mono">${esc(k)}</span> — ${esc(L === 'es' ? d.es : d.en)}</summary><div class="tbl"><table><thead><tr><th>${esc(T.d_var)}</th><th>${esc(T.d_typ)}</th><th>${esc(T.d_desc)}</th></tr></thead><tbody>${d.vars.map(([v, t, es, en]) => `<tr><td class="mono">${esc(v)}</td><td>${esc(t)}</td><td>${esc(L === 'es' ? es : en)}</td></tr>`).join('')}</tbody></table></div></details>`).join('');
   const body = `<h1 class="h1">${esc(T.data_page_h)}</h1><p class="lead">${esc(T.data_intro)}</p>
 <dl class="facts"><div><dt>${esc(T.d_version)}</dt><dd class="mono">${esc(meta.version)}</dd></div><div><dt>${esc(T.d_generated)}</dt><dd class="mono">${esc(meta.generado.slice(0, 16).replace('T', ' '))} UTC</dd></div><div><dt>${esc(T.d_coverage)}</dt><dd>${esc(fmtDate(L, meta.cobertura[0]))} – ${esc(fmtDate(L, meta.cobertura[1]))}</dd></div><div><dt>${esc(T.d_license)}</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/deed.${L}" rel="license">CC BY 4.0</a></dd></div></dl>
 <p>${esc(T.d_license_t)}</p>
 <div class="tbl"><table><thead><tr><th>${L === 'es' ? 'Conjunto' : 'Dataset'}</th><th class="num">${esc(T.d_records)}</th><th>${L === 'es' ? 'Descarga' : 'Download'}</th></tr></thead><tbody>${rows}</tbody></table></div>
-<p class="note">${esc(T.d_api)} <code>${SITE}/data/v1/incidents.json</code> · <a href="${BASE}/data/v1/datapackage.json">datapackage.json</a> · ${L === 'es' ? 'Formato XLSX: próxima fase.' : 'XLSX format: next phase.'}</p>
-<section class="sec"><h2>${esc(T.d_dict)} · incidents</h2><div class="tbl"><table><thead><tr><th>${esc(T.d_var)}</th><th>${esc(T.d_typ)}</th><th>${esc(T.d_desc)}</th></tr></thead><tbody>${dict}</tbody></table></div></section>`;
+<div class="dl-row"><a class="btn" href="${BASE}/data/v1/narcowatch.xlsx" download>${L === 'es' ? 'Descargar todo en Excel (XLSX)' : 'Download everything as Excel (XLSX)'}</a> <a class="btn-sec" href="${BASE}/data/v1/dictionary.csv" download>${L === 'es' ? 'Diccionario de datos (CSV)' : 'Data dictionary (CSV)'}</a> <a class="btn-sec" href="${BASE}/data/v1/datapackage.json">datapackage.json</a></div>
+<p class="note">${L === 'es' ? 'El libro Excel incluye una hoja por conjunto, una hoja de metadatos (versión, fecha, cobertura y licencia) y el diccionario de datos.' : 'The Excel workbook has one sheet per dataset, a metadata sheet (version, date, coverage and licence) and the data dictionary.'}</p>
+<section class="sec"><h2>${L === 'es' ? 'API de solo lectura' : 'Read-only API'}</h2><p>${esc(T.d_api)} ${L === 'es' ? 'Además, estos agregados se recalculan con cada actualización:' : 'These aggregates are also recalculated with every update:'}</p>
+<ul class="api">${['summary', 'by-country', 'by-month', 'by-year', 'by-mode'].map((k) => `<li><code>GET ${SITE}/data/v1/api/${k}.json</code> <a href="${BASE}/data/v1/api/${k}.json">${L === 'es' ? 'ver' : 'view'}</a></li>`).join('')}<li><code>GET ${SITE}/data/v1/{incidents|operations|statistics|countries|organizations|sources|reports|routes}.json</code></li></ul>
+<p class="note">${L === 'es' ? 'Cada respuesta incluye meta.version y meta.generado. Las direcciones con /v1/ no cambian de formato; un cambio incompatible usaría /v2/.' : 'Each response includes meta.version and meta.generado. Addresses under /v1/ keep their format; an incompatible change would use /v2/.'}</p></section>
+<section class="sec"><h2>${esc(T.d_dict)}</h2>${dict}</section>`;
   return layout(L, { path: '/data/', section: '/data/', title: T.data_page_h, body, jsonld: { '@context': 'https://schema.org', '@type': 'Dataset', name: 'NarcoWatch', license: 'https://creativecommons.org/licenses/by/4.0/', version: meta.version, temporalCoverage: meta.cobertura.join('/'), isAccessibleForFree: true, distribution: Object.keys(sets).map((k) => ({ '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: `${SITE}/data/v1/${k}.csv` })) } });
 }
 

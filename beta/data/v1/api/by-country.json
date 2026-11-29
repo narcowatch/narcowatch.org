@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "nombre": "NarcoWatch",
+  "version": "2026.11.27",
+  "generado": "2026-11-29T19:10:10.644Z",
+  "cobertura": [
+   "2024-03",
+   "2026-11"
+  ],
+  "licencia": "CC-BY-4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "cita": "NarcoWatch (narcowatch.org)"
+ },
+ "datos": {
+  "GUY": {
+   "casos": 3,
+   "kg": 6952,
+   "casos_sin_peso": 0
+  },
+  "PAN": {
+   "casos": 3,
+   "kg": 13500,
+   "casos_sin_peso": 2
+  },
+  "CRI": {
+   "casos": 4,
+   "kg": 1372,
+   "casos_sin_peso": 0
+  },
+  "HTI": {
+   "casos": 1,
+   "kg": 1045,
+   "casos_sin_peso": 0
+  },
+  "BRA": {
+   "casos": 2,
+   "kg": 1382,
+   "casos_sin_peso": 1
+  },
+  "DOM": {
+   "casos": 2,
+   "kg": 3708,
+   "casos_sin_peso": 0
+  },
+  "JAM": {
+   "casos": 2,
+   "kg": 4500,
+   "casos_sin_peso": 0
+  },
+  "BLZ": {
+   "casos": 1,
+   "kg": 551,
+   "casos_sin_peso": 0
+  },
+  "HND": {
+   "casos": 1,
+   "kg": 557,
+   "casos_sin_peso": 0
+  }
+ }
+}

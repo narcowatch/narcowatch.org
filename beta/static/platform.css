@@ -177,7 +177,7 @@ code#perma { word-break: break-all; }
   .hdr, .nav, .ftr, .beta, .noprint, .skip, .search { display: none !important; }
   body { background: #fff; } .record { border: 0; padding: 0; } a { color: inherit; }
 }
-[hidden] { display: none !important; }
+
 /* operaciones: más espacio para el nombre y los resultados */
 .ops-table { table-layout: auto; }
 .ops-table td.op-name { width: 50%; min-width: 300px; }
@@ -189,4 +189,16 @@ code#perma { word-break: break-all; }
 .ops-table td.op-src { width: 130px; }
 .ops-table td.op-src .badge { display: table; margin-bottom: 3px; white-space: normal; line-height: 1.35; padding-block: 1px; }
 .ops-table td.op-src br { display: none; }
+
+
+/* fase 3: gráficos y datos */
+.charts-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 520px), 1fr)); gap: var(--s4); }
+.chart .axis { font: 11px var(--m); fill: var(--muted); } .chart .grid { stroke: var(--line); } .chart .base { stroke: #9AA7B4; }
+.chart-meta { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 4px var(--s3); margin: var(--s3) 0 var(--s2); font-size: .8rem; }
+.chart-meta div { border-top: 1px solid var(--line); padding-top: 4px; } .chart-meta dt { color: var(--muted); } .chart-meta dd { margin: 0; }
+.fig-dl { margin: 0 0 var(--s2); font-size: .85rem; }
+.toc { font-size: .9rem; margin-bottom: var(--s4); }
+.dl-row { display: flex; flex-wrap: wrap; gap: var(--s2); margin: var(--s4) 0 var(--s2); }
+.dict { margin-bottom: var(--s2); } .dict summary { cursor: pointer; padding: var(--s2) 0; }
+.api { list-style: none; padding: 0; display: grid; gap: 6px; } .api code { font-size: .82rem; word-break: break-all; }
 [hidden] { display: none !important; }
