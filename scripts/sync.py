@@ -35,6 +35,7 @@ PAIS_EN = {
 MOTIVO_EN = {'Narcotráfico': 'Drug trafficking', 'Minería ilegal': 'Illegal mining',
              'Narcotráfico y minería ilegal': 'Drug trafficking and illegal mining'}
 MODOS = {'Aéreo', 'Marítimo', 'Terrestre', 'Sin precisar'}
+DESTINOS = {'EE.UU.', 'Europa', 'Asia y Oceanía', 'África', 'EE.UU. y Europa', 'Sin informar'}
 
 # Campos en inglés que debe aportar la traducción, por tipo.
 NEEDS = {
@@ -151,7 +152,8 @@ def merge(export_dir, tr_path):
         modo = d.get('modalidad')
         if modo not in MODOS - {'Sin precisar'}:
             fail(f'{rid}: modalidad no válida {modo!r}')
-        ev.append({'id': rid, 'fecha': str(d.get('fecha', '')), 'pais': pais, 'pais_en': PAIS_EN.get(pais, pais), 'modalidad': modo,
+        destino = d.get('destino') if d.get('destino') in DESTINOS else 'Sin informar'
+        ev.append({'id': rid, 'fecha': str(d.get('fecha', '')), 'pais': pais, 'pais_en': PAIS_EN.get(pais, pais), 'modalidad': modo, 'destino': destino,
                    'kg': num(d.get('kg')), 'desc_es': str(t.get('desc_es') or d.get('descripcion', '')), 'desc_en': str(t['desc_en']),
                    'fuente': str(d.get('fuente', '')), 'url': safe_url(d.get('url'))})
         added['casos'] += 1

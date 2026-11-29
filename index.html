@@ -187,8 +187,23 @@
 
     <section id="registro" class="sec">
       <h2 data-i18n="h_cases">Registro de casos</h2>
+      <div class="value-grid">
+        <div class="vbox" id="vbox-precios">
+          <h3 data-i18n="h_prices">Valor por kilo según el destino</h3>
+          <p class="note" data-i18n="prices_note">Precio mayorista de referencia en dólares de EE.UU. Es lo que vale un kilo al llegar al mercado de destino, no en el país donde se incautó.</p>
+          <ul class="prices" id="prices"></ul>
+          <div class="avg" id="avg"></div>
+        </div>
+        <div class="vbox" id="vbox-valor">
+          <h3 data-i18n="h_value">Valor estimado de lo incautado</h3>
+          <p class="note" data-i18n="value_note">Casos registrados con los filtros elegidos. Peso de cada caso por el precio de su destino.</p>
+          <p class="vtotal" id="vtotal">—</p>
+          <ul class="vrows" id="vrows"></ul>
+          <p class="note" id="vfoot"></p>
+        </div>
+      </div>
       <div class="tablewrap"><table id="tbl-casos"><thead><tr>
-        <th data-i18n="c_date">Fecha</th><th data-i18n="f_country">País</th><th data-i18n="f_mode">Vía</th><th data-i18n="c_case">Caso</th><th class="num">Kg</th><th data-i18n="c_source">Fuente</th>
+        <th data-i18n="c_date">Fecha</th><th data-i18n="f_country">País</th><th data-i18n="f_mode">Vía</th><th data-i18n="c_case">Caso</th><th class="num">Kg</th><th data-i18n="c_dest">Destino</th><th data-i18n="c_source">Fuente</th>
       </tr></thead><tbody></tbody></table></div>
     </section>
 

@@ -167,3 +167,17 @@ details .bullets { margin-top: 14px; }
 .legal { max-width: 72ch; display: grid; gap: 14px; padding-block: 40px 64px; }
 .legal h2 { margin-top: 12px; }
 .legal ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+
+/* value boxes */
+.value-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 12px; }
+.vbox { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 18px; display: grid; gap: 10px; align-content: start; min-width: 0; }
+.prices, .vrows { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.prices li, .vrows li { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; padding-block: 9px; border-bottom: 1px solid var(--line); }
+.prices li:last-child, .vrows li:last-child { border-bottom: 0; }
+.prices .pv, .vrows .vv { font: 500 1rem/1.3 var(--f-mono); font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.prices .pn, .vrows .vn { font-weight: 600; }
+.prices .ps, .vrows .vs { grid-column: 1 / -1; font-size: .8rem; color: var(--muted); }
+.avg { border-top: 2px solid var(--ink); padding-top: 10px; display: grid; gap: 4px; }
+.avg .pv { font: 500 1.05rem/1.3 var(--f-mono); }
+.vtotal { font: 400 clamp(2rem, 4vw, 2.8rem)/1.1 var(--f-display); font-variant-numeric: tabular-nums; }
+.vrows .est .vn { font-weight: 500; color: var(--muted); }

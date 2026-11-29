@@ -189,8 +189,48 @@
   function renderCases() {
     const rows = D.eventos.filter((e) => pass(e)).sort((a, b) => b.fecha.localeCompare(a.fecha));
     const tb = $('#tbl-casos tbody'); tb.replaceChildren();
-    if (!rows.length) { const tr = el('tr'); const td = el('td', 'note', t('none')); td.colSpan = 6; tr.appendChild(td); tb.appendChild(tr); return; }
-    rows.forEach((e) => { const tr = el('tr'); const c = (x, cls) => { const td = el('td', cls, x); tr.appendChild(td); return td; }; c(e.fecha); c(paisName(e.pais)); c('').appendChild(pill(e.modalidad)); c(L(e, 'desc')); c(e.kg == null ? 's/d' : fmt(e.kg), 'num'); c('').appendChild(link(e.url, e.fuente)); tb.appendChild(tr); });
+    if (!rows.length) { const tr = el('tr'); const td = el('td', 'note', t('none')); td.colSpan = 7; tr.appendChild(td); tb.appendChild(tr); return; }
+    rows.forEach((e) => { const tr = el('tr'); const c = (x, cls) => { const td = el('td', cls, x); tr.appendChild(td); return td; }; c(e.fecha); c(paisName(e.pais)); c('').appendChild(pill(e.modalidad)); c(L(e, 'desc')); c(e.kg == null ? 's/d' : fmt(e.kg), 'num');
+      const td = c(destName(e.destino)); if (e.destino_url) { td.appendChild(document.createElement('br')); const s = el('span', 'note'); s.appendChild(link(e.destino_url, e.destino_fuente)); td.appendChild(s); }
+      c('').appendChild(link(e.url, e.fuente)); tb.appendChild(tr); });
+  }
+
+  // ---------- valor estimado ----------
+  const destName = (d) => (t('dest') || {})[d || 'Sin informar'] || d || '';
+  const usd = (v) => new Intl.NumberFormat(state.lang === 'es' ? 'es' : 'en', { style: 'currency', currency: 'USD', maximumFractionDigits: 0, useGrouping: 'always' }).format(v);
+  const usdShort = (v) => {
+    const es = state.lang === 'es', nf = (x) => new Intl.NumberFormat(es ? 'es' : 'en', { maximumFractionDigits: 1 }).format(x);
+    if (v >= 1e9) return es ? `${nf(v / 1e9)} mil millones de US$` : `USD ${nf(v / 1e9)} billion`;
+    if (v >= 1e6) return es ? `${nf(v / 1e6)} millones de US$` : `USD ${nf(v / 1e6)} million`;
+    return usd(v);
+  };
+  function renderValue() {
+    const P = D.precios; const price = {}; P.precios.forEach((p) => { price[p.region] = p.usd_kg; });
+    const pl = $('#prices'); pl.replaceChildren();
+    P.precios.forEach((p) => {
+      const li = el('li'); const s = el('span', 'ps', L(p, 'rango') + ' '); s.append(t('more_refs') + ': '); s.appendChild(link(p.url, p.fuente));
+      li.append(el('span', 'pn', state.lang === 'es' ? p.region : p.region_en), el('span', 'pv', usd(p.usd_kg) + t('per_kg')), s); pl.appendChild(li);
+    });
+    const av = $('#avg'); av.replaceChildren();
+    const ah = el('div'); ah.style.display = 'flex'; ah.style.justifyContent = 'space-between'; ah.style.gap = '12px';
+    ah.append(el('b', null, t('avg_title')), el('span', 'pv', usd(P.promedio.usd_kg) + t('per_kg')));
+    av.append(ah, el('span', 'note', L(P.promedio, 'razon')));
+    const rows = D.eventos.filter((e) => pass(e));
+    const withKg = rows.filter((e) => e.kg != null && !isNaN(e.kg));
+    const by = {}; let est = { kg: 0, v: 0 };
+    withKg.forEach((e) => {
+      const p = price[e.destino];
+      if (p) { by[e.destino] = by[e.destino] || { kg: 0, v: 0 }; by[e.destino].kg += e.kg; by[e.destino].v += e.kg * p; }
+      else { est.kg += e.kg; est.v += e.kg * P.promedio.usd_kg; }
+    });
+    const knownV = Object.values(by).reduce((s, x) => s + x.v, 0), total = knownV + est.v;
+    $('#vtotal').textContent = withKg.length ? usdShort(total) : '—';
+    const vr = $('#vrows'); vr.replaceChildren();
+    if (!withKg.length) { vr.appendChild(el('li', 'note', t('vnone'))); $('#vfoot').textContent = ''; return; }
+    P.precios.filter((p) => by[p.region]).forEach((p) => { const x = by[p.region]; const li = el('li'); li.append(el('span', 'vn', t('dest_known')(destName(p.region), fmt(x.kg))), el('span', 'vv', usd(x.v))); vr.appendChild(li); });
+    if (est.kg) { const li = el('li', 'est'); li.append(el('span', 'vn', t('dest_est')(fmt(est.kg))), el('span', 'vv', usd(est.v))); vr.appendChild(li); }
+    const pk = total ? Math.round(knownV / total * 100) : 0;
+    $('#vfoot').textContent = t('vfoot')(pk, 100 - pk, rows.length - withKg.length);
   }
 
   // ---------- charts ----------
@@ -247,12 +287,12 @@
   }
   function renderCharts() { if (!D) return; renderMap(); chartCanu(); chartPaises(); chartPistas(); }
 
-  function render() { buildFilters(); renderLede(); renderKpis(); renderLegend(); renderGuyana(); renderBalloon(); renderStrips(); renderOps(); renderCases(); renderCharts(); }
+  function render() { buildFilters(); renderLede(); renderKpis(); renderLegend(); renderGuyana(); renderBalloon(); renderStrips(); renderOps(); renderCases(); renderValue(); renderCharts(); }
 
   // ---------- boot ----------
   async function boot() {
     initLang(); applyStatic(); wire();
-    const names = ['eventos', 'rutas', 'incautaciones', 'pistas_serie', 'guyana_canu', 'decisiones', 'pistas_reportes', 'operaciones', 'informes', 'meta'];
+    const names = ['eventos', 'rutas', 'incautaciones', 'pistas_serie', 'guyana_canu', 'decisiones', 'pistas_reportes', 'operaciones', 'informes', 'meta', 'precios'];
     try {
       const res = await Promise.all([...names.map((n) => fetch(`/data/${n}.json`).then((r) => { if (!r.ok) throw new Error(n); return r.json(); })), fetch('/data/region.geo.json').then((r) => r.json())]);
       D = {}; names.forEach((n, i) => { D[n] = res[i]; }); D.geo = res[names.length];

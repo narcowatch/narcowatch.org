@@ -9,7 +9,8 @@
   "desc_es": "Semisumergible interceptado a ~150 millas de la costa (DEA/JIATF-S/CANU/USCG)",
   "desc_en": "Semi-submersible intercepted ~150 miles off the coast (DEA/JIATF-S/CANU/USCG)",
   "fuente": "Guyana Times",
-  "url": "https://guyanatimesgy.com/dea-canu-seize-narco-submarine-with-5000lbs-of-cocaine-off-guyanas-coast/"
+  "url": "https://guyanatimesgy.com/dea-canu-seize-narco-submarine-with-5000lbs-of-cocaine-off-guyanas-coast/",
+  "destino": "Sin informar"
  },
  {
   "id": "E02",
@@ -21,7 +22,10 @@
   "desc_es": "Cocaína oculta cerca de una pista ilegal en Matthews Ridge (Región 1 Barima-Waini)",
   "desc_en": "Cocaine hidden near an illegal airstrip at Matthews Ridge (Region 1, Barima-Waini)",
   "fuente": "ICE / Depto. de Estado EE.UU.",
-  "url": "https://www.ice.gov/news/releases/treasury-targets-network-trafficking-cocaine-us-and-europe-following-ice-hsi-new-york"
+  "url": "https://www.ice.gov/news/releases/treasury-targets-network-trafficking-cocaine-us-and-europe-following-ice-hsi-new-york",
+  "destino": "Europa",
+  "destino_fuente": "CBC",
+  "destino_url": "https://www.cbc.bb/news/caribbean-news/guyana-us200-million-in-cocaine-found-near-airstrip/"
  },
  {
   "id": "E03",
@@ -33,7 +37,8 @@
   "desc_es": "Buque de carga salido de Guyana interceptado en aguas de Trinidad y Tobago",
   "desc_en": "Cargo vessel that left Guyana intercepted in Trinidad and Tobago waters",
   "fuente": "Newsroom Guyana",
-  "url": "https://newsroom.gy/2025/04/23/historic-drug-seizures-signal-strengthened-us-guyana-security-partnership-state-dept-report/"
+  "url": "https://newsroom.gy/2025/04/23/historic-drug-seizures-signal-strengthened-us-guyana-security-partnership-state-dept-report/",
+  "destino": "Sin informar"
  },
  {
   "id": "E04",
@@ -45,7 +50,8 @@
   "desc_es": "Incautación frente a Isla Tortuga: la mayor en más de tres décadas",
   "desc_en": "Seizure off Tortuga Island: the largest in more than three decades",
   "fuente": "The Watch / UNODC",
-  "url": "https://thewatch-journal.com/2026/04/07/haiti-the-new-caribbean-epicenter-for-drug-trafficking/"
+  "url": "https://thewatch-journal.com/2026/04/07/haiti-the-new-caribbean-epicenter-for-drug-trafficking/",
+  "destino": "Sin informar"
  },
  {
   "id": "E05",
@@ -57,7 +63,10 @@
   "desc_es": "Remolcador procedente de Colombia con destino a EE.UU.",
   "desc_en": "Tugboat from Colombia bound for the United States",
   "fuente": "InSight Crime",
-  "url": "https://insightcrime.org/news/insight-crimes-2025-cocaine-seizure-round-up/"
+  "url": "https://insightcrime.org/news/insight-crimes-2025-cocaine-seizure-round-up/",
+  "destino": "EE.UU.",
+  "destino_fuente": "InSight Crime",
+  "destino_url": "https://insightcrime.org/news/insight-crimes-2025-cocaine-seizure-round-up/"
  },
  {
   "id": "E06",
@@ -69,7 +78,8 @@
   "desc_es": "Vehículo interceptado en Mariposa (Canoas) cerca de la frontera con Panamá",
   "desc_en": "Vehicle stopped in Mariposa (Canoas) near the Panama border",
   "fuente": "CRHoy",
-  "url": "https://crhoy.com/nacionales/decomisan-312-kilos-de-cocaina-en-la-frontera-sur/"
+  "url": "https://crhoy.com/nacionales/decomisan-312-kilos-de-cocaina-en-la-frontera-sur/",
+  "destino": "Sin informar"
  },
  {
   "id": "E07",
@@ -81,7 +91,8 @@
   "desc_es": "400 paquetes de droga incautados cerca de la frontera con Costa Rica (sin peso publicado)",
   "desc_en": "400 drug packages seized near the Costa Rica border (no weight published)",
   "fuente": "Panamá América",
-  "url": "https://www.panamaamerica.com.pa/sociedad/decomisan-400-paquetes-de-droga-cerca-de-la-frontera-con-costa-rica-1249683"
+  "url": "https://www.panamaamerica.com.pa/sociedad/decomisan-400-paquetes-de-droga-cerca-de-la-frontera-con-costa-rica-1249683",
+  "destino": "Sin informar"
  },
  {
   "id": "E08",
@@ -93,7 +104,8 @@
   "desc_es": "Cocaína decomisada en llegadas por vía aérea durante 2023 (en 2024 no hubo)",
   "desc_en": "Cocaine seized from air arrivals during 2023 (none in 2024)",
   "fuente": "InSight Crime",
-  "url": "https://insightcrime.org/news/central-ameria-drug-flights-fall/"
+  "url": "https://insightcrime.org/news/central-ameria-drug-flights-fall/",
+  "destino": "Sin informar"
  },
  {
   "id": "E09",
@@ -105,7 +117,8 @@
   "desc_es": "Lancha rápida interceptada por la Guardia Costera frente a Treasure Beach (St Elizabeth)",
   "desc_en": "Go-fast boat intercepted by the Coast Guard off Treasure Beach (St Elizabeth)",
   "fuente": "Jamaica Gleaner",
-  "url": "https://jamaica-gleaner.com/article/news/20260322/three-arrested-jdf-seizes-massive-cocaine-shipment-offshore-treasure-beach-st"
+  "url": "https://jamaica-gleaner.com/article/news/20260322/three-arrested-jdf-seizes-massive-cocaine-shipment-offshore-treasure-beach-st",
+  "destino": "Sin informar"
  },
  {
   "id": "E10",
@@ -117,7 +130,10 @@
   "desc_es": "Contenedores en el puerto de Kingston (KFTL) con destino a España y Florida",
   "desc_en": "Containers at Kingston port (KFTL) bound for Spain and Florida",
   "fuente": "Jamaica Gleaner",
-  "url": "https://jamaica-gleaner.com/article/news/20260814/jca-says-two-tonnes-cocaine-plus-ganja-seized-kftl"
+  "url": "https://jamaica-gleaner.com/article/news/20260814/jca-says-two-tonnes-cocaine-plus-ganja-seized-kftl",
+  "destino": "EE.UU. y Europa",
+  "destino_fuente": "Jamaica Gleaner",
+  "destino_url": "https://jamaica-gleaner.com/article/news/20260814/jca-says-two-tonnes-cocaine-plus-ganja-seized-kftl"
  },
  {
   "id": "E11",
@@ -129,7 +145,8 @@
   "desc_es": "Avioneta Cessna interceptada en el norte del país cerca de la frontera con México (otra fuente reporta ~1.200 kg)",
   "desc_en": "Cessna aircraft intercepted in northern Belize near the Mexican border (another source reports ~1,200 kg)",
   "fuente": "Por Esto",
-  "url": "https://www.poresto.com/quintana-roo/sucesos/2026/4/11/belice-incauta-551-kilos-de-cocaina-cerca-de-quintana-roo-caen-dos-mexicanos-y-dos-belicenos.html"
+  "url": "https://www.poresto.com/quintana-roo/sucesos/2026/4/11/belice-incauta-551-kilos-de-cocaina-cerca-de-quintana-roo-caen-dos-mexicanos-y-dos-belicenos.html",
+  "destino": "Sin informar"
  },
  {
   "id": "E12",
@@ -141,7 +158,8 @@
   "desc_es": "Más de dos toneladas en embarcación frente a las costas de Baní",
   "desc_en": "More than two tonnes on a vessel off the coast of Baní",
   "fuente": "Diario Libre",
-  "url": "https://diariolibre.com/actualidad/sucesos/2026/02/16/ocupan-mas-de-dos-toneladas-de-drogas-en-costas-de-bani/3438597"
+  "url": "https://diariolibre.com/actualidad/sucesos/2026/02/16/ocupan-mas-de-dos-toneladas-de-drogas-en-costas-de-bani/3438597",
+  "destino": "Sin informar"
  },
  {
   "id": "E13",
@@ -153,7 +171,8 @@
   "desc_es": "Lancha interceptada frente a Pedernales con apoyo de JIATF-Sur y DEA",
   "desc_en": "Boat intercepted off Pedernales with support from JIATF-South and DEA",
   "fuente": "DEA",
-  "url": "https://www.dea.gov/press-releases/2026/04/24/dea-part-historic-cocaine-seizure-dominican-republic"
+  "url": "https://www.dea.gov/press-releases/2026/04/24/dea-part-historic-cocaine-seizure-dominican-republic",
+  "destino": "Sin informar"
  },
  {
   "id": "E14",
@@ -165,7 +184,8 @@
   "desc_es": "Operação 14 BIS de la Policía Federal: red de avionetas entre Roraima y Venezuela con conexiones en Guyana y Surinam; 1.382 kg de cocaína incautados durante la investigación",
   "desc_en": "Federal Police Operation 14 BIS: small-plane network between Roraima and Venezuela with links to Guyana and Suriname; 1,382 kg seized during the investigation",
   "fuente": "Portal Norte",
-  "url": "https://portalnorte.com.br/noticias/roraima/2025/11/12/pf-prende-grupo-que-usava-avioes-para-trazer-drogas-ao-brasil/"
+  "url": "https://portalnorte.com.br/noticias/roraima/2025/11/12/pf-prende-grupo-que-usava-avioes-para-trazer-drogas-ao-brasil/",
+  "destino": "Sin informar"
  },
  {
   "id": "E15",
@@ -177,7 +197,8 @@
   "desc_es": "La Fuerza Aérea intercepta una aeronave llegada desde Venezuela que acuatizó en un río de Roraima (peso no publicado)",
   "desc_en": "Air Force intercepts an aircraft from Venezuela that landed on a river in Roraima (weight not published)",
   "fuente": "FAB",
-  "url": "https://www.fab.mil.br/noticias/operacional/15485/2026/05/fab-intercepta-aeronave-oriunda-da-venezuela-que-transportava-drogas/"
+  "url": "https://www.fab.mil.br/noticias/operacional/15485/2026/05/fab-intercepta-aeronave-oriunda-da-venezuela-que-transportava-drogas/",
+  "destino": "Sin informar"
  },
  {
   "id": "R-c-20261126-orotina",
@@ -189,7 +210,8 @@
   "desc_es": "El OIJ halla cocaína en un carro abandonado tras un choque en San Jerónimo de Orotina (Alajuela) el 23 de noviembre; se investiga un posible robo de droga entre bandas. CR Prensa reporta 410 kg y otros medios 412 (se usa la menor). Sin detenidos. Basado solo en resúmenes de prensa.",
   "desc_en": "Costa Rica's OIJ finds cocaine in a car abandoned after a crash in San Jerónimo de Orotina (Alajuela) on 23 November; a possible theft of drugs between gangs is under investigation. CR Prensa reports 410 kg and other outlets 412 (the lower figure is used). No arrests. Based on press summaries only.",
   "fuente": "CR Prensa / OIJ",
-  "url": "https://crprensa.com/2026/11/24/decomisan-410-kilos-de-aparente-cocaina-en-orotina/"
+  "url": "https://crprensa.com/2026/11/24/decomisan-410-kilos-de-aparente-cocaina-en-orotina/",
+  "destino": "Sin informar"
  },
  {
   "id": "R-6kqtw19sd46c9coryj3p",
@@ -201,7 +223,10 @@
   "desc_es": "El SENAN halla 600 paquetes de presunta droga en un contenedor en una terminal portuaria de Colón, procedente de Guayaquil y con destino a Londres. La fuente no precisa el tipo de droga ni el peso. Basado solo en resúmenes de prensa.",
   "desc_en": "Panama's SENAN finds 600 packages of suspected drugs in a container at a port terminal in Colón, shipped from Guayaquil and bound for London. The source does not specify the type of drug or the weight. Based on press summaries only.",
   "fuente": "Info7 / SENAN",
-  "url": "https://www.info7.mx/internacional/incauta-senan-600-paquetes-de-droga-en-puerto-de-panama/7721873145"
+  "url": "https://www.info7.mx/internacional/incauta-senan-600-paquetes-de-droga-en-puerto-de-panama/7721873145",
+  "destino": "Europa",
+  "destino_fuente": "Info7 / SENAN",
+  "destino_url": "https://www.info7.mx/internacional/incauta-senan-600-paquetes-de-droga-en-puerto-de-panama/7721873145"
  },
  {
   "id": "R-grm5lhg3l3foh1oarrk7",
@@ -213,7 +238,8 @@
   "desc_es": "La Policía y la FESCCO, con apoyo de la DEA, hallan cocaína oculta en un camión en una finca de Planes de Hicaque, Tela (Atlántida). La Policía informó 582 paquetes y la DEA 557 kg (se usa la cifra menor). Basado solo en resúmenes de prensa.",
   "desc_en": "Honduran Police and FESCCO prosecutors, supported by the DEA, find cocaine hidden in a truck on a farm in Planes de Hicaque, Tela (Atlántida). Police reported 582 packages and the DEA 557 kg (the lower figure is used). Based on press summaries only.",
   "fuente": "Once Noticias / Policía de Honduras",
-  "url": "https://oncenoticias.hn/nacionales/dea-destaca-decomiso-557-kilos-cocina-atlantida/"
+  "url": "https://oncenoticias.hn/nacionales/dea-destaca-decomiso-557-kilos-cocina-atlantida/",
+  "destino": "Sin informar"
  },
  {
   "id": "R-wuffb0ohqww2crkugm19",
@@ -225,7 +251,8 @@
   "desc_es": "La Fuerza Pública decomisa unos 100 kg de cocaína en un vehículo durante un control de carretera en La Cruz, Guanacaste, cerca de la frontera con Nicaragua. Cifra aproximada según la nota. Basado solo en el titular y el resumen.",
   "desc_en": "Costa Rica's Fuerza Pública seizes about 100 kg of cocaine from a vehicle at a road checkpoint in La Cruz, Guanacaste, near the Nicaraguan border. Approximate figure according to the report. Based on the headline and summary only.",
   "fuente": "Infobae",
-  "url": "https://infobae.com/costa-rica/2026/11/25/conductor-se-puso-nervioso-en-control-policial-y-termino-detenido-con-100-kilos-de-cocaina-en-costa-rica"
+  "url": "https://infobae.com/costa-rica/2026/11/25/conductor-se-puso-nervioso-en-control-policial-y-termino-detenido-con-100-kilos-de-cocaina-en-costa-rica",
+  "destino": "Sin informar"
  },
  {
   "id": "R-xnw25u3zjluxfdy4zrg8",
@@ -237,6 +264,7 @@
   "desc_es": "Autoridades de Costa Rica decomisan 550 kg de cocaína en dos operativos marítimos, con 8 detenidos; un resumen menciona el Pacífico Sur y el apoyo de un avión de EE.UU. Basado solo en el titular; lugar exacto sin confirmar.",
   "desc_en": "Costa Rican authorities seize 550 kg of cocaine in two maritime operations, with 8 people detained; one summary mentions the South Pacific and support from a US aircraft. Based on the headline only; exact location unconfirmed.",
   "fuente": "CR Prensa",
-  "url": "https://crprensa.com/2026/11/23/costa-rica-decomisa-550-kilos-de-cocaina-en-dos-operativos-maritimos-y-detiene-a-ocho-personas/"
+  "url": "https://crprensa.com/2026/11/23/costa-rica-decomisa-550-kilos-de-cocaina-en-dos-operativos-maritimos-y-detiene-a-ocho-personas/",
+  "destino": "Sin informar"
  }
 ]

@@ -1,0 +1,46 @@
+{
+ "actualizado": "2026-11-29",
+ "precios": [
+  {
+   "region": "EE.UU.",
+   "region_en": "United States",
+   "usd_kg": 20000,
+   "rango_es": "Otras referencias: 14.000–18.000 USD en el sureste de EE.UU. (HIDTA Atlanta-Carolinas, 2024).",
+   "rango_en": "Other references: USD 14,000–18,000 in the southeastern US (Atlanta-Carolinas HIDTA, 2024).",
+   "fuente": "InSight Crime",
+   "url": "https://insightcrime.org/news/5-takeaways-from-2025s-cocaine-seizure-data/"
+  },
+  {
+   "region": "Europa",
+   "region_en": "Europe",
+   "usd_kg": 30000,
+   "rango_es": "Otras referencias: 15.000–16.000 € en Bélgica y Países Bajos en 2025 (GI-TOC); unos 44.000 USD (Africa Center).",
+   "rango_en": "Other references: €15,000–16,000 in Belgium and the Netherlands in 2025 (GI-TOC); about USD 44,000 (Africa Center).",
+   "fuente": "InSight Crime",
+   "url": "https://insightcrime.org/news/5-takeaways-from-2025s-cocaine-seizure-data/"
+  },
+  {
+   "region": "Asia y Oceanía",
+   "region_en": "Asia and Oceania",
+   "usd_kg": 150000,
+   "rango_es": "Referencia: Australia. InSight Crime reporta hasta 200.000 USD en mercados de Asia.",
+   "rango_en": "Reference: Australia. InSight Crime reports up to USD 200,000 in Asian markets.",
+   "fuente": "Armada de Colombia (CIMCON)",
+   "url": "https://cimcon.armada.mil.co/sites/default/files/sites/default/files/descargas/pdf/ECN%2007%20%20CMCON%202025%20-%20THE%20RISE%20OF%20DRUG%20TRAFFICKING%20IN%20AUSTRALIA_0.pdf"
+  },
+  {
+   "region": "África",
+   "region_en": "Africa",
+   "usd_kg": 6700,
+   "rango_es": "Promedio estimado en África Occidental. GI-TOC reporta 7.000–16.000 € en Bissau (2025).",
+   "rango_en": "Estimated West African average. GI-TOC reports €7,000–16,000 in Bissau (2025).",
+   "fuente": "Africa Center for Strategic Studies",
+   "url": "https://africacenter.org/spotlight/latin-america-drug-cartels-hub/"
+  }
+ ],
+ "promedio": {
+  "usd_kg": 25000,
+  "razon_es": "Se aplica a los casos sin destino informado o con destino mixto. Es el promedio entre los precios de referencia de EE.UU. y Europa, los dos mercados que abastecen principalmente las rutas de Centroamérica, el Caribe y Guyana. No incluye Asia ni África porque reciben una parte menor de estos flujos y su precio (muy alto en Asia, muy bajo en África) distorsionaría el resultado.",
+  "razon_en": "Applied to cases with no reported or mixed destination. It is the average of the US and European reference prices, the two markets mainly supplied by the Central American, Caribbean and Guyanese routes. Asia and Africa are left out because they receive a smaller share of these flows and their prices (very high in Asia, very low in Africa) would distort the result."
+ }
+}
