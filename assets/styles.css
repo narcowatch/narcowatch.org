@@ -181,3 +181,13 @@ details .bullets { margin-top: 14px; }
 .avg .pv { font: 500 1.05rem/1.3 var(--f-mono); }
 .vtotal { font: 400 clamp(2rem, 4vw, 2.8rem)/1.1 var(--f-display); font-variant-numeric: tabular-nums; }
 .vrows .est .vn { font-weight: 500; color: var(--muted); }
+
+/* downloads */
+.dl-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 10px; }
+.dl { text-align: left; display: grid; gap: 4px; padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--r); background: var(--panel); color: var(--ink); font: inherit; cursor: pointer; }
+.dl b::before { content: "↓ "; color: var(--accent); }
+.dl:hover { border-color: var(--ink); }
+.dl:focus-visible, .linkbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.dl-inline { margin: 0; }
+.linkbtn { font: 500 .85rem/1.2 var(--f-body); background: none; border: 0; padding: 0; color: var(--ink); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.linkbtn::before { content: "↓ "; color: var(--accent); text-decoration: none; display: inline-block; }

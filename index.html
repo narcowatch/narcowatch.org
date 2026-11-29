@@ -51,6 +51,7 @@
       <a href="#pistas" data-i18n="nav_strips">Pistas</a>
       <a href="#operaciones" data-i18n="nav_ops">Operaciones</a>
       <a href="#registro" data-i18n="nav_cases">Casos</a>
+      <a href="#datos" data-i18n="nav_data">Datos</a>
     </nav>
     <div class="lang" role="group" aria-label="Idioma / Language">
       <a href="/" hreflang="es" lang="es" data-lang="es" aria-current="true">ES</a>
@@ -172,6 +173,7 @@
       <h2 data-i18n="h_strips">Pistas clandestinas destruidas o inutilizadas</h2>
       <p class="prose" data-i18n="strips_intro">Cada país informa a su manera: totales del año, acumulados de un gobierno o balances de una operación. Por eso las cifras no se suman. Las pistas de minería ilegal en territorio yanomami (Brasil) se marcan aparte porque las fuentes no las vinculan con cocaína.</p>
       <div class="cards" id="strip-cards"></div>
+      <p class="dl-inline"><button type="button" class="linkbtn" data-dl="pistas" data-i18n="dl_csv">Descargar CSV</button></p>
       <div class="tablewrap"><table id="tbl-pistas"><thead><tr>
         <th data-i18n="c_date">Fecha</th><th data-i18n="f_country">País</th><th data-i18n="c_zone">Zona</th><th class="num" data-i18n="c_strips">Pistas</th><th data-i18n="c_action">Acción</th><th data-i18n="c_period">Periodo</th><th data-i18n="c_agencies">Quién actuó</th><th data-i18n="c_reason">Motivo</th><th data-i18n="c_source">Fuente</th>
       </tr></thead><tbody></tbody></table></div>
@@ -181,6 +183,7 @@
       <p class="eyebrow" data-i18n="nav_ops">Operaciones</p>
       <h2 data-i18n="h_ops">Operaciones recientes contra el narcotráfico</h2>
       <p class="prose" id="ops-sum"></p>
+      <p class="dl-inline"><button type="button" class="linkbtn" data-dl="operaciones" data-i18n="dl_csv">Descargar CSV</button></p>
       <ul class="ops" id="ops"></ul>
       <p class="note" data-i18n="ops_note">No encontramos en fuentes abiertas los resultados de 2025 y 2026 de la campaña naval multinacional Orión. Las cifras de la FANB (Venezuela) son oficiales y no verificadas de forma independiente.</p>
     </section>
@@ -210,9 +213,23 @@
           <p class="note" id="vfoot"></p>
         </div>
       </div>
+      <p class="dl-inline"><button type="button" class="linkbtn" data-dl="casos" data-i18n="dl_csv">Descargar CSV</button></p>
       <div class="tablewrap"><table id="tbl-casos"><thead><tr>
         <th data-i18n="c_date">Fecha</th><th data-i18n="f_country">País</th><th data-i18n="f_mode">Vía</th><th data-i18n="c_case">Caso</th><th class="num">Kg</th><th data-i18n="c_dest">Destino</th><th data-i18n="c_source">Fuente</th>
       </tr></thead><tbody></tbody></table></div>
+    </section>
+
+    <section id="datos" class="sec">
+      <p class="eyebrow" data-i18n="open_data">Datos abiertos</p>
+      <h2 data-i18n="h_download">Descargar los datos</h2>
+      <p class="prose" data-i18n="download_intro">Descarga en CSV los registros que se muestran con los filtros elegidos, en el idioma de esta página. Cada fila incluye el enlace a su fuente original.</p>
+      <div class="dl-grid">
+        <button type="button" class="dl" data-dl="casos"><b data-i18n="dl_cases">Casos</b><span class="note" data-i18n="dl_cases_d">Incautaciones con vía, peso, destino y valor estimado</span></button>
+        <button type="button" class="dl" data-dl="operaciones"><b data-i18n="dl_ops">Operaciones</b><span class="note" data-i18n="dl_ops_d">Países, agencias, zona y resultados</span></button>
+        <button type="button" class="dl" data-dl="pistas"><b data-i18n="dl_strips">Pistas clandestinas</b><span class="note" data-i18n="dl_strips_d">Reportes con zona, coordenadas y periodo</span></button>
+        <button type="button" class="dl" data-dl="rutas"><b data-i18n="dl_routes">Rutas</b><span class="note" data-i18n="dl_routes_d">Origen, destino, vía y tendencia</span></button>
+      </div>
+      <p class="note" data-i18n="download_terms">Uso libre citando «NarcoWatch (narcowatch.org)» y la fuente original de cada registro. Los archivos en español usan punto y coma como separador para abrirse directo en Excel; los de inglés usan coma.</p>
     </section>
 
     <section id="metodologia" class="sec">

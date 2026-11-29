@@ -51,6 +51,7 @@
       <a href="#pistas" data-i18n="nav_strips">Airstrips</a>
       <a href="#operaciones" data-i18n="nav_ops">Operations</a>
       <a href="#registro" data-i18n="nav_cases">Cases</a>
+      <a href="#datos" data-i18n="nav_data">Data</a>
     </nav>
     <div class="lang" role="group" aria-label="Idioma / Language">
       <a href="/" hreflang="es" lang="es" data-lang="es">ES</a>
@@ -172,6 +173,7 @@
       <h2 data-i18n="h_strips">Clandestine airstrips destroyed or disabled</h2>
       <p class="prose" data-i18n="strips_intro">Each country reports differently: yearly totals, cumulative figures for a government, or results of one operation. That is why the figures are not added up. Illegal-mining strips on Yanomami land (Brazil) are flagged separately because sources do not link them to cocaine.</p>
       <div class="cards" id="strip-cards"></div>
+      <p class="dl-inline"><button type="button" class="linkbtn" data-dl="pistas" data-i18n="dl_csv">Download CSV</button></p>
       <div class="tablewrap"><table id="tbl-pistas"><thead><tr>
         <th data-i18n="c_date">Date</th><th data-i18n="f_country">Country</th><th data-i18n="c_zone">Area</th><th class="num" data-i18n="c_strips">Strips</th><th data-i18n="c_action">Action</th><th data-i18n="c_period">Period</th><th data-i18n="c_agencies">Who acted</th><th data-i18n="c_reason">Reason</th><th data-i18n="c_source">Source</th>
       </tr></thead><tbody></tbody></table></div>
@@ -181,6 +183,7 @@
       <p class="eyebrow" data-i18n="nav_ops">Operations</p>
       <h2 data-i18n="h_ops">Recent counter-narcotics operations</h2>
       <p class="prose" id="ops-sum"></p>
+      <p class="dl-inline"><button type="button" class="linkbtn" data-dl="operaciones" data-i18n="dl_csv">Download CSV</button></p>
       <ul class="ops" id="ops"></ul>
       <p class="note" data-i18n="ops_note">We found no open-source results for the 2025 and 2026 editions of the multinational naval campaign Orion. FANB (Venezuela) figures are official and not independently verified.</p>
     </section>
@@ -210,9 +213,23 @@
           <p class="note" id="vfoot"></p>
         </div>
       </div>
+      <p class="dl-inline"><button type="button" class="linkbtn" data-dl="casos" data-i18n="dl_csv">Download CSV</button></p>
       <div class="tablewrap"><table id="tbl-casos"><thead><tr>
         <th data-i18n="c_date">Date</th><th data-i18n="f_country">Country</th><th data-i18n="f_mode">Route</th><th data-i18n="c_case">Case</th><th class="num">Kg</th><th data-i18n="c_dest">Destination</th><th data-i18n="c_source">Source</th>
       </tr></thead><tbody></tbody></table></div>
+    </section>
+
+    <section id="datos" class="sec">
+      <p class="eyebrow" data-i18n="open_data">Open data</p>
+      <h2 data-i18n="h_download">Download the data</h2>
+      <p class="prose" data-i18n="download_intro">Download as CSV the records shown under the chosen filters, in this page's language. Every row includes the link to its original source.</p>
+      <div class="dl-grid">
+        <button type="button" class="dl" data-dl="casos"><b data-i18n="dl_cases">Cases</b><span class="note" data-i18n="dl_cases_d">Seizures with route, weight, destination and estimated value</span></button>
+        <button type="button" class="dl" data-dl="operaciones"><b data-i18n="dl_ops">Operations</b><span class="note" data-i18n="dl_ops_d">Countries, agencies, area and results</span></button>
+        <button type="button" class="dl" data-dl="pistas"><b data-i18n="dl_strips">Clandestine airstrips</b><span class="note" data-i18n="dl_strips_d">Reports with area, coordinates and period</span></button>
+        <button type="button" class="dl" data-dl="rutas"><b data-i18n="dl_routes">Routes</b><span class="note" data-i18n="dl_routes_d">Origin, destination, route type and trend</span></button>
+      </div>
+      <p class="note" data-i18n="download_terms">Free to use with credit to “NarcoWatch (narcowatch.org)” and the original source of each record. Spanish files use semicolons as separators so they open directly in Excel; English files use commas.</p>
     </section>
 
     <section id="metodologia" class="sec">

@@ -56,6 +56,7 @@
     document.querySelectorAll('#chips-modo button').forEach((b) => b.addEventListener('click', () => { state.modo = b.dataset.modo || ''; render(); }));
     $('#sel-pais').addEventListener('change', (e) => { state.pais = e.target.value; render(); });
     $('#sel-anio').addEventListener('change', (e) => { state.anio = e.target.value; render(); });
+    document.querySelectorAll('[data-dl]').forEach((b) => b.addEventListener('click', () => downloadCSV(b.dataset.dl)));
     $('#btn-reset').addEventListener('click', () => { state.modo = state.pais = state.anio = ''; render(); });
     document.querySelectorAll('.lang [data-lang]').forEach((b) => b.addEventListener('click', () => { try { localStorage.setItem('nw-lang', b.dataset.lang); } catch (e) {} }));
     let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(renderCharts, 150); });
@@ -231,6 +232,40 @@
     if (est.kg) { const li = el('li', 'est'); li.append(el('span', 'vn', t('dest_est')(fmt(est.kg))), el('span', 'vv', usd(est.v))); vr.appendChild(li); }
     const pk = total ? Math.round(knownV / total * 100) : 0;
     $('#vfoot').textContent = t('vfoot')(pk, 100 - pk, rows.length - withKg.length);
+  }
+
+  // ---------- descarga CSV ----------
+  function csvCell(v, sep) {
+    if (v == null) return '';
+    let s = Array.isArray(v) ? v.join('; ') : String(v);
+    if (/^[=+\-@]/.test(s) && isNaN(+s)) s = "'" + s; // evita fórmulas al abrir en Excel
+    return (s.includes(sep) || /["\n\r]/.test(s)) ? '"' + s.replace(/"/g, '""') + '"' : s;
+  }
+  function csvRows(kind) {
+    const P = D.precios, price = {}; P.precios.forEach((p) => { price[p.region] = p.usd_kg; });
+    const num = (v) => (v == null || isNaN(+v)) ? '' : (state.lang === 'es' ? String(v).replace('.', ',') : String(v));
+    if (kind === 'casos') return D.eventos.filter((e) => pass(e)).sort((a, b) => b.fecha.localeCompare(a.fecha)).map((e) => {
+      const p = price[e.destino], pk = p || P.promedio.usd_kg;
+      return [e.id, e.fecha, paisName(e.pais), modeName(e.modalidad), num(e.kg), destName(e.destino), e.kg != null ? pk : '', e.kg != null ? Math.round(e.kg * pk) : '', e.kg != null ? (p ? t('csv').base_known : t('csv').base_avg) : '', L(e, 'desc'), e.fuente, e.url];
+    });
+    if (kind === 'operaciones') return D.operaciones.filter((r) => pass(r)).sort((a, b) => b.fecha.localeCompare(a.fecha)).map((r) =>
+      [r.id, r.fecha, L(r, 'nombre'), r.paises.map(paisName), r['agencias_' + state.lang] || r.agencias_es, L(r, 'zona'), modeName(r.modalidad), num(r.kg), L(r, 'res'), r.fuente, r.url]);
+    if (kind === 'pistas') return D.pistas_reportes.filter((r) => (!state.pais || r.pais === state.pais) && (!state.anio || year(r.fecha) === state.anio) && (!state.modo || state.modo === 'Aéreo')).sort((a, b) => b.fecha.localeCompare(a.fecha)).map((r) =>
+      [r.id, r.fecha, paisName(r.pais), L(r, 'zona'), num(r.lat), num(r.lon), num(r.pistas), L(r, 'accion'), L(r, 'periodo'), state.lang === 'es' ? r.motivo : r.motivo_en, L(r, 'agencias'), r.operacion, L(r, 'nota'), r.fuente, r.url]);
+    if (kind === 'rutas') return D.rutas.filter((x) => (!state.modo || x.modalidad === state.modo) && (!state.pais || x.paises.includes(state.pais))).map((x) =>
+      [x.id, L(x, 'o'), L(x, 'd'), modeName(x.modalidad), x.estado[state.lang], x.paises.map(paisName), num(x.o_lat), num(x.o_lon), num(x.d_lat), num(x.d_lon), L(x, 'desc'), x.fuente, x.url]);
+    return [];
+  }
+  function downloadCSV(kind) {
+    if (!D) return;
+    const sep = state.lang === 'es' ? ';' : ',';
+    const lines = [t('csv')[kind], ...csvRows(kind)].map((r) => r.map((v) => csvCell(v, sep)).join(sep));
+    const blob = new Blob(['﻿' + lines.join('\r\n') + '\r\n'], { type: 'text/csv;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `narcowatch-${t('csv').file[kind]}-${D.meta.actualizado}.csv`;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   }
 
   // ---------- charts ----------
