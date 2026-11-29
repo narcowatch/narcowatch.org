@@ -9,6 +9,10 @@
   const norm = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
   try { localStorage.setItem('nw-lang', L); } catch (e) {}
 
+  // enlaces antiguos del sitio de una sola página: /en/#operaciones → /en/operations/
+  const OLD = window.NW_OLD_HASH;
+  if (OLD && location.hash && OLD[location.hash.slice(1)] && /^\/(es|en)\/?$/.test(location.pathname.slice(B.length))) { location.replace(B + '/' + L + OLD[location.hash.slice(1)]); return; }
+
   // ---------- periodo ----------
   const params = new URLSearchParams(location.search);
   function setPeriod(p) {
@@ -164,7 +168,9 @@
     const groups = {}; res.forEach((r) => { (groups[r.type] = groups[r.type] || []).push(r); });
     const order = ['incident', 'operation', 'country', 'organization', 'report', 'page', 'source'];
     let n = 0;
-    order.filter((t) => groups[t]).forEach((t) => {
+    // el grupo con el mejor resultado va primero (res ya viene ordenado por relevancia o por fecha)
+    const rank = (t) => res.findIndex((r) => r.type === t);
+    order.filter((t) => groups[t]).sort((a, b) => rank(a) - rank(b) || order.indexOf(a) - order.indexOf(b)).forEach((t) => {
       const g = document.createElement('div'); g.setAttribute('role', 'group'); const h = document.createElement('p'); h.className = 'q-h'; h.textContent = STR.types[t] || t; h.id = 'qg-' + t; g.setAttribute('aria-labelledby', h.id); g.appendChild(h);
       groups[t].slice(0, 5).forEach((r) => {
         const a = document.createElement('a'); a.href = r.url; a.className = 'q-item'; a.setAttribute('role', 'option'); a.id = 'qo-' + (n++);
@@ -187,4 +193,21 @@
     else if (e.key === 'Escape') { close(); }
   });
   document.addEventListener('click', (e) => { if (!e.target.closest('.search')) close(); });
+
+  // ---------- menú móvil: Escape lo cierra y devuelve el foco ----------
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    const m = $('.menu-m[open]'); if (!m) return;
+    m.open = false; const s = $('summary', m); if (s) s.focus();
+  });
+
+  // ---------- 2.4.11: que la cabecera fija no tape el elemento con foco ----------
+  const hdr = $('.hdr');
+  const pad = () => { if (hdr) document.documentElement.style.scrollPaddingTop = (hdr.offsetHeight + 8) + 'px'; };
+  pad(); window.addEventListener('resize', pad);
+  document.addEventListener('focusin', (e) => {
+    if (!hdr || e.target.closest('.hdr')) return;
+    const r = e.target.getBoundingClientRect(), h = hdr.getBoundingClientRect().bottom;
+    if (r.top < h) window.scrollBy(0, r.top - h - 8);
+  });
 })();

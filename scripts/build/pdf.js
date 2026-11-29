@@ -11,8 +11,9 @@ const http = require('http');
 const crypto = require('crypto');
 
 const ROOT = path.join(__dirname, '..', '..');
-const BASE = process.env.NW_BASE ?? '/beta';
-const OUT = path.join(ROOT, process.env.NW_OUT || 'beta');
+const CFG = require('./config.js');
+const BASE = CFG.base;
+const OUT = path.join(ROOT, CFG.out);
 const PDF_DIR = path.join(ROOT, 'db', 'pdf');
 const REPS = JSON.parse(fs.readFileSync(path.join(ROOT, 'db', 'reports.json'), 'utf8'));
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.woff2': 'font/woff2', '.svg': 'image/svg+xml', '.png': 'image/png' };

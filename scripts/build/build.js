@@ -12,8 +12,9 @@ const { writeXlsx } = require('./xlsx.js');
 const DICTIONARY = require('./dictionary.js');
 
 const ROOT = path.resolve(__dirname, '..', '..');
-const BASE = process.env.NW_BASE ?? '/beta';
-const OUT = path.join(ROOT, process.env.NW_OUT || 'beta');
+const CFG = require('./config.js');
+const BASE = CFG.base;
+const OUT = path.join(ROOT, CFG.out);
 const SITE = 'https://narcowatch.org';
 const BETA = BASE !== '';
 const LANGS = ['es', 'en'];
@@ -70,7 +71,7 @@ function layout(L, o) {
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(o.desc || T.site_desc)}">
-${BETA ? '<meta name="robots" content="noindex, nofollow">' : ''}
+${BETA || o.noindex ? '<meta name="robots" content="noindex, nofollow">' : ''}
 <link rel="canonical" href="${esc(canonical)}">
 <link rel="alternate" hreflang="${L}" href="${esc(`${SITE}/${L}${o.path}`)}">
 <link rel="alternate" hreflang="${other}" href="${esc(`${SITE}/${other}${o.path}`)}">
@@ -103,9 +104,9 @@ ${o.body}
 </main>
 <footer class="ftr"><div class="wrap">
   <p><b>NarcoWatch</b> · ${esc(T.footer)}</p>
-  <p class="links"><a href="/privacidad">${esc(T.privacy)}</a> <span>${esc(T.contact)}: contacto@narcowatch.org</span> <a href="${u(L, '/data/')}">CC BY 4.0</a></p>
+  <p class="links"><a href="${u(L, '/privacy/')}">${esc(T.privacy)}</a> <span>${esc(T.contact)}: contacto@narcowatch.org</span> <a href="${u(L, '/data/')}">CC BY 4.0</a></p>
 </div></footer>
-<script>window.NW_STR=${JSON.stringify({ types: S[L].types, none: S[L].search_none, results: null, copied: S[L].i_copied, all: S[L].all, active: S[L].active, none_records: S[L].none_records, page_of: null, prev: S[L].prev, next: S[L].next, not_published: S[L].not_published })};</script>
+<script>${o.path === '/' ? `window.NW_OLD_HASH=${JSON.stringify(OLD_HASH)};` : ''}window.NW_STR=${JSON.stringify({ types: S[L].types, none: S[L].search_none, results: null, copied: S[L].i_copied, all: S[L].all, active: S[L].active, none_records: S[L].none_records, page_of: null, prev: S[L].prev, next: S[L].next, not_published: S[L].not_published })};</script>
 <script src="${BASE}/static/platform.js" defer></script>
 ${o.scripts || ''}
 </body>
@@ -145,7 +146,7 @@ function mapSvg(L, opts = {}) {
   if (opts.strips) {
     strips = STATS.filter((s) => s.tipo === 'pistas_reporte' && s.lat != null && (!hl || s.iso3 === hl)).map((s) => { const [x, y] = proj([s.lon, s.lat]); return `<path class="x${s.narco ? '' : ' faint'}" d="M${x - 5},${y - 5}L${x + 5},${y + 5}M${x + 5},${y - 5}L${x - 5},${y + 5}"><title>${esc(`${cByIso(L, s.iso3)} · ${loc(s, 'zona', L)}: ${s.valor ?? '—'} · ${loc(s, 'periodo', L)}`)}</title></path>`; }).join('');
   }
-  return `<svg viewBox="0 0 ${W} ${H}" class="map-svg" role="img" aria-labelledby="${opts.id || 'map'}-t"><title id="${opts.id || 'map'}-t">${esc(opts.label || S[L].map_h)}</title>${land}<g class="routes">${routes}</g>${bubbles}<g>${strips}</g></svg>`;
+  return `<svg viewBox="0 0 ${W} ${H}" class="map-svg" role="group" data-a11y-equivalent="tabla" aria-labelledby="${opts.id || 'map'}-t"><title id="${opts.id || 'map'}-t">${esc(opts.label || S[L].map_h)}</title>${land}<g class="routes">${routes}</g>${bubbles}<g>${strips}</g></svg>`;
 }
 
 // ---------- gráficos (SVG generado en el servidor, con metadatos completos) ----------
@@ -290,7 +291,7 @@ function pageHome(L) {
 <section class="sec" aria-labelledby="h-map"><h2 id="h-map">${esc(T.map_h)}</h2><p class="note">${esc(T.map_note)}</p>
   <div class="map-wrap">${mapSvg(L, { periods, strips: false, id: 'home' })}</div>
   <div class="legend"><span><i class="lg bub"></i>${L === 'es' ? 'Cocaína incautada por país' : 'Cocaine seized by country'}</span><span><i class="lg m-air"></i>${esc(T.modes['Aéreo'])}</span><span><i class="lg m-sea"></i>${esc(T.modes['Marítimo'])}</span><span><i class="lg m-land"></i>${esc(T.modes['Terrestre'])}</span></div>
-  <details class="alt"><summary>${esc(T.map_table)}</summary><table><thead><tr><th>${esc(T.col.country)}</th><th class="num">${esc(T.col.kg)}</th></tr></thead><tbody>${periods.map(tableRows).join('')}</tbody></table></details>
+  <details class="alt"><summary>${esc(T.map_table)}</summary><div class="tbl"><table><thead><tr><th>${esc(T.col.country)}</th><th class="num">${esc(T.col.kg)}</th></tr></thead><tbody>${periods.map(tableRows).join('')}</tbody></table></div></details>
 </section>
 <div class="two">
 <section class="sec" aria-labelledby="h-latest"><h2 id="h-latest">${esc(T.latest_h)}</h2><ul class="latest">${latest}</ul><p><a class="more" href="${u(L, '/latest/')}">${esc(T.all_latest)} →</a></p></section>
@@ -425,7 +426,7 @@ function pageCountry(L, c) {
 ${sec(T.c_summary, `<p class="label-fact">${esc(T.fact_label)}</p><p>${esc(auto)}</p>${prof.resumen ? `<p>${esc(prof.resumen)}</p>` : ''}`)}
 ${sec(T.c_stats, `<dl class="facts"><div><dt>${esc(T.k_cases)}</dt><dd class="num">${inc.length}</dd></div><div><dt>${esc(T.k_kg)}</dt><dd class="num">${kg ? nf(L, kg) + ' kg' : `<span class="nd">${esc(T.not_published)}</span>`}</dd></div><div><dt>${esc(T.k_ops)}</dt><dd class="num">${ops.length}</dd></div><div><dt>${esc(T.c_strips)}</dt><dd>${strips.length ? strips.map((s) => `${s.valor == null ? '—' : nf(L, s.valor)} (${esc(loc(s, 'periodo', L))}, ${esc(s.fecha)})`).join('<br>') : `<span class="nd">${esc(T.none_records)}</span>`}</dd></div></dl>${annualChart}`)}
 </div><div class="map-wrap small">${mapSvg(L, { highlight: c.iso3, strips: true, id: 'c-' + c.slug, label: name })}</div></div>
-${sec(T.c_modes, `<table><thead><tr><th>${esc(T.col.mode)}</th><th class="num">${esc(T.m_cases)}</th><th class="num">${esc(T.col.kg)}</th></tr></thead><tbody>${byMode.map((x) => `<tr><td>${modePill(L, x.m)}</td><td class="num">${x.n}</td><td class="num">${x.kg ? nf(L, x.kg) + ' kg' : (x.n ? `<span class="nd">${esc(T.not_published)}</span>` : '0')}</td></tr>`).join('')}</tbody></table>${routes.length ? `<h3>${esc(T.c_routes)}</h3><ul>${routes.map((r) => `<li>${modePill(L, r.modalidad)} ${esc(loc(r, 'o', L))} → ${esc(loc(r, 'd', L))} <span class="dim">(${esc(T.trend[r.estado.es] || r.estado[L])})</span></li>`).join('')}</ul>` : ''}`)}
+${sec(T.c_modes, `<div class="tbl"><table><thead><tr><th>${esc(T.col.mode)}</th><th class="num">${esc(T.m_cases)}</th><th class="num">${esc(T.col.kg)}</th></tr></thead><tbody>${byMode.map((x) => `<tr><td>${modePill(L, x.m)}</td><td class="num">${x.n}</td><td class="num">${x.kg ? nf(L, x.kg) + ' kg' : (x.n ? `<span class="nd">${esc(T.not_published)}</span>` : '0')}</td></tr>`).join('')}</tbody></table></div>${routes.length ? `<h3>${esc(T.c_routes)}</h3><ul>${routes.map((r) => `<li>${modePill(L, r.modalidad)} ${esc(loc(r, 'o', L))} → ${esc(loc(r, 'd', L))} <span class="dim">(${esc(T.trend[r.estado.es] || r.estado[L])})</span></li>`).join('')}</ul>` : ''}`)}
 <div class="two">
 ${sec(T.c_inst, insts.length || foreign.length ? `<ul>${insts.map((o) => `<li>${esc(loc(o, 'nombre', L))}</li>`).join('')}</ul>${foreign.length ? `<p class="dim">${L === 'es' ? 'Agencias extranjeras o multinacionales con actuación documentada' : 'Foreign or multinational agencies with documented activity'}:</p><ul>${foreign.map((o) => `<li>${esc(loc(o, 'nombre', L))}</li>`).join('')}</ul>` : ''}` : pending)}
 ${sec(T.c_official, offSrc.length ? `<ul>${offSrc.map((s) => `<li>${extLink(s.url, s.nombre)} <span class="dim">${esc(s.dominio)}</span></li>`).join('')}</ul>` : pending)}
@@ -451,8 +452,26 @@ function pageModes(L) {
 <h3>${esc(T.m_routes)}</h3><ul>${rs.map((r) => `<li>${esc(loc(r, 'o', L))} → ${esc(loc(r, 'd', L))} <span class="badge t-${slugTrend(r.estado.es)}">${esc(T.trend[r.estado.es] || r.estado[L])}</span> <span class="dim">${esc(loc(r, 'desc', L))}.</span> ${extLink(r.url, r.fuente)}</li>`).join('')}</ul>
 <h3>${esc(T.m_cases)}</h3><ul>${inc.slice(0, 6).map((r) => `<li><a href="${u(L, `/incidents/${r.id}/`)}">${esc(loc(r, 'titulo', L))}</a> <span class="dim">${esc(fmtDate(L, r.fecha_evento))}</span></li>`).join('')}</ul></section>`;
   }).join('');
-  const body = `<h1 class="h1">${esc(T.modes_h)}</h1><p class="lead">${esc(T.modes_intro)}</p>${chart}${per}`;
+  const body = `<h1 class="h1">${esc(T.modes_h)}</h1><p class="lead">${esc(T.modes_intro)}</p>${chart}${per}${stripsSection(L)}`;
   return layout(L, { path: '/modes/', section: '/modes/', title: T.modes_h, body });
+}
+// Pistas clandestinas: último reporte por país, serie Honduras–Guatemala y tabla completa (contenido del sitio anterior).
+function stripsSection(L) {
+  const T = S[L], es = L === 'es';
+  const all = STATS.filter((s) => s.tipo === 'pistas_reporte').sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)));
+  const latest = {};
+  all.filter((s) => s.narco && s.valor != null).forEach((s) => { if (!latest[s.iso3]) latest[s.iso3] = s; });
+  const cards = Object.values(latest).sort((a, b) => b.valor - a.valor).map((s) => `<li class="strip-card"><span class="k-n"><a href="${u(L, `/countries/${CBY[s.iso3]?.slug}/`)}">${esc(cByIso(L, s.iso3))}</a></span><span class="k-v">${nf(L, s.valor)}</span><span class="dim">${esc(loc(s, 'accion', L))} · ${esc(loc(s, 'periodo', L))} · ${esc(fmtDate(L, s.fecha))}</span></li>`).join('');
+  const serie = STATS.filter((s) => s.tipo === 'pistas_serie').sort((a, b) => a.pais.localeCompare(b.pais) || a.anio - b.anio);
+  const chart = serie.length ? barChart(L, { id: 'pistas-serie', title: es ? 'Pistas destruidas por año: Honduras y Guatemala' : 'Airstrips destroyed per year: Honduras and Guatemala', units: es ? 'pistas' : 'airstrips', period: '2021–2024', universe: es ? 'Pistas clandestinas destruidas según los gobiernos, recopiladas por InSight Crime. 2024 es parcial.' : 'Clandestine airstrips destroyed according to governments, compiled by InSight Crime. 2024 is partial.', source: extLink(SRC[serie[0].fuentes[0]]?.url, 'InSight Crime'), c1: es ? 'País y año' : 'Country and year', c2: es ? 'Pistas' : 'Airstrips', ml: 190,
+    rows: serie.map((s) => ({ label: `${cByIso(L, s.iso3)} ${s.anio}${s.parcial ? (es ? ' (parcial)' : ' (partial)') : ''}`, v: s.valor })) }) : '';
+  const rows = all.map((s) => `<tr><td class="nowrap">${esc(fmtDate(L, s.fecha))}</td><td>${esc(cByIso(L, s.iso3))}</td><td>${esc(loc(s, 'zona', L))}</td><td class="num">${s.valor == null ? `<span class="nd">${esc(T.unknown)}</span>` : nf(L, s.valor)}</td><td>${esc(loc(s, 'accion', L))}<br><span class="dim">${esc(loc(s, 'periodo', L))}</span></td><td>${esc(es ? s.motivo : s.motivo_en)}</td><td>${esc(loc(s, 'agencias', L))}${loc(s, 'nota', L) ? `<br><span class="dim">${esc(loc(s, 'nota', L))}</span>` : ''}</td><td>${s.fuentes.map((f) => SRC[f] ? extLink(SRC[f].url, SRC[f].nombre || SRC[f].dominio) : '').join(' ')}</td></tr>`).join('');
+  return `<section class="sec" id="pistas" aria-labelledby="h-pistas"><h2 id="h-pistas">${modePill(L, 'Aéreo')} ${es ? 'Pistas clandestinas destruidas o inhabilitadas' : 'Clandestine airstrips destroyed or disabled'}</h2>
+<p>${esc(es ? 'Cifras tal como las reporta cada autoridad. Los periodos no coinciden entre países (un operativo, un año, un acumulado), así que no son comparables entre sí. Algunas pistas se destruyen por minería ilegal y no por narcotráfico: se indica el motivo de cada reporte.' : 'Figures as reported by each authority. Periods differ between countries (one operation, one year, a running total), so they are not comparable with each other. Some airstrips are destroyed because of illegal mining rather than drug trafficking: each report states the reason.')}</p>
+<h3>${esc(es ? 'Último reporte vinculado al narcotráfico, por país' : 'Latest drug-trafficking report, by country')}</h3><ul class="strip-cards">${cards}</ul>
+${chart}
+<h3>${esc(es ? 'Todos los reportes' : 'All reports')}</h3>
+<div class="tbl"><table><caption class="sr">${esc(es ? 'Reportes de pistas clandestinas' : 'Clandestine airstrip reports')}</caption><thead><tr><th scope="col">${esc(T.col.date)}</th><th scope="col">${esc(T.col.country)}</th><th scope="col">${esc(es ? 'Zona' : 'Area')}</th><th scope="col" class="num">${esc(es ? 'Pistas' : 'Airstrips')}</th><th scope="col">${esc(es ? 'Acción y periodo' : 'Action and period')}</th><th scope="col">${esc(es ? 'Motivo' : 'Reason')}</th><th scope="col">${esc(es ? 'Instituciones y notas' : 'Agencies and notes')}</th><th scope="col">${esc(T.col.source)}</th></tr></thead><tbody>${rows}</tbody></table></div></section>`;
 }
 const slugTrend = (s) => ({ 'En aumento': 'up', 'En declive': 'down', 'Activa': 'active', 'Indicios': 'signs' })[s] || 'na';
 
@@ -642,7 +661,7 @@ function pageAbout(L) {
 <p>${esc(L === 'es' ? 'NarcoWatch es un observatorio independiente. Registra incautaciones, operaciones, pistas clandestinas y rutas a partir de fuentes abiertas, y publica cada dato con su fuente para que cualquiera pueda verificarlo.' : 'NarcoWatch is an independent observatory. It records seizures, operations, clandestine airstrips and routes from open sources, and publishes every data point with its source so anyone can verify it.')}</p>
 <p>${esc(L === 'es' ? 'No tiene afiliación con ningún gobierno, fuerza de seguridad ni organismo oficial, ni relación con observatorios oficiales como el Observatorio Interamericano sobre Drogas (OEA) o el Observatorio de Drogas de Colombia.' : 'It has no affiliation with any government, security force or official body, and no relation to official observatories such as the OAS Inter-American Observatory on Drugs or the Colombian Drug Observatory.')}</p>
 <p>${esc(L === 'es' ? 'No publica datos personales de particulares ni información que pueda comprometer operaciones en curso.' : 'It does not publish personal data of private individuals or information that could compromise ongoing operations.')}</p>
-<p>${esc(T.contact)}: contacto@narcowatch.org · <a href="/privacidad">${esc(T.privacy)}</a> · <a href="${u(L, '/methodology/')}">${esc(T.meth_h)}</a></p></div>`;
+<p>${esc(T.contact)}: contacto@narcowatch.org · <a href="${u(L, '/privacy/')}">${esc(T.privacy)}</a> · <a href="${u(L, '/methodology/')}">${esc(T.meth_h)}</a></p></div>`;
   return layout(L, { path: '/about/', section: '/about/', title: T.about_h, body });
 }
 
@@ -664,6 +683,64 @@ function searchIndex(L) {
   return docs;
 }
 
+// ---------- privacidad, 404 y archivos de lanzamiento ----------
+// Antiguas anclas del sitio de una sola página → páginas nuevas.
+const OLD_HASH = { modalidades: '/modes/', kpis: '/', mapa: '/', map: '/', legend: '/', guyana: '/countries/guyana/', 'guy-sum': '/countries/guyana/', 'guy-list': '/countries/guyana/', 'canu-note': '/countries/guyana/', 'chart-canu': '/countries/guyana/', report: '/reports/', globo: '/analysis/#globo', decisions: '/analysis/#globo', 'bra-list': '/countries/brazil/', tendencia: '/analysis/', 'chart-paises': '/analysis/', 'serie-pistas': '/modes/#pistas', 'chart-pistas': '/modes/#pistas', pistas: '/modes/#pistas', 'strip-cards': '/modes/#pistas', 'tbl-pistas': '/modes/#pistas', operaciones: '/operations/', 'ops-sum': '/operations/', ops: '/operations/', analisis: '/analysis/', registro: '/incidents/', 'vbox-precios': '/analysis/#valor', prices: '/analysis/#valor', avg: '/analysis/#valor', 'vbox-valor': '/analysis/#valor', vtotal: '/analysis/#valor', vrows: '/analysis/#valor' };
+function pagePrivacy(L) {
+  const src = fs.readFileSync(path.join(ROOT, 'privacidad.html'), 'utf8');
+  const m = src.match(new RegExp(`<article class="legal" lang="${L}" id="${L}"[^>]*>([\\s\\S]*?)</article>`));
+  let inner = m ? m[1] : '';
+  inner = inner.replace(/<p><a href="\/">[^<]*<\/a><\/p>/, '').replace(/<p class="brand">[\s\S]*?<\/p>/, '').replace(/<h1>[\s\S]*?<\/h1>/, '');
+  inner = inner.replace(/<h2>/g, '<h2 class="h2">');
+  return layout(L, { path: '/privacy/', section: '', title: S[L].privacy, body: `<h1 class="h1">${esc(S[L].privacy)}</h1><div class="article">${inner}</div>` });
+}
+function page404() {
+  const body = `<h1 class="h1">Página no encontrada <span class="dim">· Page not found</span></h1>
+<p class="lead">La dirección no existe o cambió. <span lang="en">This address does not exist or has changed.</span></p>
+<p><a class="btn" href="${u('es', '/')}">Ir al inicio</a> <a class="btn-sec" href="${u('en', '/')}" lang="en">Go to the home page</a></p>
+<p>${esc('Puedes usar el buscador de arriba. Si llegaste desde un enlace antiguo de NarcoWatch, escríbenos a contacto@narcowatch.org.')}</p>`;
+  return layout('es', { path: '/', section: '', title: 'Página no encontrada', body, noindex: true });
+}
+function launchFiles(paths) {
+  // _redirects: el beta y la vista previa pasan a la raíz; los datos antiguos a los nuevos conjuntos.
+  write('_redirects', [
+    '/beta /es/ 301', '/beta/ /es/ 301', '/beta/* /:splat 301',
+    '/prueba /es/ 301', '/prueba/* /es/ 301',
+    '/privacidad /es/privacy/ 301', '/privacidad.html /es/privacy/ 301',
+    '/data/eventos.json /data/v1/incidents.json 301', '/data/operaciones.json /data/v1/operations.json 301',
+    '/data/rutas.json /data/v1/routes.json 301', '/data/informes.json /data/v1/reports.json 301',
+    '/data/pistas_reportes.json /data/v1/statistics.json 301', '/data/incautaciones.json /data/v1/statistics.json 301',
+    '/data/pistas_serie.json /data/v1/statistics.json 301', '/data/guyana_canu.json /data/v1/statistics.json 301',
+    '/data/precios.json /es/analysis/ 301', '/data/decisiones.json /es/analysis/ 301', '/data/meta.json /data/v1/datapackage.json 301',
+    '',
+  ].join('\n'));
+  // _headers: seguridad y caché.
+  write('_headers', `/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+/static/*
+  Cache-Control: public, max-age=3600
+/data/*
+  Access-Control-Allow-Origin: *
+`);
+  write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+  const urls = paths.filter((p) => /^(es|en)\/.*index\.html$/.test(p)).map((p) => p.replace(/index\.html$/, ''));
+  const es = urls.filter((p) => p.startsWith('es/'));
+  const sm = es.map((p) => { const rest = p.slice(3); const pr = /\/(incidents|reports)\/NW-/.test(p) ? '0.6' : rest === '' ? '1.0' : '0.8';
+    return `<url><loc>${SITE}/es/${rest}</loc><lastmod>${REF}</lastmod><priority>${pr}</priority><xhtml:link rel="alternate" hreflang="es" href="${SITE}/es/${rest}"/><xhtml:link rel="alternate" hreflang="en" href="${SITE}/en/${rest}"/><xhtml:link rel="alternate" hreflang="x-default" href="${SITE}/es/${rest}"/></url>\n<url><loc>${SITE}/en/${rest}</loc><lastmod>${REF}</lastmod><priority>${pr}</priority><xhtml:link rel="alternate" hreflang="es" href="${SITE}/es/${rest}"/><xhtml:link rel="alternate" hreflang="en" href="${SITE}/en/${rest}"/><xhtml:link rel="alternate" hreflang="x-default" href="${SITE}/es/${rest}"/></url>`; }).join('\n');
+  write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${sm}\n</urlset>\n`);
+  // recursos estáticos que usan las páginas
+  const cp = (rel) => { const d = path.join(OUT, rel); fs.mkdirSync(path.dirname(d), { recursive: true }); fs.copyFileSync(path.join(ROOT, rel), d); };
+  for (const f of fs.readdirSync(path.join(ROOT, 'assets', 'fonts'))) cp(`assets/fonts/${f}`);
+  ['assets/favicon.svg', 'assets/og-es.png', 'assets/og-en.png'].forEach(cp);
+  write('CNAME', fs.readFileSync(path.join(ROOT, 'CNAME'), 'utf8'));
+}
 // ---------- principal ----------
 function main() {
   fs.rmSync(OUT, { recursive: true, force: true });
@@ -674,7 +751,8 @@ function main() {
   const pdfDir = path.join(ROOT, 'db', 'pdf');
   if (fs.existsSync(pdfDir)) { fs.mkdirSync(path.join(OUT, 'data', 'v1', 'reports'), { recursive: true }); for (const f of fs.readdirSync(pdfDir)) if (f.endsWith('.pdf')) fs.copyFileSync(path.join(pdfDir, f), path.join(OUT, 'data', 'v1', 'reports', f)); }
   let pages = 0;
-  const put = (rel, html) => { write(rel, html); pages++; };
+  const done = [];
+  const put = (rel, html) => { write(rel, html); pages++; done.push(rel); };
   for (const L of LANGS) {
     put(`${L}/index.html`, pageHome(L));
     put(`${L}/latest/index.html`, pageLatest(L));
@@ -690,11 +768,16 @@ function main() {
     put(`${L}/data/index.html`, pageData(L, info));
     put(`${L}/methodology/index.html`, pageMethodology(L));
     put(`${L}/about/index.html`, pageAbout(L));
+    put(`${L}/privacy/index.html`, pagePrivacy(L));
     write(`static/search-${L}.json`, JSON.stringify(searchIndex(L)));
   }
-  write('index.html', `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NarcoWatch</title>
-<script>(function(){var l=null;try{l=localStorage.getItem('nw-lang')}catch(e){}if(l!=='es'&&l!=='en'){l=(navigator.language||'es').toLowerCase().indexOf('es')===0?'es':'en'}location.replace('${BASE}/'+l+'/')})();</script></head>
+  // raíz: elige idioma; las anclas del sitio anterior (/#operaciones…) van a su página nueva
+  write('index.html', `<!doctype html><html lang="es"><head><meta charset="utf-8">${BETA ? '<meta name="robots" content="noindex">' : ''}<meta name="viewport" content="width=device-width,initial-scale=1"><title>NarcoWatch — Observatorio del narcotráfico en Centroamérica, el Caribe y las Guayanas</title>
+<link rel="canonical" href="${SITE}/es/"><link rel="alternate" hreflang="es" href="${SITE}/es/"><link rel="alternate" hreflang="en" href="${SITE}/en/"><link rel="alternate" hreflang="x-default" href="${SITE}/es/">
+<script>(function(){var H=${JSON.stringify(OLD_HASH)};var h=location.hash.slice(1);var l=null;try{l=localStorage.getItem('nw-lang')}catch(e){}if(l!=='es'&&l!=='en'){l=(navigator.language||'es').toLowerCase().indexOf('es')===0?'es':'en'}if(h&&H[h])l='es';location.replace('${BASE}/'+l+(h&&H[h]?H[h]:'/'))})();</script></head>
 <body><p><a href="${BASE}/es/">Español</a> · <a href="${BASE}/en/">English</a></p></body></html>`);
+  write('404.html', page404());
+  if (!BETA) launchFiles(done);
   console.log(`Páginas: ${pages} · salida: ${path.relative(ROOT, OUT)}/ · base: ${BASE || '/'}`);
 }
 main();

@@ -31,4 +31,4 @@ Instrucciones para la tarea programada que publica en narcowatch.org lo aprobado
    ```
    `pdf.js` necesita Playwright (preinstalado en las sesiones en la nube); solo rehace los PDF de informes que cambiaron. Si `migrate_v2.py` termina con `ERROR`, no hagas commit y avísalo.
 6. Marca como aplicadas en el panel las correcciones sincronizadas: ArtifactData `update` de `data/registro/correcciones/<id>` con `{"aplicada": true}` (el `<id>` es el del archivo, sin el prefijo `C-`).
-7. Commit de `data/`, `db/` y `beta/` con un mensaje como `Datos: 2 casos, 1 operación, 1 corrección (AAAA-MM-DD)` y push a `main`. Cloudflare publica solo.
+7. Commit de `data/`, `db/` y la carpeta de salida que indica `scripts/build/config.json` (`beta/` antes del lanzamiento, `site/` después) con un mensaje como `Datos: 2 casos, 1 operación, 1 corrección (AAAA-MM-DD)` y push a `main`. Cloudflare publica solo.
