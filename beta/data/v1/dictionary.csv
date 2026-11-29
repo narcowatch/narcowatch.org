@@ -69,8 +69,19 @@ routes,"o_lat, o_lon, d_lat, d_lon",número,Coordenadas aproximadas.,Approximate
 routes,modalidad,categoría,Vía.,Route type.
 routes,estado,objeto,"Tendencia según la fuente: En aumento, Activa, En declive, Indicios.","Trend per source: rising, active, declining, signs."
 routes,paises,lista,Países que toca la ruta.,Countries the route touches.
-reports,id,texto,Identificador NW-REP-TEMA-AÑO-SEMANA.,Identifier NW-REP-TOPIC-YEAR-WEEK.
-reports,tipo,categoría,"semanal, mensual o especial.","weekly, monthly or special."
-reports,fecha,fecha,Fecha del informe.,Report date.
-reports,"titulo, resumen, puntos (_es / _en)",texto,Contenido.,Content.
+reports,id,texto,"Identificador: NW-REP-DIA-AAAA-MM-DD, NW-REP-GUY-AAAA-Wss, NW-REP-MES-AAAA-MM o NW-REP-ESP-AAAA-NNNN.","Identifier: NW-REP-DIA-YYYY-MM-DD, NW-REP-GUY-YYYY-Www, NW-REP-MES-YYYY-MM or NW-REP-ESP-YYYY-NNNN."
+reports,tipo,categoría,"diario, semanal, mensual o especial.","daily (diario), weekly (semanal), monthly (mensual) or special (especial)."
+reports,fecha / desde / hasta,fecha,Fecha del informe y periodo que cubre.,Report date and period covered.
+reports,"titulo, resumen, puntos, hechos, analisis (_es / _en)",texto,"Contenido; en los especiales, hechos documentados y análisis van separados.","Content; in special reports, documented facts and analysis are kept separate."
+reports,kpis / kpis_mes_anterior,objeto,"Indicadores del periodo (casos, kg, operaciones, países, por vía) y del mes anterior.","Indicators for the period (incidents, kg, operations, countries, by mode) and the previous month."
+reports,incidentes / operaciones,lista de ids,Registros que incluye el informe.,Records included in the report.
+reports,parcial,booleano,El periodo aún no termina.,The period is not over yet.
+reports,automatico,booleano,Generado a partir de los registros publicados.,Generated from published records.
 reports,fuentes,lista,Fuentes citadas.,Cited sources.
+corrections,id,texto,Identificador de la corrección.,Correction identifier.
+corrections,registro,texto,Registro corregido (NW-…).,Corrected record (NW-…).
+corrections,fecha,fecha,Fecha de la corrección.,Correction date.
+corrections,accion,categoría,corregir o archivar.,corregir (correct) or archivar (archive).
+corrections,campo / campo_es / campo_en,texto,Dato corregido.,Corrected field.
+corrections,antes / despues_es / despues_en,texto,Valor anterior y nuevo.,Previous and new value.
+corrections,motivo_es / motivo_en,texto,Motivo publicado.,Published reason.

@@ -2,13 +2,33 @@
 
 Instrucciones para la tarea programada que publica en narcowatch.org lo aprobado en el panel privado de claude.ai.
 
-1. Exporta lo aprobado con la herramienta ArtifactData (url del panel en el prompt de la tarea), acción `list` con `out_dir` en una carpeta temporal `EXPORT`, para cada colección:
-   `data/registro/casos`, `data/registro/pistas`, `data/registro/operaciones`, `data/registro/informes_guyana`.
+## Estados editoriales
+
+- **Borrador**: propuestas de la búsqueda diaria (`data/registro/propuestas`). No se sincronizan.
+- **En revisión**: registros guardados con `estado_editorial: "en_revision"`. No se sincronizan ni cuentan.
+- **Publicado**: registros con `estado_editorial: "publicado"` (o sin ese campo, los antiguos). Se sincronizan.
+- **Corregido / Archivado**: los produce una corrección guardada en `data/registro/correcciones`. La aplica `scripts/migrate_v2.py`, que deja la huella en el historial del registro y en el registro público de correcciones.
+
+## Pasos
+
+1. Exporta con la herramienta ArtifactData (url del panel en el prompt de la tarea), acción `list` con `out_dir` en una carpeta temporal `EXPORT`, cada colección:
+   `data/registro/casos`, `data/registro/pistas`, `data/registro/operaciones`, `data/registro/informes_guyana`, `data/registro/correcciones`, `data/registro/informes_especiales`.
 2. Desde la raíz del repositorio: `python3 -I scripts/sync.py pending EXPORT`.
    Si imprime `[]`, no hay nada nuevo: termina sin commit.
 3. Escribe `TRAD.json` (fuera del repositorio) con un objeto por `id`, con los campos de `necesita` traducidos al inglés:
    - Traducción fiel, sin agregar ni quitar hechos, cifras, fechas ni nombres de instituciones.
-   - `agencias_en` y `puntos_en` son listas del mismo largo que su original.
+   - `agencias_en`, `puntos_en`, `hechos_en` y `analisis_en` son listas del mismo largo que su original.
+   - Correcciones (`C-…`): `motivo_en`, y `valor_en` cuando se corrige un título o un resumen.
    - Si el texto en español está en primera persona o tiene notas internas ("solo vi resúmenes", "usé la cifra menor"), agrega también `desc_es`, `res_es` o `nota_es` con el mismo contenido en tono neutro ("Basado solo en resúmenes de prensa", "se usa la cifra menor").
 4. `python3 -I scripts/sync.py merge EXPORT TRAD.json`. Si termina con `ERROR`, corrige `TRAD.json` y repite. Nunca edites a mano los archivos de `data/`.
-5. Commit solo de `data/` con un mensaje como `Datos: 2 casos, 1 operación (AAAA-MM-DD)` y push a `main`. Cloudflare publica solo.
+   Si el error es de una corrección mal escrita en el panel (identificador inexistente, valor no válido), no la inventes: déjala fuera borrando su archivo de `EXPORT`, sigue con el resto y avísalo en el resumen.
+5. Regenera la plataforma:
+   ```
+   python3 -I scripts/migrate_v2.py
+   node scripts/build/build.js
+   node scripts/build/pdf.js
+   node scripts/build/build.js
+   ```
+   `pdf.js` necesita Playwright (preinstalado en las sesiones en la nube); solo rehace los PDF de informes que cambiaron. Si `migrate_v2.py` termina con `ERROR`, no hagas commit y avísalo.
+6. Marca como aplicadas en el panel las correcciones sincronizadas: ArtifactData `update` de `data/registro/correcciones/<id>` con `{"aplicada": true}` (el `<id>` es el del archivo, sin el prefijo `C-`).
+7. Commit de `data/`, `db/` y `beta/` con un mensaje como `Datos: 2 casos, 1 operación, 1 corrección (AAAA-MM-DD)` y push a `main`. Cloudflare publica solo.

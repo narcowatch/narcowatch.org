@@ -16,8 +16,14 @@ el texto en español en tono neutro (por ejemplo, cambiar "Solo vi resúmenes"
 por "Basado solo en resúmenes de prensa"), sin cambiar los hechos ni las cifras.
 
 EXPORT_DIR es la carpeta donde ArtifactData guardó las colecciones con
-out_dir: EXPORT_DIR/data/registro/{casos,pistas,operaciones,informes_guyana}/<id>.json
+out_dir: EXPORT_DIR/data/registro/{casos,pistas,operaciones,informes_guyana,
+correcciones,informes_especiales}/<id>.json
 Cada archivo contiene solo los campos del documento; el nombre es su id.
+
+Estados editoriales: solo se sincronizan los registros publicados. Los que
+están en borrador o en revisión (estado_editorial) se quedan en el panel.
+Las correcciones se guardan en data/correcciones.json y las aplica
+scripts/migrate_v2.py; los informes especiales en data/informes_especiales.json.
 """
 import json, os, re, sys, datetime
 
@@ -43,7 +49,17 @@ NEEDS = {
     'pista': ['zona_en', 'accion_en', 'periodo_en', 'agencias_en', 'nota_en'],
     'operacion': ['nombre_en', 'zona_en', 'res_en', 'agencias_en'],
     'informe': ['titulo_en', 'resumen_en', 'puntos_en'],
+    'correccion': ['motivo_en'],
+    'especial': ['titulo_en', 'resumen_en', 'hechos_en'],
 }
+NO_PUBLICADO = {'borrador', 'en_revision', 'archivado'}
+CAMPOS_TEXTO = {'titulo', 'resumen'}  # correcciones cuyo valor también se traduce
+CAMPOS = {'titulo', 'fecha_evento', 'pais', 'modalidad', 'cantidad', 'destino', 'resumen', 'verificacion', 'fuente', 'otro'}
+VERIF = {'varias_fuentes', 'fuente_unica', 'basado_en_resumen'}
+
+
+def lines(s):
+    return [x.strip() for x in str(s or '').split('\n') if x.strip()]
 
 
 def load(name):
@@ -60,7 +76,7 @@ def save(name, obj):
     os.replace(tmp, path)
 
 
-def read_export(export_dir, coll):
+def read_export(export_dir, coll, all_states=False):
     d = os.path.join(export_dir, 'data', 'registro', coll)
     out = []
     if not os.path.isdir(d):
@@ -71,6 +87,8 @@ def read_export(export_dir, coll):
                 doc = json.load(f)
             if isinstance(doc, dict) and 'data' in doc and isinstance(doc['data'], dict) and len(doc) <= 6:
                 doc = doc['data']
+            if not all_states and isinstance(doc, dict) and doc.get('estado_editorial') in NO_PUBLICADO:
+                continue
             out.append((fn[:-5], doc))
     return out
 
@@ -119,7 +137,27 @@ def pending(export_dir):
         if fecha not in have_in:
             items.append({'id': fecha, 'tipo': 'informe', 'es': {'titulo': d.get('titulo', ''), 'resumen': d.get('resumen', ''), 'puntos': [p.strip() for p in str(d.get('puntos', '')).split('\n') if p.strip()]},
                           'necesita': NEEDS['informe'], 'nota': 'puntos_en debe ser una lista con el mismo número de elementos que puntos'})
+    have_co = {c['id'] for c in load_opt('correcciones')}
+    for doc_id, d in read_export(export_dir, 'correcciones'):
+        cid = 'C-' + doc_id
+        if cid not in have_co:
+            need = NEEDS['correccion'] + (['valor_en'] if d.get('campo') in CAMPOS_TEXTO else [])
+            items.append({'id': cid, 'tipo': 'correccion', 'es': {k: d.get(k, '') for k in ('registro', 'accion', 'campo', 'valor', 'motivo')}, 'necesita': need})
+    have_es = {r['id'] for r in load_opt('informes_especiales')}
+    for doc_id, d in read_export(export_dir, 'informes_especiales'):
+        if d.get('estado_editorial') != 'publicado':
+            continue
+        eid = 'X-' + doc_id
+        if eid not in have_es:
+            items.append({'id': eid, 'tipo': 'especial', 'es': {'titulo': d.get('titulo', ''), 'resumen': d.get('resumen', ''), 'hechos': lines(d.get('hechos')), 'analisis': lines(d.get('analisis'))},
+                          'necesita': NEEDS['especial'] + (['analisis_en'] if lines(d.get('analisis')) else []),
+                          'nota': 'hechos_en y analisis_en deben ser listas con el mismo número de elementos que hechos y analisis'})
     print(json.dumps(items, ensure_ascii=False, indent=1))
+
+
+def load_opt(name):
+    path = os.path.join(DATA, name + '.json')
+    return load(name) if os.path.exists(path) else []
 
 
 def fail(msg):
@@ -155,7 +193,7 @@ def merge(export_dir, tr_path):
         destino = d.get('destino') if d.get('destino') in DESTINOS else 'Sin informar'
         ev.append({'id': rid, 'fecha': str(d.get('fecha', '')), 'pais': pais, 'pais_en': PAIS_EN.get(pais, pais), 'modalidad': modo, 'destino': destino,
                    'kg': num(d.get('kg')), 'desc_es': str(t.get('desc_es') or d.get('descripcion', '')), 'desc_en': str(t['desc_en']),
-                   'fuente': str(d.get('fuente', '')), 'url': safe_url(d.get('url'))})
+                   'fuente': str(d.get('fuente', '')), 'url': safe_url(d.get('url')), 'agregado': datetime.date.today().isoformat()})
         added['casos'] += 1
 
     for doc_id, d in read_export(export_dir, 'pistas'):
@@ -192,7 +230,7 @@ def merge(export_dir, tr_path):
                    'paises': split(d.get('paises')), 'agencias_es': ag_es, 'agencias_en': ag_en,
                    'zona_es': str(d.get('zona', '')), 'zona_en': str(t['zona_en']), 'modalidad': modo,
                    'res_es': str(t.get('res_es') or d.get('resultados', '')), 'res_en': str(t['res_en']), 'kg': num(d.get('kg')),
-                   'fuente': str(d.get('fuente', '')), 'url': safe_url(d.get('url'))})
+                   'fuente': str(d.get('fuente', '')), 'url': safe_url(d.get('url')), 'agregado': datetime.date.today().isoformat()})
         added['operaciones'] += 1
 
     for doc_id, d in read_export(export_dir, 'informes_guyana'):
@@ -215,10 +253,72 @@ def merge(export_dir, tr_path):
                     'puntos_es': puntos_es, 'puntos_en': puntos_en, 'fuentes': fuentes})
         added['informes'] += 1
 
+    co, esp = load_opt('correcciones'), load_opt('informes_especiales')
+    have_co, have_es = {c['id'] for c in co}, {r['id'] for r in esp}
+    added['correcciones'] = added['especiales'] = 0
+    for doc_id, d in read_export(export_dir, 'correcciones'):
+        cid = 'C-' + doc_id
+        if cid in have_co:
+            continue
+        reg = str(d.get('registro', '')).strip().upper()
+        acc = d.get('accion')
+        campo = d.get('campo') or ''
+        if not re.match(r'^NW-[A-Z]{2,4}-\d{4}-\d{4}$', reg):
+            fail(f'{cid}: identificador no válido {reg!r}')
+        if acc not in ('corregir', 'archivar') or (acc == 'corregir' and campo not in CAMPOS):
+            fail(f'{cid}: acción o campo no válidos')
+        valor = str(d.get('valor') or '').strip()
+        if acc == 'corregir':
+            if campo != 'otro' and not valor:
+                fail(f'{cid}: falta el valor correcto')
+            if campo == 'modalidad' and valor not in MODOS - {'Sin precisar'}:
+                fail(f'{cid}: modalidad no válida {valor!r}')
+            if campo == 'destino' and valor not in DESTINOS:
+                fail(f'{cid}: destino no válido {valor!r}')
+            if campo == 'cantidad' and num(valor) is None:
+                fail(f'{cid}: cantidad no numérica {valor!r}')
+            if campo == 'verificacion' and valor not in VERIF:
+                fail(f'{cid}: verificación no válida {valor!r}')
+            if campo == 'fecha_evento' and not re.match(r'^\d{4}(-\d{2}(-\d{2})?)?$', valor):
+                fail(f'{cid}: fecha no válida {valor!r}')
+            if campo == 'fuente' and not re.match(r'^https://', valor):
+                fail(f'{cid}: la fuente debe ser un enlace https://')
+            if campo == 'pais' and valor not in PAIS_EN:
+                fail(f'{cid}: país no reconocido {valor!r}')
+        t = tr.get(cid)
+        if not isinstance(t, dict) or not t.get('motivo_en') or (campo in CAMPOS_TEXTO and acc == 'corregir' and not t.get('valor_en')):
+            fail(f'falta la traducción de {cid} (motivo_en' + (', valor_en' if campo in CAMPOS_TEXTO else '') + ')')
+        co.append({'id': cid, 'registro': reg, 'accion': acc, 'campo': campo if acc == 'corregir' else '',
+                   'valor_es': valor if acc == 'corregir' else '', 'valor_en': str(t.get('valor_en') or (valor if acc == 'corregir' else '')),
+                   'motivo_es': str(d.get('motivo', '')).strip(), 'motivo_en': str(t['motivo_en']),
+                   'fecha': str(d.get('registrado') or datetime.date.today().isoformat())[:10]})
+        added['correcciones'] += 1
+    for doc_id, d in read_export(export_dir, 'informes_especiales'):
+        if d.get('estado_editorial') != 'publicado':
+            continue
+        eid = 'X-' + doc_id
+        if eid in have_es:
+            continue
+        t = need(eid, 'especial')
+        hechos, analisis = lines(d.get('hechos')), lines(d.get('analisis'))
+        h_en, a_en = [str(x).strip() for x in t['hechos_en'] if str(x).strip()], [str(x).strip() for x in (t.get('analisis_en') or []) if str(x).strip()]
+        if len(h_en) != len(hechos) or len(a_en) != len(analisis):
+            fail(f'{eid}: hechos_en/analisis_en no tienen el mismo número de párrafos')
+        fuentes = [u for u in lines(d.get('fuentes')) if re.match(r'^https://', u)]
+        if not fuentes:
+            fail(f'{eid}: sin fuentes https://')
+        esp.append({'id': eid, 'fecha': str(d.get('publicado') or d.get('registrado') or datetime.date.today().isoformat())[:10],
+                    'desde': str(d.get('desde') or ''), 'hasta': str(d.get('hasta') or ''), 'pais': str(d.get('pais') or ''),
+                    'titulo_es': str(d.get('titulo', '')), 'titulo_en': str(t['titulo_en']),
+                    'resumen_es': str(d.get('resumen', '')), 'resumen_en': str(t['resumen_en']),
+                    'hechos_es': hechos, 'hechos_en': h_en, 'analisis_es': analisis, 'analisis_en': a_en, 'fuentes': fuentes})
+        added['especiales'] += 1
+
     if not any(added.values()):
         print(json.dumps({'agregados': added, 'cambios': False}))
         return
     save('eventos', ev); save('pistas_reportes', pi); save('operaciones', op); save('informes', inf)
+    save('correcciones', co); save('informes_especiales', esp)
     save('meta', {'actualizado': datetime.date.today().isoformat()})
     validate()
     print(json.dumps({'agregados': added, 'cambios': True}))

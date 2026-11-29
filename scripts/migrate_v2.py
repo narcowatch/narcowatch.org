@@ -184,10 +184,168 @@ def auto_title(e):
 
 # Fecha en que cada registro entró al observatorio (los históricos se cargaron al crear el observatorio).
 ADDED = {'R-c-20261126-orotina': '2026-11-26', 'R-6kqtw19sd46c9coryj3p': '2026-11-27', 'R-grm5lhg3l3foh1oarrk7': '2026-11-27', 'R-wuffb0ohqww2crkugm19': '2026-11-27', 'R-xnw25u3zjluxfdy4zrg8': '2026-11-27'}
+INITIAL_LOAD = '2026-11-25'  # carga inicial del observatorio (no genera boletín diario)
 AGGREGATE_CASES = {'E08'}  # totales anuales que estaban mezclados con casos
 
 # Operaciones que describen el mismo hecho que un caso: se enlazan y no se suman dos veces.
 SAME_EVENT = {'O08': 'E13', 'O12': 'E09', 'O09': 'E11', 'O13': 'E14', 'O02': 'R-grm5lhg3l3foh1oarrk7'}
+
+
+# ---------------- correcciones y archivo ----------------
+FIELD_LABEL = {'titulo': ('Título', 'Title'), 'fecha_evento': ('Fecha del hecho', 'Event date'), 'pais': ('País', 'Country'), 'modalidad': ('Vía', 'Mode'),
+               'cantidad': ('Cantidad', 'Quantity'), 'destino': ('Destino', 'Destination'), 'resumen': ('Resumen', 'Summary'),
+               'verificacion': ('Verificación', 'Verification'), 'fuente': ('Fuente agregada', 'Source added'), 'otro': ('Otro', 'Other')}
+
+
+def apply_corrections(incidents, operations, revisions, verification):
+    """Aplica data/correcciones.json en orden de fecha. Devuelve el registro público de correcciones."""
+    corr = load(os.path.join(DATA, 'correcciones.json'), []) or []
+    by_id = {r['id']: ('inc', r) for r in incidents}
+    by_id.update({o['id']: ('op', o) for o in operations})
+    log = []
+    for c in sorted(corr, key=lambda x: (x['fecha'], x['id'])):
+        if c['registro'] not in by_id:
+            sys.exit(f"ERROR: la corrección {c['id']} apunta a un registro que no existe: {c['registro']}")
+        kind, r = by_id[c['registro']]
+        antes = None
+        if c['accion'] == 'archivar':
+            r['estado_editorial'] = 'archivado'
+            r['cuenta_en_estadisticas'] = False
+            r['archivo_es'], r['archivo_en'] = c['motivo_es'], c['motivo_en']
+        else:
+            f, v_es, v_en = c['campo'], c['valor_es'], c['valor_en'] or c['valor_es']
+            if f == 'titulo':
+                key = 'titulo' if kind == 'inc' else 'nombre'
+                antes = r[key + '_es']; r[key + '_es'], r[key + '_en'] = v_es, v_en
+            elif f == 'resumen':
+                key = 'resumen' if kind == 'inc' else 'resultados'
+                antes = r[key + '_es']; r[key + '_es'], r[key + '_en'] = v_es, v_en
+            elif f == 'fecha_evento':
+                key = 'fecha_evento' if kind == 'inc' else 'fecha'
+                antes = r[key]; r[key] = v_es
+            elif f == 'pais' and kind == 'inc':
+                antes = r['pais']; r['pais'], r['iso3'] = v_es, iso(v_es); r['region'] = BY_NAME.get(v_es, (0, 0, 0, 0, 'Otra'))[4]
+            elif f in ('modalidad', 'destino', 'verificacion'):
+                antes = r.get(f); r[f] = v_es
+            elif f == 'cantidad':
+                antes = r.get('cantidad'); n = float(v_es); r['cantidad'] = int(n) if n.is_integer() else n; r['unidad'] = 'kg'
+                r['limitaciones_es'] = [x for x in r.get('limitaciones_es', []) if 'peso' not in x]
+                r['limitaciones_en'] = [x for x in r.get('limitaciones_en', []) if 'weight' not in x]
+            elif f == 'fuente':
+                sid = source(v_es, re.sub(r'^https?://(www\.)?', '', v_es).split('/')[0])
+                if sid not in r['fuentes']:
+                    r['fuentes'].append(sid)
+                if kind == 'inc' and r['verificacion'] == 'fuente_unica':
+                    r['verificacion'] = 'varias_fuentes'
+            if r['estado_editorial'] != 'archivado':
+                r['estado_editorial'] = 'corregido'
+            if f == 'verificacion' or f == 'fuente':
+                verification.append({'registro': r['id'], 'estado': r.get('verificacion'), 'fuentes': r['fuentes'], 'fecha': c['fecha'], 'metodo': 'corrección editorial'})
+        r['fecha_actualizacion'] = c['fecha']
+        lab_es, lab_en = FIELD_LABEL.get(c['campo'], ('', ''))
+        if c['accion'] == 'archivar':
+            n_es, n_en = f"Registro archivado. Motivo: {c['motivo_es']}", f"Record archived. Reason: {c['motivo_en']}"
+        else:
+            short = c['campo'] not in ('resumen', 'titulo', 'fuente', 'otro') and antes is not None
+            ch_es = f" de «{antes}» a «{c['valor_es']}»" if short else ''
+            ch_en = f" from “{antes}” to “{c['valor_en'] or c['valor_es']}”" if short else ''
+            n_es = f"Se corrigió el dato «{lab_es.lower()}»{ch_es}. Motivo: {c['motivo_es']}"
+            n_en = f"Corrected “{lab_en.lower()}”{ch_en}. Reason: {c['motivo_en']}"
+        revisions.append({'registro': r['id'], 'fecha': c['fecha'], 'tipo': 'archivo' if c['accion'] == 'archivar' else 'correccion', 'nota_es': n_es, 'nota_en': n_en, 'correccion': c['id']})
+        log.append({'id': c['id'], 'registro': r['id'], 'fecha': c['fecha'], 'accion': c['accion'], 'campo': c['campo'],
+                    'campo_es': lab_es, 'campo_en': lab_en, 'antes': antes, 'despues_es': c['valor_es'], 'despues_en': c['valor_en'],
+                    'motivo_es': c['motivo_es'], 'motivo_en': c['motivo_en']})
+    return log
+
+
+# ---------------- informes automáticos ----------------
+MESES_ES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
+MESES_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+
+
+def _kpis(inc, ops):
+    c = [r for r in inc if r['cuenta_en_estadisticas']]
+    return {'casos': len(c), 'kg': sum(r['cantidad'] or 0 for r in c), 'casos_sin_peso': len([r for r in c if r['cantidad'] is None]),
+            'operaciones': len(ops), 'paises': sorted({r['iso3'] for r in c} | {i for o in ops for i in o['iso3']}),
+            'por_via': {m: len([r for r in c if r['modalidad'] == m]) for m in ('Aéreo', 'Marítimo', 'Terrestre')}}
+
+
+def _fmt(n, L):
+    s = f"{n:,.0f}"
+    return s.replace(',', '.') if L == 'es' else s
+
+
+def auto_reports(incidents, operations):
+    live = [r for r in incidents if r['estado_editorial'] != 'archivado']
+    lops = [o for o in operations if o['estado_editorial'] != 'archivado']
+    meta = load(os.path.join(DATA, 'meta.json'), {}) or {}
+    ref = str(meta.get('actualizado') or TODAY)
+    out = []
+    # boletín diario: días con registros nuevos (excepto la carga inicial)
+    days = sorted({r['fecha_publicacion'] for r in live} | {o['fecha_publicacion'] for o in lops})
+    for d in days:
+        if d == INITIAL_LOAD:
+            continue
+        inc = [r for r in live if r['fecha_publicacion'] == d]
+        ops = [o for o in lops if o['fecha_publicacion'] == d]
+        k = _kpis(inc, ops)
+        dd = datetime.date.fromisoformat(d)
+        f_es, f_en = f"{dd.day} de {MESES_ES[dd.month - 1]} de {dd.year}", f"{MESES_EN[dd.month - 1]} {dd.day}, {dd.year}"
+        parts_es, parts_en = [], []
+        if inc:
+            parts_es.append(f"{len(inc)} caso{'s' if len(inc) != 1 else ''}" + (f" ({_fmt(k['kg'], 'es')} kg de cocaína)" if k['kg'] else ''))
+            parts_en.append(f"{len(inc)} case{'s' if len(inc) != 1 else ''}" + (f" ({_fmt(k['kg'], 'en')} kg of cocaine)" if k['kg'] else ''))
+        if ops:
+            parts_es.append(f"{len(ops)} operaci{'ones' if len(ops) != 1 else 'ón'}"); parts_en.append(f"{len(ops)} operation{'s' if len(ops) != 1 else ''}")
+        out.append({'id': f"NW-REP-DIA-{d}", 'tipo': 'diario', 'tema': 'region', 'fecha': d, 'desde': d, 'hasta': d,
+                    'titulo_es': f"Boletín diario del {f_es}", 'titulo_en': f"Daily bulletin, {f_en}",
+                    'resumen_es': 'Registros incorporados al observatorio este día: ' + ' y '.join(parts_es) + '.',
+                    'resumen_en': 'Records added to the observatory on this day: ' + ' and '.join(parts_en) + '.',
+                    'kpis': k, 'incidentes': [r['id'] for r in inc], 'operaciones': [o['id'] for o in ops], 'fuentes': [], 'estado_editorial': 'publicado', 'automatico': True})
+    # informe mensual: meses del año de referencia con hechos fechados al mes
+    yr = ref[:4]
+    months = sorted({r['fecha_evento'][:7] for r in live if len(r['fecha_evento']) >= 7 and r['fecha_evento'][:4] == yr} |
+                    {o['fecha'][:7] for o in lops if len(o['fecha']) >= 7 and o['fecha'][:4] == yr})
+    for m in months:
+        y, mo = int(m[:4]), int(m[5:7])
+        pm = f"{y - 1}-12" if mo == 1 else f"{y}-{mo - 1:02d}"
+        inc = [r for r in live if r['fecha_evento'][:7] == m]
+        ops = [o for o in lops if o['fecha'][:7] == m]
+        prev = _kpis([r for r in live if r['fecha_evento'][:7] == pm], [o for o in lops if o['fecha'][:7] == pm])
+        k = _kpis(inc, ops)
+        partial = m == ref[:7]
+        last = (datetime.date(y + (mo == 12), mo % 12 + 1, 1) - datetime.timedelta(days=1)).isoformat()
+        hasta = ref if partial else last
+        n_es, n_en = f"{MESES_ES[mo - 1]} de {y}", f"{MESES_EN[mo - 1]} {y}"
+        dif = k['casos'] - prev['casos']
+        pn_es, pn_en = MESES_ES[int(pm[5:]) - 1], MESES_EN[int(pm[5:]) - 1]
+        cs = lambda n, L: f"{n} caso{'s' if n != 1 else ''}" if L == 'es' else f"{n} case{'s' if n != 1 else ''}"
+        cmp_es = f"la misma cantidad de casos que en {pn_es}" if dif == 0 else f"{cs(abs(dif), 'es')} {'más' if dif > 0 else 'menos'} que en {pn_es}"
+        cmp_en = f"the same number of cases as in {pn_en}" if dif == 0 else f"{cs(abs(dif), 'en')} {'more' if dif > 0 else 'fewer'} than in {pn_en}"
+        kg_es = f" ({_fmt(k['kg'], 'es')} kg de cocaína con peso publicado)" if k['kg'] else (' (sin peso publicado)' if k['casos'] else '')
+        kg_en = f" ({_fmt(k['kg'], 'en')} kg of cocaine with published weight)" if k['kg'] else (' (no published weight)' if k['casos'] else '')
+        op_es = f"{k['operaciones']} operaci{'ones' if k['operaciones'] != 1 else 'ón'}"
+        op_en = f"{k['operaciones']} operation{'s' if k['operaciones'] != 1 else ''}"
+        res_es = f"El observatorio documenta {cs(k['casos'], 'es')} con fecha en {n_es}{kg_es} y {op_es}: {cmp_es}." + (' El mes aún no termina.' if partial else '') + ' Son hechos documentados en fuentes abiertas, no el total real del tráfico.'
+        res_en = f"The observatory documents {cs(k['casos'], 'en')} dated {n_en}{kg_en} and {op_en}: {cmp_en}." + (' The month is not over yet.' if partial else '') + ' These are events documented in open sources, not the real total of trafficking.'
+        out.append({'id': f"NW-REP-MES-{m}", 'tipo': 'mensual', 'tema': 'region', 'fecha': hasta, 'desde': m + '-01', 'hasta': hasta, 'parcial': partial,
+                    'titulo_es': f"Informe mensual: {n_es}" + (' (parcial)' if partial else ''), 'titulo_en': f"Monthly report: {n_en}" + (' (partial)' if partial else ''),
+                    'resumen_es': res_es, 'resumen_en': res_en,
+                    'kpis': k, 'kpis_mes_anterior': prev, 'mes_anterior': pm,
+                    'incidentes': [r['id'] for r in inc], 'operaciones': [o['id'] for o in ops], 'fuentes': [], 'estado_editorial': 'publicado', 'automatico': True})
+    return out
+
+
+def special_reports():
+    out = []
+    for r in load(os.path.join(DATA, 'informes_especiales.json'), []) or []:
+        nid = perm_id(r['id'], 'NW-REP-ESP', r['fecha'][:4])
+        out.append({'id': nid, 'legacy_id': r['id'], 'tipo': 'especial', 'tema': slug(r['pais']) if r.get('pais') else 'region', 'pais': r.get('pais') or None,
+                    'fecha': r['fecha'], 'desde': r.get('desde') or None, 'hasta': r.get('hasta') or None,
+                    'titulo_es': r['titulo_es'], 'titulo_en': r['titulo_en'], 'resumen_es': r['resumen_es'], 'resumen_en': r['resumen_en'],
+                    'hechos_es': r['hechos_es'], 'hechos_en': r['hechos_en'], 'analisis_es': r['analisis_es'], 'analisis_en': r['analisis_en'],
+                    'fuentes': [s for s in (source(u, re.sub(r'^https?://(www\.)?', '', u).split('/')[0]) for u in r['fuentes']) if s], 'estado_editorial': 'publicado'})
+    return out
 
 
 def main():
@@ -232,7 +390,7 @@ def main():
             lim_es.append('Las fuentes difieren en la cifra; se usa la menor u oficial.'); lim_en.append('Sources differ on the figure; the lower or official one is used.')
         if e.get('destino', 'Sin informar') == 'Sin informar':
             lim_es.append('La fuente no informa el destino de la droga.'); lim_en.append('The source does not report the drug\'s destination.')
-        added = ADDED.get(e['id'], '2026-11-25')
+        added = e.get('agregado') or ADDED.get(e['id'], INITIAL_LOAD)
         prev = prev_inc.get(e['id'])
         rec = {
             'id': nid, 'legacy_id': e['id'], 'titulo_es': t_es, 'titulo_en': t_en,
@@ -264,7 +422,7 @@ def main():
             linked['operaciones_relacionadas'].append(nid)
         operations.append({
             'id': nid, 'legacy_id': o['id'], 'nombre_es': o['nombre_es'], 'nombre_en': o['nombre_en'], 'fecha': str(o['fecha']),
-            'fecha_publicacion': ADDED.get(o['id'], '2026-11-25'), 'paises': o['paises'], 'iso3': [iso(p) for p in o['paises']],
+            'fecha_publicacion': o.get('agregado') or ADDED.get(o['id'], INITIAL_LOAD), 'paises': o['paises'], 'iso3': [iso(p) for p in o['paises']],
             'instituciones': sorted(set(find_orgs(' ; '.join(o['agencias_es'])))), 'agencias_es': o['agencias_es'], 'agencias_en': o['agencias_en'],
             'zona_es': o['zona_es'], 'zona_en': o['zona_en'], 'modalidad': o['modalidad'], 'resultados_es': o['res_es'], 'resultados_en': o['res_en'],
             'cantidad': o.get('kg'), 'unidad': 'kg' if o.get('kg') is not None else None, 'sustancia': 'cocaína',
@@ -272,7 +430,9 @@ def main():
             'cuenta_en_estadisticas': not bool(linked), 'estado_editorial': 'publicado',
             'verificacion': 'basado_en_resumen' if SUMMARY.search(o['res_es'] + o['res_en']) else 'fuente_unica',
         })
-        revisions.append({'registro': nid, 'fecha': ADDED.get(o['id'], '2026-11-25'), 'tipo': 'creacion', 'nota_es': 'Registro incorporado al observatorio.', 'nota_en': 'Record added to the observatory.'})
+        revisions.append({'registro': nid, 'fecha': o.get('agregado') or ADDED.get(o['id'], INITIAL_LOAD), 'tipo': 'creacion', 'nota_es': 'Registro incorporado al observatorio.', 'nota_en': 'Record added to the observatory.'})
+
+    corrections = apply_corrections(incidents, operations, revisions, verification)
 
     for r in pr:
         statistics.append({'id': 'ST-' + r['id'], 'tipo': 'pistas_reporte', 'pais': r['pais'], 'iso3': iso(r['pais']), 'fecha': r['fecha'],
@@ -299,6 +459,8 @@ def main():
                         'resumen_es': r['resumen_es'], 'resumen_en': r['resumen_en'], 'puntos_es': r['puntos_es'], 'puntos_en': r['puntos_en'],
                         'fuentes': [source(f['u'], f['n']) for f in r['fuentes']], 'estado_editorial': 'publicado'})
 
+    reports += auto_reports(incidents, operations) + special_reports()
+
     # países con estadísticas calculadas
     countries = []
     for (n_es, n_en, i3, sl, reg, cen) in COUNTRIES:
@@ -324,7 +486,7 @@ def main():
 
     orgs = [{'id': o[0], 'nombre_es': o[1], 'nombre_en': o[2], 'iso3': o[3], 'tipo': o[4], 'tipo_en': ORG_TYPE_EN.get(o[4], o[4])} for o in ORGS]
     for name, obj in [('incidents', incidents), ('operations', operations), ('statistics', statistics), ('reports', reports), ('countries', countries),
-                      ('organizations', orgs), ('sources', sorted(sources.values(), key=lambda s: s['id'])), ('verification', verification), ('revisions', revisions),
+                      ('organizations', orgs), ('sources', sorted(sources.values(), key=lambda s: s['id'])), ('verification', verification), ('revisions', revisions), ('corrections', corrections),
                       ('duplicados', dups), ('ids', ids)]:
         save(name, obj)
     # conjuntos sin cambios de modelo
@@ -337,7 +499,7 @@ def main():
     missing = legacy_all - legacy_db
     if missing:
         sys.exit('ERROR: registros sin migrar: ' + ', '.join(sorted(missing)))
-    print(json.dumps({'incidentes': len(incidents), 'operaciones': len(operations), 'estadisticas': len(statistics), 'informes': len(reports),
+    print(json.dumps({'correcciones': len(corrections), 'incidentes': len(incidents), 'operaciones': len(operations), 'estadisticas': len(statistics), 'informes': len(reports),
                       'paises': len(countries), 'instituciones': len(orgs), 'fuentes': len(sources), 'posibles_duplicados': len(dups)}, ensure_ascii=False))
 
 

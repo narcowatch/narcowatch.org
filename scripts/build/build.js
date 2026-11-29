@@ -19,7 +19,9 @@ const BETA = BASE !== '';
 const LANGS = ['es', 'en'];
 
 const db = (n) => JSON.parse(fs.readFileSync(path.join(ROOT, 'db', n + '.json'), 'utf8'));
-const INC = db('incidents'), OPS = db('operations'), STATS = db('statistics'), REPS = db('reports'), CTRY = db('countries'), ORGS = db('organizations'), SRCS = db('sources'), REVS = db('revisions'), VER = db('verification');
+const LIVE = (r) => r.estado_editorial === 'publicado' || r.estado_editorial === 'corregido';
+const INC_ALL = db('incidents'), OPS_ALL = db('operations'), CORR = db('corrections');
+const INC = INC_ALL.filter(LIVE), OPS = OPS_ALL.filter(LIVE), STATS = db('statistics'), REPS = db('reports'), CTRY = db('countries'), ORGS = db('organizations'), SRCS = db('sources'), REVS = db('revisions'), VER = db('verification');
 const RUTAS = db('rutas'), DECS = db('decisiones'), PRECIOS = db('precios'), META = db('meta');
 const GEO = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'region.geo.json'), 'utf8'));
 const SRC = Object.fromEntries(SRCS.map((s) => [s.id, s]));
@@ -118,7 +120,7 @@ function mapSvg(L, opts = {}) {
   const gp = d3.geoPath(proj);
   const hl = opts.highlight;
   const geoName = { GUY: 'Guyana', SUR: 'Suriname', VEN: 'Venezuela', COL: 'Colombia', BRA: 'Brazil', PAN: 'Panama', CRI: 'Costa Rica', HND: 'Honduras', GTM: 'Guatemala', BLZ: 'Belize', JAM: 'Jamaica', HTI: 'Haiti', DOM: 'Dominican Rep.', TTO: 'Trinidad and Tobago', MEX: 'Mexico', NIC: 'Nicaragua', SLV: 'El Salvador', ECU: 'Ecuador' };
-  const land = GEO.features.map((f) => `<path d="${gp(f)}" class="land${hl && geoName[hl] === f.properties.name ? ' hl' : ''}"/>`).join('');
+  const land = GEO.features.map((f) => [f, gp(f)]).filter(([, d]) => d).map(([f, d]) => `<path d="${d}" class="land${hl && geoName[hl] === f.properties.name ? ' hl' : ''}"/>`).join('');
   let routes = '';
   if (opts.routes !== false) {
     routes = RUTAS.filter((r) => !hl || r.paises.includes(CBY[hl]?.nombre_es)).map((x) => {
@@ -251,7 +253,7 @@ const latestItems = (L) => {
   const items = [];
   INC.forEach((r) => items.push({ pub: r.fecha_publicacion, ev: r.fecha_evento, kind: 'incident', title: loc(r, 'titulo', L), url: u(L, `/incidents/${r.id}/`), country: cName(L, r.pais), mode: r.modalidad, id: r.id }));
   OPS.forEach((o) => items.push({ pub: o.fecha_publicacion, ev: o.fecha, kind: 'operation', title: loc(o, 'nombre', L), url: u(L, `/operations/#${o.id}`), country: o.paises.map((p) => cName(L, p)).join(', '), mode: o.modalidad, id: o.id }));
-  REPS.forEach((r) => items.push({ pub: r.fecha, ev: r.fecha, kind: 'report', title: loc(r, 'titulo', L), url: u(L, `/reports/${r.id}/`), country: cName(L, 'Guyana'), id: r.id }));
+  REPS.filter((r) => r.tipo !== 'diario').forEach((r) => items.push({ pub: r.fecha, ev: r.fecha, kind: 'report', title: loc(r, 'titulo', L), url: u(L, `/reports/${r.id}/`), country: repPlace(L, r), id: r.id }));
   return items.sort((a, b) => b.pub.localeCompare(a.pub) || (toDate(b.ev) || 0) - (toDate(a.ev) || 0));
 };
 const latestLi = (L, x) => `<li><div class="li-meta"><span class="tag">${esc(S[L].types[x.kind] || x.kind)}</span>${x.mode ? modePill(L, x.mode) : ''}<span>${esc(x.country)}</span><span class="dim">${esc(S[L].col.event_date)}: ${esc(fmtDate(L, x.ev))} · ${esc(S[L].col.pub_date)}: ${esc(fmtDate(L, x.pub))}</span></div><a href="${x.url}">${esc(x.title)}</a></li>`;
@@ -273,7 +275,7 @@ function pageHome(L) {
   const tableRows = (p) => { const by = {}; INC.filter((r) => r.cuenta_en_estadisticas && r.cantidad != null && inPeriod(r.fecha_evento, p)).forEach((r) => { by[r.iso3] = (by[r.iso3] || 0) + r.cantidad; }); return Object.entries(by).sort((a, b) => b[1] - a[1]).map(([i, kg]) => `<tr data-p="${p}"${p === 'all' ? '' : ' hidden'}><td><a href="${u(L, `/countries/${CBY[i].slug}/`)}">${esc(cByIso(L, i))}</a></td><td class="num">${nf(L, kg)} kg</td></tr>`).join(''); };
   const latest = latestItems(L).slice(0, 6).map((x) => latestLi(L, x)).join('');
   const ctry = CTRY.filter((c) => c.centroide).map((c) => { const n = INC.filter((r) => r.iso3 === c.iso3).length; return `<li><a href="${u(L, `/countries/${c.slug}/`)}"><b>${esc(L === 'es' ? c.nombre_es : c.nombre_en)}</b><span>${n} ${esc(n === 1 ? (L === 'es' ? 'caso' : 'incident') : S[L].types.incident.toLowerCase())}</span></a></li>`; }).join('');
-  const rep = REPS.slice().sort((a, b) => b.fecha.localeCompare(a.fecha)).slice(0, 2).map((r) => `<li><span class="tag">${esc(T.rep_weekly)}</span> <a href="${u(L, `/reports/${r.id}/`)}">${esc(loc(r, 'titulo', L))}</a> <span class="dim">${esc(fmtDate(L, r.fecha))}</span></li>`).join('')
+  const rep = REPS.filter((r) => r.tipo !== 'diario').sort((a, b) => b.fecha.localeCompare(a.fecha) || REP_ORDER.indexOf(a.tipo) - REP_ORDER.indexOf(b.tipo)).slice(0, 3).map((r) => `<li><span class="tag">${esc(T.rep_types[r.tipo])}</span> <a href="${u(L, `/reports/${r.id}/`)}">${esc(loc(r, 'titulo', L))}</a> <span class="dim">${esc(fmtDate(L, r.fecha))}</span></li>`).join('')
     + `<li><span class="tag tag-an">${esc(T.analysis_label)}</span> <a href="${u(L, '/analysis/#globo')}">${esc(T.an_balloon_h)}</a></li><li><span class="tag tag-an">${esc(T.analysis_label)}</span> <a href="${u(L, '/analysis/#valor')}">${esc(T.an_value_h)}</a></li>`;
   const body = `
 <section class="home-top">
@@ -346,13 +348,14 @@ function pageIncident(L, r) {
   const insts = r.instituciones.length ? r.instituciones.map((i) => `<li>${esc(loc(ORG[i], 'nombre', L))}</li>`).join('') : `<li class="nd">${esc(T.unknown)}</li>`;
   const srcs = r.fuentes.map((s) => { const x = SRC[s]; return `<li>${srcBadge(L, x.tipo)} ${extLink(x.url, x.nombre || x.dominio)} <span class="dim">${esc(x.dominio)}</span></li>`; }).join('');
   const lims = (r[`limitaciones_${L}`] || []).length ? r[`limitaciones_${L}`].map((x) => `<li>${esc(x)}</li>`).join('') : `<li>${esc(T.i_no_limits)}</li>`;
-  const ops = r.operaciones_relacionadas.map((id) => { const o = OPS.find((x) => x.id === id); return `<li><a href="${u(L, `/operations/#${id}`)}" class="mono">${esc(id)}</a> ${esc(loc(o, 'nombre', L))}</li>`; }).join('');
+  const ops = r.operaciones_relacionadas.map((id) => { const o = OPS_ALL.find((x) => x.id === id); return `<li><a href="${u(L, `/operations/#${id}`)}" class="mono">${esc(id)}</a> ${esc(loc(o, 'nombre', L))}</li>`; }).join('');
   const dest = r.destino && r.destino !== 'Sin informar' ? (L === 'es' ? r.destino : ({ 'EE.UU.': 'United States', 'Europa': 'Europe', 'EE.UU. y Europa': 'US and Europe' })[r.destino] || r.destino) : `<span class="nd">${esc(T.unknown)}</span>`;
   const dl = (k, v) => `<div><dt>${esc(k)}</dt><dd>${v}</dd></div>`;
   const body = `<nav class="crumbs" aria-label="breadcrumb"><a href="${u(L, '/incidents/')}">${esc(T.nav['/incidents/'])}</a> / <span class="mono">${esc(r.id)}</span></nav>
 <article class="record">
 <header><p class="mono id">${esc(r.id)}</p><h1 class="h1">${esc(loc(r, 'titulo', L))}</h1>
 <p class="rec-meta">${modePill(L, r.modalidad)} ${verifBadge(L, r.verificacion)} <span class="badge ed">${esc(T.editorial[r.estado_editorial])}</span></p></header>
+${r.estado_editorial === 'archivado' ? `<p class="notice arch" role="note"><b>${esc(T.editorial.archivado)} · ${esc(fmtDate(L, r.fecha_actualizacion))}.</b> ${esc(String(loc(r, 'archivo', L) || '').replace(/([^.!?])$/, '$1.'))} ${esc(T.arch_note)}</p>` : ''}${r.estado_editorial === 'corregido' ? `<p class="notice corr" role="note"><b>${esc(T.editorial.corregido)} · ${esc(fmtDate(L, r.fecha_actualizacion))}.</b> ${esc(T.corr_note)} <a href="${u(L, '/methodology/#correcciones')}">${esc(T.corr_log)}</a></p>` : ''}
 <p class="label-fact">${esc(T.fact_label)}</p>
 <p class="summary">${esc(loc(r, 'resumen', L))}</p>
 <section><h2>${esc(T.i_facts)}</h2><dl class="facts">
@@ -492,18 +495,63 @@ ${statsSection(L)}`;
   return layout(L, { path: '/analysis/', section: '/analysis/', title: T.an_h, body });
 }
 
+const REP_ORDER = ['especial', 'mensual', 'semanal', 'diario'];
+const repPlace = (L, r) => r.tema === 'guyana' ? cName(L, 'Guyana') : r.pais ? cName(L, r.pais) : (L === 'es' ? 'Región' : 'Region');
+const pdfName = (r, L) => `${r.id}-${L}.pdf`;
+const hasPdf = (r, L) => fs.existsSync(path.join(ROOT, 'db', 'pdf', pdfName(r, L)));
 function pageReports(L) {
   const T = S[L];
-  const list = REPS.slice().sort((a, b) => b.fecha.localeCompare(a.fecha)).map((r) => `<li><span class="tag">${esc(T.rep_weekly)}</span> <a href="${u(L, `/reports/${r.id}/`)}">${esc(loc(r, 'titulo', L))}</a> <span class="dim mono">${esc(r.id)} · ${esc(fmtDate(L, r.fecha))}</span></li>`).join('');
-  return layout(L, { path: '/reports/', section: '/reports/', title: T.rep_h, body: `<h1 class="h1">${esc(T.rep_h)}</h1><p class="lead">${esc(T.rep_intro)}</p><ul class="plain big">${list}</ul>` });
+  const groups = REP_ORDER.map((k) => {
+    const rows = REPS.filter((r) => r.tipo === k).sort((a, b) => b.fecha.localeCompare(a.fecha));
+    const li = rows.map((r) => `<li><a href="${u(L, `/reports/${r.id}/`)}">${esc(loc(r, 'titulo', L))}</a> <span class="dim mono">${esc(r.id)} · ${esc(fmtDate(L, r.fecha))}</span></li>`).join('');
+    return `<section class="sec" id="${k}" aria-labelledby="h-${k}"><h2 id="h-${k}">${esc(T.rep_groups[k])} <span class="dim">(${rows.length})</span></h2><p class="dim">${esc(T.rep_groups_d[k])}</p>${rows.length ? `<ul class="plain big">${li}</ul>` : `<p class="nd">${esc(T.rep_none)}</p>`}</section>`;
+  }).join('');
+  const nav = `<p class="chips">${REP_ORDER.map((k) => `<a class="tag" href="#${k}">${esc(T.rep_groups[k])}</a>`).join(' ')}</p>`;
+  return layout(L, { path: '/reports/', section: '/reports/', title: T.rep_h, body: `<h1 class="h1">${esc(T.rep_h)}</h1><p class="lead">${esc(T.rep_intro)}</p>${nav}${groups}` });
 }
+const repIncList = (L, ids) => {
+  const rows = ids.map((id) => INC_ALL.find((x) => x.id === id)).filter(Boolean);
+  if (!rows.length) return `<p class="nd">${esc(S[L].rep_no_inc)}</p>`;
+  return `<div class="tbl"><table><thead><tr><th scope="col">ID</th><th scope="col">${esc(S[L].col.event_date)}</th><th scope="col">${esc(S[L].col.country)}</th><th scope="col">${esc(S[L].col.mode)}</th><th scope="col">${esc(S[L].col.title)}</th><th scope="col" class="num">${esc(S[L].col.kg)}</th></tr></thead><tbody>${rows.map((r) => `<tr><td class="mono"><a href="${u(L, `/incidents/${r.id}/`)}">${esc(r.id)}</a></td><td class="nowrap">${esc(fmtDate(L, r.fecha_evento))}</td><td>${esc(cName(L, r.pais))}</td><td>${modePill(L, r.modalidad)}</td><td><a href="${u(L, `/incidents/${r.id}/`)}">${esc(loc(r, 'titulo', L))}</a></td><td class="num">${kgTxt(L, r)}</td></tr>`).join('')}</tbody></table></div>`;
+};
+const repOpList = (L, ids) => {
+  const rows = ids.map((id) => OPS_ALL.find((x) => x.id === id)).filter(Boolean);
+  if (!rows.length) return `<p class="nd">${esc(S[L].rep_no_ops)}</p>`;
+  return `<ul class="plain">${rows.map((o) => `<li><a class="mono" href="${u(L, `/operations/#${o.id}`)}">${esc(o.id)}</a> ${esc(loc(o, 'nombre', L))} <span class="dim">${esc(fmtDate(L, o.fecha))} · ${esc(o.paises.map((p) => cName(L, p)).join(', '))}${o.cantidad != null ? ` · ${nf(L, o.cantidad)} kg` : ''}</span></li>`).join('')}</ul>`;
+};
 function pageReport(L, r) {
   const T = S[L];
+  const url = `${SITE}/${L}/reports/${r.id}/`;
+  const meta = `${esc(r.id)} · ${esc(T.rep_types[r.tipo])} · ${esc(fmtDate(L, r.fecha))}${r.desde && r.hasta && r.desde !== r.hasta ? ` · ${esc(T.rep_period)}: ${esc(fmtDate(L, r.desde))} – ${esc(fmtDate(L, r.hasta))}` : ''}`;
+  let main = '';
+  if (r.tipo === 'semanal') {
+    main = `<p class="label-fact">${esc(T.fact_label)}</p><ul>${(r[`puntos_${L}`] || r.puntos_es).map((p) => `<li>${esc(p)}</li>`).join('')}</ul>`;
+  } else if (r.tipo === 'diario') {
+    main = `<section><h2>${esc(T.rep_inc_added)}</h2>${repIncList(L, r.incidentes)}</section><section><h2>${esc(T.rep_ops_added)}</h2>${repOpList(L, r.operaciones)}</section>`;
+  } else if (r.tipo === 'mensual') {
+    const k = r.kpis, pv = r.kpis_mes_anterior;
+    const diff = (a, b, unit = '') => { const d = a - b; return `<span class="k-d">${d === 0 ? '=' : (d > 0 ? '+' : '−') + nf(L, Math.abs(d)) + unit} ${esc(T.rep_vs_prev)}</span>`; };
+    const kp = (n, v, d) => `<div class="kpi"><span class="k-n">${esc(n)}</span><span class="k-v">${v}</span>${d}</div>`;
+    const modes = ['Aéreo', 'Marítimo', 'Terrestre'].map((m) => `<tr><td>${modePill(L, m)}</td><td class="num">${nf(L, k.por_via[m])}</td><td class="num">${nf(L, pv.por_via[m])}</td></tr>`).join('');
+    main = `<p class="label-fact">${esc(T.fact_label)}</p>
+<div class="kpis">${kp(T.k_cases, nf(L, k.casos), diff(k.casos, pv.casos))}${kp(T.k_kg, `${nf(L, k.kg)}&nbsp;kg`, diff(k.kg, pv.kg, ' kg'))}${kp(T.k_ops, nf(L, k.operaciones), diff(k.operaciones, pv.operaciones))}${kp(T.k_countries, nf(L, k.paises.length), diff(k.paises.length, pv.paises.length))}</div>
+${k.casos_sin_peso ? `<p class="dim">${esc(T.rep_no_weight(k.casos_sin_peso))}</p>` : ''}
+<section><h2>${esc(T.rep_by_mode)}</h2><div class="tbl"><table><caption class="sr">${esc(T.rep_by_mode)}</caption><thead><tr><th scope="col">${esc(T.col.mode)}</th><th scope="col" class="num">${esc(T.rep_this_month)}</th><th scope="col" class="num">${esc(T.rep_prev_month)}</th></tr></thead><tbody>${modes}</tbody></table></div></section>
+<section><h2>${esc(T.rep_inc_month)}</h2>${repIncList(L, r.incidentes)}</section>
+<section><h2>${esc(T.rep_ops_month)}</h2>${repOpList(L, r.operaciones)}</section>
+<p class="dim">${esc(T.rep_month_note)}${r.parcial ? ' ' + esc(T.rep_partial) : ''}</p>`;
+  } else if (r.tipo === 'especial') {
+    main = `<section><p class="label-fact">${esc(T.fact_label)}</p>${(r[`hechos_${L}`] || []).map((p) => `<p>${esc(p)}</p>`).join('')}</section>
+${(r[`analisis_${L}`] || []).length ? `<section><p class="label-an">${esc(T.analysis_label)}</p>${r[`analisis_${L}`].map((p) => `<p>${esc(p)}</p>`).join('')}</section>` : ''}`;
+  }
+  const srcs = (r.fuentes || []).length ? `<h2>${esc(T.rep_sources)}</h2><ul class="srcs">${r.fuentes.map((s) => SRC[s] ? `<li>${srcBadge(L, SRC[s].tipo)} ${extLink(SRC[s].url, SRC[s].nombre || SRC[s].dominio)}</li>` : '').join('')}</ul>` : '';
+  const cite = T.cite_tpl({ year: r.fecha.slice(0, 4), title: loc(r, 'titulo', L), id: r.id, pub: fmtDate(L, r.fecha), url, today: fmtDate(L, TODAY) });
+  const pdf = hasPdf(r, L) ? `<a class="btn" href="${BASE}/data/v1/reports/${pdfName(r, L)}" download>${esc(T.rep_pdf)}</a> ` : '';
   const body = `<nav class="crumbs" aria-label="breadcrumb"><a href="${u(L, '/reports/')}">${esc(T.nav['/reports/'])}</a> / <span class="mono">${esc(r.id)}</span></nav>
-<article class="record report"><p class="mono id">${esc(r.id)} · ${esc(T.rep_weekly)} · ${esc(fmtDate(L, r.fecha))}</p><h1 class="h1">${esc(loc(r, 'titulo', L))}</h1>
-<p class="summary">${esc(loc(r, 'resumen', L))}</p><ul>${(r[`puntos_${L}`] || r.puntos_es).map((p) => `<li>${esc(p)}</li>`).join('')}</ul>
-<h2>${esc(T.rep_sources)}</h2><ul class="srcs">${r.fuentes.map((s) => SRC[s] ? `<li>${srcBadge(L, SRC[s].tipo)} ${extLink(SRC[s].url, SRC[s].nombre)}</li>` : '').join('')}</ul>
-<p class="noprint"><button type="button" class="btn" onclick="window.print()">${esc(T.rep_print)}</button></p></article>`;
+<article class="record report"><p class="mono id">${meta}</p><h1 class="h1">${esc(loc(r, 'titulo', L))}</h1>
+<p class="summary">${esc(loc(r, 'resumen', L))}</p>${main}${srcs}
+${r.automatico ? `<p class="dim">${esc(T.rep_auto)}</p>` : ''}
+<section class="cite noprint"><h2>${esc(T.i_cite)}</h2><p id="cite-text">${esc(cite)}</p><p>${pdf}<button type="button" class="btn-sec" data-copy="#cite-text">${esc(T.i_copy)}</button> <button type="button" class="btn-sec" onclick="window.print()">${esc(T.rep_print)}</button></p></section></article>`;
   return layout(L, { path: `/reports/${r.id}/`, section: '/reports/', title: loc(r, 'titulo', L), body });
 }
 
@@ -515,7 +563,7 @@ function writeData() {
   const v = 'v1';
   const coverage = [INC.map((r) => r.fecha_evento).sort()[0], INC.map((r) => r.fecha_evento).sort().slice(-1)[0]];
   const meta = { nombre: 'NarcoWatch', version: VERSION, generado: new Date().toISOString(), cobertura: coverage, licencia: 'CC-BY-4.0', licencia_url: 'https://creativecommons.org/licenses/by/4.0/', cita: 'NarcoWatch (narcowatch.org)' };
-  const sets = { incidents: INC.filter((r) => r.estado_editorial === 'publicado' || r.estado_editorial === 'corregido'), operations: OPS, statistics: STATS, reports: REPS, countries: CTRY, organizations: ORGS, sources: SRCS, verification: VER, revisions: REVS, routes: RUTAS };
+  const sets = { incidents: INC.filter((r) => r.estado_editorial === 'publicado' || r.estado_editorial === 'corregido'), operations: OPS, statistics: STATS, reports: REPS, countries: CTRY, organizations: ORGS, sources: SRCS, verification: VER, revisions: REVS, corrections: CORR, routes: RUTAS };
   const csvCell = (x) => { if (x == null) return ''; let s = Array.isArray(x) ? x.join('; ') : typeof x === 'object' ? JSON.stringify(x) : String(x); if (/^[=+\-@]/.test(s) && isNaN(+s)) s = "'" + s; return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
   for (const [k, rows] of Object.entries(sets)) {
     write(`data/${v}/${k}.json`, JSON.stringify({ meta: { ...meta, conjunto: k, registros: rows.length }, data: rows }, null, 1));
@@ -564,6 +612,13 @@ function pageData(L, info) {
   return layout(L, { path: '/data/', section: '/data/', title: T.data_page_h, body, jsonld: { '@context': 'https://schema.org', '@type': 'Dataset', name: 'NarcoWatch', license: 'https://creativecommons.org/licenses/by/4.0/', version: meta.version, temporalCoverage: meta.cobertura.join('/'), isAccessibleForFree: true, distribution: Object.keys(sets).map((k) => ({ '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: `${SITE}/data/v1/${k}.csv` })) } });
 }
 
+function corrTable(L) {
+  const T = S[L];
+  const rows = REVS.filter((v) => v.tipo === 'correccion' || v.tipo === 'archivo').sort((a, b) => b.fecha.localeCompare(a.fecha) || a.registro.localeCompare(b.registro));
+  if (!rows.length) return `<p class="nd">${esc(T.corr_none)}</p>`;
+  const link = (id) => INC_ALL.some((r) => r.id === id) ? `<a class="mono" href="${u(L, `/incidents/${id}/`)}">${esc(id)}</a>` : `<a class="mono" href="${u(L, `/operations/#${id}`)}">${esc(id)}</a>`;
+  return `<div class="tbl"><table><caption class="sr">${esc(T.corr_log)}</caption><thead><tr><th scope="col">${esc(T.corr_date)}</th><th scope="col">${esc(T.corr_record)}</th><th scope="col">${esc(T.corr_type)}</th><th scope="col">${esc(T.corr_detail)}</th></tr></thead><tbody>${rows.map((v) => `<tr><td class="nowrap mono">${esc(v.fecha)}</td><td>${link(v.registro)}</td><td>${esc(v.tipo === 'archivo' ? T.editorial.archivado : T.editorial.corregido)}</td><td>${esc(loc(v, 'nota', L))}</td></tr>`).join('')}</tbody></table></div>`;
+}
 function pageMethodology(L) {
   const T = S[L];
   global.window = global.window || {}; require('../../assets/i18n.js'); const M = { es: global.window.NW_I18N.es.method, en: global.window.NW_I18N.en.method };
@@ -576,7 +631,7 @@ function pageMethodology(L) {
 <div class="two"><section class="sec"><h2>${L === 'es' ? 'Estados editoriales' : 'Editorial statuses'}</h2><ul>${ed}</ul><p>${esc(L === 'es' ? 'El estado editorial es independiente de la verificación de fuentes. Cada corrección queda en el historial del registro, con fecha y motivo.' : 'Editorial status is independent from source verification. Every correction is kept in the record history, with date and reason.')}</p></section>
 <section class="sec"><h2>${L === 'es' ? 'Duplicados y agregados' : 'Duplicates and aggregates'}</h2><p>${esc(L === 'es' ? 'Varias publicaciones sobre un mismo hecho forman un solo caso con varias fuentes. Si una operación describe un caso ya registrado, se enlazan y solo el caso se suma. Los totales nacionales anuales se guardan como estadísticas, separados de los casos. Un control automático busca casos del mismo país y mes con pesos parecidos.' : 'Several publications about the same event form one incident with several sources. If an operation describes an incident already recorded, they are linked and only the incident is counted. National annual totals are stored as statistics, separate from incidents. An automatic check flags incidents from the same country and month with similar weights.')}</p></section></div>
 <section class="sec"><h2>${L === 'es' ? 'Geografía' : 'Geography'}</h2><p>${esc(L === 'es' ? 'Los mapas usan los límites de Natural Earth 1:50m (dominio público). No toman posición sobre territorios en disputa, como el Esequibo: muestran la representación de esa fuente y lo indican. Los casos se ubican por país, no por coordenadas exactas, para no exponer información operativa sensible.' : 'Maps use Natural Earth 1:50m boundaries (public domain). They take no position on disputed territories such as the Essequibo: they show that source\'s representation and say so. Incidents are placed by country, not exact coordinates, to avoid exposing sensitive operational information.')}</p></section>
-<section class="sec"><h2>${L === 'es' ? 'Correcciones' : 'Corrections'}</h2><p>${esc(L === 'es' ? 'Si encuentras un error, escribe a contacto@narcowatch.org indicando el identificador del registro. Revisamos cada solicitud y, si corresponde, corregimos el registro y anotamos la corrección en su historial.' : 'If you find an error, write to contacto@narcowatch.org with the record identifier. We review every request and, where appropriate, correct the record and note the correction in its history.')}</p></section>`;
+<section class="sec" id="correcciones" aria-labelledby="h-corr"><h2 id="h-corr">${esc(T.corr_log)}</h2><p>${esc(L === 'es' ? 'Si encuentras un error, escribe a contacto@narcowatch.org indicando el identificador del registro. Revisamos cada solicitud y, si corresponde, corregimos el registro y anotamos la corrección en su historial. Un registro archivado deja de contar en totales y descargas, pero su ficha sigue disponible con el motivo.' : 'If you find an error, write to contacto@narcowatch.org with the record identifier. We review every request and, where appropriate, correct the record and note the correction in its history. An archived record stops counting in totals and downloads, but its page remains available with the reason.')}</p>${corrTable(L)}</section>`;
   return layout(L, { path: '/methodology/', section: '/methodology/', title: T.meth_h, body });
 }
 
@@ -602,7 +657,7 @@ function searchIndex(L) {
   CTRY.filter((c) => c.centroide).forEach((c) => add({ type: 'country', title: L === 'es' ? c.nombre_es : c.nombre_en, text: `${c.nombre_es} ${c.nombre_en} ${c.region} ${c.iso3}`, country: L === 'es' ? c.nombre_es : c.nombre_en, date: '', cat: L === 'es' ? c.region : c.region_en, inst: '', src: '', url: u(L, `/countries/${c.slug}/`) }));
   ORGS.forEach((o) => { const slug = CBY[o.iso3]?.slug; add({ type: 'organization', title: loc(o, 'nombre', L), text: `${o.nombre_es} ${o.nombre_en} ${o.id}`, country: cByIso(L, o.iso3), date: '', cat: L === 'es' ? o.tipo : o.tipo_en, inst: '', src: '', url: slug && CBY[o.iso3]?.centroide ? u(L, `/countries/${slug}/`) : u(L, `/operations/?inst=${o.id}`) }); });
   SRCS.forEach((s) => add({ type: 'source', title: s.nombre || s.dominio, text: `${s.dominio}`, country: '', date: '', cat: T.src_types[s.tipo], inst: '', src: '', url: s.url }));
-  REPS.forEach((r) => add({ type: 'report', title: loc(r, 'titulo', L), text: `${loc(r, 'resumen', L)} ${r.id}`, country: cName(L, 'Guyana'), date: r.fecha, cat: T.rep_weekly, inst: '', src: '', url: u(L, `/reports/${r.id}/`) }));
+  REPS.forEach((r) => add({ type: 'report', title: loc(r, 'titulo', L), text: `${loc(r, 'resumen', L)} ${r.id}`, country: repPlace(L, r), date: r.fecha, cat: T.rep_types[r.tipo], inst: '', src: '', url: u(L, `/reports/${r.id}/`) }));
   Object.entries(T.nav).forEach(([p, name]) => add({ type: 'page', title: name, text: '', country: '', date: '', cat: '', inst: '', src: '', url: u(L, p) }));
   add({ type: 'page', title: T.an_balloon_h, text: L === 'es' ? 'efecto globo Venezuela Guyana Brasil Roraima Amapá Surinam desplazamiento rutas' : 'balloon effect Venezuela Guyana Brazil Roraima Amapá Suriname displacement routes', country: '', date: '', cat: T.analysis_label, inst: '', src: '', url: u(L, '/analysis/#globo') });
   add({ type: 'page', title: T.an_value_h, text: L === 'es' ? 'valor precio kilo dólares destino Estados Unidos Europa' : 'value price kilo dollars destination United States Europe', country: '', date: '', cat: T.analysis_label, inst: '', src: '', url: u(L, '/analysis/#valor') });
@@ -616,13 +671,15 @@ function main() {
   for (const f of ['platform.css', 'platform.js']) fs.copyFileSync(path.join(__dirname, f), path.join(OUT, 'static', f));
   fs.copyFileSync(path.join(ROOT, 'assets', 'vendor', 'minisearch-7.1.0.js'), path.join(OUT, 'static', 'minisearch.js'));
   const info = writeData();
+  const pdfDir = path.join(ROOT, 'db', 'pdf');
+  if (fs.existsSync(pdfDir)) { fs.mkdirSync(path.join(OUT, 'data', 'v1', 'reports'), { recursive: true }); for (const f of fs.readdirSync(pdfDir)) if (f.endsWith('.pdf')) fs.copyFileSync(path.join(pdfDir, f), path.join(OUT, 'data', 'v1', 'reports', f)); }
   let pages = 0;
   const put = (rel, html) => { write(rel, html); pages++; };
   for (const L of LANGS) {
     put(`${L}/index.html`, pageHome(L));
     put(`${L}/latest/index.html`, pageLatest(L));
     put(`${L}/incidents/index.html`, pageIncidents(L));
-    INC.forEach((r) => put(`${L}/incidents/${r.id}/index.html`, pageIncident(L, r)));
+    INC_ALL.forEach((r) => put(`${L}/incidents/${r.id}/index.html`, pageIncident(L, r)));
     put(`${L}/countries/index.html`, pageCountries(L));
     CTRY.filter((c) => c.centroide).forEach((c) => put(`${L}/countries/${c.slug}/index.html`, pageCountry(L, c)));
     put(`${L}/modes/index.html`, pageModes(L));

@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.11.27",
-  "generado": "2026-11-29T19:10:10.644Z",
+  "generado": "2026-11-29T20:04:54.228Z",
   "cobertura": [
    "2024-03",
    "2026-11"
@@ -49,8 +49,12 @@
    "descripcion_en": "Routes described by sources (schematic, not exact paths)."
   },
   "reports": {
-   "descripcion_es": "Informes publicados.",
-   "descripcion_en": "Published reports."
+   "descripcion_es": "Informes publicados: boletines diarios, informes semanales, mensuales y especiales.",
+   "descripcion_en": "Published reports: daily bulletins, weekly, monthly and special reports."
+  },
+  "corrections": {
+   "descripcion_es": "Registro público de correcciones y archivos, con el valor anterior, el nuevo y el motivo.",
+   "descripcion_en": "Public log of corrections and archivals, with the previous value, the new one and the reason."
   }
  },
  "variables": [
@@ -548,29 +552,57 @@
    "conjunto": "reports",
    "variable": "id",
    "tipo": "texto",
-   "descripcion_es": "Identificador NW-REP-TEMA-AÑO-SEMANA.",
-   "descripcion_en": "Identifier NW-REP-TOPIC-YEAR-WEEK."
+   "descripcion_es": "Identificador: NW-REP-DIA-AAAA-MM-DD, NW-REP-GUY-AAAA-Wss, NW-REP-MES-AAAA-MM o NW-REP-ESP-AAAA-NNNN.",
+   "descripcion_en": "Identifier: NW-REP-DIA-YYYY-MM-DD, NW-REP-GUY-YYYY-Www, NW-REP-MES-YYYY-MM or NW-REP-ESP-YYYY-NNNN."
   },
   {
    "conjunto": "reports",
    "variable": "tipo",
    "tipo": "categoría",
-   "descripcion_es": "semanal, mensual o especial.",
-   "descripcion_en": "weekly, monthly or special."
+   "descripcion_es": "diario, semanal, mensual o especial.",
+   "descripcion_en": "daily (diario), weekly (semanal), monthly (mensual) or special (especial)."
   },
   {
    "conjunto": "reports",
-   "variable": "fecha",
+   "variable": "fecha / desde / hasta",
    "tipo": "fecha",
-   "descripcion_es": "Fecha del informe.",
-   "descripcion_en": "Report date."
+   "descripcion_es": "Fecha del informe y periodo que cubre.",
+   "descripcion_en": "Report date and period covered."
   },
   {
    "conjunto": "reports",
-   "variable": "titulo, resumen, puntos (_es / _en)",
+   "variable": "titulo, resumen, puntos, hechos, analisis (_es / _en)",
    "tipo": "texto",
-   "descripcion_es": "Contenido.",
-   "descripcion_en": "Content."
+   "descripcion_es": "Contenido; en los especiales, hechos documentados y análisis van separados.",
+   "descripcion_en": "Content; in special reports, documented facts and analysis are kept separate."
+  },
+  {
+   "conjunto": "reports",
+   "variable": "kpis / kpis_mes_anterior",
+   "tipo": "objeto",
+   "descripcion_es": "Indicadores del periodo (casos, kg, operaciones, países, por vía) y del mes anterior.",
+   "descripcion_en": "Indicators for the period (incidents, kg, operations, countries, by mode) and the previous month."
+  },
+  {
+   "conjunto": "reports",
+   "variable": "incidentes / operaciones",
+   "tipo": "lista de ids",
+   "descripcion_es": "Registros que incluye el informe.",
+   "descripcion_en": "Records included in the report."
+  },
+  {
+   "conjunto": "reports",
+   "variable": "parcial",
+   "tipo": "booleano",
+   "descripcion_es": "El periodo aún no termina.",
+   "descripcion_en": "The period is not over yet."
+  },
+  {
+   "conjunto": "reports",
+   "variable": "automatico",
+   "tipo": "booleano",
+   "descripcion_es": "Generado a partir de los registros publicados.",
+   "descripcion_en": "Generated from published records."
   },
   {
    "conjunto": "reports",
@@ -578,6 +610,55 @@
    "tipo": "lista",
    "descripcion_es": "Fuentes citadas.",
    "descripcion_en": "Cited sources."
+  },
+  {
+   "conjunto": "corrections",
+   "variable": "id",
+   "tipo": "texto",
+   "descripcion_es": "Identificador de la corrección.",
+   "descripcion_en": "Correction identifier."
+  },
+  {
+   "conjunto": "corrections",
+   "variable": "registro",
+   "tipo": "texto",
+   "descripcion_es": "Registro corregido (NW-…).",
+   "descripcion_en": "Corrected record (NW-…)."
+  },
+  {
+   "conjunto": "corrections",
+   "variable": "fecha",
+   "tipo": "fecha",
+   "descripcion_es": "Fecha de la corrección.",
+   "descripcion_en": "Correction date."
+  },
+  {
+   "conjunto": "corrections",
+   "variable": "accion",
+   "tipo": "categoría",
+   "descripcion_es": "corregir o archivar.",
+   "descripcion_en": "corregir (correct) or archivar (archive)."
+  },
+  {
+   "conjunto": "corrections",
+   "variable": "campo / campo_es / campo_en",
+   "tipo": "texto",
+   "descripcion_es": "Dato corregido.",
+   "descripcion_en": "Corrected field."
+  },
+  {
+   "conjunto": "corrections",
+   "variable": "antes / despues_es / despues_en",
+   "tipo": "texto",
+   "descripcion_es": "Valor anterior y nuevo.",
+   "descripcion_en": "Previous and new value."
+  },
+  {
+   "conjunto": "corrections",
+   "variable": "motivo_es / motivo_en",
+   "tipo": "texto",
+   "descripcion_es": "Motivo publicado.",
+   "descripcion_en": "Published reason."
   }
  ]
 }

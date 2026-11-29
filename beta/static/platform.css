@@ -201,4 +201,12 @@ code#perma { word-break: break-all; }
 .dl-row { display: flex; flex-wrap: wrap; gap: var(--s2); margin: var(--s4) 0 var(--s2); }
 .dict { margin-bottom: var(--s2); } .dict summary { cursor: pointer; padding: var(--s2) 0; }
 .api { list-style: none; padding: 0; display: grid; gap: 6px; } .api code { font-size: .82rem; word-break: break-all; }
+/* fase 4: estados editoriales e informes */
+.notice { padding: var(--s3) var(--s4); border-radius: var(--r); border: 1px solid var(--line); border-left: 4px solid var(--warning); background: var(--surface); margin: 0; }
+.notice.arch { border-left-color: var(--critical); }
+.notice.corr { border-left-color: var(--accent); }
+.k-d { font: 500 .78rem/1.3 var(--m); color: var(--secondary); }
+.chips { display: flex; flex-wrap: wrap; gap: var(--s2); margin: 0; }
+.chips .tag { text-decoration: none; }
+.chips .tag:hover { border-color: var(--primary); color: var(--primary); }
 [hidden] { display: none !important; }
