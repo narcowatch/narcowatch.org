@@ -85,11 +85,6 @@ main.wrap { padding-block: var(--s6) var(--s7); }
 .kpi:hover { border-color: var(--primary); }
 .k-n { font-size: .82rem; color: var(--muted); }
 .k-v { font: 500 1.6rem/1.2 var(--m); color: var(--primary); font-variant-numeric: tabular-nums; }
-[data-p] { display: none; }
-body[data-period="90d"] [data-p="90d"], body[data-period="12m"] [data-p="12m"], body[data-period="all"] [data-p="all"] { display: revert; }
-body[data-period="90d"] .kpis[data-p="90d"], body[data-period="12m"] .kpis[data-p="12m"], body[data-period="all"] .kpis[data-p="all"] { display: grid; }
-body[data-period="90d"] tr[data-p="90d"], body[data-period="12m"] tr[data-p="12m"], body[data-period="all"] tr[data-p="all"] { display: table-row; }
-
 .map-wrap { background: var(--sea); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; aspect-ratio: 8 / 5; max-width: 100%; }
 .map-wrap.small { align-self: start; }
 .map-svg { display: block; width: 100%; height: 100%; }
@@ -138,7 +133,7 @@ details.alt { margin-top: var(--s2); } details.alt summary { cursor: pointer; co
 .filters label { display: grid; gap: 4px; font-size: .8rem; color: var(--muted); }
 .filters .wide { grid-column: span 2; }
 .filters select, .filters input { font: inherit; font-size: .9rem; color: var(--ink); padding: 7px 8px; border: 1px solid var(--line); border-radius: var(--r); background: #fff; min-width: 0; width: 100%; }
-.f-status { margin: var(--s3) 0; font-size: .9rem; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.f-status { min-height: 1.7em; margin: var(--s3) 0; font-size: .9rem; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .f-status [data-count] { font-weight: 600; }
 .chip { font: .8rem var(--f); padding: 3px 8px; border-radius: 999px; border: 1px solid var(--accent); background: #E8F4F4; color: var(--accent-ink); cursor: pointer; }
 .tbl { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); }
@@ -182,3 +177,4 @@ code#perma { word-break: break-all; }
   .hdr, .nav, .ftr, .beta, .noprint, .skip, .search { display: none !important; }
   body { background: #fff; } .record { border: 0; padding: 0; } a { color: inherit; }
 }
+[hidden] { display: none !important; }

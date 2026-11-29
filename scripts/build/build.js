@@ -132,7 +132,7 @@ function mapSvg(L, opts = {}) {
     INC.filter((r) => r.cuenta_en_estadisticas && r.cantidad != null && inPeriod(r.fecha_evento, p)).forEach((r) => { by[r.iso3] = (by[r.iso3] || 0) + r.cantidad; });
     const max = Math.max(1, ...Object.values(INC.filter((r) => r.cantidad != null).reduce((a, r) => { a[r.iso3] = (a[r.iso3] || 0) + r.cantidad; return a; }, {})));
     const rs = d3.scaleSqrt().domain([0, max]).range([0, 44]);
-    bubbles += `<g data-p="${p}">` + Object.entries(by).filter(([i]) => CBY[i]?.centroide).sort((a, b) => b[1] - a[1]).map(([i, kg]) => {
+    bubbles += `<g data-p="${p}"${p === 'all' ? '' : ' display="none"'}>` + Object.entries(by).filter(([i]) => CBY[i]?.centroide).sort((a, b) => b[1] - a[1]).map(([i, kg]) => {
       const [cx, cy] = proj(CBY[i].centroide);
       return `<a href="${u(L, `/countries/${CBY[i].slug}/`)}"><circle class="bub" cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${Math.max(5, rs(kg)).toFixed(1)}"><title>${esc(`${cByIso(L, i)}: ${nf(L, kg)} kg`)}</title></circle></a>`;
     }).join('') + '</g>';
@@ -182,9 +182,9 @@ function pageHome(L) {
     const val = kg.reduce((s, r) => s + r.cantidad * priceOf(r.destino), 0);
     const from = periodStart(p); const q = from ? `?desde=${iso10(from)}` : '';
     const k = (name, v, href) => `<a class="kpi" href="${href}"><span class="k-n">${esc(name)}</span><span class="k-v">${v}</span></a>`;
-    return `<div class="kpis" data-p="${p}">${k(T.k_kg, `${nf(L, kg.reduce((s, r) => s + r.cantidad, 0))}&nbsp;kg`, u(L, `/incidents/${q}`))}${k(T.k_cases, nf(L, inc.length), u(L, `/incidents/${q}`))}${k(T.k_ops, nf(L, ops.length), u(L, `/operations/${q}`))}${k(T.k_countries, nf(L, cs.size), u(L, '/countries/'))}${k(T.k_value, kg.length ? usdShort(L, val) : '—', u(L, '/analysis/#valor'))}</div>`;
+    return `<div class="kpis" data-p="${p}"${p === 'all' ? '' : ' hidden'}>${k(T.k_kg, `${nf(L, kg.reduce((s, r) => s + r.cantidad, 0))}&nbsp;kg`, u(L, `/incidents/${q}`))}${k(T.k_cases, nf(L, inc.length), u(L, `/incidents/${q}`))}${k(T.k_ops, nf(L, ops.length), u(L, `/operations/${q}`))}${k(T.k_countries, nf(L, cs.size), u(L, '/countries/'))}${k(T.k_value, kg.length ? usdShort(L, val) : '—', u(L, '/analysis/#valor'))}</div>`;
   };
-  const tableRows = (p) => { const by = {}; INC.filter((r) => r.cuenta_en_estadisticas && r.cantidad != null && inPeriod(r.fecha_evento, p)).forEach((r) => { by[r.iso3] = (by[r.iso3] || 0) + r.cantidad; }); return Object.entries(by).sort((a, b) => b[1] - a[1]).map(([i, kg]) => `<tr data-p="${p}"><td><a href="${u(L, `/countries/${CBY[i].slug}/`)}">${esc(cByIso(L, i))}</a></td><td class="num">${nf(L, kg)} kg</td></tr>`).join(''); };
+  const tableRows = (p) => { const by = {}; INC.filter((r) => r.cuenta_en_estadisticas && r.cantidad != null && inPeriod(r.fecha_evento, p)).forEach((r) => { by[r.iso3] = (by[r.iso3] || 0) + r.cantidad; }); return Object.entries(by).sort((a, b) => b[1] - a[1]).map(([i, kg]) => `<tr data-p="${p}"${p === 'all' ? '' : ' hidden'}><td><a href="${u(L, `/countries/${CBY[i].slug}/`)}">${esc(cByIso(L, i))}</a></td><td class="num">${nf(L, kg)} kg</td></tr>`).join(''); };
   const latest = latestItems(L).slice(0, 6).map((x) => latestLi(L, x)).join('');
   const ctry = CTRY.filter((c) => c.centroide).map((c) => { const n = INC.filter((r) => r.iso3 === c.iso3).length; return `<li><a href="${u(L, `/countries/${c.slug}/`)}"><b>${esc(L === 'es' ? c.nombre_es : c.nombre_en)}</b><span>${n} ${esc(n === 1 ? (L === 'es' ? 'caso' : 'incident') : S[L].types.incident.toLowerCase())}</span></a></li>`; }).join('');
   const rep = REPS.slice().sort((a, b) => b.fecha.localeCompare(a.fecha)).slice(0, 2).map((r) => `<li><span class="tag">${esc(T.rep_weekly)}</span> <a href="${u(L, `/reports/${r.id}/`)}">${esc(loc(r, 'titulo', L))}</a> <span class="dim">${esc(fmtDate(L, r.fecha))}</span></li>`).join('')
@@ -215,7 +215,7 @@ function pageHome(L) {
   return layout(L, { path: '/', section: '/', body, jsonld: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'NarcoWatch', url: SITE + '/', inLanguage: L } });
 }
 
-function filterForm(L, kinds) {
+function filterForm(L, kinds, count) {
   const T = S[L];
   const opt = (vals, lab) => `<option value="">${esc(T.all)}</option>` + vals.map((v) => `<option value="${esc(v)}">${esc(lab ? lab(v) : v)}</option>`).join('');
   const regions = [...new Set(INC.map((r) => r.region))].sort();
@@ -236,7 +236,7 @@ function filterForm(L, kinds) {
     q: `<label class="wide">${esc(T.f_q)}<input type="search" name="q" autocomplete="off"></label>`,
   };
   return `<form class="filters" data-filter-form aria-label="${esc(T.filters)}" onsubmit="return false">${kinds.map((k) => f[k]).join('')}<button type="reset" class="btn-sec" data-reset>${esc(T.reset)}</button></form>
-<div class="f-status" aria-live="polite"><span data-count></span> <span data-active></span></div>`;
+<div class="f-status" aria-live="polite"><span data-count>${count || ''}</span> <span data-active></span></div>`;
 }
 
 function pageIncidents(L) {
@@ -244,7 +244,7 @@ function pageIncidents(L) {
   const rows = INC.slice().sort((a, b) => (toDate(b.fecha_evento) || 0) - (toDate(a.fecha_evento) || 0));
   const csv = rows.map((r) => ({ id: r.id, fecha_evento: r.fecha_evento, fecha_publicacion: r.fecha_publicacion, pais: cName(L, r.pais), region: r.region, modalidad: T.modes[r.modalidad], categoria: T.cat[r.categoria], sustancia: T.substances[r.sustancia], cantidad: r.cantidad, unidad: r.unidad, destino: r.destino, titulo: loc(r, 'titulo', L), verificacion: T.verif[r.verificacion], fuentes: r.fuentes.map((s) => SRC[s]?.url).join(' '), url: `${SITE}/${L}/incidents/${r.id}/` }));
   const body = `<h1 class="h1">${esc(T.inc_h)}</h1><p class="lead">${esc(T.inc_intro)}</p>
-${filterForm(L, ['desde', 'hasta', 'pais', 'region', 'modo', 'sustancia', 'tipo', 'inst', 'fuente', 'verif', 'q'])}
+${filterForm(L, ['desde', 'hasta', 'pais', 'region', 'modo', 'sustancia', 'tipo', 'inst', 'fuente', 'verif', 'q'], T.results(rows.length, rows.length))}
 <p><button type="button" class="btn-sec" data-dl="incidentes">${esc(T.download_view)}</button></p>
 <div class="tbl"><table data-filter-table data-page-size="25"><caption class="sr">${esc(T.inc_h)}</caption><thead><tr><th>${esc(T.col.id)}</th><th>${esc(T.col.event_date)}</th><th>${esc(T.col.country)}</th><th>${esc(T.col.mode)}</th><th>${esc(T.col.title)}</th><th class="num">${esc(T.col.kg)}</th><th>${esc(T.col.verif)}</th></tr></thead><tbody>${rows.map((r) => incRow(L, r)).join('')}</tbody></table></div>
 <p class="empty" data-empty hidden>${esc(T.none_records)}</p><nav class="pager" data-pager aria-label="pagination"></nav>
@@ -378,7 +378,7 @@ function pageOperations(L) {
 <td class="mono">${esc(o.id)}</td><td class="nowrap">${esc(fmtDate(L, o.fecha))}</td><td><b>${esc(loc(o, 'nombre', L))}</b><br><span class="dim">${esc(loc(o, 'zona', L))}</span><p>${esc(loc(o, 'resultados', L))}</p>${o.incidente_relacionado ? `<p class="dim">${esc(T.op_linked)} <a class="mono" href="${u(L, `/incidents/${o.incidente_relacionado}/`)}">${esc(o.incidente_relacionado)}</a>. ${esc(T.op_not_counted)}</p>` : ''}</td><td>${esc(o.paises.map((p) => cName(L, p)).join(', '))}</td><td>${(o[`agencias_${L}`] || o.agencias_es).map((a) => `<span class="tag">${esc(a)}</span>`).join(' ')}</td><td>${modePill(L, o.modalidad)}</td><td class="num">${kgTxt(L, o)}</td><td>${verifBadge(L, o.verificacion)} ${srcBadge(L, st)}<br>${o.fuentes.map((s) => extLink(SRC[s]?.url, SRC[s]?.nombre)).join(', ')}</td></tr>`;
   }).join('');
   const body = `<h1 class="h1">${esc(T.ops_h)}</h1><p class="lead">${esc(T.ops_intro)}</p>
-${filterForm(L, ['desde', 'hasta', 'pais', 'modo', 'inst', 'fuente', 'q'])}
+${filterForm(L, ['desde', 'hasta', 'pais', 'modo', 'inst', 'fuente', 'q'], T.results(rows.length, rows.length))}
 <p><button type="button" class="btn-sec" data-dl="operaciones">${esc(T.download_view)}</button></p>
 <div class="tbl"><table data-filter-table data-page-size="20"><thead><tr><th>${esc(T.col.id)}</th><th>${esc(T.col.date)}</th><th>${esc(T.col.name)}</th><th>${esc(T.col.countries)}</th><th>${esc(T.col.institutions)}</th><th>${esc(T.col.mode)}</th><th class="num">${esc(T.col.kg)}</th><th>${esc(T.col.source)}</th></tr></thead><tbody>${cards}</tbody></table></div>
 <p class="empty" data-empty hidden>${esc(T.none_records)}</p><nav class="pager" data-pager aria-label="pagination"></nav>

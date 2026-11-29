@@ -11,17 +11,24 @@
 
   // ---------- periodo ----------
   const params = new URLSearchParams(location.search);
-  const per = params.get('periodo');
-  if (per && ['90d', '12m', 'all'].includes(per)) document.body.dataset.period = per;
-  $$('[data-period-link]').forEach((a) => {
-    if (a.dataset.periodLink === document.body.dataset.period) a.setAttribute('aria-current', 'true');
-    a.addEventListener('click', (e) => {
-      e.preventDefault(); const p = a.dataset.periodLink; document.body.dataset.period = p;
-      $$('[data-period-link]').forEach((x) => x.toggleAttribute('aria-current', x === a));
-      const q = new URLSearchParams(location.search); if (p === 'all') q.delete('periodo'); else q.set('periodo', p);
-      history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q : ''));
+  function setPeriod(p) {
+    document.body.dataset.period = p;
+    $$('[data-p]').forEach((el) => {
+      const on = el.dataset.p === p;
+      if (el instanceof SVGElement) { if (on) el.removeAttribute('display'); else el.setAttribute('display', 'none'); }
+      else el.hidden = !on;
     });
-  });
+    $$('[data-period-link]').forEach((x) => x.toggleAttribute('aria-current', x.dataset.periodLink === p));
+  }
+  const per = params.get('periodo');
+  if (per && ['90d', '12m', 'all'].includes(per)) setPeriod(per);
+  else $$('[data-period-link="all"]').forEach((a) => a.setAttribute('aria-current', 'true'));
+  $$('[data-period-link]').forEach((a) => a.addEventListener('click', (e) => {
+    e.preventDefault(); const p = a.dataset.periodLink;
+    requestAnimationFrame(() => setPeriod(p));
+    const q = new URLSearchParams(location.search); if (p === 'all') q.delete('periodo'); else q.set('periodo', p);
+    history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q : ''));
+  }));
 
   // ---------- copiar ----------
   $$('[data-copy]').forEach((b) => b.addEventListener('click', async () => {
