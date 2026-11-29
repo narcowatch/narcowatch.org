@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>NarcoWatch · Versión de prueba</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/prueba/plataforma.css">
+</head>
+<body>
+<div class="beta-bar"><div class="wrap" data-t="beta">Versión de prueba del rediseño. No es pública y los buscadores no la indexan.</div></div>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#que" aria-label="NarcoWatch">
+      <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 13h20M13 1.5c4 3.5 4 19.5 0 23M13 1.5c-4 3.5-4 19.5 0 23" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".55"/><circle cx="18" cy="9" r="2.4" fill="var(--accent)"/></svg>
+      <span>NarcoWatch</span>
+    </a>
+    <nav class="qnav" aria-label="Preguntas">
+      <a href="#que"><b>1</b><span data-t="q1s">Qué ocurre</span></a>
+      <a href="#donde"><b>2</b><span data-t="q2s">Dónde</span></a>
+      <a href="#cambios"><b>3</b><span data-t="q3s">Qué cambió</span></a>
+      <a href="#evidencia"><b>4</b><span data-t="q4s">Evidencia</span></a>
+      <a href="#datos"><b>5</b><span data-t="q5s">Datos</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <a href="?lang=es" data-lang="es">ES</a>
+      <a href="?lang=en" data-lang="en">EN</a>
+    </div>
+  </div>
+</header>
+
+<div class="filters-bar">
+  <div class="wrap filters" role="group" aria-label="Filtros">
+    <div class="field">
+      <span class="lbl" data-t="f_mode">Vía</span>
+      <div class="chips" id="chips-modo">
+        <button type="button" data-modo="" data-t="all">Todas</button>
+        <button type="button" data-modo="Aéreo" data-t="m_air">Aérea</button>
+        <button type="button" data-modo="Marítimo" data-t="m_sea">Marítima</button>
+        <button type="button" data-modo="Terrestre" data-t="m_land">Terrestre</button>
+      </div>
+    </div>
+    <div class="field"><label class="lbl" for="f-pais" data-t="f_country">País</label><select id="f-pais"></select></div>
+    <div class="field"><label class="lbl" for="f-anio" data-t="f_year">Año</label><select id="f-anio"></select></div>
+    <button type="button" class="btn" id="f-reset" data-t="reset">Quitar filtros</button>
+    <span class="filter-state" id="filter-state"></span>
+  </div>
+</div>
+
+<main id="main">
+  <!-- 1. Qué está ocurriendo -->
+  <section class="q-sec q-hero" id="que">
+    <div class="wrap">
+      <p class="qlabel"><b>1</b><span data-t="q1">¿Qué está ocurriendo?</span></p>
+      <h1 id="headline">—</h1>
+      <p class="meta"><span data-t="updated">Datos actualizados al</span> <b id="updated">—</b> · <span data-t="independent">Observatorio independiente basado en fuentes abiertas.</span></p>
+      <div class="kpis5" id="kpis"></div>
+      <ul class="readings" id="readings"></ul>
+    </div>
+  </section>
+
+  <!-- 2. Dónde -->
+  <section class="q-sec" id="donde">
+    <div class="wrap">
+      <p class="qlabel"><b>2</b><span data-t="q2">¿Dónde está ocurriendo?</span></p>
+      <div class="where">
+        <div class="where-map">
+          <div class="layers" role="group" aria-label="Capas">
+            <span class="lbl" data-t="layers">Capas</span>
+            <label><input type="checkbox" id="ly-rutas" checked> <span data-t="ly_routes">Rutas</span></label>
+            <label><input type="checkbox" id="ly-vol" checked> <span data-t="ly_volume">Volumen incautado por país</span></label>
+            <label><input type="checkbox" id="ly-pistas" checked> <span data-t="ly_strips">Pistas destruidas</span></label>
+          </div>
+          <div class="map" id="map"></div>
+        </div>
+        <aside class="where-rank">
+          <h2 data-t="rank_h">Países con más cocaína incautada registrada</h2>
+          <p class="note" data-t="rank_note">Toca un país para filtrar toda la página.</p>
+          <ol class="rank" id="rank"></ol>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Qué cambió -->
+  <section class="q-sec" id="cambios">
+    <div class="wrap">
+      <p class="qlabel"><b>3</b><span data-t="q3">¿Qué ha cambiado recientemente?</span></p>
+      <div class="changes">
+        <div>
+          <div class="delta" id="delta"></div>
+          <h2 data-t="feed_h">Últimos registros</h2>
+          <ul class="feed" id="feed"></ul>
+        </div>
+        <aside class="report-card" id="report"></aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Evidencia -->
+  <section class="q-sec" id="evidencia">
+    <div class="wrap">
+      <p class="qlabel"><b>4</b><span data-t="q4">¿Qué evidencia respalda esta información?</span></p>
+      <div class="evidence">
+        <div>
+          <h2 data-t="ev_h">Perfil de las fuentes</h2>
+          <p class="note" data-t="ev_note">Cada registro enlaza a su fuente. Clasificamos la fuente por quién la publica.</p>
+          <div class="evbars" id="evbars"></div>
+          <p class="evflag" id="evflag"></p>
+        </div>
+        <div>
+          <h2 data-t="proc_h">Cómo se verifica</h2>
+          <ol class="process">
+            <li><b data-t="p1t">Búsqueda diaria</b><span data-t="p1d">Una búsqueda automática revisa cada día fuentes abiertas en español, inglés y portugués.</span></li>
+            <li><b data-t="p2t">Propuesta con fuente</b><span data-t="p2d">Solo se propone lo que una fuente concreta documenta. Sin cifra publicada, el dato queda vacío.</span></li>
+            <li><b data-t="p3t">Revisión humana</b><span data-t="p3d">Una persona aprueba o descarta cada propuesta antes de publicarla.</span></li>
+            <li><b data-t="p4t">Publicación trazable</b><span data-t="p4d">Cada dato publicado conserva su enlace, y las dudas sobre cifras se anotan junto al dato.</span></li>
+          </ol>
+          <p class="legend-ev"><span class="ev ev-of" data-t="ev_of">Fuente oficial</span> <span class="ev ev-an" data-t="ev_an">Organismo o centro de análisis</span> <span class="ev ev-pr" data-t="ev_pr">Prensa</span> <span class="ev ev-sum" data-t="ev_sum">Basado en resumen</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Datos -->
+  <section class="q-sec" id="datos">
+    <div class="wrap">
+      <p class="qlabel"><b>5</b><span data-t="q5">¿Cómo consultar, comparar o descargar los datos?</span></p>
+      <h2 data-t="ex_h">Explorar</h2>
+      <div class="ex-tools">
+        <div class="tabs" role="tablist" id="tabs">
+          <button type="button" role="tab" data-tab="casos" data-t="tab_cases">Casos</button>
+          <button type="button" role="tab" data-tab="operaciones" data-t="tab_ops">Operaciones</button>
+          <button type="button" role="tab" data-tab="pistas" data-t="tab_strips">Pistas</button>
+        </div>
+        <input type="search" id="ex-q" data-tp="search_ph" placeholder="Buscar: lugar, institución, palabra…" aria-label="Buscar">
+        <button type="button" class="btn" id="ex-dl" data-t="dl_this">Descargar CSV de esta vista</button>
+      </div>
+      <p class="note" id="ex-count"></p>
+      <div class="tablewrap"><table id="ex-table"><thead></thead><tbody></tbody></table></div>
+
+      <h2 class="mt" data-t="cmp_h">Comparar países</h2>
+      <p class="note" data-t="cmp_note">Elige hasta tres países. Respeta los filtros de vía y año.</p>
+      <div class="chips cmp-chips" id="cmp-chips"></div>
+      <div class="tablewrap"><table id="cmp-table"><thead></thead><tbody></tbody></table></div>
+
+      <h2 class="mt" data-t="dl_h">Descargar todo</h2>
+      <div class="dl-grid" id="dl-grid">
+        <button type="button" class="dl" data-dl="casos"><b data-t="tab_cases">Casos</b><span class="note" data-t="dl_cases_d">Con vía, peso, destino y valor estimado</span></button>
+        <button type="button" class="dl" data-dl="operaciones"><b data-t="tab_ops">Operaciones</b><span class="note" data-t="dl_ops_d">Países, agencias, zona y resultados</span></button>
+        <button type="button" class="dl" data-dl="pistas"><b data-t="tab_strips">Pistas</b><span class="note" data-t="dl_strips_d">Zona, coordenadas y periodo</span></button>
+        <button type="button" class="dl" data-dl="rutas"><b data-t="dl_routes">Rutas</b><span class="note" data-t="dl_routes_d">Origen, destino, vía y tendencia</span></button>
+      </div>
+      <p class="note" data-t="dl_terms">Uso libre citando «NarcoWatch (narcowatch.org)» y la fuente original de cada registro.</p>
+    </div>
+  </section>
+
+  <!-- Análisis -->
+  <section class="q-sec q-analysis" id="analisis">
+    <div class="wrap">
+      <p class="qlabel"><b>+</b><span data-t="an_label">Análisis</span></p>
+      <div class="an-grid">
+        <article class="an-card">
+          <h3 data-t="an_balloon_h">Efecto globo: de Venezuela hacia Guyana y Brasil</h3>
+          <p data-t="an_balloon">Desde septiembre de 2025, la presión de EE.UU. sobre la salida marítima de Venezuela coincide con más vuelos hacia Guyana y Roraima y un corredor nuevo por Amapá vía Surinam. Es una hipótesis apoyada en fuentes, no una medición.</p>
+          <ul class="mini-tl" id="decisions"></ul>
+        </article>
+        <article class="an-card">
+          <h3 data-t="an_value_h">Valor estimado según destino</h3>
+          <p class="big" id="an-value">—</p>
+          <ul class="mini-list" id="an-prices"></ul>
+          <p class="note" id="an-avg"></p>
+        </article>
+        <article class="an-card">
+          <h3 data-t="an_routes_h">Tendencias por vía</h3>
+          <ul class="mini-list" id="an-trends"></ul>
+          <p class="note" data-t="an_routes_note">Según el estado que describen las fuentes para cada ruta.</p>
+        </article>
+      </div>
+      <details class="method">
+        <summary data-t="method_h">Metodología y limitaciones</summary>
+        <ul class="bullets" id="method"></ul>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p><b>NarcoWatch</b> · <span data-t="foot1">Observatorio independiente, sin afiliación a ningún gobierno ni organismo oficial.</span></p>
+    <p class="foot-links"><a href="/privacidad" data-t="privacy">Política de privacidad</a><span>contacto@narcowatch.org</span></p>
+  </div>
+</footer>
+
+<div class="tt" id="tt" hidden></div>
+<script src="/assets/d3.v7.9.0.min.js"></script>
+<script src="/assets/i18n.js"></script>
+<script src="/prueba/textos.js"></script>
+<script src="/prueba/plataforma.js"></script>
+</body>
+</html>
