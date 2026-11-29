@@ -44,3 +44,16 @@ Página principal, mediana de 3 cargas con Playwright/Chromium.
 | Peso transferido | 315 KB | 315 KB | — |
 
 Hallazgos: el CLS no cumple porque el contenido se dibuja con JavaScript después de cargar y empuja el resto de la página. En móvil, redibujar toda la página al cambiar un filtro supera los 200 ms.
+
+## Rendimiento de la beta (fases 1 y 2, 29/11/2026)
+
+Mismo método. Páginas de inicio y de casos de /beta/.
+
+| Métrica | Sitio actual (móvil) | Beta inicio (móvil) | Beta casos (móvil) | Objetivo |
+|---|---|---|---|---|
+| LCP | 2,16 s | 0,66 s | 0,70 s | ≤ 2,5 s |
+| CLS al cargar | 0,521 | 0 | 0,001 | ≤ 0,1 |
+| Respuesta a filtro o periodo | 283 ms | 169 ms | 165 ms | ≤ 200 ms |
+| Peso transferido | 315 KB | 118 KB | 108 KB | — |
+
+El buscador (MiniSearch, 88 KB) y su índice se cargan solo al enfocar el campo de búsqueda.
