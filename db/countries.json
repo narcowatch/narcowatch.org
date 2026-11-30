@@ -2426,5 +2426,77 @@
   "perfil_es": null,
   "perfil_en": null,
   "soberano": null
+ },
+ {
+  "iso3": "ESP",
+  "slug": "spain",
+  "nombre_es": "España",
+  "nombre_en": "Spain",
+  "region": "Europa",
+  "region_en": "Europe",
+  "centroide": null,
+  "perfil_es": null,
+  "perfil_en": null,
+  "soberano": null
+ },
+ {
+  "iso3": "PER",
+  "slug": "peru",
+  "nombre_es": "Perú",
+  "nombre_en": "Peru",
+  "region": "Sudamérica",
+  "region_en": "South America",
+  "centroide": null,
+  "perfil_es": null,
+  "perfil_en": null,
+  "soberano": null
+ },
+ {
+  "iso3": "BOL",
+  "slug": "bolivia",
+  "nombre_es": "Bolivia",
+  "nombre_en": "Bolivia",
+  "region": "Sudamérica",
+  "region_en": "South America",
+  "centroide": null,
+  "perfil_es": null,
+  "perfil_en": null,
+  "soberano": null
+ },
+ {
+  "iso3": "ARG",
+  "slug": "argentina",
+  "nombre_es": "Argentina",
+  "nombre_en": "Argentina",
+  "region": "Sudamérica",
+  "region_en": "South America",
+  "centroide": null,
+  "perfil_es": null,
+  "perfil_en": null,
+  "soberano": null
+ },
+ {
+  "iso3": "CHL",
+  "slug": "chile",
+  "nombre_es": "Chile",
+  "nombre_en": "Chile",
+  "region": "Sudamérica",
+  "region_en": "South America",
+  "centroide": null,
+  "perfil_es": null,
+  "perfil_en": null,
+  "soberano": null
+ },
+ {
+  "iso3": "PRY",
+  "slug": "paraguay",
+  "nombre_es": "Paraguay",
+  "nombre_en": "Paraguay",
+  "region": "Sudamérica",
+  "region_en": "South America",
+  "centroide": null,
+  "perfil_es": null,
+  "perfil_en": null,
+  "soberano": null
  }
 ]

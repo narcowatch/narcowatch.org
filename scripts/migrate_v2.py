@@ -86,6 +86,12 @@ COUNTRIES = [
     ('Francia', 'France', 'FRA', 'france', 'Europa', None),
     ('Reino Unido', 'United Kingdom', 'GBR', 'united-kingdom', 'Europa', None),
     ('Rusia', 'Russia', 'RUS', 'russia', 'Europa', None),
+    ('España', 'Spain', 'ESP', 'spain', 'Europa', None),
+    ('Perú', 'Peru', 'PER', 'peru', 'Sudamérica', None),
+    ('Bolivia', 'Bolivia', 'BOL', 'bolivia', 'Sudamérica', None),
+    ('Argentina', 'Argentina', 'ARG', 'argentina', 'Sudamérica', None),
+    ('Chile', 'Chile', 'CHL', 'chile', 'Sudamérica', None),
+    ('Paraguay', 'Paraguay', 'PRY', 'paraguay', 'Sudamérica', None),
 ]
 REGION_EN = {'Guayanas': 'The Guianas', 'Sudamérica': 'South America', 'Centroamérica': 'Central America', 'Caribe': 'Caribbean', 'Norteamérica': 'North America', 'Europa': 'Europe'}
 BY_NAME = {c[0]: c for c in COUNTRIES}
@@ -145,7 +151,7 @@ def find_orgs(*texts):
 
 
 # ---------------- fuentes ----------------
-OFICIAL = re.compile(r'(gov\.ky|ondcp|osac\.gov|laws\.gov\.ag|treaties\.un\.org|ttparliament|fgr\.gob\.sv|cla\.org\.jm|jis\.gov\.jm|mirex\.gob|minpre\.gob|\.go\.cr|bco\.wimp\.bz|agm\.gov\.bz|senat\.fr|assemblee-nationale\.fr|cbvs\.sr|sris\.sr|\.gov(\.|/|$)|\.gob(\.|/|$)|\.mil(\.|/|$)|dea\.gov|ice\.gov|treasury\.gov|southcom|agn\.gt|agenciagov|agenciabrasil|canu\.gov)', re.I)
+OFICIAL = re.compile(r'(gao\.gov|corteconstitucional|senafront|inteligencia\.mil|suin-juriscol|secretariasenado|dsca\.mil|gov\.ky|ondcp|osac\.gov|laws\.gov\.ag|treaties\.un\.org|ttparliament|fgr\.gob\.sv|cla\.org\.jm|jis\.gov\.jm|mirex\.gob|minpre\.gob|\.go\.cr|bco\.wimp\.bz|agm\.gov\.bz|senat\.fr|assemblee-nationale\.fr|cbvs\.sr|sris\.sr|\.gov(\.|/|$)|\.gob(\.|/|$)|\.mil(\.|/|$)|dea\.gov|ice\.gov|treasury\.gov|southcom|agn\.gt|agenciagov|agenciabrasil|canu\.gov)', re.I)
 ANALISIS = re.compile(r'(insightcrime|csis\.org|capacity4dev|ocindex|news\.un\.org|occrp|crisisgroup|coha\.org|unav\.edu|researchgate|transformdrugs|wola\.org|cato\.org|csis\.org|oas\.org|fatf-gafi|cfatf|globalinitiative|unodc|africacenter|bisi\.org|acleddata|justsecurity|cimcon\.armada)', re.I)
 sources = {}
 

@@ -1279,5 +1279,346 @@
     "u": "https://2009-2017.state.gov/j/inl/rls/nrcrpt/2016/vol1/253255.htm"
    }
   ]
+ },
+ {
+  "clave": "usa-col-abd-2003",
+  "tipo": "bilateral",
+  "partes": [
+   "USA",
+   "COL"
+  ],
+  "materias": [
+   "interdiccion_maritima",
+   "informacion"
+  ],
+  "titulo_es": "Programa de Negación del Puente Aéreo (Air Bridge Denial, ABD)",
+  "titulo_en": "Air Bridge Denial (ABD) programme",
+  "firma": "2003-08",
+  "vigor": "2003-08",
+  "estado": "vigente_sin_confirmar",
+  "ultimo_registro": "2010",
+  "resumen_es": "Programa de interceptación de aeronaves sospechosas de narcotráfico, que puede llegar al derribo como último recurso. Se suspendió en abril de 2001, después de que la Fuerza Aérea de Perú derribara por error un avión civil en un programa similar y murieran dos ciudadanos estadounidenses. Colombia y EE.UU. lo reanudaron en agosto de 2003 mediante una carta de acuerdo con nuevas salvaguardas. Según la Oficina de Rendición de Cuentas de EE.UU. (GAO), entre octubre de 2003 y julio de 2005 la Fuerza Aérea colombiana localizó solo 48 de unas 390 trazas sospechosas, y en 2010 el organismo concluyó que su efecto sobre el narcotráfico era difícil de evaluar. Según Diálogo Américas, la Fuerza Aérea colombiana y el Comando Sur actualizaron después sus protocolos.",
+  "resumen_en": "Programme to intercept aircraft suspected of drug trafficking, which can end in a shoot-down as a last resort. It was suspended in April 2001, after Peru's Air Force mistakenly shot down a civilian plane under a similar programme, killing two US citizens. Colombia and the US resumed it in August 2003 through a letter of agreement with new safeguards. According to the US Government Accountability Office (GAO), between October 2003 and July 2005 the Colombian Air Force located only 48 of some 390 suspicious tracks, and in 2010 the GAO concluded its effect on drug trafficking was hard to assess. According to Diálogo Américas, the Colombian Air Force and Southern Command later updated its protocols.",
+  "fuentes": [
+   {
+    "n": "U.S. GAO: GAO-05-970, Air Bridge Denial Program in Colombia Has Implemented New Safeguards, but Its Effect on Drug Trafficking Is Not Clear (2005)",
+    "u": "https://www.gao.gov/assets/a247613.html"
+   },
+   {
+    "n": "U.S. GAO: GAO-05-970 highlights",
+    "u": "https://www.gao.gov/assets/gao-05-970-highlights.pdf"
+   },
+   {
+    "n": "Diálogo Américas: Colombia, US Review Counter Narcotrafficking Air Program",
+    "u": "https://dialogo-americas.com/articles/colombia-us-review-counter-narcotrafficking-air-program/"
+   }
+  ]
+ },
+ {
+  "clave": "usa-col-plan-colombia-2000",
+  "tipo": "programa",
+  "partes": [
+   "USA",
+   "COL"
+  ],
+  "materias": [
+   "cooperacion_policial",
+   "capacitacion"
+  ],
+  "titulo_es": "Plan Colombia",
+  "titulo_en": "Plan Colombia",
+  "firma": "2000-07",
+  "vigor": "2000-07",
+  "estado": "terminado",
+  "ultimo_registro": "2013",
+  "resumen_es": "Estrategia colombiana contra el narcotráfico y los grupos armados con apoyo de EE.UU. En julio de 2000, el Congreso estadounidense aprobó 1.300 millones de dólares para el plan, de los cuales 860 millones eran para Colombia. Según la GAO, hasta 2008 EE.UU. había aportado más de 6.000 millones de dólares. En 2007 Colombia lanzó una fase de consolidación para 2007–2013. El plan como tal concluyó, pero la cooperación continuó bajo otros marcos.",
+  "resumen_en": "Colombian strategy against drug trafficking and armed groups with US support. In July 2000, the US Congress approved $1.3 billion for the plan, of which $860 million was for Colombia. According to the GAO, by 2008 the US had provided more than $6 billion. In 2007 Colombia launched a consolidation phase for 2007–2013. The plan as such ended, but cooperation continued under other frameworks.",
+  "fuentes": [
+   {
+    "n": "U.S. GAO: GAO-09-71, Plan Colombia: Drug Reduction Goals Were Not Fully Met, but Security Has Improved (2008)",
+    "u": "https://www.gao.gov/assets/gao-09-71.pdf"
+   },
+   {
+    "n": "Congressional Research Service: Colombia: Summary and Tables on U.S. Assistance, FY1989-FY2004",
+    "u": "https://www.everycrsreport.com/reports/RS21213.html"
+   }
+  ]
+ },
+ {
+  "clave": "usa-col-defensa-2009",
+  "tipo": "bilateral",
+  "partes": [
+   "USA",
+   "COL"
+  ],
+  "materias": [
+   "cooperacion_policial"
+  ],
+  "titulo_es": "Acuerdo complementario para la cooperación y asistencia técnica en defensa y seguridad",
+  "titulo_en": "Supplemental agreement for cooperation and technical assistance in defence and security",
+  "firma": "2009-10-30",
+  "vigor": null,
+  "estado": "suspendido",
+  "ultimo_registro": "2010",
+  "resumen_es": "Firmado en Bogotá, autorizaba el acceso de militares estadounidenses a siete bases colombianas, también para operaciones antidrogas. En agosto de 2010, la Corte Constitucional (Auto 288 de 2010) lo dejó sin efectos jurídicos: consideró que tenía contenido de tratado y debía pasar por el Congreso y el control de la Corte. No se volvió a tramitar como tratado.",
+  "resumen_en": "Signed in Bogotá, it authorized US military access to seven Colombian bases, including for counter-drug operations. In August 2010, the Constitutional Court (Order 288 of 2010) left it without legal effect: it found the agreement had treaty content and had to go through Congress and the Court's review. It was not resubmitted as a treaty.",
+  "fuentes": [
+   {
+    "n": "Corte Constitucional de Colombia: Auto 288 de 2010",
+    "u": "https://www.corteconstitucional.gov.co/relatoria/autos/2010/a288-10.htm"
+   },
+   {
+    "n": "Corte Constitucional de Colombia: Comunicado n.º 40, 17 de agosto de 2010",
+    "u": "https://www.corteconstitucional.gov.co/comunicados/No.%2040%20Comunicado%2017%20de%20agosto%20de%202010.php"
+   }
+  ]
+ },
+ {
+  "clave": "usa-col-uscap-2012",
+  "tipo": "programa",
+  "partes": [
+   "USA",
+   "COL",
+   "CRI",
+   "DOM",
+   "SLV",
+   "GTM",
+   "HND",
+   "PAN"
+  ],
+  "materias": [
+   "capacitacion",
+   "cooperacion_policial"
+  ],
+  "titulo_es": "Plan de Acción EE.UU.–Colombia de Cooperación en Seguridad Regional (USCAP)",
+  "titulo_en": "US–Colombia Action Plan on Regional Security Cooperation (USCAP)",
+  "firma": "2012-04",
+  "vigor": null,
+  "estado": "vigente_sin_confirmar",
+  "ultimo_registro": "2019",
+  "resumen_es": "Anunciado por los presidentes Barack Obama y Juan Manuel Santos en la Cumbre de las Américas de 2012 y renovado en 2014. Las fuerzas militares y la Policía de Colombia capacitan a personal de seguridad de Centroamérica y el Caribe con financiación de EE.UU. Según el Servicio de Investigación del Congreso de EE.UU., en 2017 se capacitó a 5.109 personas de Costa Rica, República Dominicana, El Salvador, Guatemala, Honduras y Panamá, la mayoría por la Policía Nacional de Colombia.",
+  "resumen_en": "Announced by Presidents Barack Obama and Juan Manuel Santos at the 2012 Summit of the Americas and renewed in 2014. Colombia's military and police train security personnel from Central America and the Caribbean with US funding. According to the US Congressional Research Service, 5,109 personnel from Costa Rica, the Dominican Republic, El Salvador, Guatemala, Honduras and Panama were trained in 2017, mostly by the Colombian National Police.",
+  "fuentes": [
+   {
+    "n": "Congressional Research Service: Colombia: Background and U.S. Relations (R43813)",
+    "u": "https://www.everycrsreport.com/reports/R43813.html"
+   },
+   {
+    "n": "U.S. Department of State: INL, Colombia summary",
+    "u": "https://2017-2021.state.gov/bureau-of-international-narcotics-and-law-enforcement-affairs-work-by-country/colombia-summary/"
+   },
+   {
+    "n": "DSCA: Section 335, training program conducted by Colombia under the United States-Colombia Action Plan for Regional Security",
+    "u": "https://samm.dsca.mil/program/S335"
+   },
+   {
+    "n": "La Tercera: Colombia y EE.UU. renuevan cooperación de seguridad para Centroamérica y el Caribe (2014)",
+    "u": "https://www.latercera.com/noticia/colombia-y-eeuu-renuevan-cooperacion-de-seguridad-para-centroamerica-y-el-caribe/"
+   }
+  ]
+ },
+ {
+  "clave": "col-pan-combifron",
+  "tipo": "bilateral",
+  "partes": [
+   "COL",
+   "PAN"
+  ],
+  "materias": [
+   "cooperacion_policial",
+   "informacion"
+  ],
+  "titulo_es": "Comisión Binacional Fronteriza Colombia–Panamá (COMBIFRON)",
+  "titulo_en": "Colombia–Panama Binational Border Commission (COMBIFRON)",
+  "firma": null,
+  "vigor": null,
+  "estado": "vigente",
+  "ultimo_registro": "2026",
+  "resumen_es": "Mecanismo permanente de coordinación entre las fuerzas militares y policiales de Colombia y el Servicio Nacional de Fronteras de Panamá (SENAFRONT). En una de sus reuniones, en Cartagena, acordaron una estrategia contra el Clan del Golfo en Colombia y otros grupos en territorio panameño, con intercambio de información en tiempo real y operaciones simultáneas en la frontera. Su XXIX reunión se celebró en Ciudad de Panamá en abril de 2026.",
+  "resumen_en": "Standing coordination mechanism between Colombia's military and police and Panama's National Border Service (SENAFRONT). At one of its meetings, in Cartagena, they agreed on a strategy against the Gulf Clan in Colombia and other groups in Panamanian territory, with real-time information sharing and simultaneous border operations. Its 29th meeting was held in Panama City in April 2026.",
+  "fuentes": [
+   {
+    "n": "SENAFRONT: Panamá y Colombia buscan fortalecer la seguridad en la frontera",
+    "u": "https://www.senafront.gob.pa/panama-y-colombia-buscan-fortalecer-la-seguridad-en-la-frontera/"
+   },
+   {
+    "n": "Infobae: Panamá y Colombia afinan estrategia en el Darién frente a amenazas transnacionales (Apr 2026)",
+    "u": "https://www.infobae.com/panama/2026/04/15/panama-y-colombia-afinan-estrategia-en-el-darien-frente-a-amenazas-transnacionales/"
+   },
+   {
+    "n": "La Nación (Colombia): Colombia y Panamá lanzan estrategia de seguridad para combatir a estructuras criminales",
+    "u": "https://www.lanacion.com.co/colombia-y-panama-lanzan-estrategia-de-seguridad-para-combatir-a-estructuras-criminales/"
+   }
+  ]
+ },
+ {
+  "clave": "col-ecu-plan-operativo-2023",
+  "tipo": "bilateral",
+  "partes": [
+   "COL",
+   "ECU"
+  ],
+  "materias": [
+   "cooperacion_policial",
+   "informacion"
+  ],
+  "titulo_es": "Plan Operativo Binacional Colombia–Ecuador 2023",
+  "titulo_en": "Colombia–Ecuador Binational Operational Plan 2023",
+  "firma": "2023-07-26",
+  "vigor": null,
+  "estado": "vigente_sin_confirmar",
+  "ultimo_registro": "2023",
+  "resumen_es": "Firmado en Bogotá en el marco de la Comisión Binacional Fronteriza (COMBIFRON). Busca combatir en la frontera el narcotráfico, los grupos armados ilegales, el contrabando, el lavado de activos, la migración irregular y la minería ilegal. No se encontraron planes posteriores publicados.",
+  "resumen_en": "Signed in Bogotá under the Binational Border Commission (COMBIFRON). It aims to combat drug trafficking, illegal armed groups, smuggling, money laundering, irregular migration and illegal mining along the border. No later published plans were found.",
+  "fuentes": [
+   {
+    "n": "El Nuevo Siglo: Colombia y Ecuador firman acuerdo para seguridad fronteriza (Jul 2023)",
+    "u": "https://www.elnuevosiglo.com.co/articulos/07-26-2023-colombia-y-ecuador-firman-acuerdo-para-seguridad-fronteriza"
+   },
+   {
+    "n": "La Hora (Ecuador): Colombia y Ecuador firman un Plan Operativo para fortalecer la seguridad en la frontera",
+    "u": "https://www.lahora.com.ec/pais/colombia-ecuador-acuerdo-combate-narcotrafico-mineria-migracion/"
+   },
+   {
+    "n": "Inteligencia Militar de Ecuador: COMBIFRON Ecuador–Colombia–Perú, antecedentes",
+    "u": "https://www.inteligencia.mil.ec/antecedentes-origen"
+   }
+  ]
+ },
+ {
+  "clave": "col-per-combifron",
+  "tipo": "bilateral",
+  "partes": [
+   "COL",
+   "PER"
+  ],
+  "materias": [
+   "cooperacion_policial",
+   "informacion"
+  ],
+  "titulo_es": "Comisión Binacional Fronteriza Colombia–Perú (COMBIFRON)",
+  "titulo_en": "Colombia–Peru Binational Border Commission (COMBIFRON)",
+  "firma": null,
+  "vigor": null,
+  "estado": "vigente",
+  "ultimo_registro": "2022",
+  "resumen_es": "Mecanismo de confianza mutua entre las Fuerzas Armadas de ambos países, que planifica operaciones conjuntas contra el narcotráfico en la frontera amazónica, incluido el control de los 117 kilómetros de frontera fluvial en el río Amazonas. En noviembre de 2022 celebró su XXVIII reunión ordinaria. Con Ecuador, estos mecanismos evolucionan hacia una coordinación trinacional en la triple frontera.",
+  "resumen_en": "Mutual confidence mechanism between the two countries' armed forces, which plans joint counter-drug operations on the Amazon border, including control of the 117-kilometre river border on the Amazon. In November 2022 it held its 28th ordinary meeting. With Ecuador, these mechanisms are evolving into trinational coordination at the tri-border area.",
+  "fuentes": [
+   {
+    "n": "Zona Militar: Finaliza la XXVIII reunión ordinaria de la Comisión Binacional Fronteriza COMBIFRON (Nov 2022)",
+    "u": "https://www.zona-militar.com/2022/11/04/finaliza-la-xxviii-reunion-ordinaria-de-la-comision-binacional-fronteriza-combifron/"
+   },
+   {
+    "n": "Defensa.com: Colombia y Perú inician la operación binacional COMBIFRON",
+    "u": "https://www.defensa.com/colombia/colombia-peru-inician-operacion-binacional-combifron"
+   },
+   {
+    "n": "Agencia de Periodismo Investigativo: Colombia, Ecuador y Perú alistan ofensiva conjunta en la triple frontera",
+    "u": "https://www.agenciapi.co/noticia/justicia/colombia-ecuador-y-peru-alistan-ofensiva-conjunta-en-la-triple-frontera"
+   }
+  ]
+ },
+ {
+  "clave": "escudo-americas-2026",
+  "tipo": "multilateral",
+  "partes": [
+   "USA",
+   "ARG",
+   "BOL",
+   "CHL",
+   "COL",
+   "CRI",
+   "DOM",
+   "ECU",
+   "SLV",
+   "GUY",
+   "HND",
+   "PAN",
+   "PRY",
+   "PER",
+   "TTO"
+  ],
+  "materias": [
+   "cooperacion_policial",
+   "crimen_organizado"
+  ],
+  "titulo_es": "Escudo de las Américas: Declaración Conjunta sobre la Defensa de la Soberanía Hemisférica",
+  "titulo_en": "Shield of the Americas: Joint Declaration on the Defence of Hemispheric Sovereignty",
+  "firma": "2026-09-22",
+  "vigor": null,
+  "estado": "vigente",
+  "ultimo_registro": "2026",
+  "resumen_es": "Declaración política de 15 gobiernos con tres áreas de cooperación: economía, seguridad y coordinación multilateral. Su primera acción conjunta apunta a 24 organizaciones calificadas de narcoterroristas, entre ellas el Tren de Aragua, con sanciones, congelamiento de activos y restricciones migratorias. Su aplicación queda sujeta a la legislación de cada Estado. Es una declaración, no un tratado ratificado.",
+  "resumen_en": "Political declaration by 15 governments with three areas of cooperation: economy, security and multilateral coordination. Its first joint action targets 24 organizations labelled narco-terrorist, including Tren de Aragua, with sanctions, asset freezes and migration restrictions. Its application is subject to each State's law. It is a declaration, not a ratified treaty.",
+  "fuentes": [
+   {
+    "n": "Canal 9 (Chile): Escudo de las Américas, el documento completo (Sep 2026)",
+    "u": "https://www.canal9.cl/episodios/2026/09/28/escudo-de-las-americas-el-documento-completo-que-firmo-chile-junto-a-otros-14-paises"
+   },
+   {
+    "n": "Acento: RD suscribe declaración con EE.UU. y otros 13 países contra 24 grupos narcoterroristas",
+    "u": "https://acento.com.do/actualidad/rd-suscribe-declaracion-con-ee-uu-y-otros-13-paises-para-coordinar-acciones-contra-24-grupos-narcoterroristas-9758694.html"
+   },
+   {
+    "n": "Martí Noticias: Países del Escudo de las Américas acuerdan sanciones conjuntas contra 24 bandas narcoterroristas",
+    "u": "https://www.martinoticias.com/a/pa%C3%ADses-del-escudo-de-las-am%C3%A9ricas-acuerdan-sanciones-conjuntas-contra-24-bandas-narcoterroristas/480392.html"
+   }
+  ]
+ },
+ {
+  "clave": "lara-bonilla-1986",
+  "tipo": "multilateral",
+  "partes": [
+   "COL",
+   "ECU",
+   "PER",
+   "BOL",
+   "VEN"
+  ],
+  "materias": [
+   "fiscalizacion",
+   "cooperacion_policial"
+  ],
+  "titulo_es": "Convenio Rodrigo Lara Bonilla",
+  "titulo_en": "Rodrigo Lara Bonilla Convention",
+  "firma": "1986",
+  "vigor": null,
+  "estado": "vigente_sin_confirmar",
+  "ultimo_registro": "2026",
+  "resumen_es": "Adoptado en Lima en 1986 por los países del Acuerdo de Cartagena (Pacto Andino) para cooperar contra el narcotráfico. Colombia lo aprobó por la Ley 58 de 1987, que el sistema oficial de normas colombiano registra como vigente. Venezuela se retiró de la Comunidad Andina en 2006, por lo que su situación respecto del convenio es incierta.",
+  "resumen_en": "Adopted in Lima in 1986 by the countries of the Cartagena Agreement (Andean Pact) to cooperate against drug trafficking. Colombia approved it by Law 58 of 1987, which Colombia's official legal database lists as in force. Venezuela left the Andean Community in 2006, so its status under the convention is uncertain.",
+  "fuentes": [
+   {
+    "n": "SUIN-Juriscol (Colombia): Ley 58 de 1987",
+    "u": "https://www.suin-juriscol.gov.co/viewDocument.asp?ruta=Leyes/1610662"
+   }
+  ]
+ },
+ {
+  "clave": "col-esp-1998",
+  "tipo": "bilateral",
+  "partes": [
+   "COL",
+   "ESP"
+  ],
+  "materias": [
+   "fiscalizacion",
+   "cooperacion_policial"
+  ],
+  "titulo_es": "Acuerdo Colombia–España sobre cooperación en prevención del uso indebido y control del tráfico ilícito de estupefacientes",
+  "titulo_en": "Colombia–Spain agreement on cooperation in preventing drug misuse and controlling illicit trafficking",
+  "firma": "1998",
+  "vigor": null,
+  "estado": "vigente_sin_confirmar",
+  "ultimo_registro": "2001",
+  "resumen_es": "Firmado en 1998. La Corte Constitucional de Colombia lo declaró conforme a la Constitución (exequible) en la sentencia C-756 de 2001.",
+  "resumen_en": "Signed in 1998. Colombia's Constitutional Court found it constitutional in ruling C-756 of 2001.",
+  "fuentes": [
+   {
+    "n": "Secretaría del Senado (Colombia): Sentencia C-756 de 2001",
+    "u": "http://www.secretariasenado.gov.co/senado/basedoc/c-756_2001.html"
+   }
+  ]
  }
 ]
