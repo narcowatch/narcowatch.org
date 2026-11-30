@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.11.30",
-  "generado": "2026-11-30T15:32:24.998Z",
+  "generado": "2026-11-30T15:59:00.185Z",
   "cobertura": [
    "2024-03",
    "2026-11"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "agreements",
-  "registros": 37
+  "registros": 47
  },
  "data": [
   {
@@ -81,6 +81,37 @@
    "fuentes": [
     "S-a68c6da7d8",
     "S-d6eca3a5f8"
+   ]
+  },
+  {
+   "id": "NW-AC-1996-0002",
+   "clave": "rss-tratado-1996",
+   "tipo": "multilateral",
+   "partes": [
+    "ATG",
+    "BRB",
+    "DMA",
+    "GRD",
+    "KNA",
+    "LCA",
+    "VCT"
+   ],
+   "materias": [
+    "cooperacion_policial",
+    "interdiccion_maritima"
+   ],
+   "titulo_es": "Tratado del Sistema de Seguridad Regional (RSS)",
+   "titulo_en": "Treaty establishing the Regional Security System (RSS)",
+   "firma": "1996",
+   "vigor": null,
+   "estado": "vigente",
+   "ultimo_registro": "2024",
+   "ratificaciones": {},
+   "resumen_es": "El RSS nació de un memorando de entendimiento de 1982 y se convirtió en tratado en 1996. Coordina a las fuerzas de seguridad de los siete Estados del Caribe oriental, incluidas operaciones marítimas antidrogas y de erradicación de marihuana, y opera aviones de patrulla marítima.",
+   "resumen_en": "The RSS grew out of a 1982 memorandum of understanding and became a treaty in 1996. It coordinates the security forces of the seven Eastern Caribbean states, including maritime counter-drug and marijuana eradication operations, and operates maritime patrol aircraft.",
+   "fuentes": [
+    "S-9f12fcc279",
+    "S-a3a4d6504a"
    ]
   },
   {
@@ -249,7 +280,8 @@
    "partes": [
     "USA",
     "BHS",
-    "GBR"
+    "GBR",
+    "TCA"
    ],
    "materias": [
     "interdiccion_maritima",
@@ -343,6 +375,30 @@
    ]
   },
   {
+   "id": "NW-AC-1995-0006",
+   "clave": "usa-lca-maritimo-1995",
+   "tipo": "bilateral",
+   "partes": [
+    "USA",
+    "LCA"
+   ],
+   "materias": [
+    "interdiccion_maritima"
+   ],
+   "titulo_es": "Acuerdo marítimo antidrogas EE.UU.–Santa Lucía",
+   "titulo_en": "US–Saint Lucia maritime counter-drug agreement",
+   "firma": "1995",
+   "vigor": null,
+   "estado": "vigente_sin_confirmar",
+   "ultimo_registro": "2005",
+   "ratificaciones": {},
+   "resumen_es": "Firmado en 1995; una enmienda de 1996 añadió el sobrevuelo.",
+   "resumen_en": "Signed in 1995; a 1996 amendment added overflight.",
+   "fuentes": [
+    "S-b3f14e4db9"
+   ]
+  },
+  {
    "id": "NW-AC-1995-0001",
    "clave": "usa-dom-maritimo-1995",
    "tipo": "bilateral",
@@ -365,6 +421,128 @@
    "fuentes": [
     "S-d400b2e69f",
     "S-84ffac86b7"
+   ]
+  },
+  {
+   "id": "NW-AC-1995-0005",
+   "clave": "usa-kna-maritimo-1995",
+   "tipo": "bilateral",
+   "partes": [
+    "USA",
+    "KNA"
+   ],
+   "materias": [
+    "interdiccion_maritima"
+   ],
+   "titulo_es": "Acuerdo marítimo antidrogas EE.UU.–San Cristóbal y Nieves",
+   "titulo_en": "US–Saint Kitts and Nevis maritime counter-drug agreement",
+   "firma": "1995-04-13",
+   "vigor": "1995-04-13",
+   "estado": "vigente_sin_confirmar",
+   "ultimo_registro": "2005",
+   "ratificaciones": {},
+   "resumen_es": "Firmado en Basseterre; entró en vigor el mismo día.",
+   "resumen_en": "Signed in Basseterre; entered into force the same day.",
+   "fuentes": [
+    "S-d400b2e69f"
+   ]
+  },
+  {
+   "id": "NW-AC-1995-0002",
+   "clave": "usa-atg-maritimo-1995",
+   "tipo": "bilateral",
+   "partes": [
+    "USA",
+    "ATG"
+   ],
+   "materias": [
+    "interdiccion_maritima"
+   ],
+   "titulo_es": "Acuerdo marítimo antidrogas EE.UU.–Antigua y Barbuda",
+   "titulo_en": "US–Antigua and Barbuda maritime counter-drug agreement",
+   "firma": "1995-04-19",
+   "vigor": null,
+   "estado": "vigente_sin_confirmar",
+   "ultimo_registro": "2005",
+   "ratificaciones": {},
+   "resumen_es": "Firmado en 1995 y ampliado en junio de 1996 con un acuerdo de sobrevuelo.",
+   "resumen_en": "Signed in 1995 and expanded in June 1996 with an overflight agreement.",
+   "fuentes": [
+    "S-d400b2e69f",
+    "S-b3f14e4db9"
+   ]
+  },
+  {
+   "id": "NW-AC-1995-0003",
+   "clave": "usa-dma-maritimo-1995",
+   "tipo": "bilateral",
+   "partes": [
+    "USA",
+    "DMA"
+   ],
+   "materias": [
+    "interdiccion_maritima"
+   ],
+   "titulo_es": "Acuerdo marítimo antidrogas EE.UU.–Dominica",
+   "titulo_en": "US–Dominica maritime counter-drug agreement",
+   "firma": "1995-04-19",
+   "vigor": null,
+   "estado": "vigente_sin_confirmar",
+   "ultimo_registro": "2005",
+   "ratificaciones": {},
+   "resumen_es": "No incluye autorización de sobrevuelo. En 1996 ambos países firmaron además tratados de asistencia judicial y de extradición.",
+   "resumen_en": "It does not include overflight authority. In 1996 the two countries also signed mutual legal assistance and extradition treaties.",
+   "fuentes": [
+    "S-d400b2e69f",
+    "S-b3f14e4db9"
+   ]
+  },
+  {
+   "id": "NW-AC-1995-0004",
+   "clave": "usa-grd-maritimo-1995",
+   "tipo": "bilateral",
+   "partes": [
+    "USA",
+    "GRD"
+   ],
+   "materias": [
+    "interdiccion_maritima"
+   ],
+   "titulo_es": "Acuerdo marítimo antidrogas EE.UU.–Granada",
+   "titulo_en": "US–Grenada maritime counter-drug agreement",
+   "firma": "1995-05-16",
+   "vigor": "1995-05-16",
+   "estado": "vigente_sin_confirmar",
+   "ultimo_registro": "2005",
+   "ratificaciones": {},
+   "resumen_es": "Firmado en Saint George's; entró en vigor el mismo día.",
+   "resumen_en": "Signed in St. George's; entered into force the same day.",
+   "fuentes": [
+    "S-d400b2e69f"
+   ]
+  },
+  {
+   "id": "NW-AC-1995-0007",
+   "clave": "usa-vct-maritimo-1995",
+   "tipo": "bilateral",
+   "partes": [
+    "USA",
+    "VCT"
+   ],
+   "materias": [
+    "interdiccion_maritima"
+   ],
+   "titulo_es": "Acuerdo marítimo antidrogas EE.UU.–San Vicente y las Granadinas",
+   "titulo_en": "US–Saint Vincent and the Grenadines maritime counter-drug agreement",
+   "firma": "1995-07-04",
+   "vigor": null,
+   "estado": "vigente_sin_confirmar",
+   "ultimo_registro": "2005",
+   "ratificaciones": {},
+   "resumen_es": "No incluye disposiciones de sobrevuelo.",
+   "resumen_en": "It does not include overflight provisions.",
+   "fuentes": [
+    "S-d400b2e69f"
    ]
   },
   {
@@ -440,6 +618,30 @@
    ]
   },
   {
+   "id": "NW-AC-1997-0004",
+   "clave": "usa-brb-maritimo-1997",
+   "tipo": "bilateral",
+   "partes": [
+    "USA",
+    "BRB"
+   ],
+   "materias": [
+    "interdiccion_maritima"
+   ],
+   "titulo_es": "Acuerdo de cooperación para suprimir el tráfico marítimo ilícito de drogas EE.UU.–Barbados",
+   "titulo_en": "US–Barbados agreement concerning cooperation in suppressing illicit maritime drug trafficking",
+   "firma": "1997-06-25",
+   "vigor": null,
+   "estado": "vigente_sin_confirmar",
+   "ultimo_registro": "2005",
+   "ratificaciones": {},
+   "resumen_es": "Según el Departamento de Estado, completó la serie de acuerdos con los países del Sistema de Seguridad Regional y facilita sus operaciones marítimas conjuntas. Define las aguas de EE.UU. en el Caribe, incluidas las de Puerto Rico y las Islas Vírgenes.",
+   "resumen_en": "According to the State Department, it completed the series of agreements with Regional Security System countries and facilitates their joint maritime operations. It defines US waters in the Caribbean, including those of Puerto Rico and the Virgin Islands.",
+   "fuentes": [
+    "S-06e0f47979"
+   ]
+  },
+  {
    "id": "NW-AC-1997-0003",
    "clave": "usa-hti-maritimo-1997",
    "tipo": "bilateral",
@@ -461,6 +663,34 @@
    "resumen_en": "Signed in Port-au-Prince; it entered into force five years later.",
    "fuentes": [
     "S-d400b2e69f"
+   ]
+  },
+  {
+   "id": "NW-AC-1998-0003",
+   "clave": "usa-gbr-caribe-1998",
+   "tipo": "bilateral",
+   "partes": [
+    "USA",
+    "GBR",
+    "AIA",
+    "VGB",
+    "CYM",
+    "MSR"
+   ],
+   "materias": [
+    "interdiccion_maritima"
+   ],
+   "titulo_es": "Acuerdo EE.UU.–Reino Unido de cooperación marítima y aérea contra el narcotráfico en el Caribe y Bermudas",
+   "titulo_en": "US–UK agreement on maritime and aerial cooperation to suppress illicit trafficking in the Caribbean and Bermuda",
+   "firma": "1998-07-13",
+   "vigor": "2000-10-30",
+   "estado": "vigente",
+   "ultimo_registro": "2025",
+   "ratificaciones": {},
+   "resumen_es": "Cubre las aguas de Anguila, Bermudas, las Islas Vírgenes Británicas, las Islas Caimán y Montserrat. Entró en vigor cuando los territorios aprobaron su legislación de aplicación, y reemplazó un memorando de 1990.",
+   "resumen_en": "It covers the waters of Anguilla, Bermuda, the British Virgin Islands, the Cayman Islands and Montserrat. It entered into force once the territories passed implementing legislation, replacing a 1990 memorandum.",
+   "fuentes": [
+    "S-ff9ed6bf92"
    ]
   },
   {
@@ -659,6 +889,32 @@
    "resumen_en": "Signed in Nassau. It replaced a 1996 shiprider arrangement, which ended the same day.",
    "fuentes": [
     "S-d400b2e69f"
+   ]
+  },
+  {
+   "id": "NW-AC-2016-0001",
+   "clave": "usa-cub-antidrogas-2016",
+   "tipo": "bilateral",
+   "partes": [
+    "USA",
+    "CUB"
+   ],
+   "materias": [
+    "informacion",
+    "cooperacion_policial"
+   ],
+   "titulo_es": "Arreglo de cooperación antidrogas EE.UU.–Cuba",
+   "titulo_en": "US–Cuba counter-narcotics arrangement",
+   "firma": "2016-07",
+   "vigor": null,
+   "estado": "vigente_sin_confirmar",
+   "ultimo_registro": "2017",
+   "ratificaciones": {},
+   "resumen_es": "Estableció la comunicación directa entre la DEA y la Dirección Antidrogas cubana. Antes ya existía intercambio caso por caso de información entre la Guardia Costera de EE.UU. y las autoridades cubanas sobre embarcaciones sospechosas.",
+   "resumen_en": "It established direct communication between the DEA and Cuba's anti-drug directorate. Case-by-case information sharing between the US Coast Guard and Cuban authorities on suspect vessels already existed.",
+   "fuentes": [
+    "S-0c0527434e",
+    "S-2ce691dd29"
    ]
   },
   {

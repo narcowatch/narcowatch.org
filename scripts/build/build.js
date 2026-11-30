@@ -29,9 +29,13 @@ const SRC = Object.fromEntries(SRCS.map((s) => [s.id, s]));
 const ORG = Object.fromEntries(ORGS.map((o) => [o.id, o]));
 // Identidad de cada país: bandera (flag-icons, MIT) y un color de su bandera. Es decorativo: los datos nunca se codifican con estos colores.
 const CID = { GUY: ['gy', '#009E49'], SUR: ['sr', '#B40A2D'], VEN: ['ve', '#F2B800'], COL: ['co', '#003893'], BRA: ['br', '#009739'], ECU: ['ec', '#E8C400'], PAN: ['pa', '#DA121A'],
-  CRI: ['cr', '#002B7F'], HND: ['hn', '#00A3E0'], GTM: ['gt', '#4997D0'], BLZ: ['bz', '#C8102E'], JAM: ['jm', '#1A1A1A'], HTI: ['ht', '#00209F'], DOM: ['do', '#CE1126'], TTO: ['tt', '#DA1A35'], SLV: ['sv', '#0F47AF'], NIC: ['ni', '#3E8ED0'], BHS: ['bs', '#00778B'], USA: ['us', '#3C3B6E'], NLD: ['nl', '#AE1C28'] };
+  CRI: ['cr', '#002B7F'], HND: ['hn', '#00A3E0'], GTM: ['gt', '#4997D0'], BLZ: ['bz', '#C8102E'], JAM: ['jm', '#1A1A1A'], HTI: ['ht', '#00209F'], DOM: ['do', '#CE1126'], TTO: ['tt', '#DA1A35'], SLV: ['sv', '#0F47AF'], NIC: ['ni', '#3E8ED0'], BHS: ['bs', '#00778B'],
+  ATG: ['ag', '#CE1126'], BRB: ['bb', '#00267F'], DMA: ['dm', '#006B3F'], GRD: ['gd', '#CE1126'], KNA: ['kn', '#009E49'], LCA: ['lc', '#66CCFF'], VCT: ['vc', '#009E60'], CUB: ['cu', '#002A8F'],
+  ABW: ['aw', '#418FDE'], CUW: ['cw', '#002B7F'], BES: ['bq', '#012A87'], SXM: ['sx', '#ED2939'], GLP: ['gp', '#002395'], MTQ: ['fr', '#002395'], GUF: ['gf', '#002395'],
+  PRI: ['pr', '#ED0000'], VIR: ['vi', '#F4C430'], CYM: ['ky', '#012169'], TCA: ['tc', '#012169'], VGB: ['vg', '#012169'], AIA: ['ai', '#012169'], MSR: ['ms', '#012169'], USA: ['us', '#3C3B6E'], NLD: ['nl', '#AE1C28'] };
 const flag = (iso3, cls = 'flag', w = 24) => CID[iso3] ? `<img class="${cls}" src="/assets/flags/${CID[iso3][0]}.svg" width="${w}" height="${Math.round(w * 0.75)}" alt="" loading="lazy" decoding="async">` : '';
 const ccol = (iso3) => CID[iso3] ? ` style="--c:${CID[iso3][1]}"` : '';
+const terrOf = (L, i) => (L === 'es' ? { NLD: 'Territorio de los Países Bajos', FRA: 'Territorio de Francia', USA: 'Territorio de EE.UU.', GBR: 'Territorio del Reino Unido' } : { NLD: 'Territory of the Netherlands', FRA: 'Territory of France', USA: 'Territory of the United States', GBR: 'Territory of the United Kingdom' })[i] || i;
 const CBY = Object.fromEntries(CTRY.map((c) => [c.iso3, c]));
 const CNAME = Object.fromEntries(CTRY.map((c) => [c.nombre_es, c]));
 const REF = META.actualizado; // fecha de referencia de los periodos
@@ -157,7 +161,7 @@ function mapSvg(L, opts = {}) {
   const proj = d3.geoMercator().fitExtent([[6, 6], [W - 6, H - 6]], frame).clipExtent([[0, 0], [W, H]]);
   const gp = d3.geoPath(proj);
   const hl = opts.highlight;
-  const geoName = { BHS: 'Bahamas',  GUY: 'Guyana', SUR: 'Suriname', VEN: 'Venezuela', COL: 'Colombia', BRA: 'Brazil', PAN: 'Panama', CRI: 'Costa Rica', HND: 'Honduras', GTM: 'Guatemala', BLZ: 'Belize', JAM: 'Jamaica', HTI: 'Haiti', DOM: 'Dominican Rep.', TTO: 'Trinidad and Tobago', MEX: 'Mexico', NIC: 'Nicaragua', SLV: 'El Salvador', ECU: 'Ecuador' };
+  const geoName = { BHS: 'Bahamas', ATG: 'Antigua and Barb.', BRB: 'Barbados', DMA: 'Dominica', GRD: 'Grenada', KNA: 'St. Kitts and Nevis', LCA: 'Saint Lucia', VCT: 'St. Vin. and Gren.', CUB: 'Cuba', ABW: 'Aruba', CUW: 'Curaçao', SXM: 'Sint Maarten', PRI: 'Puerto Rico', VIR: 'U.S. Virgin Is.', CYM: 'Cayman Is.', TCA: 'Turks and Caicos Is.', VGB: 'British Virgin Is.', AIA: 'Anguilla', MSR: 'Montserrat',  GUY: 'Guyana', SUR: 'Suriname', VEN: 'Venezuela', COL: 'Colombia', BRA: 'Brazil', PAN: 'Panama', CRI: 'Costa Rica', HND: 'Honduras', GTM: 'Guatemala', BLZ: 'Belize', JAM: 'Jamaica', HTI: 'Haiti', DOM: 'Dominican Rep.', TTO: 'Trinidad and Tobago', MEX: 'Mexico', NIC: 'Nicaragua', SLV: 'El Salvador', ECU: 'Ecuador' };
   const land = GEO.features.map((f) => [f, gp(f)]).filter(([, d]) => d).map(([f, d]) => `<path d="${d}" class="land${hl && geoName[hl] === f.properties.name ? ' hl' : ''}"/>`).join('');
   let routes = '';
   if (opts.routes !== false) {
@@ -430,9 +434,15 @@ function pageCountries(L) {
   const cards = CTRY.filter((c) => c.centroide).map((c) => {
     const inc = INC.filter((r) => r.iso3 === c.iso3), ops = OPS.filter((o) => o.iso3.includes(c.iso3));
     const kg = inc.filter((r) => r.cantidad != null && r.cuenta_en_estadisticas).reduce((s, r) => s + r.cantidad, 0);
-    return `<li><a href="${u(L, `/countries/${c.slug}/`)}"${ccol(c.iso3)}><b>${flag(c.iso3, 'flag', 32)}${esc(L === 'es' ? c.nombre_es : c.nombre_en)}</b><span class="dim">${esc(L === 'es' ? c.region : c.region_en)}</span><span>${inc.length} ${esc(inc.length === 1 ? (L === 'es' ? 'caso' : 'incident') : T.types.incident.toLowerCase())} · ${ops.length} ${esc(ops.length === 1 ? (L === 'es' ? 'operación' : 'operation') : T.types.operation.toLowerCase())}${kg ? ` · ${nf(L, kg)} kg` : ''}</span></a></li>`;
+    return `<li><a href="${u(L, `/countries/${c.slug}/`)}"${ccol(c.iso3)}><b>${flag(c.iso3, 'flag', 32)}${esc(L === 'es' ? c.nombre_es : c.nombre_en)}</b><span class="dim">${esc(c.soberano ? terrOf(L, c.soberano) : (L === 'es' ? c.region : c.region_en))}</span><span>${inc.length} ${esc(inc.length === 1 ? (L === 'es' ? 'caso' : 'incident') : T.types.incident.toLowerCase())} · ${ops.length} ${esc(ops.length === 1 ? (L === 'es' ? 'operación' : 'operation') : T.types.operation.toLowerCase())}${kg ? ` · ${nf(L, kg)} kg` : ''}</span></a></li>`;
   }).join('');
-  const body = `<h1 class="h1">${esc(T.nav['/countries/'])}</h1><p class="lead">${esc(T.countries_intro)}</p><ul class="ctry-grid big">${cards}</ul>`;
+  const terr = CTRY.filter((c) => c.centroide && c.soberano);
+  const terrCards = cards.split('</li>').filter(Boolean).map((x) => x + '</li>');
+  const all = CTRY.filter((c) => c.centroide);
+  const states = terrCards.filter((_, i) => !all[i].soberano).join(''), terrs = terrCards.filter((_, i) => all[i].soberano).join('');
+  const body = `<h1 class="h1">${esc(T.nav['/countries/'])}</h1><p class="lead">${esc(T.countries_intro)}</p>
+<h2 class="h2">${esc(L === 'es' ? 'Estados' : 'States')}</h2><ul class="ctry-grid big">${states}</ul>
+${terr.length ? `<h2 class="h2">${esc(L === 'es' ? 'Territorios no independientes' : 'Non-independent territories')}</h2><p class="dim">${esc(L === 'es' ? 'Dependen de los Países Bajos, Francia, EE.UU. o el Reino Unido, que firman por ellos los acuerdos internacionales.' : 'They depend on the Netherlands, France, the US or the United Kingdom, which sign international agreements on their behalf.')}</p><ul class="ctry-grid big">${terrs}</ul>` : ''}`;
   return layout(L, { path: '/countries/', section: '/countries/', title: T.nav['/countries/'], body });
 }
 
@@ -459,7 +469,7 @@ function pageCountry(L, c) {
   const paras = (x) => !x ? pending : `<p class="label-fact">${esc(T.fact_label)}</p>` + (Array.isArray(x) ? x : [x]).map((s) => `<p>${esc(s)}</p>`).join('');
   const annualChart = annual.length ? barChart(L, { id: `anual-${c.slug}`, title: T.c_annual, units: L === 'es' ? 'toneladas' : 'tonnes', period: `${annual[0].anio}–${annual[annual.length - 1].anio}`, universe: L === 'es' ? 'Total nacional oficial de cocaína incautada, todas las vías.' : 'Official national total of cocaine seized, all routes.', source: [...new Set(annual.map((s) => extLink(SRC[s.fuentes[0]]?.url, SRC[s.fuentes[0]]?.nombre)))].join(', '), notes: esc(T.c_annual_note + (annual.some((s) => s.nota_es) ? ' ' + annual.filter((s) => s.nota_es).map((s) => `${s.anio}: ${s.nota_es}`).join(' ') : '')), rows: annual.map((s) => ({ label: String(s.anio), v: s.valor, txt: `${nf(L, s.valor, 1)} t` })), c1: L === 'es' ? 'Año' : 'Year', c2: 't', ml: 60 }) : '';
   const body = `<nav class="crumbs" aria-label="breadcrumb"><a href="${u(L, '/countries/')}">${esc(T.nav['/countries/'])}</a> / ${esc(name)}</nav>
-<header class="ctry-head"${ccol(c.iso3)}>${flag(c.iso3, 'flag-lg', 72).replace(' loading="lazy"', '')}<div><h1 class="h1">${esc(name)}</h1><p class="dim">${esc(L === 'es' ? c.region : c.region_en)}</p></div></header>
+<header class="ctry-head"${ccol(c.iso3)}>${flag(c.iso3, 'flag-lg', 72).replace(' loading="lazy"', '')}<div><h1 class="h1">${esc(name)}</h1><p class="dim">${esc(L === 'es' ? c.region : c.region_en)}${c.soberano ? ` · ${esc(terrOf(L, c.soberano))}` : ''}</p></div></header>
 <div class="two country-top"><div>
 ${sec(T.c_summary, `<p class="label-fact">${esc(T.fact_label)}</p><p>${esc(auto)}</p>${prof.resumen ? `<p>${esc(prof.resumen)}</p>` : ''}`)}
 ${sec(T.c_stats, `<dl class="facts"><div><dt>${esc(T.k_cases)}</dt><dd class="num">${inc.length}</dd></div><div><dt>${esc(T.k_kg)}</dt><dd class="num">${kg ? nf(L, kg) + ' kg' : `<span class="nd">${esc(T.not_published)}</span>`}</dd></div><div><dt>${esc(T.k_ops)}</dt><dd class="num">${ops.length}</dd></div><div><dt>${esc(T.c_strips)}</dt><dd>${strips.length ? strips.map((s) => `${s.valor == null ? '—' : nf(L, s.valor)} (${esc(loc(s, 'periodo', L))}, ${esc(s.fecha)})`).join('<br>') : `<span class="nd">${esc(T.none_records)}</span>`}</dd></div></dl>${annualChart}`)}

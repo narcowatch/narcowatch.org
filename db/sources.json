@@ -48,6 +48,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-06e0f47979",
+  "nombre": "U.S. Department of State: TIAS 12872, Barbados, Cooperation in Suppressing Illicit Maritime Drug Trafficking (1997)",
+  "url": "https://www.state.gov/wp-content/uploads/2019/02/12872-Barbados-Maritime-Matters-Conter-Narcotics-6.25.1997.pdf",
+  "dominio": "state.gov",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-07b2ef1666",
   "nombre": "La Nación / Infobae / OIJ",
   "url": "https://www.nacion.com/sucesos/caso-norte-banda-traia-de-nicaragua-ketamina/I2NQMVAO5RG4BP6RF52NV3YROU/story/",
@@ -61,6 +69,14 @@
   "url": "https://coha.org/belize-on-drug-trafficking/",
   "dominio": "coha.org",
   "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-0c0527434e",
+  "nombre": "U.S.-Cuba Trade and Economic Council: US Department of State report on drug and chemical control, Cuba (2017)",
+  "url": "https://www.cubatrade.org/blog/2017/3/24/us-department-of-state-report-on-drug-and-chemical-control-cuba",
+  "dominio": "cubatrade.org",
+  "tipo": "prensa",
   "consultado": "2026-11"
  },
  {
@@ -144,11 +160,27 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-17ab796020",
+  "nombre": "Government of the Cayman Islands: CBC intercepts two major drug importation attempts (Dec 2025)",
+  "url": "https://gov.ky/web/govky/w/five-individuals-arrested-after-cbc-intercepts-two-major-drug-importation-attempts",
+  "dominio": "gov.ky",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-18e8b7b1ae",
   "nombre": "The Gleaner: Basil Jarrett, fear of a new cocaine epidemic (Jul 2026)",
   "url": "https://jamaica-gleaner.com/article/commentary/20260723/basil-jarrett-fear-new-cocaine-epidemic",
   "dominio": "jamaica-gleaner.com",
   "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-1a9fe68431",
+  "nombre": "CSIS: Tracking Transatlantic Drug Flows: Cocaine's Path from South America Across the Caribbean to Europe",
+  "url": "https://features.csis.org/tracking-transatlantic-drug-flows-cocaines-path-from-south-america-across-the-caribbean-to-europe/",
+  "dominio": "features.csis.org",
+  "tipo": "analisis",
   "consultado": "2026-11"
  },
  {
@@ -208,10 +240,26 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-20bb54bb17",
+  "nombre": "U.S. Department of State: 2013 INCSR, Eastern Caribbean",
+  "url": "https://2009-2017.state.gov/j/inl/rls/nrcrpt/2013/vol1/204049.htm",
+  "dominio": "2009-2017.state.gov",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-229993568c",
   "nombre": "Al Jazeera: Dominican Republic says it seized 1,000kg of cocaine from boat US bombed (Sep 2025)",
   "url": "https://www.aljazeera.com/news/2025/9/22/dominican-republic-says-it-seized-1000kg-of-cocaine-from-boat-us-bombed",
   "dominio": "aljazeera.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-236e729b93",
+  "nombre": "Outre-mer La 1ère: comment le « 100 % contrôle » a déplacé le trafic de cocaïne vers la Martinique et le Brésil",
+  "url": "https://la1ere.franceinfo.fr/martinique/c-est-maintenant-plus-difficile-de-partir-de-cayenne-comment-le-100-controle-a-deplace-le-trafic-de-cocaine-vers-la-martinique-et-le-bresil-1752762.html",
+  "dominio": "la1ere.franceinfo.fr",
   "tipo": "prensa",
   "consultado": "2026-11"
  },
@@ -328,6 +376,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-2ce691dd29",
+  "nombre": "U.S. Department of State: 2016 INCSR, Cuba",
+  "url": "https://2009-2017.state.gov/j/inl/rls/nrcrpt/2016/vol1/253255.htm",
+  "dominio": "2009-2017.state.gov",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-2d7d6d1a06",
   "nombre": "UN News: Record cocaine seizure in Haitian waters underlines country's pivotal trafficking role (Nov 2025)",
   "url": "https://news.un.org/en/story/2025/11/1166460",
@@ -349,6 +405,22 @@
   "url": "https://dialogo-americas.com/articles/haiti-the-caribbean-new-epicenter-for-drug-trafficking/",
   "dominio": "dialogo-americas.com",
   "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-2fb4dfa373",
+  "nombre": "Curaçao Chronicle: Caribbean Kingdom islands not among top five cocaine transit routes to Netherlands (2026)",
+  "url": "https://www.curacaochronicle.com/post/unknown/caribbean-kingdom-islands-not-among-top-five-cocaine-transit-routes-to-netherlands",
+  "dominio": "curacaochronicle.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-2fff91b0ad",
+  "nombre": "OCCRP: British Virgin Islands Ex-PM Jailed in Cocaine Case",
+  "url": "https://www.occrp.org/en/news/british-virgin-islands-ex-pm-jailed-in-cocaine-case",
+  "dominio": "occrp.org",
+  "tipo": "analisis",
   "consultado": "2026-11"
  },
  {
@@ -397,6 +469,14 @@
   "url": "https://insightcrime.org/news/the-jalisco-cartels-quiet-expansion-in-guatemala/",
   "dominio": "insightcrime.org",
   "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-43cc129745",
+  "nombre": "Antigua and Barbuda: The Treaty of San José (Ratification) Bill 2025",
+  "url": "https://laws.gov.ag/wp-content/uploads/2025/07/The-Treaty-of-San-Jose-Ratification-Bill-2025.pdf",
+  "dominio": "laws.gov.ag",
+  "tipo": "oficial",
   "consultado": "2026-11"
  },
  {
@@ -632,6 +712,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-5d4ef3d7d6",
+  "nombre": "U.S. Department of State: INCSR 2016, Eastern Caribbean (country report)",
+  "url": "https://bco.wimp.bz/file_directory/files/drugs/20160620BureauOfInternationalNarcoticsLawEnforcementAffairs.pdf",
+  "dominio": "bco.wimp.bz",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-5dab06f42a",
   "nombre": "Greater Belize Media: Home Affairs Ministry Disputes Drug Plane Report, Cites Inflated Figures",
   "url": "https://www.greaterbelize.com/home-affairs-ministry-disputes-drug-plane-report-cites-inflated-figures/",
@@ -676,6 +764,14 @@
   "nombre": "Confidencial: Nicaragua on the Drug Trafficking Route, According to U.S. Indictment Against Nicolás Maduro",
   "url": "https://confidencial.digital/en/english/nicaragua-on-the-drug-trafficking-route-according-to-u-s-indictment-against-nicolas-maduro/",
   "dominio": "confidencial.digital",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-6051fe9cff",
+  "nombre": "Belly of the Beast: Cuba Vows to Continue Protecting U.S. From Drug \"Scourge\"",
+  "url": "https://www.bellyofthebeastcuba.com/news/cuba-vows-to-continue-protecting-us-from-drug-scourge",
+  "dominio": "bellyofthebeastcuba.com",
   "tipo": "prensa",
   "consultado": "2026-11"
  },
@@ -788,6 +884,14 @@
   "nombre": "Diálogo Américas: Belize Fights Transnational Organized Crime",
   "url": "https://dialogo-americas.com/articles/belize-fights-transnational-organized-crime/",
   "dominio": "dialogo-americas.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-6c2c0b6c0e",
+  "nombre": "Outre-mer La 1ère: Saisies record de cocaïne en 2025, plus de la moitié des 81 tonnes interceptées dans l'arc antillais",
+  "url": "https://la1ere.franceinfo.fr/guadeloupe/saisies-record-de-cocaine-en-2025-plus-de-la-moitie-des-81-tonnes-interceptees-dans-l-arc-antillais-1672545.html",
+  "dominio": "la1ere.franceinfo.fr",
   "tipo": "prensa",
   "consultado": "2026-11"
  },
@@ -1112,6 +1216,22 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-8f601719e2",
+  "nombre": "U.S. Department of Justice (NDIC): Puerto Rico/U.S. Virgin Islands HIDTA Drug Market Analysis",
+  "url": "https://www.justice.gov/archive/ndic/pubs32/32788/32788p.pdf",
+  "dominio": "justice.gov",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-90644c88ce",
+  "nombre": "ONDCP: National Drug Control Strategy, Caribbean Border Counternarcotics Strategy (2020)",
+  "url": "https://trumpwhitehouse.archives.gov/wp-content/uploads/2020/06/2020-NDCS-Caribbean-Border-Strategy.pdf",
+  "dominio": "trumpwhitehouse.archives.gov",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-92c5996439",
   "nombre": "ICD: Ley 8204, reforma integral de la Ley sobre estupefacientes",
   "url": "https://www.icd.go.cr/portalicd/index.php/ley-8204",
@@ -1168,6 +1288,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-9aec6f3d68",
+  "nombre": "OSAC: Dutch Caribbean 2020 Crime & Safety Report",
+  "url": "https://www.osac.gov/Content/Report/8e61738e-c152-4576-9cb8-19557eea9624",
+  "dominio": "osac.gov",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-9b11b20b5a",
   "nombre": "The Washington Post: Drug-trafficking cartels fly cocaine narco jets through Guatemala's Laguna del Tigre park (Jul 2020)",
   "url": "https://www.washingtonpost.com/world/2020/07/05/guatemala-cocaine-trafficking-laguna-del-tigre/",
@@ -1180,6 +1308,14 @@
   "nombre": "OCCRP: UN Sounds Alarm on Haiti's Growing Role in Global Drug Trade",
   "url": "https://www.occrp.org/en/news/un-sounds-alarm-on-haitis-growing-role-in-global-drug-trade",
   "dominio": "occrp.org",
+  "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-9b9543609f",
+  "nombre": "InSight Crime: Cuba, US Surprising Partners in Fight Against Drug Trafficking",
+  "url": "https://insightcrime.org/news/brief/cuba-us-surprising-partners-in-fight-against-drug-trafficking/",
+  "dominio": "insightcrime.org",
   "tipo": "analisis",
   "consultado": "2026-11"
  },
@@ -1213,6 +1349,14 @@
   "url": "https://www.elnacional.com/2026/11/la-fanb-anuncia-despliegue-militar-en-apure-para-desmantelar-campamentos-de-irregulares-y-pistas-clandestinas/",
   "dominio": "elnacional.com",
   "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-9f12fcc279",
+  "nombre": "OAS / CICAD: Regional Security System, Maritime Security and Control of Drug Trafficking Routes",
+  "url": "https://www.oas.org/en/sms/cicad/maritime-narcotrafficking/docs/6.%20RSS_Mr.%20Sobers-ENG.pdf",
+  "dominio": "oas.org",
+  "tipo": "analisis",
   "consultado": "2026-11"
  },
  {
@@ -1261,6 +1405,14 @@
   "url": "https://www.pbs.org/newshour/politics/live-updates-removed-venezuelan-leader-maduro-makes-first-appearance-in-u-s-court-after-capture",
   "dominio": "pbs.org",
   "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-a3e036e60b",
+  "nombre": "InSight Crime: Dutch Ship Makes Waves with Record Cocaine Seizures in Caribbean",
+  "url": "https://insightcrime.org/news/dutch-ship-seizes-cocaine-caribbean/",
+  "dominio": "insightcrime.org",
+  "tipo": "analisis",
   "consultado": "2026-11"
  },
  {
@@ -1464,6 +1616,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-b3f14e4db9",
+  "nombre": "U.S. Department of State: 2005 INCSR, The Caribbean",
+  "url": "https://2009-2017.state.gov/j/inl/rls/nrcrpt/2005/vol1/html/42365.htm",
+  "dominio": "2009-2017.state.gov",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-b4749b26a3",
   "nombre": "OAS / CICTE: Suriname Country Report (May 2025)",
   "url": "http://scm.oas.org/Pdfs/2025/CICTE-Suriname%203.pdf",
@@ -1584,6 +1744,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-c8c98f86cf",
+  "nombre": "Cayman Compass: drugs archive",
+  "url": "https://www.caymancompass.com/tag/drugs/",
+  "dominio": "caymancompass.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-c97b953b14",
   "nombre": "Polícia Federal: Operação Odisseu desarticula organização criminosa de tráfico de drogas (Jun 2022)",
   "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2022/06/operacao-odisseu-desarticula-organizacao-criminosa-de-trafico-de-drogas-que-atuaria-em-varios-estados-do-brasil",
@@ -1640,11 +1808,27 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-d2b7617b26",
+  "nombre": "Cayman Marl Road: Four men remanded in drug trafficking case (Aug 2025)",
+  "url": "https://caymanmarlroad.com/2025/08/20/four-men-remanded-in-drug-trafficking-case/",
+  "dominio": "caymanmarlroad.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-d3b3dc8922",
   "nombre": "iNews Guyana",
   "url": "https://inewsguyana.com/27-y-o-arrested-after-20-grams-of-cocaine-found-at-bourda/",
   "dominio": "inewsguyana.com",
   "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-d400b2e69f",
+  "nombre": "U.S. Department of State: List of maritime counter narcotics law enforcement agreements signed by the United States (Aug 2005)",
+  "url": "https://2009-2017.state.gov/s/l/2005/87199.htm",
+  "dominio": "2009-2017.state.gov",
+  "tipo": "oficial",
   "consultado": "2026-11"
  },
  {
@@ -1720,6 +1904,22 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-dad77320aa",
+  "nombre": "RCI: Trafic de cocaïne, les Antilles françaises « plaques tournantes » selon l'OFAST",
+  "url": "https://rci.fm/node/5411173",
+  "dominio": "rci.fm",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-dd27650e46",
+  "nombre": "U.S. Attorney's Office SDFL: Former British Virgin Islands Premier Sentenced to Prison for Conspiring to Import Cocaine (Aug 2024)",
+  "url": "https://justice.gov/usao-sdfl/pr/former-british-virgin-islands-premier-sentenced-prison-conspiring-import-cocaine",
+  "dominio": "justice.gov",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-dda454b0fa",
   "nombre": "The Washington Post: Honduras seeks arrest of Juan Orlando Hernández after Trump pardon (Dec 2025)",
   "url": "https://www.washingtonpost.com/world/2025/12/09/hernandez-honduras-warrant-trump-pardon/",
@@ -1773,6 +1973,14 @@
   "url": "https://english.alarabiya.net/News/world/2026/06/20/el-salvador-seizes-over-six-tons-of-cocaine-in-pacific-ocean",
   "dominio": "english.alarabiya.net",
   "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-e34cb72654",
+  "nombre": "Sénat (France): rapport d'information n° 264 (2024-2025), l'essentiel",
+  "url": "https://www.senat.fr/fileadmin/Office_et_delegations/Outre-mer/ESSENTIEL_2025-V23_janvier_2025_V2.pdf",
+  "dominio": "senat.fr",
+  "tipo": "oficial",
   "consultado": "2026-11"
  },
  {
@@ -1941,6 +2149,14 @@
   "url": "https://newsroompanama.com/2026/05/24/there-are-major-structures-that-dominate-the-criminal-landscape-in-panama/",
   "dominio": "newsroompanama.com",
   "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-ff9ed6bf92",
+  "nombre": "U.S. Department of State: United Kingdom (00-1030), Agreement Concerning Maritime Matters, Shiprider in the Caribbean and Bermuda",
+  "url": "https://www.state.gov/00-1030",
+  "dominio": "state.gov",
+  "tipo": "oficial",
   "consultado": "2026-11"
  },
  {

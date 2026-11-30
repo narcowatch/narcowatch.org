@@ -831,7 +831,8 @@
   "partes": [
    "USA",
    "BHS",
-   "GBR"
+   "GBR",
+   "TCA"
   ],
   "materias": [
    "interdiccion_maritima",
@@ -999,6 +1000,283 @@
    {
     "n": "UN Treaty Collection: Convention against Transnational Organized Crime, status page",
     "u": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XVIII-12&chapter=18&clang=_en"
+   }
+  ]
+ },
+ {
+  "clave": "usa-atg-maritimo-1995",
+  "tipo": "bilateral",
+  "partes": [
+   "USA",
+   "ATG"
+  ],
+  "materias": [
+   "interdiccion_maritima"
+  ],
+  "titulo_es": "Acuerdo marítimo antidrogas EE.UU.–Antigua y Barbuda",
+  "titulo_en": "US–Antigua and Barbuda maritime counter-drug agreement",
+  "firma": "1995-04-19",
+  "vigor": null,
+  "estado": "vigente_sin_confirmar",
+  "ultimo_registro": "2005",
+  "resumen_es": "Firmado en 1995 y ampliado en junio de 1996 con un acuerdo de sobrevuelo.",
+  "resumen_en": "Signed in 1995 and expanded in June 1996 with an overflight agreement.",
+  "fuentes": [
+   {
+    "n": "U.S. Department of State: List of maritime counter narcotics law enforcement agreements signed by the United States (Aug 2005)",
+    "u": "https://2009-2017.state.gov/s/l/2005/87199.htm"
+   },
+   {
+    "n": "U.S. Department of State: 2005 INCSR, The Caribbean",
+    "u": "https://2009-2017.state.gov/j/inl/rls/nrcrpt/2005/vol1/html/42365.htm"
+   }
+  ]
+ },
+ {
+  "clave": "usa-dma-maritimo-1995",
+  "tipo": "bilateral",
+  "partes": [
+   "USA",
+   "DMA"
+  ],
+  "materias": [
+   "interdiccion_maritima"
+  ],
+  "titulo_es": "Acuerdo marítimo antidrogas EE.UU.–Dominica",
+  "titulo_en": "US–Dominica maritime counter-drug agreement",
+  "firma": "1995-04-19",
+  "vigor": null,
+  "estado": "vigente_sin_confirmar",
+  "ultimo_registro": "2005",
+  "resumen_es": "No incluye autorización de sobrevuelo. En 1996 ambos países firmaron además tratados de asistencia judicial y de extradición.",
+  "resumen_en": "It does not include overflight authority. In 1996 the two countries also signed mutual legal assistance and extradition treaties.",
+  "fuentes": [
+   {
+    "n": "U.S. Department of State: List of maritime counter narcotics law enforcement agreements signed by the United States (Aug 2005)",
+    "u": "https://2009-2017.state.gov/s/l/2005/87199.htm"
+   },
+   {
+    "n": "U.S. Department of State: 2005 INCSR, The Caribbean",
+    "u": "https://2009-2017.state.gov/j/inl/rls/nrcrpt/2005/vol1/html/42365.htm"
+   }
+  ]
+ },
+ {
+  "clave": "usa-grd-maritimo-1995",
+  "tipo": "bilateral",
+  "partes": [
+   "USA",
+   "GRD"
+  ],
+  "materias": [
+   "interdiccion_maritima"
+  ],
+  "titulo_es": "Acuerdo marítimo antidrogas EE.UU.–Granada",
+  "titulo_en": "US–Grenada maritime counter-drug agreement",
+  "firma": "1995-05-16",
+  "vigor": "1995-05-16",
+  "estado": "vigente_sin_confirmar",
+  "ultimo_registro": "2005",
+  "resumen_es": "Firmado en Saint George's; entró en vigor el mismo día.",
+  "resumen_en": "Signed in St. George's; entered into force the same day.",
+  "fuentes": [
+   {
+    "n": "U.S. Department of State: List of maritime counter narcotics law enforcement agreements signed by the United States (Aug 2005)",
+    "u": "https://2009-2017.state.gov/s/l/2005/87199.htm"
+   }
+  ]
+ },
+ {
+  "clave": "usa-kna-maritimo-1995",
+  "tipo": "bilateral",
+  "partes": [
+   "USA",
+   "KNA"
+  ],
+  "materias": [
+   "interdiccion_maritima"
+  ],
+  "titulo_es": "Acuerdo marítimo antidrogas EE.UU.–San Cristóbal y Nieves",
+  "titulo_en": "US–Saint Kitts and Nevis maritime counter-drug agreement",
+  "firma": "1995-04-13",
+  "vigor": "1995-04-13",
+  "estado": "vigente_sin_confirmar",
+  "ultimo_registro": "2005",
+  "resumen_es": "Firmado en Basseterre; entró en vigor el mismo día.",
+  "resumen_en": "Signed in Basseterre; entered into force the same day.",
+  "fuentes": [
+   {
+    "n": "U.S. Department of State: List of maritime counter narcotics law enforcement agreements signed by the United States (Aug 2005)",
+    "u": "https://2009-2017.state.gov/s/l/2005/87199.htm"
+   }
+  ]
+ },
+ {
+  "clave": "usa-lca-maritimo-1995",
+  "tipo": "bilateral",
+  "partes": [
+   "USA",
+   "LCA"
+  ],
+  "materias": [
+   "interdiccion_maritima"
+  ],
+  "titulo_es": "Acuerdo marítimo antidrogas EE.UU.–Santa Lucía",
+  "titulo_en": "US–Saint Lucia maritime counter-drug agreement",
+  "firma": "1995",
+  "vigor": null,
+  "estado": "vigente_sin_confirmar",
+  "ultimo_registro": "2005",
+  "resumen_es": "Firmado en 1995; una enmienda de 1996 añadió el sobrevuelo.",
+  "resumen_en": "Signed in 1995; a 1996 amendment added overflight.",
+  "fuentes": [
+   {
+    "n": "U.S. Department of State: 2005 INCSR, The Caribbean",
+    "u": "https://2009-2017.state.gov/j/inl/rls/nrcrpt/2005/vol1/html/42365.htm"
+   }
+  ]
+ },
+ {
+  "clave": "usa-vct-maritimo-1995",
+  "tipo": "bilateral",
+  "partes": [
+   "USA",
+   "VCT"
+  ],
+  "materias": [
+   "interdiccion_maritima"
+  ],
+  "titulo_es": "Acuerdo marítimo antidrogas EE.UU.–San Vicente y las Granadinas",
+  "titulo_en": "US–Saint Vincent and the Grenadines maritime counter-drug agreement",
+  "firma": "1995-07-04",
+  "vigor": null,
+  "estado": "vigente_sin_confirmar",
+  "ultimo_registro": "2005",
+  "resumen_es": "No incluye disposiciones de sobrevuelo.",
+  "resumen_en": "It does not include overflight provisions.",
+  "fuentes": [
+   {
+    "n": "U.S. Department of State: List of maritime counter narcotics law enforcement agreements signed by the United States (Aug 2005)",
+    "u": "https://2009-2017.state.gov/s/l/2005/87199.htm"
+   }
+  ]
+ },
+ {
+  "clave": "usa-brb-maritimo-1997",
+  "tipo": "bilateral",
+  "partes": [
+   "USA",
+   "BRB"
+  ],
+  "materias": [
+   "interdiccion_maritima"
+  ],
+  "titulo_es": "Acuerdo de cooperación para suprimir el tráfico marítimo ilícito de drogas EE.UU.–Barbados",
+  "titulo_en": "US–Barbados agreement concerning cooperation in suppressing illicit maritime drug trafficking",
+  "firma": "1997-06-25",
+  "vigor": null,
+  "estado": "vigente_sin_confirmar",
+  "ultimo_registro": "2005",
+  "resumen_es": "Según el Departamento de Estado, completó la serie de acuerdos con los países del Sistema de Seguridad Regional y facilita sus operaciones marítimas conjuntas. Define las aguas de EE.UU. en el Caribe, incluidas las de Puerto Rico y las Islas Vírgenes.",
+  "resumen_en": "According to the State Department, it completed the series of agreements with Regional Security System countries and facilitates their joint maritime operations. It defines US waters in the Caribbean, including those of Puerto Rico and the Virgin Islands.",
+  "fuentes": [
+   {
+    "n": "U.S. Department of State: TIAS 12872, Barbados (1997)",
+    "u": "https://www.state.gov/wp-content/uploads/2019/02/12872-Barbados-Maritime-Matters-Conter-Narcotics-6.25.1997.pdf"
+   }
+  ]
+ },
+ {
+  "clave": "rss-tratado-1996",
+  "tipo": "multilateral",
+  "partes": [
+   "ATG",
+   "BRB",
+   "DMA",
+   "GRD",
+   "KNA",
+   "LCA",
+   "VCT"
+  ],
+  "materias": [
+   "cooperacion_policial",
+   "interdiccion_maritima"
+  ],
+  "titulo_es": "Tratado del Sistema de Seguridad Regional (RSS)",
+  "titulo_en": "Treaty establishing the Regional Security System (RSS)",
+  "firma": "1996",
+  "vigor": null,
+  "estado": "vigente",
+  "ultimo_registro": "2024",
+  "resumen_es": "El RSS nació de un memorando de entendimiento de 1982 y se convirtió en tratado en 1996. Coordina a las fuerzas de seguridad de los siete Estados del Caribe oriental, incluidas operaciones marítimas antidrogas y de erradicación de marihuana, y opera aviones de patrulla marítima.",
+  "resumen_en": "The RSS grew out of a 1982 memorandum of understanding and became a treaty in 1996. It coordinates the security forces of the seven Eastern Caribbean states, including maritime counter-drug and marijuana eradication operations, and operates maritime patrol aircraft.",
+  "fuentes": [
+   {
+    "n": "OAS / CICAD: Regional Security System, Maritime Security and Control of Drug Trafficking Routes",
+    "u": "https://www.oas.org/en/sms/cicad/maritime-narcotrafficking/docs/6.%20RSS_Mr.%20Sobers-ENG.pdf"
+   },
+   {
+    "n": "U.S. Department of State: 2024 INCSR, Vol. I",
+    "u": "https://www.state.gov/wp-content/uploads/2025/01/2024-INCSR-Vol-1-Drug-and-Chemical-Control-Accessible-Version.pdf"
+   }
+  ]
+ },
+ {
+  "clave": "usa-gbr-caribe-1998",
+  "tipo": "bilateral",
+  "partes": [
+   "USA",
+   "GBR",
+   "AIA",
+   "VGB",
+   "CYM",
+   "MSR"
+  ],
+  "materias": [
+   "interdiccion_maritima"
+  ],
+  "titulo_es": "Acuerdo EE.UU.–Reino Unido de cooperación marítima y aérea contra el narcotráfico en el Caribe y Bermudas",
+  "titulo_en": "US–UK agreement on maritime and aerial cooperation to suppress illicit trafficking in the Caribbean and Bermuda",
+  "firma": "1998-07-13",
+  "vigor": "2000-10-30",
+  "estado": "vigente",
+  "ultimo_registro": "2025",
+  "resumen_es": "Cubre las aguas de Anguila, Bermudas, las Islas Vírgenes Británicas, las Islas Caimán y Montserrat. Entró en vigor cuando los territorios aprobaron su legislación de aplicación, y reemplazó un memorando de 1990.",
+  "resumen_en": "It covers the waters of Anguilla, Bermuda, the British Virgin Islands, the Cayman Islands and Montserrat. It entered into force once the territories passed implementing legislation, replacing a 1990 memorandum.",
+  "fuentes": [
+   {
+    "n": "U.S. Department of State: United Kingdom (00-1030), Agreement Concerning Maritime Matters, Shiprider in the Caribbean and Bermuda",
+    "u": "https://www.state.gov/00-1030"
+   }
+  ]
+ },
+ {
+  "clave": "usa-cub-antidrogas-2016",
+  "tipo": "bilateral",
+  "partes": [
+   "USA",
+   "CUB"
+  ],
+  "materias": [
+   "informacion",
+   "cooperacion_policial"
+  ],
+  "titulo_es": "Arreglo de cooperación antidrogas EE.UU.–Cuba",
+  "titulo_en": "US–Cuba counter-narcotics arrangement",
+  "firma": "2016-07",
+  "vigor": null,
+  "estado": "vigente_sin_confirmar",
+  "ultimo_registro": "2017",
+  "resumen_es": "Estableció la comunicación directa entre la DEA y la Dirección Antidrogas cubana. Antes ya existía intercambio caso por caso de información entre la Guardia Costera de EE.UU. y las autoridades cubanas sobre embarcaciones sospechosas.",
+  "resumen_en": "It established direct communication between the DEA and Cuba's anti-drug directorate. Case-by-case information sharing between the US Coast Guard and Cuban authorities on suspect vessels already existed.",
+  "fuentes": [
+   {
+    "n": "U.S.-Cuba Trade and Economic Council: US Department of State report on drug and chemical control, Cuba (2017)",
+    "u": "https://www.cubatrade.org/blog/2017/3/24/us-department-of-state-report-on-drug-and-chemical-control-cuba"
+   },
+   {
+    "n": "U.S. Department of State: 2016 INCSR, Cuba",
+    "u": "https://2009-2017.state.gov/j/inl/rls/nrcrpt/2016/vol1/253255.htm"
    }
   ]
  }

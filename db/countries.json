@@ -89,7 +89,8 @@
     "S-6a575b52b2"
    ],
    "revisado": "2026-11-30"
-  }
+  },
+  "soberano": null
  },
  {
   "iso3": "SUR",
@@ -173,7 +174,8 @@
     "S-0d4ab88473"
    ],
    "revisado": "2026-11-30"
-  }
+  },
+  "soberano": null
  },
  {
   "iso3": "VEN",
@@ -263,7 +265,8 @@
     "S-016c0b9b3c"
    ],
    "revisado": "2026-11-30"
-  }
+  },
+  "soberano": null
  },
  {
   "iso3": "COL",
@@ -349,7 +352,8 @@
     "S-016c0b9b3c"
    ],
    "revisado": "2026-11-30"
-  }
+  },
+  "soberano": null
  },
  {
   "iso3": "BRA",
@@ -421,7 +425,8 @@
     "S-5b06b45f59"
    ],
    "revisado": "2026-11-30"
-  }
+  },
+  "soberano": null
  },
  {
   "iso3": "ECU",
@@ -491,7 +496,8 @@
     "S-68184b7671"
    ],
    "revisado": "2026-11-30"
-  }
+  },
+  "soberano": null
  },
  {
   "iso3": "PAN",
@@ -561,7 +567,8 @@
     "S-a66a0284e3"
    ],
    "revisado": "2026-11-30"
-  }
+  },
+  "soberano": null
  },
  {
   "iso3": "CRI",
@@ -629,7 +636,8 @@
     "S-1e5dcabe82"
    ],
    "revisado": "2026-11-30"
-  }
+  },
+  "soberano": null
  },
  {
   "iso3": "NIC",
@@ -685,7 +693,8 @@
     "S-5563dc7c4d"
    ],
    "revisado": "2026-12-01"
-  }
+  },
+  "soberano": null
  },
  {
   "iso3": "HND",
@@ -751,7 +760,8 @@
     "S-7b12bbe938"
    ],
    "revisado": "2026-11-30"
-  }
+  },
+  "soberano": null
  },
  {
   "iso3": "SLV",
@@ -805,7 +815,8 @@
     "S-4aa9631edc"
    ],
    "revisado": "2026-12-01"
-  }
+  },
+  "soberano": null
  },
  {
   "iso3": "GTM",
@@ -869,7 +880,8 @@
     "S-f01b0274c8"
    ],
    "revisado": "2026-11-30"
-  }
+  },
+  "soberano": null
  },
  {
   "iso3": "BLZ",
@@ -935,7 +947,8 @@
     "S-6abbad47a2"
    ],
    "revisado": "2026-11-30"
-  }
+  },
+  "soberano": null
  },
  {
   "iso3": "JAM",
@@ -995,7 +1008,8 @@
     "S-2c4bc6c168"
    ],
    "revisado": "2026-11-30"
-  }
+  },
+  "soberano": null
  },
  {
   "iso3": "HTI",
@@ -1061,7 +1075,8 @@
     "S-6956268a9d"
    ],
    "revisado": "2026-11-30"
-  }
+  },
+  "soberano": null
  },
  {
   "iso3": "DOM",
@@ -1125,7 +1140,8 @@
     "S-d967ccfacd"
    ],
    "revisado": "2026-11-30"
-  }
+  },
+  "soberano": null
  },
  {
   "iso3": "BHS",
@@ -1179,7 +1195,8 @@
     "S-539cfe2df6"
    ],
    "revisado": "2026-12-01"
-  }
+  },
+  "soberano": null
  },
  {
   "iso3": "TTO",
@@ -1235,7 +1252,1120 @@
     "S-aec80a597c"
    ],
    "revisado": "2026-12-01"
-  }
+  },
+  "soberano": null
+ },
+ {
+  "iso3": "ATG",
+  "slug": "antigua-and-barbuda",
+  "nombre_es": "Antigua y Barbuda",
+  "nombre_en": "Antigua and Barbuda",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -61.8,
+   17.08
+  ],
+  "perfil_es": {
+   "contexto": [
+    "Los siete Estados independientes del Caribe oriental son puntos de transbordo de cocaína hacia Norteamérica y Europa, según el informe antidrogas de 2024 del Departamento de Estado de EE.UU. Los traficantes usan islas deshabitadas para almacenar la droga y la mueven isla por isla en lanchas rápidas o buques de carga. El cultivo de marihuana abastece sobre todo al consumo regional. Las extensas fronteras marítimas, la capacidad limitada de las policías y la corrupción dificultan el control.",
+    "El Departamento de Estado describía en 2005 a sus islas como sitios de tránsito de cocaína, y en 2016 observó un aumento del flujo de cocaína y marihuana desde Jamaica a través de San Martín."
+   ],
+   "marco": [
+    "NarcoWatch todavía no ha documentado con fuentes verificables la legislación antidrogas vigente de Antigua y Barbuda; se agregará cuando se verifique."
+   ],
+   "cooperacion": [
+    "Con EE.UU. firmó el 19 de abril de 1995 un acuerdo marítimo antidrogas, ampliado en 1996 con un acuerdo de sobrevuelo. En 2025 tramitó su adhesión al Acuerdo regional de San José.",
+    "Forma parte del Sistema de Seguridad Regional (RSS), creado por memorando en 1982 y convertido en tratado en 1996, que coordina a las fuerzas de seguridad del Caribe oriental en operaciones marítimas antidrogas."
+   ],
+   "fuentes": [
+    "S-a3a4d6504a",
+    "S-d400b2e69f",
+    "S-9f12fcc279",
+    "S-b3f14e4db9",
+    "S-5d4ef3d7d6",
+    "S-43cc129745"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "The seven independent Eastern Caribbean states are transshipment points for cocaine bound for North America and Europe, according to the US State Department's 2024 drug control report. Traffickers use uninhabited islands to store drugs and move them up the island chain on go-fast boats or cargo vessels. Marijuana cultivation mainly supplies regional consumption. Extensive maritime borders, limited police capacity and corruption make control difficult.",
+    "In 2005 the State Department described its islands as cocaine transit sites, and in 2016 it observed an increased flow of cocaine and cannabis from Jamaica via St. Martin."
+   ],
+   "marco": [
+    "NarcoWatch has not yet documented Antigua and Barbuda's current anti-drug legislation with verifiable sources; it will be added once verified."
+   ],
+   "cooperacion": [
+    "It signed a maritime counter-drug agreement with the US on 19 April 1995, expanded in 1996 with an overflight agreement. In 2025 it moved to accede to the regional San José Agreement.",
+    "It is a member of the Regional Security System (RSS), created by memorandum in 1982 and turned into a treaty in 1996, which coordinates Eastern Caribbean security forces in maritime counter-drug operations."
+   ],
+   "fuentes": [
+    "S-a3a4d6504a",
+    "S-d400b2e69f",
+    "S-9f12fcc279",
+    "S-b3f14e4db9",
+    "S-5d4ef3d7d6",
+    "S-43cc129745"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "soberano": null
+ },
+ {
+  "iso3": "BRB",
+  "slug": "barbados",
+  "nombre_es": "Barbados",
+  "nombre_en": "Barbados",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -59.55,
+   13.17
+  ],
+  "perfil_es": {
+   "contexto": [
+    "Los siete Estados independientes del Caribe oriental son puntos de transbordo de cocaína hacia Norteamérica y Europa, según el informe antidrogas de 2024 del Departamento de Estado de EE.UU. Los traficantes usan islas deshabitadas para almacenar la droga y la mueven isla por isla en lanchas rápidas o buques de carga. El cultivo de marihuana abastece sobre todo al consumo regional. Las extensas fronteras marítimas, la capacidad limitada de las policías y la corrupción dificultan el control."
+   ],
+   "marco": [
+    "NarcoWatch todavía no ha documentado con fuentes verificables la legislación antidrogas vigente de Barbados; se agregará cuando se verifique."
+   ],
+   "cooperacion": [
+    "Con EE.UU. firmó en junio de 1997 un acuerdo de cooperación para suprimir el tráfico marítimo de drogas; según el Departamento de Estado, completó la serie de acuerdos con los países del RSS y facilita sus operaciones marítimas conjuntas.",
+    "Forma parte del Sistema de Seguridad Regional (RSS), creado por memorando en 1982 y convertido en tratado en 1996, que coordina a las fuerzas de seguridad del Caribe oriental en operaciones marítimas antidrogas."
+   ],
+   "fuentes": [
+    "S-a3a4d6504a",
+    "S-d400b2e69f",
+    "S-9f12fcc279",
+    "S-06e0f47979"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "The seven independent Eastern Caribbean states are transshipment points for cocaine bound for North America and Europe, according to the US State Department's 2024 drug control report. Traffickers use uninhabited islands to store drugs and move them up the island chain on go-fast boats or cargo vessels. Marijuana cultivation mainly supplies regional consumption. Extensive maritime borders, limited police capacity and corruption make control difficult."
+   ],
+   "marco": [
+    "NarcoWatch has not yet documented Barbados's current anti-drug legislation with verifiable sources; it will be added once verified."
+   ],
+   "cooperacion": [
+    "It signed an agreement with the US in June 1997 on cooperation to suppress illicit maritime drug trafficking; according to the State Department, it completed the series of agreements with RSS countries and facilitates their joint maritime operations.",
+    "It is a member of the Regional Security System (RSS), created by memorandum in 1982 and turned into a treaty in 1996, which coordinates Eastern Caribbean security forces in maritime counter-drug operations."
+   ],
+   "fuentes": [
+    "S-a3a4d6504a",
+    "S-d400b2e69f",
+    "S-9f12fcc279",
+    "S-06e0f47979"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "soberano": null
+ },
+ {
+  "iso3": "DMA",
+  "slug": "dominica",
+  "nombre_es": "Dominica",
+  "nombre_en": "Dominica",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -61.36,
+   15.42
+  ],
+  "perfil_es": {
+   "contexto": [
+    "Los siete Estados independientes del Caribe oriental son puntos de transbordo de cocaína hacia Norteamérica y Europa, según el informe antidrogas de 2024 del Departamento de Estado de EE.UU. Los traficantes usan islas deshabitadas para almacenar la droga y la mueven isla por isla en lanchas rápidas o buques de carga. El cultivo de marihuana abastece sobre todo al consumo regional. Las extensas fronteras marítimas, la capacidad limitada de las policías y la corrupción dificultan el control.",
+    "Según la oficina antidrogas francesa (OFAST), parte de la cocaína que llega a las Antillas francesas viene de buques nodriza que pasan por Santa Lucía y Dominica."
+   ],
+   "marco": [
+    "NarcoWatch todavía no ha documentado con fuentes verificables la legislación antidrogas vigente de Dominica; se agregará cuando se verifique."
+   ],
+   "cooperacion": [
+    "Con EE.UU. firmó el 19 de abril de 1995 un acuerdo marítimo antidrogas, sin autorización de sobrevuelo, y en 1996 un tratado de asistencia judicial y otro de extradición.",
+    "Forma parte del Sistema de Seguridad Regional (RSS), creado por memorando en 1982 y convertido en tratado en 1996, que coordina a las fuerzas de seguridad del Caribe oriental en operaciones marítimas antidrogas."
+   ],
+   "fuentes": [
+    "S-a3a4d6504a",
+    "S-d400b2e69f",
+    "S-9f12fcc279",
+    "S-b3f14e4db9",
+    "S-dad77320aa"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "The seven independent Eastern Caribbean states are transshipment points for cocaine bound for North America and Europe, according to the US State Department's 2024 drug control report. Traffickers use uninhabited islands to store drugs and move them up the island chain on go-fast boats or cargo vessels. Marijuana cultivation mainly supplies regional consumption. Extensive maritime borders, limited police capacity and corruption make control difficult.",
+    "According to the French anti-drug office (OFAST), part of the cocaine reaching the French Antilles comes from mother ships passing through Saint Lucia and Dominica."
+   ],
+   "marco": [
+    "NarcoWatch has not yet documented Dominica's current anti-drug legislation with verifiable sources; it will be added once verified."
+   ],
+   "cooperacion": [
+    "It signed a maritime counter-drug agreement with the US on 19 April 1995, without overflight authority, and in 1996 a mutual legal assistance treaty and an extradition treaty.",
+    "It is a member of the Regional Security System (RSS), created by memorandum in 1982 and turned into a treaty in 1996, which coordinates Eastern Caribbean security forces in maritime counter-drug operations."
+   ],
+   "fuentes": [
+    "S-a3a4d6504a",
+    "S-d400b2e69f",
+    "S-9f12fcc279",
+    "S-b3f14e4db9",
+    "S-dad77320aa"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "soberano": null
+ },
+ {
+  "iso3": "GRD",
+  "slug": "grenada",
+  "nombre_es": "Granada",
+  "nombre_en": "Grenada",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -61.68,
+   12.12
+  ],
+  "perfil_es": {
+   "contexto": [
+    "Los siete Estados independientes del Caribe oriental son puntos de transbordo de cocaína hacia Norteamérica y Europa, según el informe antidrogas de 2024 del Departamento de Estado de EE.UU. Los traficantes usan islas deshabitadas para almacenar la droga y la mueven isla por isla en lanchas rápidas o buques de carga. El cultivo de marihuana abastece sobre todo al consumo regional. Las extensas fronteras marítimas, la capacidad limitada de las policías y la corrupción dificultan el control.",
+    "El Departamento de Estado registró en 2013 un aumento de la marihuana y la cocaína que llegan desde San Vicente."
+   ],
+   "marco": [
+    "NarcoWatch todavía no ha documentado con fuentes verificables la legislación antidrogas vigente de Granada; se agregará cuando se verifique."
+   ],
+   "cooperacion": [
+    "Con EE.UU. firmó el 16 de mayo de 1995 un acuerdo marítimo antidrogas, vigente desde ese día.",
+    "Forma parte del Sistema de Seguridad Regional (RSS), creado por memorando en 1982 y convertido en tratado en 1996, que coordina a las fuerzas de seguridad del Caribe oriental en operaciones marítimas antidrogas."
+   ],
+   "fuentes": [
+    "S-a3a4d6504a",
+    "S-d400b2e69f",
+    "S-9f12fcc279",
+    "S-20bb54bb17"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "The seven independent Eastern Caribbean states are transshipment points for cocaine bound for North America and Europe, according to the US State Department's 2024 drug control report. Traffickers use uninhabited islands to store drugs and move them up the island chain on go-fast boats or cargo vessels. Marijuana cultivation mainly supplies regional consumption. Extensive maritime borders, limited police capacity and corruption make control difficult.",
+    "In 2013 the State Department recorded an increase in marijuana and cocaine arriving from St. Vincent."
+   ],
+   "marco": [
+    "NarcoWatch has not yet documented Grenada's current anti-drug legislation with verifiable sources; it will be added once verified."
+   ],
+   "cooperacion": [
+    "It signed a maritime counter-drug agreement with the US on 16 May 1995, in force from that day.",
+    "It is a member of the Regional Security System (RSS), created by memorandum in 1982 and turned into a treaty in 1996, which coordinates Eastern Caribbean security forces in maritime counter-drug operations."
+   ],
+   "fuentes": [
+    "S-a3a4d6504a",
+    "S-d400b2e69f",
+    "S-9f12fcc279",
+    "S-20bb54bb17"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "soberano": null
+ },
+ {
+  "iso3": "KNA",
+  "slug": "saint-kitts-and-nevis",
+  "nombre_es": "San Cristóbal y Nieves",
+  "nombre_en": "Saint Kitts and Nevis",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -62.75,
+   17.3
+  ],
+  "perfil_es": {
+   "contexto": [
+    "Los siete Estados independientes del Caribe oriental son puntos de transbordo de cocaína hacia Norteamérica y Europa, según el informe antidrogas de 2024 del Departamento de Estado de EE.UU. Los traficantes usan islas deshabitadas para almacenar la droga y la mueven isla por isla en lanchas rápidas o buques de carga. El cultivo de marihuana abastece sobre todo al consumo regional. Las extensas fronteras marítimas, la capacidad limitada de las policías y la corrupción dificultan el control.",
+    "El Departamento de Estado señalaba en 2016 que el cultivo de cannabis es mayor en las zonas montañosas de San Vicente, San Cristóbal y Santa Lucía."
+   ],
+   "marco": [
+    "NarcoWatch todavía no ha documentado con fuentes verificables la legislación antidrogas vigente de San Cristóbal y Nieves; se agregará cuando se verifique."
+   ],
+   "cooperacion": [
+    "Con EE.UU. firmó en Basseterre, el 13 de abril de 1995, un acuerdo marítimo antidrogas vigente desde ese día.",
+    "Forma parte del Sistema de Seguridad Regional (RSS), creado por memorando en 1982 y convertido en tratado en 1996, que coordina a las fuerzas de seguridad del Caribe oriental en operaciones marítimas antidrogas."
+   ],
+   "fuentes": [
+    "S-a3a4d6504a",
+    "S-d400b2e69f",
+    "S-9f12fcc279",
+    "S-5d4ef3d7d6"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "The seven independent Eastern Caribbean states are transshipment points for cocaine bound for North America and Europe, according to the US State Department's 2024 drug control report. Traffickers use uninhabited islands to store drugs and move them up the island chain on go-fast boats or cargo vessels. Marijuana cultivation mainly supplies regional consumption. Extensive maritime borders, limited police capacity and corruption make control difficult.",
+    "In 2016 the State Department noted that cannabis cultivation is highest in the mountainous areas of St. Vincent, St. Kitts and St. Lucia."
+   ],
+   "marco": [
+    "NarcoWatch has not yet documented Saint Kitts and Nevis's current anti-drug legislation with verifiable sources; it will be added once verified."
+   ],
+   "cooperacion": [
+    "It signed a maritime counter-drug agreement with the US in Basseterre on 13 April 1995, in force from that day.",
+    "It is a member of the Regional Security System (RSS), created by memorandum in 1982 and turned into a treaty in 1996, which coordinates Eastern Caribbean security forces in maritime counter-drug operations."
+   ],
+   "fuentes": [
+    "S-a3a4d6504a",
+    "S-d400b2e69f",
+    "S-9f12fcc279",
+    "S-5d4ef3d7d6"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "soberano": null
+ },
+ {
+  "iso3": "LCA",
+  "slug": "saint-lucia",
+  "nombre_es": "Santa Lucía",
+  "nombre_en": "Saint Lucia",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -60.97,
+   13.9
+  ],
+  "perfil_es": {
+   "contexto": [
+    "Los siete Estados independientes del Caribe oriental son puntos de transbordo de cocaína hacia Norteamérica y Europa, según el informe antidrogas de 2024 del Departamento de Estado de EE.UU. Los traficantes usan islas deshabitadas para almacenar la droga y la mueven isla por isla en lanchas rápidas o buques de carga. El cultivo de marihuana abastece sobre todo al consumo regional. Las extensas fronteras marítimas, la capacidad limitada de las policías y la corrupción dificultan el control.",
+    "Tiene cultivos de cannabis en las zonas montañosas, según el Departamento de Estado. La oficina antidrogas francesa (OFAST) señala que buques nodriza que pasan por Santa Lucía y Dominica abastecen a las Antillas francesas."
+   ],
+   "marco": [
+    "NarcoWatch todavía no ha documentado con fuentes verificables la legislación antidrogas vigente de Santa Lucía; se agregará cuando se verifique."
+   ],
+   "cooperacion": [
+    "Con EE.UU. firmó en 1995 un acuerdo marítimo antidrogas y en 1996 una enmienda que añadió el sobrevuelo.",
+    "Forma parte del Sistema de Seguridad Regional (RSS), creado por memorando en 1982 y convertido en tratado en 1996, que coordina a las fuerzas de seguridad del Caribe oriental en operaciones marítimas antidrogas."
+   ],
+   "fuentes": [
+    "S-a3a4d6504a",
+    "S-d400b2e69f",
+    "S-9f12fcc279",
+    "S-5d4ef3d7d6",
+    "S-b3f14e4db9",
+    "S-dad77320aa"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "The seven independent Eastern Caribbean states are transshipment points for cocaine bound for North America and Europe, according to the US State Department's 2024 drug control report. Traffickers use uninhabited islands to store drugs and move them up the island chain on go-fast boats or cargo vessels. Marijuana cultivation mainly supplies regional consumption. Extensive maritime borders, limited police capacity and corruption make control difficult.",
+    "It has cannabis cultivation in its mountainous areas, according to the State Department. The French anti-drug office (OFAST) notes that mother ships passing through Saint Lucia and Dominica supply the French Antilles."
+   ],
+   "marco": [
+    "NarcoWatch has not yet documented Saint Lucia's current anti-drug legislation with verifiable sources; it will be added once verified."
+   ],
+   "cooperacion": [
+    "It signed a maritime counter-drug agreement with the US in 1995 and a 1996 amendment adding overflight.",
+    "It is a member of the Regional Security System (RSS), created by memorandum in 1982 and turned into a treaty in 1996, which coordinates Eastern Caribbean security forces in maritime counter-drug operations."
+   ],
+   "fuentes": [
+    "S-a3a4d6504a",
+    "S-d400b2e69f",
+    "S-9f12fcc279",
+    "S-5d4ef3d7d6",
+    "S-b3f14e4db9",
+    "S-dad77320aa"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "soberano": null
+ },
+ {
+  "iso3": "VCT",
+  "slug": "saint-vincent-and-the-grenadines",
+  "nombre_es": "San Vicente y las Granadinas",
+  "nombre_en": "Saint Vincent and the Grenadines",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -61.2,
+   13.25
+  ],
+  "perfil_es": {
+   "contexto": [
+    "Los siete Estados independientes del Caribe oriental son puntos de transbordo de cocaína hacia Norteamérica y Europa, según el informe antidrogas de 2024 del Departamento de Estado de EE.UU. Los traficantes usan islas deshabitadas para almacenar la droga y la mueven isla por isla en lanchas rápidas o buques de carga. El cultivo de marihuana abastece sobre todo al consumo regional. Las extensas fronteras marítimas, la capacidad limitada de las policías y la corrupción dificultan el control.",
+    "Según el Departamento de Estado, San Vicente es uno de los principales productores de cannabis de la región y una de las principales fuentes de transbordo de cocaína hacia las islas vecinas, como Granada."
+   ],
+   "marco": [
+    "NarcoWatch todavía no ha documentado con fuentes verificables la legislación antidrogas vigente de San Vicente y las Granadinas; se agregará cuando se verifique."
+   ],
+   "cooperacion": [
+    "Con EE.UU. firmó el 4 de julio de 1995 un acuerdo marítimo antidrogas, sin disposiciones de sobrevuelo.",
+    "Forma parte del Sistema de Seguridad Regional (RSS), creado por memorando en 1982 y convertido en tratado en 1996, que coordina a las fuerzas de seguridad del Caribe oriental en operaciones marítimas antidrogas."
+   ],
+   "fuentes": [
+    "S-a3a4d6504a",
+    "S-d400b2e69f",
+    "S-9f12fcc279",
+    "S-5d4ef3d7d6",
+    "S-20bb54bb17"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "The seven independent Eastern Caribbean states are transshipment points for cocaine bound for North America and Europe, according to the US State Department's 2024 drug control report. Traffickers use uninhabited islands to store drugs and move them up the island chain on go-fast boats or cargo vessels. Marijuana cultivation mainly supplies regional consumption. Extensive maritime borders, limited police capacity and corruption make control difficult.",
+    "According to the State Department, St. Vincent is one of the region's main cannabis producers and one of the main sources of cocaine transshipment to neighbouring islands such as Grenada."
+   ],
+   "marco": [
+    "NarcoWatch has not yet documented Saint Vincent and the Grenadines's current anti-drug legislation with verifiable sources; it will be added once verified."
+   ],
+   "cooperacion": [
+    "It signed a maritime counter-drug agreement with the US on 4 July 1995, without overflight provisions.",
+    "It is a member of the Regional Security System (RSS), created by memorandum in 1982 and turned into a treaty in 1996, which coordinates Eastern Caribbean security forces in maritime counter-drug operations."
+   ],
+   "fuentes": [
+    "S-a3a4d6504a",
+    "S-d400b2e69f",
+    "S-9f12fcc279",
+    "S-5d4ef3d7d6",
+    "S-20bb54bb17"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "soberano": null
+ },
+ {
+  "iso3": "CUB",
+  "slug": "cuba",
+  "nombre_es": "Cuba",
+  "nombre_en": "Cuba",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -79.0,
+   21.8
+  ],
+  "perfil_es": {
+   "contexto": [
+    "Cuba está entre las rutas que conectan Jamaica y La Española con Bahamas y Florida. El Gobierno cubano afirma aplicar una política de tolerancia cero frente a las drogas y sostiene que la principal fuente de las que entran al país son los cannabinoides sintéticos procedentes de EE.UU.; esta es la posición oficial cubana, no un dato verificado de forma independiente."
+   ],
+   "marco": [
+    "NarcoWatch todavía no ha documentado con fuentes verificables la legislación antidrogas vigente de Cuba; se agregará cuando se verifique."
+   ],
+   "cooperacion": [
+    "Pese a la falta de relaciones normales, Cuba y EE.UU. cooperan caso por caso contra el narcotráfico marítimo: la Guardia Costera de EE.UU. y las autoridades cubanas intercambian información sobre embarcaciones sospechosas en aguas cubanas y coordinan sus respuestas. En julio de 2016 firmaron un arreglo antidrogas que estableció la comunicación directa entre la DEA y la Dirección Antidrogas cubana. Según medios cubanos, el informe antidrogas de EE.UU. de 2024 dejó de mencionar a Cuba como socio."
+   ],
+   "fuentes": [
+    "S-2ce691dd29",
+    "S-0c0527434e",
+    "S-9b9543609f",
+    "S-6051fe9cff"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "Cuba lies between the routes connecting Jamaica and Hispaniola with The Bahamas and Florida. The Cuban government says it applies a zero-tolerance drug policy and maintains that the main source of drugs entering the country is synthetic cannabinoids from the US; this is Cuba's official position, not an independently verified finding."
+   ],
+   "marco": [
+    "NarcoWatch has not yet documented Cuba's current anti-drug legislation with verifiable sources; it will be added once verified."
+   ],
+   "cooperacion": [
+    "Despite the lack of normal relations, Cuba and the US cooperate case by case against maritime drug trafficking: the US Coast Guard and Cuban authorities share information on suspect vessels in Cuban waters and coordinate responses. In July 2016 they signed a counter-narcotics arrangement that established direct communication between the DEA and Cuba's anti-drug directorate. According to Cuban media, the 2024 US drug control report stopped mentioning Cuba as a partner."
+   ],
+   "fuentes": [
+    "S-2ce691dd29",
+    "S-0c0527434e",
+    "S-9b9543609f",
+    "S-6051fe9cff"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "soberano": null
+ },
+ {
+  "iso3": "ABW",
+  "slug": "aruba",
+  "nombre_es": "Aruba",
+  "nombre_en": "Aruba",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -69.97,
+   12.52
+  ],
+  "perfil_es": {
+   "contexto": [
+    "Aruba forma parte del Reino de los Países Bajos. Según el Consejo Asesor de Seguridad en el Extranjero de EE.UU. (OSAC), las islas neerlandesas del Caribe son un punto de tránsito de cocaína procedente de Colombia y Venezuela, con destino principal a Europa —sobre todo los Países Bajos— y a EE.UU. Según el CSIS, la droga llega desde Venezuela en lanchas rápidas y sale por mar o aire hacia los Países Bajos, o sigue hacia el Caribe oriental. Aruba está a unos 23 kilómetros de la costa venezolana.",
+    "Su peso relativo está en discusión: un estudio presentado en 2026 a los ministros de Justicia del Reino concluyó que Curazao, Aruba y San Martín no están entre las cinco rutas principales de la cocaína que llega a los Países Bajos."
+   ],
+   "marco": [
+    "Como parte del Reino de los Países Bajos, su legislación y sus instituciones dependen del estatuto de cada isla dentro del Reino. NarcoWatch no ha documentado todavía su legislación antidrogas específica."
+   ],
+   "cooperacion": [
+    "En 2022, la Marina de los Países Bajos interceptó más de 35 toneladas de cocaína en aguas de sus territorios del Caribe, según el CSIS. Aviones de vigilancia de EE.UU. operan desde Curazao y Aruba en apoyo de esas operaciones, según el Ministerio de Exteriores neerlandés citado por InSight Crime. Los Países Bajos firmaron el Acuerdo regional de San José."
+   ],
+   "fuentes": [
+    "S-9aec6f3d68",
+    "S-1a9fe68431",
+    "S-a3e036e60b",
+    "S-2fb4dfa373"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "Aruba is part of the Kingdom of the Netherlands. According to the US Overseas Security Advisory Council (OSAC), the Dutch Caribbean islands are a transit point for cocaine from Colombia and Venezuela, bound mainly for Europe —above all the Netherlands— and the US. According to CSIS, drugs arrive from Venezuela on go-fast boats and leave by sea or air for the Netherlands, or continue to the eastern Caribbean. Aruba lies some 23 kilometres off the Venezuelan coast.",
+    "Their relative weight is disputed: a study presented in 2026 to the Kingdom's justice ministers concluded that Curaçao, Aruba and Sint Maarten are not among the five main routes for cocaine reaching the Netherlands."
+   ],
+   "marco": [
+    "As part of the Kingdom of the Netherlands, its legislation and institutions depend on each island's status within the Kingdom. NarcoWatch has not yet documented its specific anti-drug legislation."
+   ],
+   "cooperacion": [
+    "In 2022, the Royal Netherlands Navy intercepted more than 35 tonnes of cocaine in the waters of its Caribbean territories, according to CSIS. US surveillance aircraft operate from Curaçao and Aruba in support of those operations, according to the Dutch Foreign Ministry as cited by InSight Crime. The Netherlands signed the regional San José Agreement."
+   ],
+   "fuentes": [
+    "S-9aec6f3d68",
+    "S-1a9fe68431",
+    "S-a3e036e60b",
+    "S-2fb4dfa373"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "soberano": "NLD"
+ },
+ {
+  "iso3": "CUW",
+  "slug": "curacao",
+  "nombre_es": "Curazao",
+  "nombre_en": "Curaçao",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -68.95,
+   12.17
+  ],
+  "perfil_es": {
+   "contexto": [
+    "Curazao forma parte del Reino de los Países Bajos. Según el Consejo Asesor de Seguridad en el Extranjero de EE.UU. (OSAC), las islas neerlandesas del Caribe son un punto de tránsito de cocaína procedente de Colombia y Venezuela, con destino principal a Europa —sobre todo los Países Bajos— y a EE.UU. Según el CSIS, la droga llega desde Venezuela en lanchas rápidas y sale por mar o aire hacia los Países Bajos, o sigue hacia el Caribe oriental.",
+    "Su peso relativo está en discusión: un estudio presentado en 2026 a los ministros de Justicia del Reino concluyó que Curazao, Aruba y San Martín no están entre las cinco rutas principales de la cocaína que llega a los Países Bajos."
+   ],
+   "marco": [
+    "Como parte del Reino de los Países Bajos, su legislación y sus instituciones dependen del estatuto de cada isla dentro del Reino. NarcoWatch no ha documentado todavía su legislación antidrogas específica."
+   ],
+   "cooperacion": [
+    "En 2022, la Marina de los Países Bajos interceptó más de 35 toneladas de cocaína en aguas de sus territorios del Caribe, según el CSIS. Aviones de vigilancia de EE.UU. operan desde Curazao y Aruba en apoyo de esas operaciones, según el Ministerio de Exteriores neerlandés citado por InSight Crime. Los Países Bajos firmaron el Acuerdo regional de San José."
+   ],
+   "fuentes": [
+    "S-9aec6f3d68",
+    "S-1a9fe68431",
+    "S-a3e036e60b",
+    "S-2fb4dfa373"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "Curaçao is part of the Kingdom of the Netherlands. According to the US Overseas Security Advisory Council (OSAC), the Dutch Caribbean islands are a transit point for cocaine from Colombia and Venezuela, bound mainly for Europe —above all the Netherlands— and the US. According to CSIS, drugs arrive from Venezuela on go-fast boats and leave by sea or air for the Netherlands, or continue to the eastern Caribbean.",
+    "Their relative weight is disputed: a study presented in 2026 to the Kingdom's justice ministers concluded that Curaçao, Aruba and Sint Maarten are not among the five main routes for cocaine reaching the Netherlands."
+   ],
+   "marco": [
+    "As part of the Kingdom of the Netherlands, its legislation and institutions depend on each island's status within the Kingdom. NarcoWatch has not yet documented its specific anti-drug legislation."
+   ],
+   "cooperacion": [
+    "In 2022, the Royal Netherlands Navy intercepted more than 35 tonnes of cocaine in the waters of its Caribbean territories, according to CSIS. US surveillance aircraft operate from Curaçao and Aruba in support of those operations, according to the Dutch Foreign Ministry as cited by InSight Crime. The Netherlands signed the regional San José Agreement."
+   ],
+   "fuentes": [
+    "S-9aec6f3d68",
+    "S-1a9fe68431",
+    "S-a3e036e60b",
+    "S-2fb4dfa373"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "soberano": "NLD"
+ },
+ {
+  "iso3": "BES",
+  "slug": "bonaire",
+  "nombre_es": "Bonaire",
+  "nombre_en": "Bonaire",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -68.27,
+   12.18
+  ],
+  "perfil_es": {
+   "contexto": [
+    "Bonaire forma parte del Reino de los Países Bajos. Según el Consejo Asesor de Seguridad en el Extranjero de EE.UU. (OSAC), las islas neerlandesas del Caribe son un punto de tránsito de cocaína procedente de Colombia y Venezuela, con destino principal a Europa —sobre todo los Países Bajos— y a EE.UU. Según el CSIS, la droga llega desde Venezuela en lanchas rápidas y sale por mar o aire hacia los Países Bajos, o sigue hacia el Caribe oriental. Bonaire es un municipio especial de los Países Bajos (Caribe neerlandés).",
+    "Su peso relativo está en discusión: un estudio presentado en 2026 a los ministros de Justicia del Reino concluyó que Curazao, Aruba y San Martín no están entre las cinco rutas principales de la cocaína que llega a los Países Bajos."
+   ],
+   "marco": [
+    "Como parte del Reino de los Países Bajos, su legislación y sus instituciones dependen del estatuto de cada isla dentro del Reino. NarcoWatch no ha documentado todavía su legislación antidrogas específica."
+   ],
+   "cooperacion": [
+    "En 2022, la Marina de los Países Bajos interceptó más de 35 toneladas de cocaína en aguas de sus territorios del Caribe, según el CSIS. Aviones de vigilancia de EE.UU. operan desde Curazao y Aruba en apoyo de esas operaciones, según el Ministerio de Exteriores neerlandés citado por InSight Crime. Los Países Bajos firmaron el Acuerdo regional de San José."
+   ],
+   "fuentes": [
+    "S-9aec6f3d68",
+    "S-1a9fe68431",
+    "S-a3e036e60b",
+    "S-2fb4dfa373"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "Bonaire is part of the Kingdom of the Netherlands. According to the US Overseas Security Advisory Council (OSAC), the Dutch Caribbean islands are a transit point for cocaine from Colombia and Venezuela, bound mainly for Europe —above all the Netherlands— and the US. According to CSIS, drugs arrive from Venezuela on go-fast boats and leave by sea or air for the Netherlands, or continue to the eastern Caribbean. Bonaire is a special municipality of the Netherlands (Caribbean Netherlands).",
+    "Their relative weight is disputed: a study presented in 2026 to the Kingdom's justice ministers concluded that Curaçao, Aruba and Sint Maarten are not among the five main routes for cocaine reaching the Netherlands."
+   ],
+   "marco": [
+    "As part of the Kingdom of the Netherlands, its legislation and institutions depend on each island's status within the Kingdom. NarcoWatch has not yet documented its specific anti-drug legislation."
+   ],
+   "cooperacion": [
+    "In 2022, the Royal Netherlands Navy intercepted more than 35 tonnes of cocaine in the waters of its Caribbean territories, according to CSIS. US surveillance aircraft operate from Curaçao and Aruba in support of those operations, according to the Dutch Foreign Ministry as cited by InSight Crime. The Netherlands signed the regional San José Agreement."
+   ],
+   "fuentes": [
+    "S-9aec6f3d68",
+    "S-1a9fe68431",
+    "S-a3e036e60b",
+    "S-2fb4dfa373"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "soberano": "NLD"
+ },
+ {
+  "iso3": "SXM",
+  "slug": "sint-maarten",
+  "nombre_es": "San Martín (Sint Maarten)",
+  "nombre_en": "Sint Maarten",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -63.05,
+   18.04
+  ],
+  "perfil_es": {
+   "contexto": [
+    "San Martín (Sint Maarten) forma parte del Reino de los Países Bajos. Según el Consejo Asesor de Seguridad en el Extranjero de EE.UU. (OSAC), las islas neerlandesas del Caribe son un punto de tránsito de cocaína procedente de Colombia y Venezuela, con destino principal a Europa —sobre todo los Países Bajos— y a EE.UU. Según el CSIS, la droga llega desde Venezuela en lanchas rápidas y sale por mar o aire hacia los Países Bajos, o sigue hacia el Caribe oriental. La isla está dividida entre Sint Maarten, neerlandés, y Saint-Martin, francés. El Departamento de Estado observó en 2016 un flujo de cocaína y marihuana desde Jamaica hacia Antigua a través de San Martín.",
+    "Su peso relativo está en discusión: un estudio presentado en 2026 a los ministros de Justicia del Reino concluyó que Curazao, Aruba y San Martín no están entre las cinco rutas principales de la cocaína que llega a los Países Bajos."
+   ],
+   "marco": [
+    "Como parte del Reino de los Países Bajos, su legislación y sus instituciones dependen del estatuto de cada isla dentro del Reino. NarcoWatch no ha documentado todavía su legislación antidrogas específica."
+   ],
+   "cooperacion": [
+    "En 2022, la Marina de los Países Bajos interceptó más de 35 toneladas de cocaína en aguas de sus territorios del Caribe, según el CSIS. Aviones de vigilancia de EE.UU. operan desde Curazao y Aruba en apoyo de esas operaciones, según el Ministerio de Exteriores neerlandés citado por InSight Crime. Los Países Bajos firmaron el Acuerdo regional de San José."
+   ],
+   "fuentes": [
+    "S-9aec6f3d68",
+    "S-1a9fe68431",
+    "S-a3e036e60b",
+    "S-2fb4dfa373",
+    "S-5d4ef3d7d6"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "Sint Maarten is part of the Kingdom of the Netherlands. According to the US Overseas Security Advisory Council (OSAC), the Dutch Caribbean islands are a transit point for cocaine from Colombia and Venezuela, bound mainly for Europe —above all the Netherlands— and the US. According to CSIS, drugs arrive from Venezuela on go-fast boats and leave by sea or air for the Netherlands, or continue to the eastern Caribbean. The island is divided between Dutch Sint Maarten and French Saint-Martin. In 2016 the State Department observed a flow of cocaine and cannabis from Jamaica to Antigua via St. Martin.",
+    "Their relative weight is disputed: a study presented in 2026 to the Kingdom's justice ministers concluded that Curaçao, Aruba and Sint Maarten are not among the five main routes for cocaine reaching the Netherlands."
+   ],
+   "marco": [
+    "As part of the Kingdom of the Netherlands, its legislation and institutions depend on each island's status within the Kingdom. NarcoWatch has not yet documented its specific anti-drug legislation."
+   ],
+   "cooperacion": [
+    "In 2022, the Royal Netherlands Navy intercepted more than 35 tonnes of cocaine in the waters of its Caribbean territories, according to CSIS. US surveillance aircraft operate from Curaçao and Aruba in support of those operations, according to the Dutch Foreign Ministry as cited by InSight Crime. The Netherlands signed the regional San José Agreement."
+   ],
+   "fuentes": [
+    "S-9aec6f3d68",
+    "S-1a9fe68431",
+    "S-a3e036e60b",
+    "S-2fb4dfa373",
+    "S-5d4ef3d7d6"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "soberano": "NLD"
+ },
+ {
+  "iso3": "GLP",
+  "slug": "guadeloupe",
+  "nombre_es": "Guadalupe",
+  "nombre_en": "Guadeloupe",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -61.55,
+   16.25
+  ],
+  "perfil_es": {
+   "contexto": [
+    "Según la oficina antidrogas francesa (OFAST), las Antillas francesas pasaron de ser una zona de rebote a una zona de organización y almacenamiento del tráfico de cocaína hacia Francia continental, con movimientos entre islas en lanchas rápidas. Tras el control total de pasajeros en Cayena, parte del tráfico de correos humanos se trasladó a los aeropuertos de Martinica y, en menor medida, de Guadalupe.",
+    "Las incautaciones crecieron con fuerza: en la zona Antillas-Guayana pasaron de 2,7 toneladas en 2023 a 21,8 en 2024, según el tribunal especializado regional (JIRS), y 42 de las 81 toneladas incautadas en toda Francia en 2025 lo fueron en el arco antillano, según el fiscal de Fort-de-France."
+   ],
+   "marco": [
+    "Guadalupe es un departamento y región de ultramar de Francia: se aplica la legislación francesa. Los grandes casos de narcotráfico de la zona los instruye la jurisdicción interregional especializada (JIRS) de Fort-de-France."
+   ],
+   "cooperacion": [
+    "Francia es parte del Acuerdo regional de San José. El Senado francés ha señalado la necesidad de reforzar la cooperación judicial y policial con los países vecinos, en especial con Surinam."
+   ],
+   "fuentes": [
+    "S-dad77320aa",
+    "S-6c2c0b6c0e",
+    "S-236e729b93",
+    "S-e34cb72654"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "According to the French anti-drug office (OFAST), the French Antilles have gone from a rebound zone to an organization and storage zone for cocaine trafficking to mainland France, with inter-island movement on go-fast boats. After full passenger checks were imposed in Cayenne, part of the courier traffic shifted to the airports of Martinique and, to a lesser extent, Guadeloupe.",
+    "Seizures rose sharply: in the Antilles-Guiana area they went from 2.7 tonnes in 2023 to 21.8 in 2024, according to the regional specialized court (JIRS), and 42 of the 81 tonnes seized across France in 2025 were seized in the Antilles arc, according to the Fort-de-France prosecutor."
+   ],
+   "marco": [
+    "Guadeloupe is an overseas department and region of France: French law applies. Major drug-trafficking cases in the area are handled by the specialized inter-regional jurisdiction (JIRS) in Fort-de-France."
+   ],
+   "cooperacion": [
+    "France is a party to the regional San José Agreement. The French Senate has pointed to the need to strengthen judicial and police cooperation with neighbouring countries, especially Suriname."
+   ],
+   "fuentes": [
+    "S-dad77320aa",
+    "S-6c2c0b6c0e",
+    "S-236e729b93",
+    "S-e34cb72654"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "soberano": "FRA"
+ },
+ {
+  "iso3": "MTQ",
+  "slug": "martinique",
+  "nombre_es": "Martinica",
+  "nombre_en": "Martinique",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -61.02,
+   14.64
+  ],
+  "perfil_es": {
+   "contexto": [
+    "Según la oficina antidrogas francesa (OFAST), las Antillas francesas pasaron de ser una zona de rebote a una zona de organización y almacenamiento del tráfico de cocaína hacia Francia continental. La droga llega desde buques nodriza que pasan por Santa Lucía y Dominica y se mueve entre islas en lanchas rápidas. Desde que se impuso el control total de pasajeros en Cayena, la OFAST observa un fuerte aumento del uso del aeropuerto de Fort-de-France por las mismas redes.",
+    "Las incautaciones crecieron con fuerza: en la zona Antillas-Guayana pasaron de 2,7 toneladas en 2023 a 21,8 en 2024, según el tribunal especializado regional (JIRS), y 42 de las 81 toneladas incautadas en toda Francia en 2025 lo fueron en el arco antillano, según el fiscal de Fort-de-France."
+   ],
+   "marco": [
+    "Martinica es un departamento y región de ultramar de Francia: se aplica la legislación francesa. Los grandes casos de narcotráfico de la zona los instruye la jurisdicción interregional especializada (JIRS) de Fort-de-France."
+   ],
+   "cooperacion": [
+    "Francia es parte del Acuerdo regional de San José. El Senado francés ha señalado la necesidad de reforzar la cooperación judicial y policial con los países vecinos, en especial con Surinam."
+   ],
+   "fuentes": [
+    "S-dad77320aa",
+    "S-6c2c0b6c0e",
+    "S-236e729b93",
+    "S-e34cb72654"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "According to the French anti-drug office (OFAST), the French Antilles have gone from a rebound zone to an organization and storage zone for cocaine trafficking to mainland France. The drug arrives from mother ships passing Saint Lucia and Dominica and moves between islands on go-fast boats. Since full passenger checks were imposed in Cayenne, OFAST has seen a sharp rise in the use of Fort-de-France airport by the same networks.",
+    "Seizures rose sharply: in the Antilles-Guiana area they went from 2.7 tonnes in 2023 to 21.8 in 2024, according to the regional specialized court (JIRS), and 42 of the 81 tonnes seized across France in 2025 were seized in the Antilles arc, according to the Fort-de-France prosecutor."
+   ],
+   "marco": [
+    "Martinique is an overseas department and region of France: French law applies. Major drug-trafficking cases in the area are handled by the specialized inter-regional jurisdiction (JIRS) in Fort-de-France."
+   ],
+   "cooperacion": [
+    "France is a party to the regional San José Agreement. The French Senate has pointed to the need to strengthen judicial and police cooperation with neighbouring countries, especially Suriname."
+   ],
+   "fuentes": [
+    "S-dad77320aa",
+    "S-6c2c0b6c0e",
+    "S-236e729b93",
+    "S-e34cb72654"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "soberano": "FRA"
+ },
+ {
+  "iso3": "GUF",
+  "slug": "french-guiana",
+  "nombre_es": "Guayana Francesa",
+  "nombre_en": "French Guiana",
+  "region": "Guayanas",
+  "region_en": "The Guianas",
+  "centroide": [
+   -53.2,
+   4.0
+  ],
+  "perfil_es": {
+   "contexto": [
+    "Grandes cantidades de cocaína cruzan el río Maroni desde Surinam, entre Albina y Saint-Laurent-du-Maroni, y personas usadas como correos (mulas) la llevaban a Francia continental en vuelos desde Cayena. La política de control total de los pasajeros en Cayena redujo mucho ese flujo: según la OFAST, en 2025 se detuvo en los aeropuertos de París a 36 correos procedentes de la Guayana, frente a 334 en 2022. Parte del tráfico se desplazó a Martinica, Guadalupe y Brasil.",
+    "Las incautaciones crecieron con fuerza: en la zona Antillas-Guayana pasaron de 2,7 toneladas en 2023 a 21,8 en 2024, según el tribunal especializado regional (JIRS), y 42 de las 81 toneladas incautadas en toda Francia en 2025 lo fueron en el arco antillano, según el fiscal de Fort-de-France."
+   ],
+   "marco": [
+    "Guayana Francesa es un departamento y región de ultramar de Francia: se aplica la legislación francesa. Los grandes casos de narcotráfico de la zona los instruye la jurisdicción interregional especializada (JIRS) de Fort-de-France."
+   ],
+   "cooperacion": [
+    "Francia es parte del Acuerdo regional de San José. El Senado francés ha señalado la necesidad de reforzar la cooperación judicial y policial con los países vecinos, en especial con Surinam."
+   ],
+   "fuentes": [
+    "S-dad77320aa",
+    "S-6c2c0b6c0e",
+    "S-236e729b93",
+    "S-e34cb72654",
+    "S-5e801cbc3b"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "Large amounts of cocaine cross the Maroni River from Suriname, between Albina and Saint-Laurent-du-Maroni, and couriers (mules) used to carry it to mainland France on flights from Cayenne. The policy of checking all passengers in Cayenne sharply reduced that flow: according to OFAST, 36 couriers arriving from French Guiana were arrested at Paris airports in 2025, compared with 334 in 2022. Part of the traffic shifted to Martinique, Guadeloupe and Brazil.",
+    "Seizures rose sharply: in the Antilles-Guiana area they went from 2.7 tonnes in 2023 to 21.8 in 2024, according to the regional specialized court (JIRS), and 42 of the 81 tonnes seized across France in 2025 were seized in the Antilles arc, according to the Fort-de-France prosecutor."
+   ],
+   "marco": [
+    "French Guiana is an overseas department and region of France: French law applies. Major drug-trafficking cases in the area are handled by the specialized inter-regional jurisdiction (JIRS) in Fort-de-France."
+   ],
+   "cooperacion": [
+    "France is a party to the regional San José Agreement. The French Senate has pointed to the need to strengthen judicial and police cooperation with neighbouring countries, especially Suriname."
+   ],
+   "fuentes": [
+    "S-dad77320aa",
+    "S-6c2c0b6c0e",
+    "S-236e729b93",
+    "S-e34cb72654",
+    "S-5e801cbc3b"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "soberano": "FRA"
+ },
+ {
+  "iso3": "PRI",
+  "slug": "puerto-rico",
+  "nombre_es": "Puerto Rico",
+  "nombre_en": "Puerto Rico",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -66.5,
+   18.22
+  ],
+  "perfil_es": {
+   "contexto": [
+    "Según la estrategia antidrogas de EE.UU. para la frontera del Caribe (2020), Puerto Rico y las Islas Vírgenes de EE.UU. son una puerta de entrada del narcotráfico internacional y del lavado de sus ganancias. El acceso sin control aduanero de Puerto Rico al territorio continental y la conexión directa de las Islas Vírgenes por correo, mensajería, transporte comercial y aéreo los hacen atractivos como primer punto de entrada y transbordo. Solo una parte limitada de los contenedores que llegan a Puerto Rico se inspecciona, según el Departamento de Justicia."
+   ],
+   "marco": [
+    "Puerto Rico es un territorio de EE.UU.: se aplica la legislación federal antidrogas, y la región forma parte de un Área de Alta Intensidad de Tráfico de Drogas (HIDTA) que coordina a las agencias federales y locales."
+   ],
+   "cooperacion": [
+    "Los acuerdos marítimos antidrogas que EE.UU. firmó con países del Caribe oriental, como el de Barbados de 1997, incluyen expresamente las aguas de Puerto Rico y las Islas Vírgenes."
+   ],
+   "fuentes": [
+    "S-90644c88ce",
+    "S-8f601719e2",
+    "S-06e0f47979"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "According to the US Caribbean Border Counternarcotics Strategy (2020), Puerto Rico and the US Virgin Islands are a gateway for international drug trafficking and the laundering of its proceeds. Puerto Rico's customs-free access to the mainland and the USVI's direct connection by mail, express consignment, commercial shipping and air make them attractive initial entry and transshipment points. Only a limited share of containers arriving in Puerto Rico are inspected, according to the Justice Department."
+   ],
+   "marco": [
+    "Puerto Rico is a US territory: federal drug law applies, and the region is part of a High Intensity Drug Trafficking Area (HIDTA) that coordinates federal and local agencies."
+   ],
+   "cooperacion": [
+    "The maritime counter-drug agreements the US signed with Eastern Caribbean countries, such as the 1997 Barbados agreement, explicitly include the waters of Puerto Rico and the Virgin Islands."
+   ],
+   "fuentes": [
+    "S-90644c88ce",
+    "S-8f601719e2",
+    "S-06e0f47979"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "soberano": "USA"
+ },
+ {
+  "iso3": "VIR",
+  "slug": "us-virgin-islands",
+  "nombre_es": "Islas Vírgenes de EE.UU.",
+  "nombre_en": "U.S. Virgin Islands",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -64.8,
+   18.33
+  ],
+  "perfil_es": {
+   "contexto": [
+    "Según la estrategia antidrogas de EE.UU. para la frontera del Caribe (2020), Puerto Rico y las Islas Vírgenes de EE.UU. son una puerta de entrada del narcotráfico internacional y del lavado de sus ganancias. El acceso sin control aduanero de Puerto Rico al territorio continental y la conexión directa de las Islas Vírgenes por correo, mensajería, transporte comercial y aéreo los hacen atractivos como primer punto de entrada y transbordo. Solo una parte limitada de los contenedores que llegan a Puerto Rico se inspecciona, según el Departamento de Justicia."
+   ],
+   "marco": [
+    "Islas Vírgenes de EE.UU. es un territorio de EE.UU.: se aplica la legislación federal antidrogas, y la región forma parte de un Área de Alta Intensidad de Tráfico de Drogas (HIDTA) que coordina a las agencias federales y locales."
+   ],
+   "cooperacion": [
+    "Los acuerdos marítimos antidrogas que EE.UU. firmó con países del Caribe oriental, como el de Barbados de 1997, incluyen expresamente las aguas de Puerto Rico y las Islas Vírgenes."
+   ],
+   "fuentes": [
+    "S-90644c88ce",
+    "S-8f601719e2",
+    "S-06e0f47979"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "According to the US Caribbean Border Counternarcotics Strategy (2020), Puerto Rico and the US Virgin Islands are a gateway for international drug trafficking and the laundering of its proceeds. Puerto Rico's customs-free access to the mainland and the USVI's direct connection by mail, express consignment, commercial shipping and air make them attractive initial entry and transshipment points. Only a limited share of containers arriving in Puerto Rico are inspected, according to the Justice Department."
+   ],
+   "marco": [
+    "The US Virgin Islands is a US territory: federal drug law applies, and the region is part of a High Intensity Drug Trafficking Area (HIDTA) that coordinates federal and local agencies."
+   ],
+   "cooperacion": [
+    "The maritime counter-drug agreements the US signed with Eastern Caribbean countries, such as the 1997 Barbados agreement, explicitly include the waters of Puerto Rico and the Virgin Islands."
+   ],
+   "fuentes": [
+    "S-90644c88ce",
+    "S-8f601719e2",
+    "S-06e0f47979"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "soberano": "USA"
+ },
+ {
+  "iso3": "CYM",
+  "slug": "cayman-islands",
+  "nombre_es": "Islas Caimán",
+  "nombre_en": "Cayman Islands",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -81.25,
+   19.32
+  ],
+  "perfil_es": {
+   "contexto": [
+    "Las Islas Caimán reciben sobre todo marihuana por mar desde Jamaica: en agosto de 2025, la Guardia Costera interceptó una embarcación con más de 680 kilos de marihuana, y en diciembre de 2025 apareció cocaína arrastrada por el mar en Little Cayman. La Aduana también intercepta envíos por correo y aire."
+   ],
+   "marco": [
+    "Islas Caimán es un territorio británico de ultramar con legislación propia; NarcoWatch no ha documentado todavía su ley antidrogas específica."
+   ],
+   "cooperacion": [
+    "El acuerdo entre EE.UU. y el Reino Unido sobre cooperación marítima y aérea contra el narcotráfico en el Caribe y Bermudas, firmado en Washington el 13 de julio de 1998 y vigente desde el 30 de octubre de 2000, cubre a Anguila, las Islas Vírgenes Británicas, las Islas Caimán y Montserrat."
+   ],
+   "fuentes": [
+    "S-ff9ed6bf92",
+    "S-d2b7617b26",
+    "S-c8c98f86cf",
+    "S-17ab796020"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "The Cayman Islands mainly receive marijuana by sea from Jamaica: in August 2025, the Coast Guard intercepted a vessel carrying more than 680 kilos of marijuana, and in December 2025 cocaine washed ashore on Little Cayman. Customs also intercepts shipments by mail and air."
+   ],
+   "marco": [
+    "The Cayman Islands is a British overseas territory with its own legislation; NarcoWatch has not yet documented its specific anti-drug law."
+   ],
+   "cooperacion": [
+    "The US–UK agreement on maritime and air cooperation against drug trafficking in the Caribbean and Bermuda, signed in Washington on 13 July 1998 and in force since 30 October 2000, covers Anguilla, the British Virgin Islands, the Cayman Islands and Montserrat."
+   ],
+   "fuentes": [
+    "S-ff9ed6bf92",
+    "S-d2b7617b26",
+    "S-c8c98f86cf",
+    "S-17ab796020"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "soberano": "GBR"
+ },
+ {
+  "iso3": "TCA",
+  "slug": "turks-and-caicos",
+  "nombre_es": "Islas Turcas y Caicos",
+  "nombre_en": "Turks and Caicos Islands",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -71.8,
+   21.8
+  ],
+  "perfil_es": {
+   "contexto": [
+    "Según el Departamento de Estado de EE.UU., los traficantes lanzan cargamentos desde avionetas o usan pistas remotas para llevar cocaína desde Venezuela y Colombia a las Islas Turcas y Caicos y a Bahamas, en la ruta hacia Florida."
+   ],
+   "marco": [
+    "Islas Turcas y Caicos es un territorio británico de ultramar con legislación propia; NarcoWatch no ha documentado todavía su ley antidrogas específica."
+   ],
+   "cooperacion": [
+    "Desde 1982 participa en la Operación Bahamas, Turcas y Caicos (OPBAT), dirigida por la DEA bajo un acuerdo tripartito entre EE.UU., Bahamas y el Reino Unido."
+   ],
+   "fuentes": [
+    "S-e5504b0cb0",
+    "S-d7f5ff42aa"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "According to the US State Department, traffickers airdrop loads from small planes or use remote airstrips to bring cocaine from Venezuela and Colombia to the Turks and Caicos Islands and The Bahamas, on the route to Florida."
+   ],
+   "marco": [
+    "The Turks and Caicos Islands is a British overseas territory with its own legislation; NarcoWatch has not yet documented its specific anti-drug law."
+   ],
+   "cooperacion": [
+    "Since 1982 it has taken part in Operation Bahamas, Turks and Caicos (OPBAT), led by the DEA under a tripartite agreement between the US, The Bahamas and the United Kingdom."
+   ],
+   "fuentes": [
+    "S-e5504b0cb0",
+    "S-d7f5ff42aa"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "soberano": "GBR"
+ },
+ {
+  "iso3": "VGB",
+  "slug": "british-virgin-islands",
+  "nombre_es": "Islas Vírgenes Británicas",
+  "nombre_en": "British Virgin Islands",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -64.6,
+   18.45
+  ],
+  "perfil_es": {
+   "contexto": [
+    "En abril de 2022, el entonces primer ministro de las Islas Vírgenes Británicas, Andrew Fahie, fue detenido en Miami en una operación encubierta de la DEA. En febrero de 2024, un jurado lo declaró culpable de conspirar para introducir cocaína en EE.UU. y de lavado de dinero, y en agosto de 2024 fue condenado a 135 meses de prisión. El plan juzgado preveía usar un puerto del territorio para el paso de toneladas de cocaína hacia EE.UU."
+   ],
+   "marco": [
+    "Islas Vírgenes Británicas es un territorio británico de ultramar con legislación propia; NarcoWatch no ha documentado todavía su ley antidrogas específica."
+   ],
+   "cooperacion": [
+    "El acuerdo entre EE.UU. y el Reino Unido sobre cooperación marítima y aérea contra el narcotráfico en el Caribe y Bermudas, firmado en Washington el 13 de julio de 1998 y vigente desde el 30 de octubre de 2000, cubre a Anguila, las Islas Vírgenes Británicas, las Islas Caimán y Montserrat."
+   ],
+   "fuentes": [
+    "S-ff9ed6bf92",
+    "S-dd27650e46",
+    "S-2fff91b0ad"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "In April 2022, the then premier of the British Virgin Islands, Andrew Fahie, was arrested in Miami in a DEA undercover operation. In February 2024 a jury convicted him of conspiring to import cocaine into the US and of money laundering, and in August 2024 he was sentenced to 135 months in prison. The scheme tried involved using a port in the territory to move tonnes of cocaine to the US."
+   ],
+   "marco": [
+    "The British Virgin Islands is a British overseas territory with its own legislation; NarcoWatch has not yet documented its specific anti-drug law."
+   ],
+   "cooperacion": [
+    "The US–UK agreement on maritime and air cooperation against drug trafficking in the Caribbean and Bermuda, signed in Washington on 13 July 1998 and in force since 30 October 2000, covers Anguilla, the British Virgin Islands, the Cayman Islands and Montserrat."
+   ],
+   "fuentes": [
+    "S-ff9ed6bf92",
+    "S-dd27650e46",
+    "S-2fff91b0ad"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "soberano": "GBR"
+ },
+ {
+  "iso3": "AIA",
+  "slug": "anguilla",
+  "nombre_es": "Anguila",
+  "nombre_en": "Anguilla",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -63.05,
+   18.22
+  ],
+  "perfil_es": {
+   "contexto": [
+    "Anguila está en la cadena de islas de Sotavento por la que los traficantes mueven cocaína hacia el norte. NarcoWatch no encontró información reciente y verificable específica sobre el narcotráfico en Anguila."
+   ],
+   "marco": [
+    "Anguila es un territorio británico de ultramar con legislación propia; NarcoWatch no ha documentado todavía su ley antidrogas específica."
+   ],
+   "cooperacion": [
+    "El acuerdo entre EE.UU. y el Reino Unido sobre cooperación marítima y aérea contra el narcotráfico en el Caribe y Bermudas, firmado en Washington el 13 de julio de 1998 y vigente desde el 30 de octubre de 2000, cubre a Anguila, las Islas Vírgenes Británicas, las Islas Caimán y Montserrat."
+   ],
+   "fuentes": [
+    "S-ff9ed6bf92"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "Anguilla lies on the Leeward island chain along which traffickers move cocaine north. NarcoWatch found no recent, verifiable information specific to drug trafficking in Anguilla."
+   ],
+   "marco": [
+    "Anguilla is a British overseas territory with its own legislation; NarcoWatch has not yet documented its specific anti-drug law."
+   ],
+   "cooperacion": [
+    "The US–UK agreement on maritime and air cooperation against drug trafficking in the Caribbean and Bermuda, signed in Washington on 13 July 1998 and in force since 30 October 2000, covers Anguilla, the British Virgin Islands, the Cayman Islands and Montserrat."
+   ],
+   "fuentes": [
+    "S-ff9ed6bf92"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "soberano": "GBR"
+ },
+ {
+  "iso3": "MSR",
+  "slug": "montserrat",
+  "nombre_es": "Montserrat",
+  "nombre_en": "Montserrat",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -62.19,
+   16.74
+  ],
+  "perfil_es": {
+   "contexto": [
+    "NarcoWatch no encontró información reciente y verificable sobre el papel de Montserrat en el tránsito de drogas."
+   ],
+   "marco": [
+    "Montserrat es un territorio británico de ultramar con legislación propia; NarcoWatch no ha documentado todavía su ley antidrogas específica."
+   ],
+   "cooperacion": [
+    "El acuerdo entre EE.UU. y el Reino Unido sobre cooperación marítima y aérea contra el narcotráfico en el Caribe y Bermudas, firmado en Washington el 13 de julio de 1998 y vigente desde el 30 de octubre de 2000, cubre a Anguila, las Islas Vírgenes Británicas, las Islas Caimán y Montserrat."
+   ],
+   "fuentes": [
+    "S-ff9ed6bf92"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "NarcoWatch found no recent, verifiable information on Montserrat's role in drug transit."
+   ],
+   "marco": [
+    "Montserrat is a British overseas territory with its own legislation; NarcoWatch has not yet documented its specific anti-drug law."
+   ],
+   "cooperacion": [
+    "The US–UK agreement on maritime and air cooperation against drug trafficking in the Caribbean and Bermuda, signed in Washington on 13 July 1998 and in force since 30 October 2000, covers Anguilla, the British Virgin Islands, the Cayman Islands and Montserrat."
+   ],
+   "fuentes": [
+    "S-ff9ed6bf92"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "soberano": "GBR"
  },
  {
   "iso3": "USA",
@@ -1246,7 +2376,8 @@
   "region_en": "North America",
   "centroide": null,
   "perfil_es": null,
-  "perfil_en": null
+  "perfil_en": null,
+  "soberano": null
  },
  {
   "iso3": "NLD",
@@ -1257,7 +2388,8 @@
   "region_en": "Europe",
   "centroide": null,
   "perfil_es": null,
-  "perfil_en": null
+  "perfil_en": null,
+  "soberano": null
  },
  {
   "iso3": "FRA",
@@ -1268,7 +2400,8 @@
   "region_en": "Europe",
   "centroide": null,
   "perfil_es": null,
-  "perfil_en": null
+  "perfil_en": null,
+  "soberano": null
  },
  {
   "iso3": "GBR",
@@ -1279,7 +2412,8 @@
   "region_en": "Europe",
   "centroide": null,
   "perfil_es": null,
-  "perfil_en": null
+  "perfil_en": null,
+  "soberano": null
  },
  {
   "iso3": "RUS",
@@ -1290,6 +2424,7 @@
   "region_en": "Europe",
   "centroide": null,
   "perfil_es": null,
-  "perfil_en": null
+  "perfil_en": null,
+  "soberano": null
  }
 ]

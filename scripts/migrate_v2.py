@@ -58,6 +58,28 @@ COUNTRIES = [
     ('República Dominicana', 'Dominican Republic', 'DOM', 'dominican-republic', 'Caribe', [-70.3, 18.8]),
     ('Bahamas', 'The Bahamas', 'BHS', 'bahamas', 'Caribe', [-77.4, 24.6]),
     ('Trinidad y Tobago', 'Trinidad and Tobago', 'TTO', 'trinidad-and-tobago', 'Caribe', [-61.3, 10.5]),
+    ('Antigua y Barbuda', 'Antigua and Barbuda', 'ATG', 'antigua-and-barbuda', 'Caribe', [-61.8, 17.08]),
+    ('Barbados', 'Barbados', 'BRB', 'barbados', 'Caribe', [-59.55, 13.17]),
+    ('Dominica', 'Dominica', 'DMA', 'dominica', 'Caribe', [-61.36, 15.42]),
+    ('Granada', 'Grenada', 'GRD', 'grenada', 'Caribe', [-61.68, 12.12]),
+    ('San Cristóbal y Nieves', 'Saint Kitts and Nevis', 'KNA', 'saint-kitts-and-nevis', 'Caribe', [-62.75, 17.3]),
+    ('Santa Lucía', 'Saint Lucia', 'LCA', 'saint-lucia', 'Caribe', [-60.97, 13.9]),
+    ('San Vicente y las Granadinas', 'Saint Vincent and the Grenadines', 'VCT', 'saint-vincent-and-the-grenadines', 'Caribe', [-61.2, 13.25]),
+    ('Cuba', 'Cuba', 'CUB', 'cuba', 'Caribe', [-79.0, 21.8]),
+    ('Aruba', 'Aruba', 'ABW', 'aruba', 'Caribe', [-69.97, 12.52]),
+    ('Curazao', 'Curaçao', 'CUW', 'curacao', 'Caribe', [-68.95, 12.17]),
+    ('Bonaire', 'Bonaire', 'BES', 'bonaire', 'Caribe', [-68.27, 12.18]),
+    ('San Martín (Sint Maarten)', 'Sint Maarten', 'SXM', 'sint-maarten', 'Caribe', [-63.05, 18.04]),
+    ('Guadalupe', 'Guadeloupe', 'GLP', 'guadeloupe', 'Caribe', [-61.55, 16.25]),
+    ('Martinica', 'Martinique', 'MTQ', 'martinique', 'Caribe', [-61.02, 14.64]),
+    ('Guayana Francesa', 'French Guiana', 'GUF', 'french-guiana', 'Guayanas', [-53.2, 4.0]),
+    ('Puerto Rico', 'Puerto Rico', 'PRI', 'puerto-rico', 'Caribe', [-66.5, 18.22]),
+    ('Islas Vírgenes de EE.UU.', 'U.S. Virgin Islands', 'VIR', 'us-virgin-islands', 'Caribe', [-64.8, 18.33]),
+    ('Islas Caimán', 'Cayman Islands', 'CYM', 'cayman-islands', 'Caribe', [-81.25, 19.32]),
+    ('Islas Turcas y Caicos', 'Turks and Caicos Islands', 'TCA', 'turks-and-caicos', 'Caribe', [-71.8, 21.8]),
+    ('Islas Vírgenes Británicas', 'British Virgin Islands', 'VGB', 'british-virgin-islands', 'Caribe', [-64.6, 18.45]),
+    ('Anguila', 'Anguilla', 'AIA', 'anguilla', 'Caribe', [-63.05, 18.22]),
+    ('Montserrat', 'Montserrat', 'MSR', 'montserrat', 'Caribe', [-62.19, 16.74]),
     ('México', 'Mexico', 'MEX', 'mexico', 'Norteamérica', [-92.5, 16.8]),
     ('EE.UU.', 'United States', 'USA', 'united-states', 'Norteamérica', None),
     ('Países Bajos', 'Netherlands', 'NLD', 'netherlands', 'Europa', None),
@@ -68,6 +90,9 @@ COUNTRIES = [
 REGION_EN = {'Guayanas': 'The Guianas', 'Sudamérica': 'South America', 'Centroamérica': 'Central America', 'Caribe': 'Caribbean', 'Norteamérica': 'North America', 'Europa': 'Europe'}
 BY_NAME = {c[0]: c for c in COUNTRIES}
 BY_ISO = {c[2]: c for c in COUNTRIES}
+# territorios no independientes y el Estado del que dependen
+SOBERANO = {'ABW': 'NLD', 'CUW': 'NLD', 'BES': 'NLD', 'SXM': 'NLD', 'GLP': 'FRA', 'MTQ': 'FRA', 'GUF': 'FRA', 'PRI': 'USA', 'VIR': 'USA',
+            'CYM': 'GBR', 'TCA': 'GBR', 'VGB': 'GBR', 'AIA': 'GBR', 'MSR': 'GBR'}
 
 
 def iso(pais):
@@ -120,8 +145,8 @@ def find_orgs(*texts):
 
 
 # ---------------- fuentes ----------------
-OFICIAL = re.compile(r'(laws\.gov\.ag|treaties\.un\.org|ttparliament|fgr\.gob\.sv|cla\.org\.jm|jis\.gov\.jm|mirex\.gob|minpre\.gob|\.go\.cr|bco\.wimp\.bz|agm\.gov\.bz|senat\.fr|assemblee-nationale\.fr|cbvs\.sr|sris\.sr|\.gov(\.|/|$)|\.gob(\.|/|$)|\.mil(\.|/|$)|dea\.gov|ice\.gov|treasury\.gov|southcom|agn\.gt|agenciagov|agenciabrasil|canu\.gov)', re.I)
-ANALISIS = re.compile(r'(insightcrime|capacity4dev|ocindex|news\.un\.org|occrp|crisisgroup|coha\.org|unav\.edu|researchgate|transformdrugs|wola\.org|cato\.org|csis\.org|oas\.org|fatf-gafi|cfatf|globalinitiative|unodc|africacenter|bisi\.org|acleddata|justsecurity|cimcon\.armada)', re.I)
+OFICIAL = re.compile(r'(gov\.ky|ondcp|osac\.gov|laws\.gov\.ag|treaties\.un\.org|ttparliament|fgr\.gob\.sv|cla\.org\.jm|jis\.gov\.jm|mirex\.gob|minpre\.gob|\.go\.cr|bco\.wimp\.bz|agm\.gov\.bz|senat\.fr|assemblee-nationale\.fr|cbvs\.sr|sris\.sr|\.gov(\.|/|$)|\.gob(\.|/|$)|\.mil(\.|/|$)|dea\.gov|ice\.gov|treasury\.gov|southcom|agn\.gt|agenciagov|agenciabrasil|canu\.gov)', re.I)
+ANALISIS = re.compile(r'(insightcrime|csis\.org|capacity4dev|ocindex|news\.un\.org|occrp|crisisgroup|coha\.org|unav\.edu|researchgate|transformdrugs|wola\.org|cato\.org|csis\.org|oas\.org|fatf-gafi|cfatf|globalinitiative|unodc|africacenter|bisi\.org|acleddata|justsecurity|cimcon\.armada)', re.I)
 sources = {}
 
 
@@ -514,7 +539,7 @@ def main():
         if not (inc or opn or st) and i3 not in ('GUY', 'SUR') and i3 not in PERFILES and i3 not in AG_PARTIES:
             continue
         countries.append({'iso3': i3, 'slug': sl, 'nombre_es': n_es, 'nombre_en': n_en, 'region': reg, 'region_en': REGION_EN.get(reg, reg), 'centroide': cen,
-                          'perfil_es': profile(i3, 'es'), 'perfil_en': profile(i3, 'en')})
+                          'perfil_es': profile(i3, 'es'), 'perfil_en': profile(i3, 'en'), 'soberano': SOBERANO.get(i3)})
 
     # detección de duplicados: mismo país, mismo mes y pesos parecidos (±15 %)
     dups = []
