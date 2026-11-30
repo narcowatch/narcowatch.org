@@ -16,6 +16,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-04fc65a1b2",
+  "nombre": "Polícia Federal: FICCO/RR prende quatro pessoas e apreende drogas, armas e dinheiro em Roraima (Jul 2026)",
+  "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/07/ficco-rr-prende-quatro-pessoas-e-apreende-quase-8-kg-de-drogas-armas-e-dinheiro-em-roraima",
+  "dominio": "gov.br",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-050ba58490",
   "nombre": "InSight Crime",
   "url": "https://insightcrime.org/news/central-ameria-drug-flights-fall/",
@@ -56,6 +64,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-1527b3c036",
+  "nombre": "UNODC Brasil: UNODC strengthens strategic partnership at the inauguration of the Amazon International Police Cooperation Centre (Sep 2025)",
+  "url": "https://www.unodc.org/cofrb/en/noticias/2025/9/unodc-brazil-strengthens-strategic-partnership-at-the-inauguration-of-the-amazon-international-police-cooperation-centre.html",
+  "dominio": "unodc.org",
+  "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-1719f4eff1",
   "nombre": "InSight Crime: Suriname Court Upholds Ex-President's Historic Murder Conviction",
   "url": "https://insightcrime.org/news/suriname-court-bouterse-conviction/",
@@ -68,6 +84,14 @@
   "nombre": "CR Prensa / OIJ",
   "url": "https://crprensa.com/2026/11/24/decomisan-410-kilos-de-aparente-cocaina-en-orotina/",
   "dominio": "crprensa.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-17842e89d4",
+  "nombre": "Roraima 1: Operação mira rede que transportava drogas de Pacaraima a Boa Vista",
+  "url": "https://roraima1.com.br/operacao-mira-rede-que-transportava-drogas-de-pacaraima-a-boa-vista-e-movimentava-dinheiro-por-contas-de-terceiros/",
+  "dominio": "roraima1.com.br",
   "tipo": "prensa",
   "consultado": "2026-11"
  },
@@ -128,6 +152,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-25cb705ec4",
+  "nombre": "La Prensa (Panamá): González demanda acuerdo Salas-Becker",
+  "url": "https://www.prensa.com/politica/Gonzalez-demanda-acuerdo-Salas-Becker_0_2313518635.html",
+  "dominio": "prensa.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-2683bf88f6",
   "nombre": "Law Library of Congress: drug legislation report (2021)",
   "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2021700031/2021700031.pdf",
@@ -176,6 +208,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-2e2d17bf7b",
+  "nombre": "La Estrella de Panamá: Salas-Becker, inconstitucional y nulo (opinión)",
+  "url": "https://laestrella.com.pa/opinion/columnistas/190225/nulo-salas-becker-inconstitucional",
+  "dominio": "laestrella.com.pa",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-3531bd9ffc",
   "nombre": "Ministry of Legal Affairs of Guyana: Laws of Guyana, Vol. 4 (Cap. 10:10)",
   "url": "https://mola.gov.gy//laws/Volume%204%20Cap.%2010.08%20-%2012.211696971083.pdf",
@@ -189,6 +229,14 @@
   "url": "https://www.infodefensa.com/texto-diario/mostrar/3127074/ffaa-honduras-inhabilitan-once-pistas-aterrizaje-ilegales",
   "dominio": "infodefensa.com",
   "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-3fcf94fd20",
+  "nombre": "CONAPRED: Estrategia Nacional sobre Drogas 2012–2017",
+  "url": "https://conapred.gob.pa/wp-content/uploads/ESTRATEGIA-NACIONAL-SOBRE-DROGAS-2012-2017.pdf",
+  "dominio": "conapred.gob.pa",
+  "tipo": "oficial",
   "consultado": "2026-11"
  },
  {
@@ -208,6 +256,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-466e5a1fb4",
+  "nombre": "Âmbito Jurídico: A Lei nº 9.614/98, considerações acerca do tiro de destruição de aeronaves consideradas hostis",
+  "url": "https://ambitojuridico.com.br/a-lei-n-9-614-98-consideracoes-acerca-do-tiro-de-destruicao-de-aeronaves-consideradas-hostis-ao-estado/",
+  "dominio": "ambitojuridico.com.br",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-48d376a528",
   "nombre": "ICE / Depto. de Estado EE.UU.",
   "url": "https://www.ice.gov/news/releases/treasury-targets-network-trafficking-cocaine-us-and-europe-following-ice-hsi-new-york",
@@ -216,11 +272,35 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-48e11178b9",
+  "nombre": "Congressional Research Service: Colombia's Antidrug Efforts and the \"Failed Demonstrably\" Designation (IN12610)",
+  "url": "https://www.congress.gov/crs-product/IN12610",
+  "dominio": "congress.gov",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-49028b832f",
+  "nombre": "UNODC Colombia: Gobierno de Colombia y UNODC lanzan informe de monitoreo de cultivos de coca 2024",
+  "url": "https://www.unodc.org/rocol/es/noticias/colombia/gobierno-de-colombia-y-unodc-lanzan-informe-de-monitoreo-de-cultivos-de-coca-2024-y-presentan-hoja-de-ruta-para-fortalecer-la-metodologia-de-estimacion-del-potencial-de-produccion-de-clorhidrato-de-cocaina-en-colombia.html",
+  "dominio": "unodc.org",
+  "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-4c0e38ef61",
   "nombre": "Guyana Times",
   "url": "https://guyanatimesgy.com/dea-canu-seize-narco-submarine-with-5000lbs-of-cocaine-off-guyanas-coast/",
   "dominio": "guyanatimesgy.com",
   "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-4dffda1b98",
+  "nombre": "InSight Crime: Panama Profile",
+  "url": "https://insightcrime.org/panama-organized-crime-news/panama/",
+  "dominio": "insightcrime.org",
+  "tipo": "analisis",
   "consultado": "2026-11"
  },
  {
@@ -312,6 +392,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-5e4be7c071",
+  "nombre": "Tico Times: Panama Sees Record Cocaine Flow Through Ports Bound for Europe (Aug 2025)",
+  "url": "https://ticotimes.net/2025/08/27/panama-sees-record-cocaine-flow-through-ports-bound-for-europe",
+  "dominio": "ticotimes.net",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-5e801cbc3b",
   "nombre": "Sénat (France): Mettre fin au trafic de cocaïne en Guyane : l'urgence d'une réponse plus ambitieuse (2020)",
   "url": "https://www.senat.fr/rap/r19-707/r19-707_mono.html",
@@ -325,6 +413,14 @@
   "url": "https://agenciagov.ebc.com.br/noticias/202606/operacao-201cflecha-noturna-v201d-desarticula-infraestrutura-do-garimpo-ilegal-em-terra-indigena",
   "dominio": "agenciagov.ebc.com.br",
   "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-613067a54a",
+  "nombre": "GI-TOC: On the border: The Gulf Clan, irregular migration and organized crime in Darién (Nov 2022)",
+  "url": "https://globalinitiative.net/wp-content/uploads/2022/11/Andre%CC%81s-Cajiao-Paula-Tobo-Mariana-Botero-Restrepo-On-the-border-The-Gulf-Clan-irregular-migration-and-organized-crime-in-Darie%CC%81n-GI-TOC-November-2022.pdf",
+  "dominio": "globalinitiative.net",
+  "tipo": "analisis",
   "consultado": "2026-11"
  },
  {
@@ -376,6 +472,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-6a61ada3c9",
+  "nombre": "Función Pública (Colombia): Ley 30 de 1986, Estatuto Nacional de Estupefacientes",
+  "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=2774",
+  "dominio": "funcionpublica.gov.co",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-6aa0a733f3",
   "nombre": "Por Esto",
   "url": "https://www.poresto.com/quintana-roo/sucesos/2026/4/11/belice-incauta-551-kilos-de-cocaina-cerca-de-quintana-roo-caen-dos-mexicanos-y-dos-belicenos.html",
@@ -408,6 +512,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-724c605d2b",
+  "nombre": "UNODC / Gobierno de Colombia: Monitoreo de territorios con presencia de cultivos de coca 2024",
+  "url": "https://www.unodc.org/rocol/uploads/documents/2026/InformeCC2024/Monitoreo_de_Cultivos_de_Coca_2024.pdf",
+  "dominio": "unodc.org",
+  "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-73e3d07637",
   "nombre": "The Epoch Times",
   "url": "https://www.theepochtimes.com/us/colombia-costa-rica-partner-with-us-to-seize-2-65-tons-of-cocaine-6073636",
@@ -429,6 +541,14 @@
   "url": "https://gy.usembassy.gov/the-united-states-and-guyana-deepen-law-enforcement-and-security-cooperation-through-increased-funding-and-capacity-building/",
   "dominio": "gy.usembassy.gov",
   "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-76a713e6c0",
+  "nombre": "Fox News: US designates Colombia's Clan del Golfo as a terrorist organization (Dec 2025)",
+  "url": "https://www.foxnews.com/politics/us-designates-colombias-clan-del-golfo-terrorist-organization-citing-narcotics-trafficking.amp",
+  "dominio": "foxnews.com",
+  "tipo": "prensa",
   "consultado": "2026-11"
  },
  {
@@ -464,6 +584,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-7f618a1826",
+  "nombre": "Comando General de las Fuerzas Militares: Estrategia multinacional Orión luchará contra el crimen transnacional los 365 días",
+  "url": "https://www.cgfm.mil.co/es/multimedia/noticias/estrategia-multinacional-orion-luchara-contra-el-crimen-transnacional-los-365",
+  "dominio": "cgfm.mil.co",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-8051df7810",
   "nombre": "FAB",
   "url": "https://www.fab.mil.br/noticias/operacional/15485/2026/05/fab-intercepta-aeronave-oriunda-da-venezuela-que-transportava-drogas/",
@@ -472,11 +600,27 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-8303e261a1",
+  "nombre": "Câmara dos Deputados: Lei nº 11.343, de 23 de agosto de 2006 (norma atualizada)",
+  "url": "https://www2.camara.leg.br/legin/fed/lei/2006/lei-11343-23-agosto-2006-545399-normaatualizada-pl.html",
+  "dominio": "www2.camara.leg.br",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-84a913cfae",
   "nombre": "iNews Guyana: Law amended to include offences for possession of synthetic drugs (2021)",
   "url": "https://inewsguyana.com/law-amended-to-include-offences-for-possession-of-synthetic-drugs",
   "dominio": "inewsguyana.com",
   "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-84df17e480",
+  "nombre": "Policía Nacional de Colombia: Boletín Política de Drogas 2023–2033 (2024)",
+  "url": "https://www.policia.gov.co/sites/default/files/Bolet%C3%ADn_Pol%C3%ADtica_de_Drogas_2023-2033_A%C3%B1o_2024.pdf",
+  "dominio": "policia.gov.co",
+  "tipo": "oficial",
   "consultado": "2026-11"
  },
  {
@@ -544,6 +688,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-9f453fb4e2",
+  "nombre": "InSight Crime / EL PACCTO 2.0: Mapping and profiling high-risk criminal networks in Latin America and the Caribbean (2025)",
+  "url": "https://insightcrime.org/wp-content/uploads/2025/02/Mapping-and-profiling-HRCN_LAC.pdf",
+  "dominio": "insightcrime.org",
+  "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-a159f1c0f1",
   "nombre": "InSight Crime: No Man's Land: How Drug Trafficking Took Root in the Disputed Essequibo Territory (2025)",
   "url": "https://insightcrime.org/investigations/drug-trafficking-disputed-essequibo/",
@@ -552,11 +704,43 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-a16ca99d89",
+  "nombre": "Colombia One: Colombia and Brazil Launch Joint Police Center to Fight Drug Trafficking in the Amazon (Sep 2025)",
+  "url": "https://colombiaone.com/2025/09/10/colombia-brazil-joint-police-center-drug-trafficking-amazon/",
+  "dominio": "colombiaone.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-a3ac42baf2",
   "nombre": "PBS NewsHour: Maduro makes first appearance in U.S. court after capture (Jan 2026)",
   "url": "https://www.pbs.org/newshour/politics/live-updates-removed-venezuelan-leader-maduro-makes-first-appearance-in-u-s-court-after-capture",
   "dominio": "pbs.org",
   "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-a5320fd41e",
+  "nombre": "El Tiempo: Armada de Colombia lideró redada mundial contra el narcotráfico con la incautación de 196 toneladas de cocaína (Orión XIII)",
+  "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/armada-de-colombia-lidero-redada-mundial-contra-el-narcotrafico-con-la-incautacion-de-196-toneladas-de-cocaina-y-164-toneladas-de-marihuana-3358581",
+  "dominio": "eltiempo.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-a66a0284e3",
+  "nombre": "Congressional Research Service: U.S.-Panama Relations: Overview and Issues for Congress (Jun 2026)",
+  "url": "https://www.congress.gov/crs_external_products/R/PDF/R48997/R48997.1.pdf",
+  "dominio": "congress.gov",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-a71ce0d811",
+  "nombre": "Transform Drug Policy Foundation: Brazil's role in the European cocaine supply chain",
+  "url": "https://transformdrugs.org/blog/brazils-role-in-the-european-cocaine-supply-chain",
+  "dominio": "transformdrugs.org",
+  "tipo": "analisis",
   "consultado": "2026-11"
  },
  {
@@ -573,6 +757,14 @@
   "url": "https://newsroom.gy/2025/04/23/historic-drug-seizures-signal-strengthened-us-guyana-security-partnership-state-dept-report/",
   "dominio": "newsroom.gy",
   "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-abaa8debb5",
+  "nombre": "InSight Crime / EL PACCTO 2.0: The Central American Corridor (Nov 2026)",
+  "url": "https://insightcrime.org/wp-content/uploads/2026/11/ELPACCTO2-CentralAmericanCorridor-EN.pdf",
+  "dominio": "insightcrime.org",
+  "tipo": "analisis",
   "consultado": "2026-11"
  },
  {
@@ -640,11 +832,27 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-b2fdf8e1c0",
+  "nombre": "UNODC: Colombia: Potential cocaine production increased by 53 per cent in 2023 (Oct 2024)",
+  "url": "https://www.unodc.org/unodc/press/releases/2024/October/colombia_-potential-cocaine-production-increased-by-53-per-cent-in-2023--according-to-new-unodc-survey.html",
+  "dominio": "unodc.org",
+  "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-b4749b26a3",
   "nombre": "OAS / CICTE: Suriname Country Report (May 2025)",
   "url": "http://scm.oas.org/Pdfs/2025/CICTE-Suriname%203.pdf",
   "dominio": "scm.oas.org",
   "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-b5c134d1bf",
+  "nombre": "Al Jazeera: Colombia signs peace-building deal in Qatar with Clan del Golfo (Dec 2025)",
+  "url": "https://www.aljazeera.com/video/newsfeed/2025/12/6/colombia-signs-peace-building-deal-in-qatar-with-clan-del-golfo-drug-gang",
+  "dominio": "aljazeera.com",
+  "tipo": "prensa",
   "consultado": "2026-11"
  },
  {
@@ -680,6 +888,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-c51976d283",
+  "nombre": "U.S. Department of State: U.S. Decision Not to Certify Colombia's Counternarcotics Efforts and Sanctions Actions (Oct 2025)",
+  "url": "https://www.state.gov/releases/office-of-the-spokesperson/2025/10/u-s-decision-not-to-certify-colombias-counternarcotics-efforts-and-sanctions-actions-against-colombian-officials-involved-in-global-illicit-drug-trade",
+  "dominio": "state.gov",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-c5f9c9ecc6",
   "nombre": "NPR: Venezuelan President Nicolas Maduro is in New York City, faces narcoterrorism charges (4 Jan 2026)",
   "url": "https://www.npr.org/2026/01/04/nx-s1-5665712/venezuelan-president-nicolas-maduro-is-in-new-york-city-faces-narcoterrorism-charges",
@@ -696,10 +912,42 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-c7de4c3750",
+  "nombre": "UPI: U.S.: Colombia, Bolivia, Venezuela failed in anti-drug efforts (Sep 2026)",
+  "url": "https://www.upi.com/Top_News/World-News/2026/09/16/latam-colombia-bolivia-venezuela-decertifed-anti-narcotics-obligations/3911789582615",
+  "dominio": "upi.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-c97b953b14",
+  "nombre": "Polícia Federal: Operação Odisseu desarticula organização criminosa de tráfico de drogas (Jun 2022)",
+  "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2022/06/operacao-odisseu-desarticula-organizacao-criminosa-de-trafico-de-drogas-que-atuaria-em-varios-estados-do-brasil",
+  "dominio": "gov.br",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-cccd4866c9",
+  "nombre": "Al Jazeera: Colombia's President Petro decries US claim Bogota failing to fight drugs (Sep 2025)",
+  "url": "https://www.aljazeera.com/news/2025/9/16/colombias-president-petro-decries-us-claim-bogota-failing-to-fight-drugs",
+  "dominio": "aljazeera.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-cd9419d1ef",
   "nombre": "Panamá América",
   "url": "https://www.panamaamerica.com.pa/sociedad/decomisan-400-paquetes-de-droga-cerca-de-la-frontera-con-costa-rica-1249683",
   "dominio": "panamaamerica.com.pa",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-cf71beb093",
+  "nombre": "CNN: Petro arrives in Washington for key encounter with Trump (Feb 2026)",
+  "url": "https://www.cnn.com/2026/02/02/americas/colombia-petro-president-trump-meeting-latam-intl",
+  "dominio": "cnn.com",
   "tipo": "prensa",
   "consultado": "2026-11"
  },
@@ -709,6 +957,14 @@
   "url": "https://inewsguyana.com/27-y-o-arrested-after-20-grams-of-cocaine-found-at-bourda/",
   "dominio": "inewsguyana.com",
   "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-d53a5d8862",
+  "nombre": "InSight Crime: Colombia Sees Historic Levels of Coca Cultivation and Cocaine Production",
+  "url": "https://insightcrime.org/news/colombia-hits-historic-levels-cocaine-cultivation-production-unodc/",
+  "dominio": "insightcrime.org",
+  "tipo": "analisis",
   "consultado": "2026-11"
  },
  {
@@ -744,6 +1000,22 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-e1ab28ef79",
+  "nombre": "CONAPRED: Plan Nacional de Drogas 2026–2036, Derechos humanos y drogas",
+  "url": "https://conapred.gob.pa/wp-content/uploads/PND-2026_2036_.pdf",
+  "dominio": "conapred.gob.pa",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-e40cf6d50b",
+  "nombre": "Jus.com.br: Lei do abate de aeronaves",
+  "url": "https://jus.com.br/artigos/91038/lei-do-abate",
+  "dominio": "jus.com.br",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-e5b262b897",
   "nombre": "Jamaica Gleaner",
   "url": "https://jamaica-gleaner.com/article/news/20260322/three-arrested-jdf-seizes-massive-cocaine-shipment-offshore-treasure-beach-st",
@@ -764,6 +1036,14 @@
   "nombre": "InSight Crime: Venezuela's Cocaine Revolution (2022)",
   "url": "https://insightcrime.org/wp-content/uploads/2022/05/Venezuelas-Cocaine-Revolution-InSight-Crime-Apr-2022.pdf",
   "dominio": "insightcrime.org",
+  "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-ebf650a436",
+  "nombre": "GI-TOC: Brazilian Amazon: New trafficking corridors and expanding criminal control (Sep 2026)",
+  "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Gabriel-Funari-Brazilian-Amazon-New-trafficking-corridors-and-expanding-criminal-control-GI-TOC-September-2026-1.pdf",
+  "dominio": "globalinitiative.net",
   "tipo": "analisis",
   "consultado": "2026-11"
  },
@@ -800,11 +1080,35 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-f90ff87988",
+  "nombre": "U.S. Embassy in Panama: Defense Secretary Pete Hegseth Conducts Joint Press Engagement With Minister Frank Abrego (Apr 2025)",
+  "url": "https://pa.usembassy.gov/defense-secretary-pete-hegseth-conducts-joint-press-engagement-with-panamanian-public-security-minister-frank-abrego-in-panama-city/",
+  "dominio": "pa.usembassy.gov",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-fa574886d2",
+  "nombre": "UNODC: Cocaine Insights 4, Brazil in the regional and transatlantic cocaine supply chain (2022)",
+  "url": "https://www.unodc.org/documents/data-and-analysis/cocaine/Cocaine_Insights4_2022.pdf",
+  "dominio": "unodc.org",
+  "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-faa312fa1e",
   "nombre": "CSIS: Building Barriers and Bridges: The Need for International Cooperation to Counter the Caribbean-Europe Drug Trade",
   "url": "https://www.csis.org/analysis/building-barriers-and-bridges-need-international-cooperation-counter-caribbean-europe-drug",
   "dominio": "csis.org",
   "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-fb6472a1cc",
+  "nombre": "Newsroom Panama: There are Major Structures that Dominate the Criminal Landscape in Panama (May 2026)",
+  "url": "https://newsroompanama.com/2026/05/24/there-are-major-structures-that-dominate-the-criminal-landscape-in-panama/",
+  "dominio": "newsroompanama.com",
+  "tipo": "prensa",
   "consultado": "2026-11"
  }
 ]
