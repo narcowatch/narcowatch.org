@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.11.27",
-  "generado": "2026-11-30T02:04:47.445Z",
+  "generado": "2026-11-30T12:01:39.733Z",
   "cobertura": [
    "2024-03",
    "2026-11"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "sources",
-  "registros": 139
+  "registros": 190
  },
  "data": [
   {
@@ -28,6 +28,14 @@
    "url": "https://www.elcolombiano.com/colombia/colombia-venezuela-cooperacion-militar-contra-mafias-narcotrafico-FL35858937",
    "dominio": "elcolombiano.com",
    "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-0397f0cbf9",
+   "nombre": "OEA: Acuerdo Costa Rica–Estados Unidos de cooperación para suprimir el tráfico ilícito (1998)",
+   "url": "https://www.oas.org/ext/Portals/33/Files/TreatiesB/USA_biltreat_costrica_espa_2.pdf",
+   "dominio": "oas.org",
+   "tipo": "analisis",
    "consultado": "2026-11"
   },
   {
@@ -52,6 +60,22 @@
    "url": "https://www.nacion.com/sucesos/caso-norte-banda-traia-de-nicaragua-ketamina/I2NQMVAO5RG4BP6RF52NV3YROU/story/",
    "dominio": "nacion.com",
    "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-07e6042441",
+   "nombre": "Council on Hemispheric Affairs: Belize on Drug Trafficking",
+   "url": "https://coha.org/belize-on-drug-trafficking/",
+   "dominio": "coha.org",
+   "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-0c3b86756d",
+   "nombre": "U.S. Department of State: 2021 INCSR, Vol. I",
+   "url": "https://www.state.gov/wp-content/uploads/2021/02/International-Narcotics-Control-Strategy-Report-Volume-I-FINAL-1.pdf",
+   "dominio": "state.gov",
+   "tipo": "oficial",
    "consultado": "2026-11"
   },
   {
@@ -87,6 +111,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-16facdd739",
+   "nombre": "Belize: Cap. 103, Misuse of Drugs Act",
+   "url": "https://bco.wimp.bz/file_directory/files/legislation_(belize)/20010106MisuseDrugsAct.pdf",
+   "dominio": "bco.wimp.bz",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-1719f4eff1",
    "nombre": "InSight Crime: Suriname Court Upholds Ex-President's Historic Murder Conviction",
    "url": "https://insightcrime.org/news/suriname-court-bouterse-conviction/",
@@ -115,6 +147,22 @@
    "nombre": "Jamaica Gleaner",
    "url": "https://jamaica-gleaner.com/article/news/20260814/jca-says-two-tonnes-cocaine-plus-ganja-seized-kftl",
    "dominio": "jamaica-gleaner.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-1d3840316c",
+   "nombre": "The San Pedro Sun: Large drug bust in northern Belize leads to internal police investigation (Sep 2018)",
+   "url": "https://www.sanpedrosun.com/crime-and-violence/2018/09/13/large-drug-bust-in-northern-belize-leads-to-internal-police-investigation-belize-remains-in-us-list-of-major-drug-transit-nations/",
+   "dominio": "sanpedrosun.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-1e5dcabe82",
+   "nombre": "El Observador: protocolo de enmienda al acuerdo de patrullaje conjunto",
+   "url": "https://observador.cr/patrullaje-estados-unidos-costa-rica-acuerdo/",
+   "dominio": "observador.cr",
    "tipo": "prensa",
    "consultado": "2026-11"
   },
@@ -172,6 +220,14 @@
    "url": "https://www.prensa.com/politica/Gonzalez-demanda-acuerdo-Salas-Becker_0_2313518635.html",
    "dominio": "prensa.com",
    "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-262c712f26",
+   "nombre": "U.S. Treasury: sanctions on a Costa Rican drug network (Jan 2026)",
+   "url": "https://home.treasury.gov/news/press-releases/sb0227",
+   "dominio": "home.treasury.gov",
+   "tipo": "oficial",
    "consultado": "2026-11"
   },
   {
@@ -263,6 +319,22 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-421358e838",
+   "nombre": "CNN en Español: Honduras podrá derribar aeronaves que sospeche que transportan droga (Jan 2014)",
+   "url": "https://cnnespanol.cnn.com/2014/01/18/honduras-podra-derribar-aeronaves-que-sospeche-que-transportan-droga",
+   "dominio": "cnnespanol.cnn.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-4380f7b142",
+   "nombre": "InSight Crime: The Jalisco Cartel's Quiet Expansion in Guatemala",
+   "url": "https://insightcrime.org/news/the-jalisco-cartels-quiet-expansion-in-guatemala/",
+   "dominio": "insightcrime.org",
+   "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-463a78dcd2",
    "nombre": "Infobae",
    "url": "https://infobae.com/costa-rica/2026/11/25/conductor-se-puso-nervioso-en-control-policial-y-termino-detenido-con-100-kilos-de-cocaina-en-costa-rica",
@@ -275,6 +347,22 @@
    "nombre": "Âmbito Jurídico: A Lei nº 9.614/98, considerações acerca do tiro de destruição de aeronaves consideradas hostis",
    "url": "https://ambitojuridico.com.br/a-lei-n-9-614-98-consideracoes-acerca-do-tiro-de-destruicao-de-aeronaves-consideradas-hostis-ao-estado/",
    "dominio": "ambitojuridico.com.br",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-47442a932f",
+   "nombre": "SECCATID: ¿Qué es CCATID?",
+   "url": "https://seccatid.gob.gt/que-es-ccatid",
+   "dominio": "seccatid.gob.gt",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-47e6566fad",
+   "nombre": "La Prensa (Honduras): Fuerzas Armadas inhabilita narcopista en Mosquitia hondureña",
+   "url": "https://www.laprensa.hn/sucesos/fuerzas-armadas-inhabilita-narcopista-mosquitia-hondurena-AVLP1450440",
+   "dominio": "laprensa.hn",
    "tipo": "prensa",
    "consultado": "2026-11"
   },
@@ -367,10 +455,34 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-55e7969c0f",
+   "nombre": "Universidad de Navarra, Global Affairs: Ecuador slides into a hole of violence and drug trafficking",
+   "url": "https://en.unav.edu/web/global-affairs/ecuador-se-desliza-hacia-el-agujero-de-la-violencia-y-del-narcotrafico",
+   "dominio": "en.unav.edu",
+   "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-56abb11f55",
    "nombre": "El Diario",
    "url": "https://eldiario.com/2026/03/27/fanb-derribo-aeronave-no-autorizada-en-apure/",
    "dominio": "eldiario.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-58398fb5ab",
+   "nombre": "Proceso Digital: Narcovuelos acentúan su ruta hacia Olancho",
+   "url": "https://proceso.hn/narcovuelos-acentuan-su-ruta-hacia-olancho/",
+   "dominio": "proceso.hn",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-5afec4b32e",
+   "nombre": "Infodefensa: Honduras aprueba el derribo de aviones sospechosos de transportar ilícitos (Jan 2014)",
+   "url": "https://www.infodefensa.com/latam/2014/01/24/noticia-congreso-honduras-aprueba-derribo-aviones-sospechosos-transportar-ilicitos.html",
+   "dominio": "infodefensa.com",
    "tipo": "prensa",
    "consultado": "2026-11"
   },
@@ -395,6 +507,14 @@
    "nombre": "Once Noticias / Policía de Honduras",
    "url": "https://oncenoticias.hn/nacionales/dea-destaca-decomiso-557-kilos-cocina-atlantida/",
    "dominio": "oncenoticias.hn",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-5dab06f42a",
+   "nombre": "Greater Belize Media: Home Affairs Ministry Disputes Drug Plane Report, Cites Inflated Figures",
+   "url": "https://www.greaterbelize.com/home-affairs-ministry-disputes-drug-plane-report-cites-inflated-figures/",
+   "dominio": "greaterbelize.com",
    "tipo": "prensa",
    "consultado": "2026-11"
   },
@@ -463,10 +583,26 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-68184b7671",
+   "nombre": "DEA: Major Transnational Drug Trafficking Network Dismantled in Ecuador (Aug 2026)",
+   "url": "https://www.dea.gov/press-releases/2026/08/26/major-transnational-drug-trafficking-network-dismantled-ecuador",
+   "dominio": "dea.gov",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-687f3afecc",
    "nombre": "Jamaica Observer",
    "url": "https://www.jamaicaobserver.com/2026/04/13/law-enforcement-authorities-belize-seize-plane-drugs-major-operation/",
    "dominio": "jamaicaobserver.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-6909b1ccb9",
+   "nombre": "Breaking Belize News: Belizean authorities seize massive cocaine shipment in coordinated operation (Apr 2026)",
+   "url": "https://www.breakingbelizenews.com/2026/04/11/belizean-authorities-seize-massive-cocaine-shipment-in-coordinated-operation/",
+   "dominio": "breakingbelizenews.com",
    "tipo": "prensa",
    "consultado": "2026-11"
   },
@@ -503,6 +639,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-6abbad47a2",
+   "nombre": "Diálogo Américas: Belize Fights Transnational Organized Crime",
+   "url": "https://dialogo-americas.com/articles/belize-fights-transnational-organized-crime/",
+   "dominio": "dialogo-americas.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-6c7467ece8",
    "nombre": "Guajira News",
    "url": "https://guajiranews.com/judiciales/incautan-tres-toneladas-de-cocaina-en-dibulla-durante-operacion-coordinada-entre-la-policia-y-la-dea/",
@@ -527,6 +671,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-70e64ade74",
+   "nombre": "U.S. Department of State: 2023 INCSR, Vol. I",
+   "url": "https://insightcrime.org/wp-content/uploads/2023/03/INCSR-2023-Vol-1.pdf",
+   "dominio": "insightcrime.org",
+   "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-724c605d2b",
    "nombre": "UNODC / Gobierno de Colombia: Monitoreo de territorios con presencia de cultivos de coca 2024",
    "url": "https://www.unodc.org/rocol/uploads/documents/2026/InformeCC2024/Monitoreo_de_Cultivos_de_Coca_2024.pdf",
@@ -540,6 +692,22 @@
    "url": "https://www.theepochtimes.com/us/colombia-costa-rica-partner-with-us-to-seize-2-65-tons-of-cocaine-6073636",
    "dominio": "theepochtimes.com",
    "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-746f7a841d",
+   "nombre": "El Telégrafo: Ecuador sin bases extranjeras, ¿qué deja de ganar tras el No? (Nov 2025)",
+   "url": "https://www.eltelegrafo.com.ec/noticias/nacionales/210/ecuador-sin-bases-extranjeras-deja-ganar-no-referendum",
+   "dominio": "eltelegrafo.com.ec",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-74ce77a1fb",
+   "nombre": "Attorney General's Ministry of Belize: Cap. 103 Misuse of Drugs Regulations",
+   "url": "https://agm.gov.bz/uploads/laws/63f5161530204_Cap_103_Misuse_of_Drugs_Regulations_1.pdf",
+   "dominio": "agm.gov.bz",
+   "tipo": "oficial",
    "consultado": "2026-11"
   },
   {
@@ -588,6 +756,22 @@
    "url": "https://insightcrime.org/news/insight-crimes-2025-cocaine-seizure-round-up/",
    "dominio": "insightcrime.org",
    "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-79f88f618a",
+   "nombre": "ResearchGate: Estado de excepción y conflicto armado interno en Ecuador: análisis jurídico del decreto ejecutivo n.º 111",
+   "url": "https://www.researchgate.net/publication/397127454_Estado_de_excepcion_y_conflicto_armado_interno_en_Ecuador_analisis_juridico_del_decreto_ejecutivo_n_111State_of_emergency_and_internal_armed_conflict_in_Ecuador_a_legal_analysis_of_executive_decree_no",
+   "dominio": "researchgate.net",
+   "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-7b12bbe938",
+   "nombre": "Tico Times: Honduras Keeps Extradition Pact with U.S. After Trump Pardon (Jan 2026)",
+   "url": "https://ticotimes.net/2026/01/11/honduras-keeps-extradition-pact-with-u-s-after-trump-pardon",
+   "dominio": "ticotimes.net",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -647,11 +831,43 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-86e336bacf",
+   "nombre": "U.S. Department of State: INCSR 1998, Belize",
+   "url": "https://1997-2001.state.gov/global/narcotics_law/1998_narc_report/major/Belize.html",
+   "dominio": "1997-2001.state.gov",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-88504d13de",
+   "nombre": "InSight Crime: Juan Orlando Hernández Drug Trafficking Conviction: 2026 Update",
+   "url": "https://insightcrime.org/honduras-organized-crime-news/juan-orlando-hernandez/",
+   "dominio": "insightcrime.org",
+   "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-8884617e72",
    "nombre": "S.B. 2024 no. 99: Wet wijziging Wet ter voorkoming en bestrijding van Money Laundering en Terrorismefinanciering",
    "url": "https://www.sris.sr/wp-content/uploads/2024/08/S.B.-2024-no.-99-WET-wijziging-Wet-ter-voorkoming-en-bestrijding-van-Money-Laundering-en-Terrorismefinanciering.pdf",
    "dominio": "sris.sr",
    "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-8ad628b893",
+   "nombre": "Tico Times: Costa Rica's Massive Drug Raid Targets Cocaine Network to Europe (Jun 2025)",
+   "url": "https://ticotimes.net/2025/06/11/costa-ricas-massive-drug-raid-targets-cocaine-network-to-europe",
+   "dominio": "ticotimes.net",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-8da8cc9e0a",
+   "nombre": "NPR: Ecuador referendum on U.S. military bases (Nov 2025)",
+   "url": "https://www.npr.org/2025/11/17/nx-s1-5610974/ecuador-referendum-u-s-military-bases-noboa",
+   "dominio": "npr.org",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -663,11 +879,35 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-8eb2bfa7b4",
+   "nombre": "Ministerio de Gobernación: Decreto 48-92, Ley contra la Narcoactividad y sus reformas",
+   "url": "https://mingob.gob.gt/wp-content/uploads/2024/01/Decreto-48-92-Ley-contra-la-Narcoactividad-y-sus-Reformas.pdf",
+   "dominio": "mingob.gob.gt",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-92c5996439",
+   "nombre": "ICD: Ley 8204, reforma integral de la Ley sobre estupefacientes",
+   "url": "https://www.icd.go.cr/portalicd/index.php/ley-8204",
+   "dominio": "icd.go.cr",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-936a054d61",
    "nombre": "CiberCuba",
    "url": "https://en.cibercuba.com/noticias/2026-07-23-u1-e208574-s27061-nid335906-coalicion-internacional-intercepta-casi-tres",
    "dominio": "en.cibercuba.com",
    "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-93be98b499",
+   "nombre": "International Crisis Group: Paradise Lost? Ecuador's Battle with Organised Crime (2025)",
+   "url": "https://www.crisisgroup.org/sites/default/files/2025-11/109-ecuador-organised-crime%20(1)_0.pdf",
+   "dominio": "crisisgroup.org",
+   "tipo": "analisis",
    "consultado": "2026-11"
   },
   {
@@ -679,11 +919,35 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-9acb108f67",
+   "nombre": "U.S. Department of Justice: Juan Orlando Hernández, former president of Honduras, sentenced to 45 years in prison (Jun 2024)",
+   "url": "https://www.justice.gov/archives/opa/pr/juan-orlando-hernandez-former-president-honduras-sentenced-45-years-prison-conspiring",
+   "dominio": "justice.gov",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-9ad3ab921f",
    "nombre": "UNODC: Suriname, Narcotics Act of 12 February 1998",
    "url": "https://www.unodc.org/cld/uploads/res/document/sur/act-of-12-february-1998_html/suriname-act120298.pdf",
    "dominio": "unodc.org",
    "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-9b11b20b5a",
+   "nombre": "The Washington Post: Drug-trafficking cartels fly cocaine narco jets through Guatemala's Laguna del Tigre park (Jul 2020)",
+   "url": "https://www.washingtonpost.com/world/2020/07/05/guatemala-cocaine-trafficking-laguna-del-tigre/",
+   "dominio": "washingtonpost.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-9d0c4c3a65",
+   "nombre": "Diálogo Américas: FUSINA Destroys 28 Narco Airstrips in Honduras",
+   "url": "https://dialogo-americas.com/articles/fusina-destroys-28-narco-airstrips-in-honduras/",
+   "dominio": "dialogo-americas.com",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -708,6 +972,14 @@
    "url": "https://insightcrime.org/wp-content/uploads/2025/02/Mapping-and-profiling-HRCN_LAC.pdf",
    "dominio": "insightcrime.org",
    "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-9fb8c48336",
+   "nombre": "Tico Times: Cocaine Seizures in Costa Rica Jump Nearly 50% in 2026 (Oct 2026)",
+   "url": "https://ticotimes.net/2026/10/19/costa-rica-cocaine-seizures-2026",
+   "dominio": "ticotimes.net",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -759,10 +1031,34 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-a78e53db08",
+   "nombre": "Plan V: ¿Qué implica el conflicto interno armado declarado por el Gobierno de Noboa?",
+   "url": "https://planv.com.ec/historias/politica/que-implica-el-conflicto-interno-armado-declarado-el-gobierno-noboa/",
+   "dominio": "planv.com.ec",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-a8a8a0a64d",
    "nombre": "Prensa Latina",
    "url": "https://www.prensa-latina.cu/?p=1527963",
    "dominio": "prensa-latina.cu",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-a9071af542",
+   "nombre": "Delfino.cr: Asamblea aprueba operaciones antinarco de guardacostas de Estados Unidos para el 2026 (Dec 2025)",
+   "url": "https://delfino.cr/2025/12/asamblea-aprueba-operaciones-antinarco-de-guardacostas-de-estados-unidos-para-el-2026",
+   "dominio": "delfino.cr",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-a9811784e3",
+   "nombre": "Tico Times: Massive Cocaine Seizure at Costa Rica's Moín Terminal Targets UK (Jul 2025)",
+   "url": "https://ticotimes.net/2025/07/27/massive-cocaine-seizure-at-costa-ricas-moin-terminal-targets-uk",
+   "dominio": "ticotimes.net",
    "tipo": "prensa",
    "consultado": "2026-11"
   },
@@ -815,6 +1111,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-ae66aac0b1",
+   "nombre": "El Comercio (Perú): Ecuador, ¿qué es un conflicto armado interno? Decreto 111",
+   "url": "https://elcomercio.pe/mundo/latinoamerica/ecuador-que-es-un-conflicto-armado-interno-y-que-se-permite-decreto-111-del-presidente-daniel-noboa-alias-fito-terrorismo-terroristas-los-choneros-los-lobos-guayaquil-tc-television-noticia/",
+   "dominio": "elcomercio.pe",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-af91b14e3f",
    "nombre": "InSight Crime: Venezuela's Opaque Drug-Seizure Figures Don't Add Up",
    "url": "https://insightcrime.org/news/venezuela-opaque-drug-seizure-figures/",
@@ -863,6 +1167,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-b47f891b8a",
+   "nombre": "ARCSA (Ecuador): Decreto Ejecutivo 376, suprime la Secretaría Técnica de Prevención Integral de Drogas (2018)",
+   "url": "https://www.controlsanitario.gob.ec/wp-content/uploads/downloads/2019/02/Decreto-Ejecutivo-376_Suprime-la-Secretar%C3%ADa-T%C3%A9cnica-de-Prevenci%C3%B3n-Integral-de-Drogas.pdf",
+   "dominio": "controlsanitario.gob.ec",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-b5c134d1bf",
    "nombre": "Al Jazeera: Colombia signs peace-building deal in Qatar with Clan del Golfo (Dec 2025)",
    "url": "https://www.aljazeera.com/video/newsfeed/2025/12/6/colombia-signs-peace-building-deal-in-qatar-with-clan-del-golfo-drug-gang",
@@ -879,10 +1191,26 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-ba9306b06b",
+   "nombre": "Emisoras Unidas: Guatemala incauta 9,8 toneladas de cocaína en 2025 (Jan 2026)",
+   "url": "https://emisorasunidas.com/nacional/2026/01/02/guatemala-cocaina-decomiso-droga-2025/",
+   "dominio": "emisorasunidas.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-baf554bc81",
    "nombre": "SUNAD: Informe Nacional de Drogas Venezuela 2022",
    "url": "https://www.sunad.gob.ve/wp-content/uploads/2022/09/Informe-Nacional-Drogas-Venezuela-2022-IMPRENTA.pdf",
    "dominio": "sunad.gob.ve",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-be48b2c512",
+   "nombre": "ARCSA (Ecuador): Ley Orgánica de Prevención Integral del Fenómeno Socio Económico de las Drogas",
+   "url": "https://www.controlsanitario.gob.ec/wp-content/uploads/downloads/2021/01/Ley-Organica-de-Prevencion-Integral-del-Fenomeno-Socio-Economico-de-las-drogas-y-de-regulacion-y-control-del-uso-de-sustancias-catalogadas-sujetas-a-fiscalizacion_Ley-0.pdf",
+   "dominio": "controlsanitario.gob.ec",
    "tipo": "oficial",
    "consultado": "2026-11"
   },
@@ -900,6 +1228,14 @@
    "url": "https://newsable.asianetnews.com/world/us-partners-seize-587kg-cocaine-disrupt-narco-terrorist-networks-articleshow-t5zh7ft",
    "dominio": "newsable.asianetnews.com",
    "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-c17f57cacb",
+   "nombre": "ICD: texto de la Ley 8204 y sus reformas",
+   "url": "https://icd.go.cr/portalicd/images/docs/normativa/LEY_8204_Y_REFORMA.pdf",
+   "dominio": "icd.go.cr",
+   "tipo": "oficial",
    "consultado": "2026-11"
   },
   {
@@ -951,6 +1287,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-ccdb948a4e",
+   "nombre": "U.S. Treasury: Treasury Sanctions Guatemalan Drug Trafficking Organizations Supporting Mexican Narco-Terrorist Cartels",
+   "url": "https://home.treasury.gov/news/press-releases/sb0689",
+   "dominio": "home.treasury.gov",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-cd9419d1ef",
    "nombre": "Panamá América",
    "url": "https://www.panamaamerica.com.pa/sociedad/decomisan-400-paquetes-de-droga-cerca-de-la-frontera-con-costa-rica-1249683",
@@ -975,11 +1319,27 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-d4bf5f41ba",
+   "nombre": "Emisoras Unidas: Guatemala destaca apoyo de la DEA en combate al narcotráfico (Dec 2025)",
+   "url": "https://emisorasunidas.com/nacional/2025/12/10/presidente-arevalo-reunion-dea-narcotrafico/",
+   "dominio": "emisorasunidas.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-d53a5d8862",
    "nombre": "InSight Crime: Colombia Sees Historic Levels of Coca Cultivation and Cocaine Production",
    "url": "https://insightcrime.org/news/colombia-hits-historic-levels-cocaine-cultivation-production-unodc/",
    "dominio": "insightcrime.org",
    "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-d689dc3d37",
+   "nombre": "Infobae / EFE: Guatemala confiscó 18 toneladas de cocaína en 2024, segunda cifra más alta de su historia (Jan 2025)",
+   "url": "https://www.infobae.com/america/agencias/2025/01/06/guatemala-confisco-18-toneladas-de-cocaina-en-2024-segunda-cifra-mas-alta-de-su-historia/",
+   "dominio": "infobae.com",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -991,10 +1351,34 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-d924eb5d4c",
+   "nombre": "U.S. Attorney's Office SDNY: Ecuadorian politicians, business executives and narcotraffickers arrested on narcotics charges",
+   "url": "https://www.justice.gov/usao-sdny/pr/ecuadorian-politicians-business-executives-and-narcotraffickers-arrested-narcotics",
+   "dominio": "justice.gov",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-d9ad2d0636",
    "nombre": "NOS: Ruim 2300 kilo coke tussen zakken rijst in haven Paramaribo (Jan 2019)",
    "url": "https://nos.nl/artikel/2266666-ruim-2300-kilo-coke-tussen-zakken-rijst-in-haven-paramaribo",
    "dominio": "nos.nl",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-da625d03b0",
+   "nombre": "Diálogo Américas: Guatemala's Drug Route: The New Geography of Organized Crime",
+   "url": "https://dialogo-americas.com/articles/guatemalas-drug-route-the-new-geography-of-organized-crime/",
+   "dominio": "dialogo-americas.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-dda454b0fa",
+   "nombre": "The Washington Post: Honduras seeks arrest of Juan Orlando Hernández after Trump pardon (Dec 2025)",
+   "url": "https://www.washingtonpost.com/world/2025/12/09/hernandez-honduras-warrant-trump-pardon/",
+   "dominio": "washingtonpost.com",
    "tipo": "prensa",
    "consultado": "2026-11"
   },
@@ -1004,6 +1388,14 @@
    "url": "https://fiu.gov.gy/wp-content/uploads/2024/07/cftaf_4th_Rnd_MER_Guyana_Revised.pdf",
    "dominio": "fiu.gov.gy",
    "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-e02b098af1",
+   "nombre": "Diálogo Américas: Terrorist Syndicates in Ecuador: The Shadow of Los Choneros and Los Lobos",
+   "url": "https://dialogo-americas.com/articles/terrorist-syndicates-in-ecuador-the-shadow-of-los-choneros-and-los-lobos/",
+   "dominio": "dialogo-americas.com",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -1079,6 +1471,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-f01b0274c8",
+   "nombre": "El Mundo (El Salvador): Guatemala decomisa 29 toneladas de cocaína con apoyo de la DEA",
+   "url": "https://diario.elmundo.sv/el-mundo/guatemala-decomisa-29-toneladas-de-cocaina-con-apoyo-de-la-dea",
+   "dominio": "diario.elmundo.sv",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-f62da95082",
    "nombre": "Congressional Research Service: Suriname: Background and U.S. Relations (R48730)",
    "url": "https://www.congress.gov/crs-product/R48730",
@@ -1123,6 +1523,14 @@
    "nombre": "Newsroom Panama: There are Major Structures that Dominate the Criminal Landscape in Panama (May 2026)",
    "url": "https://newsroompanama.com/2026/05/24/there-are-major-structures-that-dominate-the-criminal-landscape-in-panama/",
    "dominio": "newsroompanama.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-ffada11167",
+   "nombre": "Tico Times: Dutch Report Highlights Costa Rica's Drug Transit Role and Violence Spike (Nov 2025)",
+   "url": "https://ticotimes.net/2025/11/06/dutch-report-highlights-costa-ricas-drug-transit-role-and-violence-spike",
+   "dominio": "ticotimes.net",
    "tipo": "prensa",
    "consultado": "2026-11"
   }

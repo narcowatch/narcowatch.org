@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.11.27",
-  "generado": "2026-11-30T02:04:47.445Z",
+  "generado": "2026-11-30T12:01:39.733Z",
   "cobertura": [
    "2024-03",
    "2026-11"
@@ -449,8 +449,64 @@
     -78.5,
     -1.5
    ],
-   "perfil_es": null,
-   "perfil_en": null
+   "perfil_es": {
+    "contexto": [
+     "Ecuador está entre Colombia y Perú, los dos mayores productores de cocaína, y se convirtió en uno de los principales puntos de salida de la droga hacia EE.UU. y Europa. Las rutas convergen en Guayaquil, y la cocaína se oculta en exportaciones legales como mariscos y frutas. Según UNODC, las incautaciones pasaron de 82 toneladas en 2019 a 210 en 2021, la mayoría de cocaína.",
+     "Las bandas Los Choneros y Los Lobos, vinculadas respectivamente a los carteles de Sinaloa y Jalisco Nueva Generación, dominan buena parte del negocio. El 9 de enero de 2024, el presidente Daniel Noboa declaró, mediante el Decreto Ejecutivo 111, la existencia de un conflicto armado interno y calificó a 22 grupos criminales de organizaciones terroristas, ordenando operaciones militares en su contra; juristas han cuestionado su base constitucional. En septiembre de 2025, EE.UU. designó a Los Choneros y Los Lobos como organizaciones terroristas extranjeras."
+    ],
+    "marco": [
+     "La Ley Orgánica de Prevención Integral del Fenómeno Socio Económico de las Drogas de 2015 sustituyó al antiguo CONSEP por la Secretaría Técnica de Drogas. Esa secretaría fue suprimida en 2018 por el Decreto Ejecutivo 376, y sus funciones pasaron a los ministerios de Salud y del Interior y a un comité interinstitucional. Los delitos de tráfico están en el Código Orgánico Integral Penal.",
+     "En el referéndum de abril de 2024, los votantes aprobaron permitir la extradición de ecuatorianos y endurecer las penas por crimen organizado."
+    ],
+    "cooperacion": [
+     "En julio de 2025, Ecuador extraditó a EE.UU. al líder de Los Choneros, lo que debilitó a esa banda.",
+     "El 16 de noviembre de 2025, el 60,58 % de los votantes rechazó en referéndum levantar la prohibición constitucional de bases militares extranjeras, vigente desde 2008. El resultado impide, entre otras cosas, el regreso de EE.UU. a la base de Manta, aunque la cooperación civil en seguridad puede continuar."
+    ],
+    "fuentes": [
+     "S-93be98b499",
+     "S-d924eb5d4c",
+     "S-55e7969c0f",
+     "S-e02b098af1",
+     "S-ae66aac0b1",
+     "S-a78e53db08",
+     "S-79f88f618a",
+     "S-be48b2c512",
+     "S-b47f891b8a",
+     "S-8da8cc9e0a",
+     "S-746f7a841d",
+     "S-68184b7671"
+    ],
+    "revisado": "2026-11-30"
+   },
+   "perfil_en": {
+    "contexto": [
+     "Ecuador lies between Colombia and Peru, the two largest cocaine producers, and has become one of the main exit points for the drug to the US and Europe. Routes converge on Guayaquil, and cocaine is hidden in legal exports such as seafood and fruit. According to UNODC, seizures rose from 82 tonnes in 2019 to 210 in 2021, mostly cocaine.",
+     "The gangs Los Choneros and Los Lobos, linked respectively to the Sinaloa and Jalisco New Generation cartels, dominate much of the business. On 9 January 2024, President Daniel Noboa declared, through Executive Decree 111, the existence of an internal armed conflict and labelled 22 criminal groups terrorist organizations, ordering military operations against them; legal scholars have questioned its constitutional basis. In September 2025, the US designated Los Choneros and Los Lobos as foreign terrorist organizations."
+    ],
+    "marco": [
+     "The 2015 Organic Law on Comprehensive Prevention of the Socio-Economic Phenomenon of Drugs replaced the former CONSEP with the Technical Secretariat on Drugs. That secretariat was abolished in 2018 by Executive Decree 376, and its functions passed to the ministries of Health and the Interior and to an inter-agency committee. Trafficking offences are in the Comprehensive Organic Penal Code.",
+     "In the April 2024 referendum, voters approved allowing the extradition of Ecuadorian nationals and tougher penalties for organized crime."
+    ],
+    "cooperacion": [
+     "In July 2025, Ecuador extradited the leader of Los Choneros to the US, which weakened the gang.",
+     "On 16 November 2025, 60.58% of voters rejected in a referendum lifting the constitutional ban on foreign military bases, in place since 2008. The result prevents, among other things, a US return to the Manta base, although civilian security cooperation can continue."
+    ],
+    "fuentes": [
+     "S-93be98b499",
+     "S-d924eb5d4c",
+     "S-55e7969c0f",
+     "S-e02b098af1",
+     "S-ae66aac0b1",
+     "S-a78e53db08",
+     "S-79f88f618a",
+     "S-be48b2c512",
+     "S-b47f891b8a",
+     "S-8da8cc9e0a",
+     "S-746f7a841d",
+     "S-68184b7671"
+    ],
+    "revisado": "2026-11-30"
+   }
   },
   {
    "iso3": "PAN",
@@ -533,8 +589,62 @@
     -84.1,
     9.9
    ],
-   "perfil_es": null,
-   "perfil_en": null
+   "perfil_es": {
+    "contexto": [
+     "Costa Rica, sin ejército desde 1949, se convirtió en un punto de tránsito y acopio de cocaína hacia Europa. Según InSight Crime, la droga se concentra hacia Limón y la terminal de Moín, que ofrece envíos directos al norte de Europa. Desde 2019, los puertos europeos han incautado unas 88 toneladas de cocaína vinculadas a Costa Rica, según el Tico Times.",
+     "Las incautaciones alcanzaron un récord de 47,1 toneladas en 2020, según InSight Crime, y sumaron 27 toneladas en 2024. Entre enero y agosto de 2026 se incautaron 40.643 kilos, casi un 50 % más que en el mismo periodo de 2025, aunque más incautaciones no significan necesariamente que circule más cocaína. Según el Tesoro de EE.UU., Limón tuvo en 2024 la tasa de homicidios más alta del país, en medio de disputas entre redes por el control del puerto."
+    ],
+    "marco": [
+     "La Ley 8204 de 2001 es una reforma integral de la ley de estupefacientes de 1998 (Ley 7786). Regula las drogas, la legitimación de capitales y el financiamiento del terrorismo, y fija penas de 8 a 20 años de prisión para los delitos graves de tráfico. Ha tenido reformas posteriores.",
+     "El Instituto Costarricense sobre Drogas (ICD) coordina la aplicación de la ley en prevención, control del tráfico y consumo."
+    ],
+    "cooperacion": [
+     "Con Estados Unidos, el acuerdo para suprimir el tráfico ilícito, conocido como acuerdo de patrullaje conjunto, se firmó el 1 de diciembre de 1998 y fue aprobado por la Ley 7929 de 1999. Permite abordar y registrar embarcaciones sospechosas con equipos de ambos países. La Asamblea Legislativa debe autorizar cada año el ingreso de los buques estadounidenses; en diciembre de 2025 aprobó el permiso para 2026.",
+     "Según la Embajada de EE.UU., hasta el 31 de octubre de 2025 las operaciones conjuntas permitieron incautar 26.066 kilos de cocaína y 19 embarcaciones, y detener a 59 sospechosos. Los dos gobiernos también firmaron un protocolo que amplía el apoyo de la Guardia Costera en aguas costarricenses."
+    ],
+    "fuentes": [
+     "S-abaa8debb5",
+     "S-8ad628b893",
+     "S-a9811784e3",
+     "S-9fb8c48336",
+     "S-262c712f26",
+     "S-ffada11167",
+     "S-92c5996439",
+     "S-c17f57cacb",
+     "S-0397f0cbf9",
+     "S-a9071af542",
+     "S-1e5dcabe82"
+    ],
+    "revisado": "2026-11-30"
+   },
+   "perfil_en": {
+    "contexto": [
+     "Costa Rica, which has had no army since 1949, has become a transit and storage point for cocaine bound for Europe. According to InSight Crime, the drug is moved towards Limón and the Moín terminal, which offers direct shipments to northern Europe. Since 2019, European ports have seized some 88 tonnes of cocaine linked to Costa Rica, according to the Tico Times.",
+     "Seizures reached a record 47.1 tonnes in 2020, according to InSight Crime, and totalled 27 tonnes in 2024. Between January and August 2026, 40,643 kilos were seized, almost 50% more than in the same period of 2025, although more seizures do not necessarily mean more cocaine is moving. According to the US Treasury, Limón had the country's highest homicide rate in 2024, amid disputes between networks over control of the port."
+    ],
+    "marco": [
+     "Law 8204 of 2001 is a comprehensive reform of the 1998 narcotics law (Law 7786). It covers drugs, money laundering and terrorist financing, and sets prison terms of 8 to 20 years for serious trafficking offences. It has been amended since.",
+     "The Costa Rican Drug Institute (ICD) coordinates the law's application in prevention, trafficking control and consumption."
+    ],
+    "cooperacion": [
+     "With the United States, the agreement to suppress illicit traffic, known as the joint patrol agreement, was signed on 1 December 1998 and approved by Law 7929 of 1999. It allows suspect vessels to be boarded and searched by teams from both countries. The Legislative Assembly must authorize US vessels each year; in December 2025 it approved the permit for 2026.",
+     "According to the US Embassy, by 31 October 2025 joint operations had led to the seizure of 26,066 kilos of cocaine and 19 vessels, and the arrest of 59 suspects. The two governments also signed a protocol expanding Coast Guard support in Costa Rican waters."
+    ],
+    "fuentes": [
+     "S-abaa8debb5",
+     "S-8ad628b893",
+     "S-a9811784e3",
+     "S-9fb8c48336",
+     "S-262c712f26",
+     "S-ffada11167",
+     "S-92c5996439",
+     "S-c17f57cacb",
+     "S-0397f0cbf9",
+     "S-a9071af542",
+     "S-1e5dcabe82"
+    ],
+    "revisado": "2026-11-30"
+   }
   },
   {
    "iso3": "HND",
@@ -547,8 +657,60 @@
     -86.6,
     14.8
    ],
-   "perfil_es": null,
-   "perfil_en": null
+   "perfil_es": {
+    "contexto": [
+     "Honduras ha sido uno de los principales puntos de aterrizaje de las avionetas con cocaína que despegan de Venezuela y Colombia. Los vuelos llegan sobre todo a pistas clandestinas de La Mosquitia, en el departamento de Gracias a Dios, y a Olancho. Desde la creación de la fuerza interinstitucional FUSINA en enero de 2014, las autoridades han destruido cientos de pistas: 312 hasta 2021, según La Prensa. Según los datos de InSight Crime que recoge el observatorio, las pistas destruidas bajaron de 25 en 2021 a 8 en 2023.",
+     "Juan Orlando Hernández, presidente entre 2014 y 2022, fue extraditado a EE.UU. en 2022 y condenado en Nueva York en marzo de 2024 por conspirar para introducir cocaína en ese país. En junio de 2024 fue sentenciado a 45 años de prisión. El presidente Donald Trump lo indultó el 1 de diciembre de 2025; en Honduras se emitió una orden de captura en su contra por lavado de dinero y fraude, y regresó al país en julio de 2026."
+    ],
+    "marco": [
+     "La Ley de Protección de la Soberanía del Espacio Aéreo, conocida como Ley de Exclusión Aérea, se aprobó el 17 de enero de 2014. Crea zonas de exclusión aérea en Gracias a Dios, Colón, Islas de la Bahía y Olancho, y permite el uso progresivo de la fuerza contra aeronaves no identificadas; la orden final de derribo corresponde al ministro de Defensa.",
+     "La Fuerza de Seguridad Interinstitucional Nacional (FUSINA), creada en enero de 2014, coordina a las Fuerzas Armadas, la Policía y otras instituciones en las operaciones contra el narcotráfico, incluida la destrucción de pistas."
+    ],
+    "cooperacion": [
+     "Tras la aprobación de la ley de derribo, el Gobierno de EE.UU. suspendió en 2014 el intercambio de información de radar con Honduras.",
+     "El tratado de extradición con EE.UU. data de 1912. En agosto de 2024, el Gobierno hondureño anunció que lo terminaría, pero después retiró esa decisión y el tratado sigue vigente."
+    ],
+    "fuentes": [
+     "S-47e6566fad",
+     "S-58398fb5ab",
+     "S-9d0c4c3a65",
+     "S-050ba58490",
+     "S-9acb108f67",
+     "S-88504d13de",
+     "S-dda454b0fa",
+     "S-421358e838",
+     "S-5afec4b32e",
+     "S-7b12bbe938"
+    ],
+    "revisado": "2026-11-30"
+   },
+   "perfil_en": {
+    "contexto": [
+     "Honduras has been one of the main landing points for cocaine-laden small planes taking off from Venezuela and Colombia. Flights land mainly on clandestine airstrips in La Mosquitia, in the department of Gracias a Dios, and in Olancho. Since the creation of the inter-agency force FUSINA in January 2014, the authorities have destroyed hundreds of airstrips: 312 by 2021, according to La Prensa. According to InSight Crime data recorded by the observatory, airstrips destroyed fell from 25 in 2021 to 8 in 2023.",
+     "Juan Orlando Hernández, president from 2014 to 2022, was extradited to the US in 2022 and convicted in New York in March 2024 of conspiring to import cocaine into that country. In June 2024 he was sentenced to 45 years in prison. President Donald Trump pardoned him on 1 December 2025; in Honduras an arrest warrant was issued against him for money laundering and fraud, and he returned to the country in July 2026."
+    ],
+    "marco": [
+     "The Law for the Protection of Airspace Sovereignty, known as the Air Exclusion Law, was passed on 17 January 2014. It creates air exclusion zones in Gracias a Dios, Colón, Bay Islands and Olancho, and allows the progressive use of force against unidentified aircraft; the final shoot-down order rests with the Minister of Defence.",
+     "The National Inter-Agency Security Force (FUSINA), created in January 2014, coordinates the Armed Forces, the police and other institutions in counter-narcotics operations, including the destruction of airstrips."
+    ],
+    "cooperacion": [
+     "After the shoot-down law was approved, the US government suspended radar information sharing with Honduras in 2014.",
+     "The extradition treaty with the US dates from 1912. In August 2024, the Honduran government announced it would terminate it, but later withdrew that decision and the treaty remains in force."
+    ],
+    "fuentes": [
+     "S-47e6566fad",
+     "S-58398fb5ab",
+     "S-9d0c4c3a65",
+     "S-050ba58490",
+     "S-9acb108f67",
+     "S-88504d13de",
+     "S-dda454b0fa",
+     "S-421358e838",
+     "S-5afec4b32e",
+     "S-7b12bbe938"
+    ],
+    "revisado": "2026-11-30"
+   }
   },
   {
    "iso3": "GTM",
@@ -561,8 +723,58 @@
     -90.4,
     15.6
    ],
-   "perfil_es": null,
-   "perfil_en": null
+   "perfil_es": {
+    "contexto": [
+     "Guatemala es un puente entre Sudamérica y México. En Petén, los traficantes abren pistas en la selva, incluso dentro del Parque Nacional Laguna del Tigre, para recibir vuelos desde Sudamérica: entre 2019 y marzo de 2021, 50 de las 107 aeronaves con cocaína detectadas en el país aterrizaron en Petén, según Diálogo Américas. Según el Tesoro de EE.UU., grupos guatemaltecos como Los Mendoza y Los Huistas controlan corredores en las fronteras con Honduras y México al servicio de los carteles de Sinaloa y Jalisco Nueva Generación. La presión sobre las pistas ha aumentado la importancia del corredor del Pacífico.",
+     "Guatemala incautó 18,2 toneladas de cocaína en 2024, la segunda cifra más alta de su historia, y 9,85 toneladas en 2025, un 46 % menos. A finales de enero de 2026, un operativo conjunto con EE.UU. incautó 4,9 toneladas en Puerto Quetzal, la mayor incautación en doce años."
+    ],
+    "marco": [
+     "La Ley contra la Narcoactividad (Decreto 48-92), con sus reformas, es la norma principal. Regula también la extradición en casos de narcotráfico, sujeta a reciprocidad, con detención provisional de hasta sesenta días mientras llega la solicitud formal.",
+     "La misma ley creó la Comisión contra las Adicciones y el Tráfico Ilícito de Drogas (CCATID), adscrita a la Vicepresidencia, que define la política nacional; su secretaría ejecutiva es la SECCATID."
+    ],
+    "cooperacion": [
+     "Estados Unidos es el principal socio. En noviembre de 2025, la embajada estadounidense destacó que las extradiciones de criminales transnacionales se habían duplicado respecto del año anterior, y en diciembre de 2025 la DEA reconoció el apoyo guatemalteco en incautaciones y extradiciones en una reunión con el presidente Bernardo Arévalo."
+    ],
+    "fuentes": [
+     "S-da625d03b0",
+     "S-9b11b20b5a",
+     "S-ccdb948a4e",
+     "S-4380f7b142",
+     "S-d689dc3d37",
+     "S-ba9306b06b",
+     "S-8eb2bfa7b4",
+     "S-47442a932f",
+     "S-d4bf5f41ba",
+     "S-f01b0274c8"
+    ],
+    "revisado": "2026-11-30"
+   },
+   "perfil_en": {
+    "contexto": [
+     "Guatemala is a bridge between South America and Mexico. In Petén, traffickers cut airstrips in the jungle, even inside Laguna del Tigre National Park, to receive flights from South America: between 2019 and March 2021, 50 of the 107 cocaine aircraft detected in the country landed in Petén, according to Diálogo Américas. According to the US Treasury, Guatemalan groups such as Los Mendoza and Los Huistas control corridors along the borders with Honduras and Mexico on behalf of the Sinaloa and Jalisco New Generation cartels. Pressure on airstrips has increased the importance of the Pacific corridor.",
+     "Guatemala seized 18.2 tonnes of cocaine in 2024, the second-highest figure in its history, and 9.85 tonnes in 2025, 46% less. In late January 2026, a joint operation with the US seized 4.9 tonnes at Puerto Quetzal, the largest seizure in twelve years."
+    ],
+    "marco": [
+     "The Law against Drug Activity (Decree 48-92), as amended, is the main statute. It also governs extradition in drug cases, subject to reciprocity, with provisional detention of up to sixty days while the formal request arrives.",
+     "The same law created the Commission against Addictions and Illicit Drug Trafficking (CCATID), attached to the Vice-Presidency, which sets national policy; its executive secretariat is SECCATID."
+    ],
+    "cooperacion": [
+     "The United States is the main partner. In November 2025, the US Embassy noted that extraditions of transnational criminals had doubled from the previous year, and in December 2025 the DEA acknowledged Guatemala's support on seizures and extraditions at a meeting with President Bernardo Arévalo."
+    ],
+    "fuentes": [
+     "S-da625d03b0",
+     "S-9b11b20b5a",
+     "S-ccdb948a4e",
+     "S-4380f7b142",
+     "S-d689dc3d37",
+     "S-ba9306b06b",
+     "S-8eb2bfa7b4",
+     "S-47442a932f",
+     "S-d4bf5f41ba",
+     "S-f01b0274c8"
+    ],
+    "revisado": "2026-11-30"
+   }
   },
   {
    "iso3": "BLZ",
@@ -575,8 +787,60 @@
     -88.6,
     17.2
    ],
-   "perfil_es": null,
-   "perfil_en": null
+   "perfil_es": {
+    "contexto": [
+     "Belice es un punto de aterrizaje de avionetas con cocaína rumbo a México. Los vuelos aterrizan de noche en pistas clandestinas y caminos de los distritos del norte, como Orange Walk y Corozal, y también en Cayo, cerca de la frontera con México. El informe antidrogas del Departamento de Estado de EE.UU. documentó 12 aeronaves ilícitas entre enero y octubre de 2020, aunque advierte que es difícil obtener datos fiables sobre los aterrizajes exitosos; el Ministerio del Interior ha cuestionado algunas cifras publicadas por considerarlas infladas.",
+     "En septiembre de 2018, una avioneta aterrizó en Blue Creek (Orange Walk) con 556 kilos de cocaína, y dos policías fueron acusados en el caso. En abril de 2026, un operativo coordinado por el Centro Conjunto de Inteligencia (JIOC) interceptó un vuelo con más de 551 kilos y detuvo a sus dos pilotos."
+    ],
+    "marco": [
+     "La Ley sobre el Uso Indebido de Drogas (Misuse of Drugs Act, capítulo 103), de 1990, reemplazó a la antigua Ley de Drogas Peligrosas. Las reformas de 1992, 1994 y 1998 añadieron penas mínimas obligatorias por tráfico, más decomisos y multas más altas. En 2017 se despenalizó la posesión de hasta 10 gramos de cannabis en propiedad privada.",
+     "El Centro Conjunto de Inteligencia y Operaciones (JIOC) reúne y distribuye la inteligencia sobre crimen transnacional y coordina los equipos conjuntos de intercepción."
+    ],
+    "cooperacion": [
+     "Con Estados Unidos, el acuerdo sobre operaciones marítimas antidrogas del 23 de diciembre de 1992 regula la persecución y el abordaje de embarcaciones, los agentes a bordo y el sobrevuelo.",
+     "El JIOC colabora con México y Guatemala para interceptar vuelos ilícitos. Según el Departamento de Estado, en 2022 hubo una caída importante de los aterrizajes de narcoavionetas, que atribuye a esa coordinación."
+    ],
+    "fuentes": [
+     "S-0c3b86756d",
+     "S-70e64ade74",
+     "S-07e6042441",
+     "S-5dab06f42a",
+     "S-1d3840316c",
+     "S-6909b1ccb9",
+     "S-16facdd739",
+     "S-74ce77a1fb",
+     "S-86e336bacf",
+     "S-6abbad47a2"
+    ],
+    "revisado": "2026-11-30"
+   },
+   "perfil_en": {
+    "contexto": [
+     "Belize is a landing point for cocaine-laden small planes heading to Mexico. Flights land at night on clandestine airstrips and roads in the northern districts, such as Orange Walk and Corozal, and also in Cayo, near the Mexican border. The US State Department's drug control report documented 12 illicit aircraft between January and October 2020, though it warns that reliable data on successful landings is hard to obtain; the Ministry of Home Affairs has disputed some published figures as inflated.",
+     "In September 2018, a plane landed at Blue Creek (Orange Walk) with 556 kilos of cocaine, and two police officers were charged in the case. In April 2026, an operation coordinated by the Joint Intelligence Operations Centre (JIOC) intercepted a flight carrying more than 551 kilos and arrested its two pilots."
+    ],
+    "marco": [
+     "The Misuse of Drugs Act (Chapter 103) of 1990 replaced the former Dangerous Drugs Act. Amendments in 1992, 1994 and 1998 added mandatory minimum sentences for trafficking, more forfeiture and higher fines. In 2017, possession of up to 10 grams of cannabis on private premises was decriminalized.",
+     "The Joint Intelligence Operations Centre (JIOC) gathers and disseminates intelligence on transnational crime and coordinates joint interdiction teams."
+    ],
+    "cooperacion": [
+     "With the United States, the agreement on maritime counter-drug operations of 23 December 1992 governs pursuit and boarding of vessels, shipriders and overflight.",
+     "The JIOC works with Mexico and Guatemala to intercept illicit flights. According to the State Department, narco-plane landings fell significantly in 2022, which it attributes to that coordination."
+    ],
+    "fuentes": [
+     "S-0c3b86756d",
+     "S-70e64ade74",
+     "S-07e6042441",
+     "S-5dab06f42a",
+     "S-1d3840316c",
+     "S-6909b1ccb9",
+     "S-16facdd739",
+     "S-74ce77a1fb",
+     "S-86e336bacf",
+     "S-6abbad47a2"
+    ],
+    "revisado": "2026-11-30"
+   }
   },
   {
    "iso3": "JAM",
