@@ -102,8 +102,78 @@
    -55.9,
    4.1
   ],
-  "perfil_es": null,
-  "perfil_en": null
+  "perfil_es": {
+   "contexto": [
+    "El informe antidrogas de 2025 del Departamento de Estado de EE.UU. (INCSR) describe a Surinam como un país de tránsito de drogas, sobre todo de cocaína con destino a Europa. Informes anteriores del mismo departamento indican que la mayor parte de esa cocaína sale hacia Europa y África en contenedores, y que pequeñas embarcaciones pesqueras la llevan a buques en alta mar. Según el CSIS, Surinam figura entre los países de salida más frecuentes de la cocaína decomisada por las aduanas de Europa occidental y central.",
+    "En enero de 2019, las autoridades hallaron más de 2.300 kilos de cocaína escondidos entre sacos de arroz en ocho contenedores del puerto de Paramaribo. Es la mayor incautación registrada en el país.",
+    "El Senado de Francia ha documentado que grandes cantidades de cocaína cruzan el río Maroni desde Surinam hacia la Guayana Francesa, entre Albina y Saint-Laurent-du-Maroni. Desde allí, personas usadas como correos (mulas) la llevan a Francia continental en vuelos comerciales que salen de Cayena.",
+    "En 1999, un tribunal de los Países Bajos condenó en ausencia a Dési Bouterse, exjefe militar y presidente de Surinam entre 2010 y 2020, a 11 años de prisión por tráfico de cocaína. Bouterse siempre negó los cargos, y la condena no se ejecutó porque ambos países no tienen tratado de extradición."
+   ],
+   "marco": [
+    "La legislación de drogas se basa en la Ley del Opio de 1955 y en la Ley de Estupefacientes de 1998 (Wet Verdovende Middelen, S.B. 1998 n.º 14), que dispone reemplazarla. El Código Penal permite que el juez envíe a tratamiento a una persona condenada por estos delitos cuando su adicción lo justifique.",
+    "El lavado de activos se rige por la Ley para la Prevención y el Combate del Lavado de Dinero y el Financiamiento del Terrorismo, de noviembre de 2022, reformada en 2024 para atender las recomendaciones del Grupo de Acción Financiera del Caribe (GAFIC). En 2023, estos delitos pasaron al Código Penal. Tras la evaluación mutua de 2023, el GAFIC puso a Surinam en seguimiento intensificado."
+   ],
+   "cooperacion": [
+    "Con Estados Unidos, Surinam firmó en Paramaribo, el 31 de diciembre de 1998, un acuerdo de cooperación para la aplicación de la ley en el mar contra el narcotráfico, vigente desde el 26 de agosto de 1999. Dos memorandos con la DEA crearon la Unidad de Inteligencia de Narcóticos (NIU), una unidad seleccionada de entre cinco y ocho agentes. En la terminal Nieuwe Haven de Paramaribo opera una unidad de control de contenedores del programa de las Naciones Unidas, con financiación estadounidense.",
+    "Con los Países Bajos, Surinam intercambia información sobre drogas desde 1976 en el marco de un acuerdo de asistencia judicial. También tiene acuerdos bilaterales contra el narcotráfico con Brasil, Venezuela y Colombia.",
+    "Con Francia, el Senado francés señaló en 2020 que la débil cooperación judicial impedía a los investigadores franceses seguir los casos en la orilla surinamesa del Maroni. Desde entonces, Francia nombró un agregado de seguridad interior en su embajada en Paramaribo, y el Parlamento francés examinó un convenio de asistencia judicial en materia penal con Surinam."
+   ],
+   "fuentes": [
+    "S-f62da95082",
+    "S-b2871526bd",
+    "S-5b06b45f59",
+    "S-faa312fa1e",
+    "S-69d4c60e59",
+    "S-d9ad2d0636",
+    "S-5e801cbc3b",
+    "S-4e6e487f9d",
+    "S-2a1b7310c6",
+    "S-1719f4eff1",
+    "S-9ad3ab921f",
+    "S-2683bf88f6",
+    "S-b4749b26a3",
+    "S-787916d20b",
+    "S-8884617e72",
+    "S-0d4ab88473"
+   ],
+   "revisado": "2026-11-30"
+  },
+  "perfil_en": {
+   "contexto": [
+    "The US State Department's 2025 drug control report (INCSR) describes Suriname as a transit country for drugs, mainly cocaine bound for Europe. Earlier reports by the same department say most of that cocaine leaves for Europe and Africa in containers, and that small fishing boats carry it to ships at sea. According to CSIS, Suriname is among the most frequent countries of departure for cocaine seized by customs in Western and Central Europe.",
+    "In January 2019, authorities found more than 2,300 kilos of cocaine hidden among bags of rice in eight containers at the port of Paramaribo. It is the largest seizure recorded in the country.",
+    "The French Senate has documented that large amounts of cocaine cross the Maroni River from Suriname into French Guiana, between Albina and Saint-Laurent-du-Maroni. From there, couriers (mules) take it to mainland France on commercial flights from Cayenne.",
+    "In 1999, a Dutch court convicted Dési Bouterse, a former military leader and president of Suriname from 2010 to 2020, in absentia and sentenced him to 11 years in prison for cocaine trafficking. Bouterse always denied the charges, and the sentence was never enforced because the two countries have no extradition treaty."
+   ],
+   "marco": [
+    "Drug legislation rests on the 1955 Opium Act and the 1998 Narcotics Act (Wet Verdovende Middelen, S.B. 1998 No. 14), which provides for its replacement. The Penal Code allows a judge to send a person convicted of these offences to treatment when their addiction warrants it.",
+    "Money laundering is governed by the Law on the Prevention and Combating of Money Laundering and Terrorist Financing of November 2022, amended in 2024 to address the recommendations of the Caribbean Financial Action Task Force (CFATF). In 2023, these offences were moved into the Penal Code. After its 2023 mutual evaluation, the CFATF placed Suriname in enhanced follow-up."
+   ],
+   "cooperacion": [
+    "With the United States, Suriname signed a maritime law enforcement cooperation agreement against drug trafficking in Paramaribo on 31 December 1998, in force since 26 August 1999. Two memoranda with the DEA created the Narcotics Intelligence Unit (NIU), a vetted unit of five to eight officers. A container control unit of the United Nations programme, funded by the United States, operates at the Nieuwe Haven terminal in Paramaribo.",
+    "With the Netherlands, Suriname has shared drug information since 1976 under a mutual legal assistance agreement. It also has bilateral agreements against drug trafficking with Brazil, Venezuela and Colombia.",
+    "With France, the French Senate noted in 2020 that weak judicial cooperation prevented French investigators from pursuing cases on the Surinamese bank of the Maroni. Since then, France has appointed an internal security attaché at its embassy in Paramaribo, and the French Parliament has examined a mutual legal assistance treaty in criminal matters with Suriname."
+   ],
+   "fuentes": [
+    "S-f62da95082",
+    "S-b2871526bd",
+    "S-5b06b45f59",
+    "S-faa312fa1e",
+    "S-69d4c60e59",
+    "S-d9ad2d0636",
+    "S-5e801cbc3b",
+    "S-4e6e487f9d",
+    "S-2a1b7310c6",
+    "S-1719f4eff1",
+    "S-9ad3ab921f",
+    "S-2683bf88f6",
+    "S-b4749b26a3",
+    "S-787916d20b",
+    "S-8884617e72",
+    "S-0d4ab88473"
+   ],
+   "revisado": "2026-11-30"
+  }
  },
  {
   "iso3": "VEN",
@@ -116,8 +186,84 @@
    -66.6,
    7.1
   ],
-  "perfil_es": null,
-  "perfil_en": null
+  "perfil_es": {
+   "contexto": [
+    "Venezuela no es un productor relevante de hoja de coca: es un país de tránsito para la cocaína colombiana. El Departamento de Estado de EE.UU. la incluye en su lista de principales países de tránsito de drogas y en 2020 estimaba que por su territorio pasaban entre 200 y 250 toneladas al año. La magnitud de ese papel está en discusión: analistas como WOLA y el Instituto Cato señalan que la mayor parte de la cocaína que llega a EE.UU. sale por el Pacífico, y que la ruta venezolana pesa más en los envíos hacia el Caribe y Europa.",
+    "Según InSight Crime, en el sur del estado Apure hay pistas clandestinas desde donde salen avionetas con cocaína hacia Centroamérica y las islas del Caribe. En Zulia, la droga pasa por el lago de Maracaibo hacia el mar Caribe, y también despegan vuelos hacia Centroamérica. Las salidas marítimas tradicionales están en Falcón, Sucre y la isla de Margarita, y las de Sucre, Monagas y Delta Amacuro conectan con el Caribe y con Guyana. InSight Crime también ha documentado la expansión de la guerrilla colombiana del ELN en territorio venezolano, impulsada por el negocio de la cocaína.",
+    "Desde septiembre de 2025, Estados Unidos ataca embarcaciones en aguas internacionales del Caribe, justificándolo por el papel de Venezuela como país de tránsito. InSight Crime señala que el despliegue militar parece haber reducido y desplazado temporalmente los envíos desde Margarita, Falcón y Sucre.",
+    "En julio de 2025, el Departamento del Tesoro de EE.UU. sancionó al llamado Cartel de los Soles, y el Departamento de Estado lo designó Organización Terrorista Extranjera desde el 24 de noviembre de 2025. Según el Gobierno de EE.UU., el grupo estaba encabezado por el presidente Nicolás Maduro y otros altos funcionarios. El Gobierno venezolano negó que el grupo exista, y algunos analistas cuestionan que se trate de una organización unificada. El 3 de enero de 2026, una operación militar de EE.UU. en Caracas capturó a Maduro, que enfrenta en Nueva York cargos de narcotráfico derivados de una acusación de 2020 y se declaró no culpable. Delcy Rodríguez asumió como presidenta encargada.",
+    "Las cifras oficiales venezolanas deben leerse con cautela: la Superintendencia Nacional Antidrogas informó que en 2024 se inutilizaron más de 450 aeronaves vinculadas al narcotráfico, pero InSight Crime advierte que los datos oficiales son poco transparentes y difíciles de verificar."
+   ],
+   "marco": [
+    "La Ley Orgánica de Drogas de 2010 es la norma principal. Junto con la Ley de Control para la Defensa Integral del Espacio Aéreo, permite interceptar, persuadir o inutilizar aeronaves que violen las normas de circulación aérea, por ejemplo, las que vuelan sin plan de vuelo o sin identificación. Según Voz de América, el Comando Estratégico Operacional de la Fuerza Armada es el órgano autorizado para ordenar esas medidas.",
+    "El órgano rector en materia de drogas es la Superintendencia Nacional Antidrogas (SUNAD), que publica el Informe Nacional de Drogas con las cifras oficiales de incautaciones, laboratorios y aeronaves inutilizadas."
+   ],
+   "cooperacion": [
+    "En 2005, el Gobierno venezolano suspendió la cooperación formal con la DEA de EE.UU., a la que acusó de espionaje. Desde entonces, según la Oficina de Rendición de Cuentas del Gobierno de EE.UU. (GAO) y el Departamento de Estado, la cooperación antidrogas entre ambos países ha sido limitada y caso por caso. Las fuentes consultadas no documentan, hasta la fecha de revisión, un acuerdo antidrogas formal con el Gobierno encargado instalado en 2026.",
+    "Con Colombia, ambos gobiernos reforzaron en 2025 las tropas en la frontera común contra el narcotráfico. En abril de 2026, el presidente Gustavo Petro y la presidenta encargada Delcy Rodríguez acordaron cooperación militar e intercambio de inteligencia contra las mafias de la frontera. Las fuentes no detallan todavía su alcance operativo."
+   ],
+   "fuentes": [
+    "S-1e7a93d9b8",
+    "S-1f359be006",
+    "S-64cb9e96ad",
+    "S-13ea471a9d",
+    "S-500615981a",
+    "S-6cb01b373a",
+    "S-e84d43b880",
+    "S-79c2d5d335",
+    "S-af91b14e3f",
+    "S-75a1b8c3cc",
+    "S-77d3d2f78a",
+    "S-c5f9c9ecc6",
+    "S-a3ac42baf2",
+    "S-baf554bc81",
+    "S-9d55a03fa6",
+    "S-66240321e6",
+    "S-4f68078f18",
+    "S-2990fde35a",
+    "S-016c0b9b3c"
+   ],
+   "revisado": "2026-11-30"
+  },
+  "perfil_en": {
+   "contexto": [
+    "Venezuela is not a significant producer of coca leaf: it is a transit country for Colombian cocaine. The US State Department lists it among the major drug-transit countries and in 2020 estimated that 200 to 250 tonnes a year passed through its territory. The scale of that role is disputed: analysts such as WOLA and the Cato Institute note that most cocaine reaching the United States leaves via the Pacific, and that the Venezuelan route matters more for shipments to the Caribbean and Europe.",
+    "According to InSight Crime, southern Apure state has clandestine airstrips from which small planes carry cocaine to Central America and the Caribbean islands. In Zulia, drugs move through Lake Maracaibo to the Caribbean Sea, and flights also take off for Central America. Traditional maritime exit points are in Falcón, Sucre and Margarita Island, and those in Sucre, Monagas and Delta Amacuro connect with the Caribbean and with Guyana. InSight Crime has also documented the expansion of the Colombian ELN guerrilla into Venezuelan territory, driven by the cocaine business.",
+    "Since September 2025, the United States has been striking vessels in international waters of the Caribbean, citing Venezuela's role as a transit country. InSight Crime notes that the military build-up appears to have temporarily reduced and displaced shipments from Margarita, Falcón and Sucre.",
+    "In July 2025, the US Treasury sanctioned the so-called Cartel de los Soles, and the State Department designated it a Foreign Terrorist Organization effective 24 November 2025. According to the US government, the group was headed by President Nicolás Maduro and other senior officials. The Venezuelan government denied that the group exists, and some analysts question whether it is a unified organization. On 3 January 2026, a US military operation in Caracas captured Maduro, who faces drug-trafficking charges in New York stemming from a 2020 indictment and has pleaded not guilty. Delcy Rodríguez took office as acting president.",
+    "Official Venezuelan figures should be read with caution: the National Anti-Drug Superintendency reported that more than 450 aircraft linked to drug trafficking were disabled in 2024, but InSight Crime warns that official data are opaque and hard to verify."
+   ],
+   "marco": [
+    "The 2010 Organic Drug Law is the main statute. Together with the Law on Control for the Integral Defence of Airspace, it allows the interception, persuasion or disabling of aircraft that break air-traffic rules, for example those flying without a flight plan or identification. According to Voice of America, the Armed Forces' Strategic Operational Command is the body authorized to order those measures.",
+    "The lead drug-control agency is the National Anti-Drug Superintendency (SUNAD), which publishes the National Drug Report with official figures on seizures, laboratories and disabled aircraft."
+   ],
+   "cooperacion": [
+    "In 2005, the Venezuelan government suspended formal cooperation with the US DEA, which it accused of spying. Since then, according to the US Government Accountability Office (GAO) and the State Department, counter-narcotics cooperation between the two countries has been limited and case by case. As of the review date, the sources consulted document no formal counter-narcotics agreement with the acting government installed in 2026.",
+    "With Colombia, both governments reinforced troops along their shared border against drug trafficking in 2025. In April 2026, President Gustavo Petro and acting president Delcy Rodríguez agreed on military cooperation and intelligence sharing against border mafias. The sources do not yet detail its operational scope."
+   ],
+   "fuentes": [
+    "S-1e7a93d9b8",
+    "S-1f359be006",
+    "S-64cb9e96ad",
+    "S-13ea471a9d",
+    "S-500615981a",
+    "S-6cb01b373a",
+    "S-e84d43b880",
+    "S-79c2d5d335",
+    "S-af91b14e3f",
+    "S-75a1b8c3cc",
+    "S-77d3d2f78a",
+    "S-c5f9c9ecc6",
+    "S-a3ac42baf2",
+    "S-baf554bc81",
+    "S-9d55a03fa6",
+    "S-66240321e6",
+    "S-4f68078f18",
+    "S-2990fde35a",
+    "S-016c0b9b3c"
+   ],
+   "revisado": "2026-11-30"
+  }
  },
  {
   "iso3": "COL",

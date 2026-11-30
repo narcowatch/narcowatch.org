@@ -450,7 +450,7 @@ function pageCountry(L, c) {
   const insts = ORGS.filter((o) => o.iso3 === c.iso3 || inc.some((r) => r.instituciones.includes(o.id)) && o.iso3 === c.iso3);
   const foreign = ORGS.filter((o) => o.iso3 !== c.iso3 && (inc.some((r) => r.instituciones.includes(o.id)) || ops.some((x) => x.instituciones.includes(o.id))));
   const routes = RUTAS.filter((r) => r.paises.includes(c.nombre_es));
-  const offSrc = [...new Set([...inc.flatMap((r) => r.fuentes), ...ops.flatMap((o) => o.fuentes), ...strips.flatMap((s) => s.fuentes)])].map((s) => SRC[s]).filter((s) => s && s.tipo === 'oficial');
+  const offSrc = [...new Set([...inc.flatMap((r) => r.fuentes), ...ops.flatMap((o) => o.fuentes), ...strips.flatMap((s) => s.fuentes), ...((c[`perfil_${L}`] || {}).fuentes || [])])].map((s) => SRC[s]).filter((s) => s && s.tipo === 'oficial');
   const research = DECS.filter((d) => JSON.stringify(d).includes(c.nombre_es) || JSON.stringify(d).includes(c.nombre_en));
   const auto = T.c_auto({ cases: inc.length, ops: ops.length, name, kg: kg ? nf(L, kg) : null, mode: topMode && topMode.n ? T.modes[topMode.m].toLowerCase() : null });
   const prof = c[`perfil_${L}`] || {};

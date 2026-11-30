@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.11.27",
-  "generado": "2026-11-30T01:35:13.176Z",
+  "generado": "2026-11-30T01:46:02.483Z",
   "cobertura": [
    "2024-03",
    "2026-11"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "sources",
-  "registros": 67
+  "registros": 101
  },
  "data": [
   {
@@ -19,6 +19,14 @@
    "nombre": "CRHoy",
    "url": "https://crhoy.com/nacionales/decomisan-312-kilos-de-cocaina-en-la-frontera-sur/",
    "dominio": "crhoy.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-016c0b9b3c",
+   "nombre": "El Colombiano: Colombia y Venezuela acuerdan cooperación militar contra mafias y narcotráfico (Apr 2026)",
+   "url": "https://www.elcolombiano.com/colombia/colombia-venezuela-cooperacion-militar-contra-mafias-narcotrafico-FL35858937",
+   "dominio": "elcolombiano.com",
    "tipo": "prensa",
    "consultado": "2026-11"
   },
@@ -39,11 +47,35 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-0d4ab88473",
+   "nombre": "U.S. Department of State: Suriname (13016), Agreement Concerning Cooperation in Maritime Law Enforcement (1998)",
+   "url": "https://2021-2025.state.gov/13016",
+   "dominio": "2021-2025.state.gov",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-11eae52d94",
-   "nombre": "Demerara Waves: acuerdo para ampliar la cooperación militar (dic 2025)",
+   "nombre": "Demerara Waves: US, Guyana agree to expand military cooperation (Dec 2025)",
    "url": "https://demerarawaves.com/2025/12/09/us-guyana-agree-to-expand-military-cooperation/",
    "dominio": "demerarawaves.com",
    "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-13ea471a9d",
+   "nombre": "CNN: Trump claims Venezuela's Maduro is a drug-trafficking threat to the US. Does the data back him up? (Sep 2025)",
+   "url": "https://www.cnn.com/2025/09/01/americas/trump-venezuela-maduro-drug-threat-analysis-intl-latam",
+   "dominio": "cnn.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-1719f4eff1",
+   "nombre": "InSight Crime: Suriname Court Upholds Ex-President's Historic Murder Conviction",
+   "url": "https://insightcrime.org/news/suriname-court-bouterse-conviction/",
+   "dominio": "insightcrime.org",
+   "tipo": "analisis",
    "consultado": "2026-11"
   },
   {
@@ -63,8 +95,24 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-1e7a93d9b8",
+   "nombre": "U.S. Department of State: 2025 INCSR, Vol. I",
+   "url": "https://www.state.gov/wp-content/uploads/2025/03/2025-International-Narcotics-Control-Strategy-Volume-1-Accessible.pdf",
+   "dominio": "state.gov",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-1f359be006",
+   "nombre": "WOLA: Facts to Inform the Debate about the U.S. Government's Anti-Drug Offensive in the Americas",
+   "url": "https://www.wola.org/analysis/facts-to-inform-the-debate-about-the-u-s-governments-anti-drug-offensive-in-the-americas/",
+   "dominio": "wola.org",
+   "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-1fe6ec479a",
-   "nombre": "Caribbean National Weekly: fin de la cárcel por pequeñas cantidades de cannabis (2021)",
+   "nombre": "Caribbean National Weekly: Guyana passes legislation removing custodial sentences for certain amounts of marijuana (2021)",
    "url": "https://www.caribbeannationalweekly.com/posts/guyana-passes-legislation-removing-custodial-sentences-for-certain-amounts-of-marijuana",
    "dominio": "caribbeannationalweekly.com",
    "tipo": "prensa",
@@ -72,7 +120,7 @@
   },
   {
    "id": "S-23b29f67a1",
-   "nombre": "GAFI (FATF): declaración de octubre de 2015",
+   "nombre": "FATF: Improving Global AML/CFT Compliance (October 2015)",
    "url": "https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/Fatf-compliance-october-2015.html",
    "dominio": "fatf-gafi.org",
    "tipo": "analisis",
@@ -80,7 +128,7 @@
   },
   {
    "id": "S-2435c5b343",
-   "nombre": "Stabroek News: informe INCSR 2011 sobre Guyana",
+   "nombre": "Stabroek News: Drug traffickers able to operate here 'without significant interference' (INCSR 2011)",
    "url": "https://www.stabroeknews.com/2011/03/03/news/guyana/drug-traffickers-able-to-operate-here-without-significant-interference%e2%80%99/",
    "dominio": "stabroeknews.com",
    "tipo": "prensa",
@@ -88,10 +136,18 @@
   },
   {
    "id": "S-25810054bd",
-   "nombre": "Stabroek News: republicación de la investigación de InSight Crime (11 jun 2025)",
+   "nombre": "Stabroek News: No Man's Land: how drug trafficking took root in Essequibo (11 Jun 2025)",
    "url": "https://www.stabroeknews.com/2025/06/11/news/guyana/no-mans-land-how-drug-trafficking-took-root-in-essequibo/",
    "dominio": "stabroeknews.com",
    "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-2683bf88f6",
+   "nombre": "Law Library of Congress: drug legislation report (2021)",
+   "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2021700031/2021700031.pdf",
+   "dominio": "tile.loc.gov",
+   "tipo": "oficial",
    "consultado": "2026-11"
   },
   {
@@ -111,6 +167,22 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-2990fde35a",
+   "nombre": "Por Esto: Petro reconoce apoyo contundente de Maduro contra el narcotráfico en la frontera (Aug 2025)",
+   "url": "https://www.poresto.com/internacional/2025/8/9/petro-reconoce-apoyo-contundente-de-maduro-contra-el-narcotrafico-en-la-frontera.amp",
+   "dominio": "poresto.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-2a1b7310c6",
+   "nombre": "Assemblée nationale (France): réponse à la question écrite n° 9973",
+   "url": "https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE9973.pdf",
+   "dominio": "assemblee-nationale.fr",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-2a30e87e3b",
    "nombre": "AGN Guatemala",
    "url": "https://agn.gt/defensa-da-seguimiento-a-pistas-clandestinas-identificadas-en-el-pais/",
@@ -120,7 +192,7 @@
   },
   {
    "id": "S-3531bd9ffc",
-   "nombre": "Ministerio de Asuntos Jurídicos de Guyana: Leyes de Guyana, vol. 4 (cap. 10:10)",
+   "nombre": "Ministry of Legal Affairs of Guyana: Laws of Guyana, Vol. 4 (Cap. 10:10)",
    "url": "https://mola.gov.gy//laws/Volume%204%20Cap.%2010.08%20-%2012.211696971083.pdf",
    "dominio": "mola.gov.gy",
    "tipo": "oficial",
@@ -167,8 +239,32 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-4e6e487f9d",
+   "nombre": "Sénat (France): Convention d'entraide judiciaire en matière pénale entre la France et le Suriname",
+   "url": "https://www.senat.fr/rap/l24-750/l24-7501.html",
+   "dominio": "senat.fr",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-4f68078f18",
+   "nombre": "U.S. GAO: GAO-09-806, Drug Control: U.S. Counternarcotics Cooperation with Venezuela Has Declined (2009)",
+   "url": "https://www.gao.gov/assets/gao-09-806.pdf",
+   "dominio": "gao.gov",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-500615981a",
+   "nombre": "InSight Crime: Clandestine Airstrips, Drug Flights Becoming More Frequent Across Venezuela",
+   "url": "https://insightcrime.org/news/airstrips-drug-flights-venezuela/",
+   "dominio": "insightcrime.org",
+   "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-512784bc03",
-   "nombre": "Departamento de Estado de EE.UU.: acuerdo 20-918 con Guyana (tráfico ilícito por mar y aire)",
+   "nombre": "U.S. Department of State: Guyana (20-918), Agreement Concerning Cooperation to Suppress Illicit Traffic by Sea and Air",
    "url": "https://www.state.gov/guyana-20-918",
    "dominio": "state.gov",
    "tipo": "oficial",
@@ -199,8 +295,16 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-5b06b45f59",
+   "nombre": "U.S. Department of State: 2015 INCSR, Suriname",
+   "url": "https://2009-2017.state.gov/j/inl/rls/nrcrpt/2015/vol1/239015.htm",
+   "dominio": "2009-2017.state.gov",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-5b229196b7",
-   "nombre": "Parlamento de Guyana: proyecto de reforma n.º 2 de 1999",
+   "nombre": "Parliament of Guyana: Bill No. 2 of 1999",
    "url": "https://www.parliament.gov.gy/new2/documents/bills/7080-bill_no._2_of_1999_2.pdf",
    "dominio": "parliament.gov.gy",
    "tipo": "oficial",
@@ -223,6 +327,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-5e801cbc3b",
+   "nombre": "Sénat (France): Mettre fin au trafic de cocaïne en Guyane : l'urgence d'une réponse plus ambitieuse (2020)",
+   "url": "https://www.senat.fr/rap/r19-707/r19-707_mono.html",
+   "dominio": "senat.fr",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-5f1a9c2f45",
    "nombre": "Agência Gov",
    "url": "https://agenciagov.ebc.com.br/noticias/202606/operacao-201cflecha-noturna-v201d-desarticula-infraestrutura-do-garimpo-ilegal-em-terra-indigena",
@@ -239,6 +351,22 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-64cb9e96ad",
+   "nombre": "Cato Institute: Trump's Venezuela Gambit: An Incoherent Encore in a Failed Drug War",
+   "url": "https://www.cato.org/blog/trumps-venezuela-gambit-incoherent-encore-failed-drug-war",
+   "dominio": "cato.org",
+   "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-66240321e6",
+   "nombre": "Voz de América: El derribo de avionetas narcos en Venezuela: una práctica militar legal pero una política \"opaca\"",
+   "url": "https://www.vozdeamerica.com/a/venezuela/6674569.html",
+   "dominio": "vozdeamerica.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-687f3afecc",
    "nombre": "Jamaica Observer",
    "url": "https://www.jamaicaobserver.com/2026/04/13/law-enforcement-authorities-belize-seize-plane-drugs-major-operation/",
@@ -247,8 +375,16 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-69d4c60e59",
+   "nombre": "VOA / AP: Suriname Authorities Seize Record Amount of Cocaine at Port (Jan 2019)",
+   "url": "https://www.voanews.com/a/suriname-authorities-seize-record-amount-of-cocaine-at-port/4735966.html",
+   "dominio": "voanews.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-6a575b52b2",
-   "nombre": "Caribbean National Weekly: memorando de cooperación en seguridad y antinarcóticos (2026)",
+   "nombre": "Caribbean National Weekly: U.S. and Guyana deepen security and counter-narcotics cooperation (2026)",
    "url": "https://www.caribbeannationalweekly.com/posts/us-and-guyana-deepen-security-and-counter-narcotics-cooperation",
    "dominio": "caribbeannationalweekly.com",
    "tipo": "prensa",
@@ -271,6 +407,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-6cb01b373a",
+   "nombre": "InSight Crime: Cocaine Corridor: Drugs Drive ELN's Venezuela Expansion",
+   "url": "https://insightcrime.org/investigations/cocaine-corridor-drugs-drive-eln-venezuela-expansion/",
+   "dominio": "insightcrime.org",
+   "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-6e655fd4a7",
    "nombre": "Infobae",
    "url": "https://www.infobae.com/honduras/2026/10/12/fuerzas-armadas-de-honduras-aseguran-62-plantaciones-de-coca-y-mas-de-950-mil-arbustos-en-honduras-en-2026/",
@@ -287,10 +431,34 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-75a1b8c3cc",
+   "nombre": "Federal Register: Foreign Terrorist Organization Designation of Cartel de los Soles (24 Nov 2025)",
+   "url": "https://www.federalregister.gov/documents/2025/11/24/2025-20750/foreign-terrorist-organization-designation-of-cartel-de-los-soles",
+   "dominio": "federalregister.gov",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-75c1315adc",
-   "nombre": "Embajada de EE.UU. en Guyana: más fondos y cooperación en seguridad (mar 2024)",
+   "nombre": "U.S. Embassy in Guyana: The United States and Guyana Deepen Law Enforcement and Security Cooperation (Mar 2024)",
    "url": "https://gy.usembassy.gov/the-united-states-and-guyana-deepen-law-enforcement-and-security-cooperation-through-increased-funding-and-capacity-building/",
    "dominio": "gy.usembassy.gov",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-77d3d2f78a",
+   "nombre": "CBS News: The Cartel de los Soles is now officially a U.S.-designated terrorist organization, but is it a cartel?",
+   "url": "https://www.cbsnews.com/news/venezuela-cartel-de-los-soles-us-designation-terrorist-organization-what-is-it/",
+   "dominio": "cbsnews.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-787916d20b",
+   "nombre": "CFATF: Suriname 2nd Enhanced Follow-up Report (Oct 2024)",
+   "url": "https://www.cbvs.sr/images/content/2025/DTZ2025/Integriteitstoezicht/2nd-FUR-October-2024.pdf",
+   "dominio": "cbvs.sr",
    "tipo": "oficial",
    "consultado": "2026-11"
   },
@@ -304,7 +472,7 @@
   },
   {
    "id": "S-7b50511db6",
-   "nombre": "CANU: quiénes somos",
+   "nombre": "CANU: About us",
    "url": "https://canu.gov.gy/about-us/",
    "dominio": "canu.gov.gy",
    "tipo": "oficial",
@@ -320,7 +488,7 @@
   },
   {
    "id": "S-84a913cfae",
-   "nombre": "iNews Guyana: reforma de 2021 sobre drogas sintéticas",
+   "nombre": "iNews Guyana: Law amended to include offences for possession of synthetic drugs (2021)",
    "url": "https://inewsguyana.com/law-amended-to-include-offences-for-possession-of-synthetic-drugs",
    "dominio": "inewsguyana.com",
    "tipo": "prensa",
@@ -332,6 +500,14 @@
    "url": "https://insightcrime.org/news/us-strikes-guyana-drug-trafficking-hub/",
    "dominio": "insightcrime.org",
    "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-8884617e72",
+   "nombre": "S.B. 2024 no. 99: Wet wijziging Wet ter voorkoming en bestrijding van Money Laundering en Terrorismefinanciering",
+   "url": "https://www.sris.sr/wp-content/uploads/2024/08/S.B.-2024-no.-99-WET-wijziging-Wet-ter-voorkoming-en-bestrijding-van-Money-Laundering-en-Terrorismefinanciering.pdf",
+   "dominio": "sris.sr",
+   "tipo": "oficial",
    "consultado": "2026-11"
   },
   {
@@ -359,6 +535,22 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-9ad3ab921f",
+   "nombre": "UNODC: Suriname, Narcotics Act of 12 February 1998",
+   "url": "https://www.unodc.org/cld/uploads/res/document/sur/act-of-12-february-1998_html/suriname-act120298.pdf",
+   "dominio": "unodc.org",
+   "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-9d55a03fa6",
+   "nombre": "Infobae / EFE: Venezuela reporta \"más de 450 aeronaves\" vinculadas al narcotráfico inutilizadas en 2024 (Feb 2025)",
+   "url": "https://www.infobae.com/america/agencias/2025/02/19/venezuela-reporta-mas-de-450-aeronaves-vinculadas-al-narcotrafico-inutilizadas-en-2024/",
+   "dominio": "infobae.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-9e79ef690d",
    "nombre": "El Nacional",
    "url": "https://www.elnacional.com/2026/11/la-fanb-anuncia-despliegue-militar-en-apure-para-desmantelar-campamentos-de-irregulares-y-pistas-clandestinas/",
@@ -368,10 +560,18 @@
   },
   {
    "id": "S-a159f1c0f1",
-   "nombre": "InSight Crime: No Man's Land, how drug trafficking took root in the disputed Essequibo (2025)",
+   "nombre": "InSight Crime: No Man's Land: How Drug Trafficking Took Root in the Disputed Essequibo Territory (2025)",
    "url": "https://insightcrime.org/investigations/drug-trafficking-disputed-essequibo/",
    "dominio": "insightcrime.org",
    "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-a3ac42baf2",
+   "nombre": "PBS NewsHour: Maduro makes first appearance in U.S. court after capture (Jan 2026)",
+   "url": "https://www.pbs.org/newshour/politics/live-updates-removed-venezuelan-leader-maduro-makes-first-appearance-in-u-s-court-after-capture",
+   "dominio": "pbs.org",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -423,6 +623,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-af91b14e3f",
+   "nombre": "InSight Crime: Venezuela's Opaque Drug-Seizure Figures Don't Add Up",
+   "url": "https://insightcrime.org/news/venezuela-opaque-drug-seizure-figures/",
+   "dominio": "insightcrime.org",
+   "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-b1ae7f3bf4",
    "nombre": "The Watch / UNODC",
    "url": "https://thewatch-journal.com/2026/04/07/haiti-the-new-caribbean-epicenter-for-drug-trafficking/",
@@ -439,11 +647,35 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-b2871526bd",
+   "nombre": "U.S. Department of State: 2016 INCSR, Suriname",
+   "url": "https://2009-2017.state.gov/j/inl/rls/nrcrpt/2016/vol1/253310.htm",
+   "dominio": "2009-2017.state.gov",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-b4749b26a3",
+   "nombre": "OAS / CICTE: Suriname Country Report (May 2025)",
+   "url": "http://scm.oas.org/Pdfs/2025/CICTE-Suriname%203.pdf",
+   "dominio": "scm.oas.org",
+   "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-b8609aec2e",
-   "nombre": "Demerara Waves: nueva ley contra el lavado de dinero (abr 2026)",
+   "nombre": "Demerara Waves: Guyana to get new anti-money laundering law (Apr 2026)",
    "url": "https://demerarawaves.com/2026/04/27/guyana-to-get-new-anti-money-laundering-law/",
    "dominio": "demerarawaves.com",
    "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-baf554bc81",
+   "nombre": "SUNAD: Informe Nacional de Drogas Venezuela 2022",
+   "url": "https://www.sunad.gob.ve/wp-content/uploads/2022/09/Informe-Nacional-Drogas-Venezuela-2022-IMPRENTA.pdf",
+   "dominio": "sunad.gob.ve",
+   "tipo": "oficial",
    "consultado": "2026-11"
   },
   {
@@ -463,8 +695,16 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-c5f9c9ecc6",
+   "nombre": "NPR: Venezuelan President Nicolas Maduro is in New York City, faces narcoterrorism charges (4 Jan 2026)",
+   "url": "https://www.npr.org/2026/01/04/nx-s1-5665712/venezuelan-president-nicolas-maduro-is-in-new-york-city-faces-narcoterrorism-charges",
+   "dominio": "npr.org",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-c69c189ca2",
-   "nombre": "Departamento de Estado de EE.UU.: INCSR 2024, vol. I",
+   "nombre": "U.S. Department of State: 2024 INCSR, Vol. I",
    "url": "https://www.state.gov/wp-content/uploads/2025/01/2024-INCSR-Vol-1-Drug-and-Chemical-Control.pdf",
    "dominio": "state.gov",
    "tipo": "oficial",
@@ -495,8 +735,16 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-d9ad2d0636",
+   "nombre": "NOS: Ruim 2300 kilo coke tussen zakken rijst in haven Paramaribo (Jan 2019)",
+   "url": "https://nos.nl/artikel/2266666-ruim-2300-kilo-coke-tussen-zakken-rijst-in-haven-paramaribo",
+   "dominio": "nos.nl",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-de074c2f7b",
-   "nombre": "GAFIC (CFATF): informe de evaluación mutua de cuarta ronda de Guyana (2024)",
+   "nombre": "CFATF: Mutual Evaluation Report of Guyana, 4th round (2024)",
    "url": "https://fiu.gov.gy/wp-content/uploads/2024/07/cftaf_4th_Rnd_MER_Guyana_Revised.pdf",
    "dominio": "fiu.gov.gy",
    "tipo": "oficial",
@@ -520,10 +768,18 @@
   },
   {
    "id": "S-e80ce72721",
-   "nombre": "Stabroek News: sanciones de EE.UU. a seis personas (6 jun 2025)",
+   "nombre": "Stabroek News: Ex Region One police commander among six sanctioned by US over drugs (6 Jun 2025)",
    "url": "https://www.stabroeknews.com/2025/06/06/news/guyana/ex-region-one-police-commander-among-six-sanctioned-by-us-over-drugs/",
    "dominio": "stabroeknews.com",
    "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-e84d43b880",
+   "nombre": "InSight Crime: Venezuela's Cocaine Revolution (2022)",
+   "url": "https://insightcrime.org/wp-content/uploads/2022/05/Venezuelas-Cocaine-Revolution-InSight-Crime-Apr-2022.pdf",
+   "dominio": "insightcrime.org",
+   "tipo": "analisis",
    "consultado": "2026-11"
   },
   {
@@ -536,9 +792,17 @@
   },
   {
    "id": "S-ee2c918f17",
-   "nombre": "Departamento del Tesoro de EE.UU. (OFAC): sanciones a una red de tráfico de cocaína (5 jun 2025)",
+   "nombre": "U.S. Treasury (OFAC): Treasury Targets Network Trafficking Cocaine to the United States and Europe (5 Jun 2025)",
    "url": "https://home.treasury.gov/news/press-releases/sb0156",
    "dominio": "home.treasury.gov",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-f62da95082",
+   "nombre": "Congressional Research Service: Suriname: Background and U.S. Relations (R48730)",
+   "url": "https://www.congress.gov/crs-product/R48730",
+   "dominio": "congress.gov",
    "tipo": "oficial",
    "consultado": "2026-11"
   },
@@ -548,6 +812,14 @@
    "url": "https://www.caribbeannationalweekly.com/news/guyana-seizes-over-370kg-of-narcotics-in-first-quarter-of-2026/",
    "dominio": "caribbeannationalweekly.com",
    "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-faa312fa1e",
+   "nombre": "CSIS: Building Barriers and Bridges: The Need for International Cooperation to Counter the Caribbean-Europe Drug Trade",
+   "url": "https://www.csis.org/analysis/building-barriers-and-bridges-need-international-cooperation-counter-caribbean-europe-drug",
+   "dominio": "csis.org",
+   "tipo": "analisis",
    "consultado": "2026-11"
   }
  ]

@@ -40,24 +40,296 @@
    ]
   },
   "fuentes": [
-   {"n": "InSight Crime: No Man's Land, how drug trafficking took root in the disputed Essequibo (2025)", "u": "https://insightcrime.org/investigations/drug-trafficking-disputed-essequibo/"},
-   {"n": "Stabroek News: republicación de la investigación de InSight Crime (11 jun 2025)", "u": "https://www.stabroeknews.com/2025/06/11/news/guyana/no-mans-land-how-drug-trafficking-took-root-in-essequibo/"},
-   {"n": "Departamento del Tesoro de EE.UU. (OFAC): sanciones a una red de tráfico de cocaína (5 jun 2025)", "u": "https://home.treasury.gov/news/press-releases/sb0156"},
-   {"n": "Stabroek News: sanciones de EE.UU. a seis personas (6 jun 2025)", "u": "https://www.stabroeknews.com/2025/06/06/news/guyana/ex-region-one-police-commander-among-six-sanctioned-by-us-over-drugs/"},
-   {"n": "Departamento de Estado de EE.UU.: INCSR 2024, vol. I", "u": "https://www.state.gov/wp-content/uploads/2025/01/2024-INCSR-Vol-1-Drug-and-Chemical-Control.pdf"},
-   {"n": "Stabroek News: informe INCSR 2011 sobre Guyana", "u": "https://www.stabroeknews.com/2011/03/03/news/guyana/drug-traffickers-able-to-operate-here-without-significant-interference%e2%80%99/"},
-   {"n": "Ministerio de Asuntos Jurídicos de Guyana: Leyes de Guyana, vol. 4 (cap. 10:10)", "u": "https://mola.gov.gy//laws/Volume%204%20Cap.%2010.08%20-%2012.211696971083.pdf"},
-   {"n": "Parlamento de Guyana: proyecto de reforma n.º 2 de 1999", "u": "https://www.parliament.gov.gy/new2/documents/bills/7080-bill_no._2_of_1999_2.pdf"},
-   {"n": "iNews Guyana: reforma de 2021 sobre drogas sintéticas", "u": "https://inewsguyana.com/law-amended-to-include-offences-for-possession-of-synthetic-drugs"},
-   {"n": "Caribbean National Weekly: fin de la cárcel por pequeñas cantidades de cannabis (2021)", "u": "https://www.caribbeannationalweekly.com/posts/guyana-passes-legislation-removing-custodial-sentences-for-certain-amounts-of-marijuana"},
-   {"n": "CANU: quiénes somos", "u": "https://canu.gov.gy/about-us/"},
-   {"n": "GAFIC (CFATF): informe de evaluación mutua de cuarta ronda de Guyana (2024)", "u": "https://fiu.gov.gy/wp-content/uploads/2024/07/cftaf_4th_Rnd_MER_Guyana_Revised.pdf"},
-   {"n": "GAFI (FATF): declaración de octubre de 2015", "u": "https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/Fatf-compliance-october-2015.html"},
-   {"n": "Demerara Waves: nueva ley contra el lavado de dinero (abr 2026)", "u": "https://demerarawaves.com/2026/04/27/guyana-to-get-new-anti-money-laundering-law/"},
-   {"n": "Departamento de Estado de EE.UU.: acuerdo 20-918 con Guyana (tráfico ilícito por mar y aire)", "u": "https://www.state.gov/guyana-20-918"},
-   {"n": "Embajada de EE.UU. en Guyana: más fondos y cooperación en seguridad (mar 2024)", "u": "https://gy.usembassy.gov/the-united-states-and-guyana-deepen-law-enforcement-and-security-cooperation-through-increased-funding-and-capacity-building/"},
-   {"n": "Demerara Waves: acuerdo para ampliar la cooperación militar (dic 2025)", "u": "https://demerarawaves.com/2025/12/09/us-guyana-agree-to-expand-military-cooperation/"},
-   {"n": "Caribbean National Weekly: memorando de cooperación en seguridad y antinarcóticos (2026)", "u": "https://www.caribbeannationalweekly.com/posts/us-and-guyana-deepen-security-and-counter-narcotics-cooperation"}
+   {
+    "n": "InSight Crime: No Man's Land: How Drug Trafficking Took Root in the Disputed Essequibo Territory (2025)",
+    "u": "https://insightcrime.org/investigations/drug-trafficking-disputed-essequibo/"
+   },
+   {
+    "n": "Stabroek News: No Man's Land: how drug trafficking took root in Essequibo (11 Jun 2025)",
+    "u": "https://www.stabroeknews.com/2025/06/11/news/guyana/no-mans-land-how-drug-trafficking-took-root-in-essequibo/"
+   },
+   {
+    "n": "U.S. Treasury (OFAC): Treasury Targets Network Trafficking Cocaine to the United States and Europe (5 Jun 2025)",
+    "u": "https://home.treasury.gov/news/press-releases/sb0156"
+   },
+   {
+    "n": "Stabroek News: Ex Region One police commander among six sanctioned by US over drugs (6 Jun 2025)",
+    "u": "https://www.stabroeknews.com/2025/06/06/news/guyana/ex-region-one-police-commander-among-six-sanctioned-by-us-over-drugs/"
+   },
+   {
+    "n": "U.S. Department of State: 2024 INCSR, Vol. I",
+    "u": "https://www.state.gov/wp-content/uploads/2025/01/2024-INCSR-Vol-1-Drug-and-Chemical-Control.pdf"
+   },
+   {
+    "n": "Stabroek News: Drug traffickers able to operate here 'without significant interference' (INCSR 2011)",
+    "u": "https://www.stabroeknews.com/2011/03/03/news/guyana/drug-traffickers-able-to-operate-here-without-significant-interference%e2%80%99/"
+   },
+   {
+    "n": "Ministry of Legal Affairs of Guyana: Laws of Guyana, Vol. 4 (Cap. 10:10)",
+    "u": "https://mola.gov.gy//laws/Volume%204%20Cap.%2010.08%20-%2012.211696971083.pdf"
+   },
+   {
+    "n": "Parliament of Guyana: Bill No. 2 of 1999",
+    "u": "https://www.parliament.gov.gy/new2/documents/bills/7080-bill_no._2_of_1999_2.pdf"
+   },
+   {
+    "n": "iNews Guyana: Law amended to include offences for possession of synthetic drugs (2021)",
+    "u": "https://inewsguyana.com/law-amended-to-include-offences-for-possession-of-synthetic-drugs"
+   },
+   {
+    "n": "Caribbean National Weekly: Guyana passes legislation removing custodial sentences for certain amounts of marijuana (2021)",
+    "u": "https://www.caribbeannationalweekly.com/posts/guyana-passes-legislation-removing-custodial-sentences-for-certain-amounts-of-marijuana"
+   },
+   {
+    "n": "CANU: About us",
+    "u": "https://canu.gov.gy/about-us/"
+   },
+   {
+    "n": "CFATF: Mutual Evaluation Report of Guyana, 4th round (2024)",
+    "u": "https://fiu.gov.gy/wp-content/uploads/2024/07/cftaf_4th_Rnd_MER_Guyana_Revised.pdf"
+   },
+   {
+    "n": "FATF: Improving Global AML/CFT Compliance (October 2015)",
+    "u": "https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/Fatf-compliance-october-2015.html"
+   },
+   {
+    "n": "Demerara Waves: Guyana to get new anti-money laundering law (Apr 2026)",
+    "u": "https://demerarawaves.com/2026/04/27/guyana-to-get-new-anti-money-laundering-law/"
+   },
+   {
+    "n": "U.S. Department of State: Guyana (20-918), Agreement Concerning Cooperation to Suppress Illicit Traffic by Sea and Air",
+    "u": "https://www.state.gov/guyana-20-918"
+   },
+   {
+    "n": "U.S. Embassy in Guyana: The United States and Guyana Deepen Law Enforcement and Security Cooperation (Mar 2024)",
+    "u": "https://gy.usembassy.gov/the-united-states-and-guyana-deepen-law-enforcement-and-security-cooperation-through-increased-funding-and-capacity-building/"
+   },
+   {
+    "n": "Demerara Waves: US, Guyana agree to expand military cooperation (Dec 2025)",
+    "u": "https://demerarawaves.com/2025/12/09/us-guyana-agree-to-expand-military-cooperation/"
+   },
+   {
+    "n": "Caribbean National Weekly: U.S. and Guyana deepen security and counter-narcotics cooperation (2026)",
+    "u": "https://www.caribbeannationalweekly.com/posts/us-and-guyana-deepen-security-and-counter-narcotics-cooperation"
+   }
+  ]
+ },
+ "VEN": {
+  "revisado": "2026-11-30",
+  "es": {
+   "contexto": [
+    "Venezuela no es un productor relevante de hoja de coca: es un país de tránsito para la cocaína colombiana. El Departamento de Estado de EE.UU. la incluye en su lista de principales países de tránsito de drogas y en 2020 estimaba que por su territorio pasaban entre 200 y 250 toneladas al año. La magnitud de ese papel está en discusión: analistas como WOLA y el Instituto Cato señalan que la mayor parte de la cocaína que llega a EE.UU. sale por el Pacífico, y que la ruta venezolana pesa más en los envíos hacia el Caribe y Europa.",
+    "Según InSight Crime, en el sur del estado Apure hay pistas clandestinas desde donde salen avionetas con cocaína hacia Centroamérica y las islas del Caribe. En Zulia, la droga pasa por el lago de Maracaibo hacia el mar Caribe, y también despegan vuelos hacia Centroamérica. Las salidas marítimas tradicionales están en Falcón, Sucre y la isla de Margarita, y las de Sucre, Monagas y Delta Amacuro conectan con el Caribe y con Guyana. InSight Crime también ha documentado la expansión de la guerrilla colombiana del ELN en territorio venezolano, impulsada por el negocio de la cocaína.",
+    "Desde septiembre de 2025, Estados Unidos ataca embarcaciones en aguas internacionales del Caribe, justificándolo por el papel de Venezuela como país de tránsito. InSight Crime señala que el despliegue militar parece haber reducido y desplazado temporalmente los envíos desde Margarita, Falcón y Sucre.",
+    "En julio de 2025, el Departamento del Tesoro de EE.UU. sancionó al llamado Cartel de los Soles, y el Departamento de Estado lo designó Organización Terrorista Extranjera desde el 24 de noviembre de 2025. Según el Gobierno de EE.UU., el grupo estaba encabezado por el presidente Nicolás Maduro y otros altos funcionarios. El Gobierno venezolano negó que el grupo exista, y algunos analistas cuestionan que se trate de una organización unificada. El 3 de enero de 2026, una operación militar de EE.UU. en Caracas capturó a Maduro, que enfrenta en Nueva York cargos de narcotráfico derivados de una acusación de 2020 y se declaró no culpable. Delcy Rodríguez asumió como presidenta encargada.",
+    "Las cifras oficiales venezolanas deben leerse con cautela: la Superintendencia Nacional Antidrogas informó que en 2024 se inutilizaron más de 450 aeronaves vinculadas al narcotráfico, pero InSight Crime advierte que los datos oficiales son poco transparentes y difíciles de verificar."
+   ],
+   "marco": [
+    "La Ley Orgánica de Drogas de 2010 es la norma principal. Junto con la Ley de Control para la Defensa Integral del Espacio Aéreo, permite interceptar, persuadir o inutilizar aeronaves que violen las normas de circulación aérea, por ejemplo, las que vuelan sin plan de vuelo o sin identificación. Según Voz de América, el Comando Estratégico Operacional de la Fuerza Armada es el órgano autorizado para ordenar esas medidas.",
+    "El órgano rector en materia de drogas es la Superintendencia Nacional Antidrogas (SUNAD), que publica el Informe Nacional de Drogas con las cifras oficiales de incautaciones, laboratorios y aeronaves inutilizadas."
+   ],
+   "cooperacion": [
+    "En 2005, el Gobierno venezolano suspendió la cooperación formal con la DEA de EE.UU., a la que acusó de espionaje. Desde entonces, según la Oficina de Rendición de Cuentas del Gobierno de EE.UU. (GAO) y el Departamento de Estado, la cooperación antidrogas entre ambos países ha sido limitada y caso por caso. Las fuentes consultadas no documentan, hasta la fecha de revisión, un acuerdo antidrogas formal con el Gobierno encargado instalado en 2026.",
+    "Con Colombia, ambos gobiernos reforzaron en 2025 las tropas en la frontera común contra el narcotráfico. En abril de 2026, el presidente Gustavo Petro y la presidenta encargada Delcy Rodríguez acordaron cooperación militar e intercambio de inteligencia contra las mafias de la frontera. Las fuentes no detallan todavía su alcance operativo."
+   ]
+  },
+  "en": {
+   "contexto": [
+    "Venezuela is not a significant producer of coca leaf: it is a transit country for Colombian cocaine. The US State Department lists it among the major drug-transit countries and in 2020 estimated that 200 to 250 tonnes a year passed through its territory. The scale of that role is disputed: analysts such as WOLA and the Cato Institute note that most cocaine reaching the United States leaves via the Pacific, and that the Venezuelan route matters more for shipments to the Caribbean and Europe.",
+    "According to InSight Crime, southern Apure state has clandestine airstrips from which small planes carry cocaine to Central America and the Caribbean islands. In Zulia, drugs move through Lake Maracaibo to the Caribbean Sea, and flights also take off for Central America. Traditional maritime exit points are in Falcón, Sucre and Margarita Island, and those in Sucre, Monagas and Delta Amacuro connect with the Caribbean and with Guyana. InSight Crime has also documented the expansion of the Colombian ELN guerrilla into Venezuelan territory, driven by the cocaine business.",
+    "Since September 2025, the United States has been striking vessels in international waters of the Caribbean, citing Venezuela's role as a transit country. InSight Crime notes that the military build-up appears to have temporarily reduced and displaced shipments from Margarita, Falcón and Sucre.",
+    "In July 2025, the US Treasury sanctioned the so-called Cartel de los Soles, and the State Department designated it a Foreign Terrorist Organization effective 24 November 2025. According to the US government, the group was headed by President Nicolás Maduro and other senior officials. The Venezuelan government denied that the group exists, and some analysts question whether it is a unified organization. On 3 January 2026, a US military operation in Caracas captured Maduro, who faces drug-trafficking charges in New York stemming from a 2020 indictment and has pleaded not guilty. Delcy Rodríguez took office as acting president.",
+    "Official Venezuelan figures should be read with caution: the National Anti-Drug Superintendency reported that more than 450 aircraft linked to drug trafficking were disabled in 2024, but InSight Crime warns that official data are opaque and hard to verify."
+   ],
+   "marco": [
+    "The 2010 Organic Drug Law is the main statute. Together with the Law on Control for the Integral Defence of Airspace, it allows the interception, persuasion or disabling of aircraft that break air-traffic rules, for example those flying without a flight plan or identification. According to Voice of America, the Armed Forces' Strategic Operational Command is the body authorized to order those measures.",
+    "The lead drug-control agency is the National Anti-Drug Superintendency (SUNAD), which publishes the National Drug Report with official figures on seizures, laboratories and disabled aircraft."
+   ],
+   "cooperacion": [
+    "In 2005, the Venezuelan government suspended formal cooperation with the US DEA, which it accused of spying. Since then, according to the US Government Accountability Office (GAO) and the State Department, counter-narcotics cooperation between the two countries has been limited and case by case. As of the review date, the sources consulted document no formal counter-narcotics agreement with the acting government installed in 2026.",
+    "With Colombia, both governments reinforced troops along their shared border against drug trafficking in 2025. In April 2026, President Gustavo Petro and acting president Delcy Rodríguez agreed on military cooperation and intelligence sharing against border mafias. The sources do not yet detail its operational scope."
+   ]
+  },
+  "fuentes": [
+   {
+    "n": "U.S. Department of State: 2025 INCSR, Vol. I",
+    "u": "https://www.state.gov/wp-content/uploads/2025/03/2025-International-Narcotics-Control-Strategy-Volume-1-Accessible.pdf"
+   },
+   {
+    "n": "WOLA: Facts to Inform the Debate about the U.S. Government's Anti-Drug Offensive in the Americas",
+    "u": "https://www.wola.org/analysis/facts-to-inform-the-debate-about-the-u-s-governments-anti-drug-offensive-in-the-americas/"
+   },
+   {
+    "n": "Cato Institute: Trump's Venezuela Gambit: An Incoherent Encore in a Failed Drug War",
+    "u": "https://www.cato.org/blog/trumps-venezuela-gambit-incoherent-encore-failed-drug-war"
+   },
+   {
+    "n": "CNN: Trump claims Venezuela's Maduro is a drug-trafficking threat to the US. Does the data back him up? (Sep 2025)",
+    "u": "https://www.cnn.com/2025/09/01/americas/trump-venezuela-maduro-drug-threat-analysis-intl-latam"
+   },
+   {
+    "n": "InSight Crime: Clandestine Airstrips, Drug Flights Becoming More Frequent Across Venezuela",
+    "u": "https://insightcrime.org/news/airstrips-drug-flights-venezuela/"
+   },
+   {
+    "n": "InSight Crime: Cocaine Corridor: Drugs Drive ELN's Venezuela Expansion",
+    "u": "https://insightcrime.org/investigations/cocaine-corridor-drugs-drive-eln-venezuela-expansion/"
+   },
+   {
+    "n": "InSight Crime: Venezuela's Cocaine Revolution (2022)",
+    "u": "https://insightcrime.org/wp-content/uploads/2022/05/Venezuelas-Cocaine-Revolution-InSight-Crime-Apr-2022.pdf"
+   },
+   {
+    "n": "InSight Crime: 2025 Cocaine Seizure Round-Up",
+    "u": "https://insightcrime.org/news/insight-crimes-2025-cocaine-seizure-round-up/"
+   },
+   {
+    "n": "InSight Crime: Venezuela's Opaque Drug-Seizure Figures Don't Add Up",
+    "u": "https://insightcrime.org/news/venezuela-opaque-drug-seizure-figures/"
+   },
+   {
+    "n": "Federal Register: Foreign Terrorist Organization Designation of Cartel de los Soles (24 Nov 2025)",
+    "u": "https://www.federalregister.gov/documents/2025/11/24/2025-20750/foreign-terrorist-organization-designation-of-cartel-de-los-soles"
+   },
+   {
+    "n": "CBS News: The Cartel de los Soles is now officially a U.S.-designated terrorist organization, but is it a cartel?",
+    "u": "https://www.cbsnews.com/news/venezuela-cartel-de-los-soles-us-designation-terrorist-organization-what-is-it/"
+   },
+   {
+    "n": "NPR: Venezuelan President Nicolas Maduro is in New York City, faces narcoterrorism charges (4 Jan 2026)",
+    "u": "https://www.npr.org/2026/01/04/nx-s1-5665712/venezuelan-president-nicolas-maduro-is-in-new-york-city-faces-narcoterrorism-charges"
+   },
+   {
+    "n": "PBS NewsHour: Maduro makes first appearance in U.S. court after capture (Jan 2026)",
+    "u": "https://www.pbs.org/newshour/politics/live-updates-removed-venezuelan-leader-maduro-makes-first-appearance-in-u-s-court-after-capture"
+   },
+   {
+    "n": "SUNAD: Informe Nacional de Drogas Venezuela 2022",
+    "u": "https://www.sunad.gob.ve/wp-content/uploads/2022/09/Informe-Nacional-Drogas-Venezuela-2022-IMPRENTA.pdf"
+   },
+   {
+    "n": "Infobae / EFE: Venezuela reporta \"más de 450 aeronaves\" vinculadas al narcotráfico inutilizadas en 2024 (Feb 2025)",
+    "u": "https://www.infobae.com/america/agencias/2025/02/19/venezuela-reporta-mas-de-450-aeronaves-vinculadas-al-narcotrafico-inutilizadas-en-2024/"
+   },
+   {
+    "n": "Voz de América: El derribo de avionetas narcos en Venezuela: una práctica militar legal pero una política \"opaca\"",
+    "u": "https://www.vozdeamerica.com/a/venezuela/6674569.html"
+   },
+   {
+    "n": "U.S. GAO: GAO-09-806, Drug Control: U.S. Counternarcotics Cooperation with Venezuela Has Declined (2009)",
+    "u": "https://www.gao.gov/assets/gao-09-806.pdf"
+   },
+   {
+    "n": "Por Esto: Petro reconoce apoyo contundente de Maduro contra el narcotráfico en la frontera (Aug 2025)",
+    "u": "https://www.poresto.com/internacional/2025/8/9/petro-reconoce-apoyo-contundente-de-maduro-contra-el-narcotrafico-en-la-frontera.amp"
+   },
+   {
+    "n": "El Colombiano: Colombia y Venezuela acuerdan cooperación militar contra mafias y narcotráfico (Apr 2026)",
+    "u": "https://www.elcolombiano.com/colombia/colombia-venezuela-cooperacion-militar-contra-mafias-narcotrafico-FL35858937"
+   }
+  ]
+ },
+ "SUR": {
+  "revisado": "2026-11-30",
+  "es": {
+   "contexto": [
+    "El informe antidrogas de 2025 del Departamento de Estado de EE.UU. (INCSR) describe a Surinam como un país de tránsito de drogas, sobre todo de cocaína con destino a Europa. Informes anteriores del mismo departamento indican que la mayor parte de esa cocaína sale hacia Europa y África en contenedores, y que pequeñas embarcaciones pesqueras la llevan a buques en alta mar. Según el CSIS, Surinam figura entre los países de salida más frecuentes de la cocaína decomisada por las aduanas de Europa occidental y central.",
+    "En enero de 2019, las autoridades hallaron más de 2.300 kilos de cocaína escondidos entre sacos de arroz en ocho contenedores del puerto de Paramaribo. Es la mayor incautación registrada en el país.",
+    "El Senado de Francia ha documentado que grandes cantidades de cocaína cruzan el río Maroni desde Surinam hacia la Guayana Francesa, entre Albina y Saint-Laurent-du-Maroni. Desde allí, personas usadas como correos (mulas) la llevan a Francia continental en vuelos comerciales que salen de Cayena.",
+    "En 1999, un tribunal de los Países Bajos condenó en ausencia a Dési Bouterse, exjefe militar y presidente de Surinam entre 2010 y 2020, a 11 años de prisión por tráfico de cocaína. Bouterse siempre negó los cargos, y la condena no se ejecutó porque ambos países no tienen tratado de extradición."
+   ],
+   "marco": [
+    "La legislación de drogas se basa en la Ley del Opio de 1955 y en la Ley de Estupefacientes de 1998 (Wet Verdovende Middelen, S.B. 1998 n.º 14), que dispone reemplazarla. El Código Penal permite que el juez envíe a tratamiento a una persona condenada por estos delitos cuando su adicción lo justifique.",
+    "El lavado de activos se rige por la Ley para la Prevención y el Combate del Lavado de Dinero y el Financiamiento del Terrorismo, de noviembre de 2022, reformada en 2024 para atender las recomendaciones del Grupo de Acción Financiera del Caribe (GAFIC). En 2023, estos delitos pasaron al Código Penal. Tras la evaluación mutua de 2023, el GAFIC puso a Surinam en seguimiento intensificado."
+   ],
+   "cooperacion": [
+    "Con Estados Unidos, Surinam firmó en Paramaribo, el 31 de diciembre de 1998, un acuerdo de cooperación para la aplicación de la ley en el mar contra el narcotráfico, vigente desde el 26 de agosto de 1999. Dos memorandos con la DEA crearon la Unidad de Inteligencia de Narcóticos (NIU), una unidad seleccionada de entre cinco y ocho agentes. En la terminal Nieuwe Haven de Paramaribo opera una unidad de control de contenedores del programa de las Naciones Unidas, con financiación estadounidense.",
+    "Con los Países Bajos, Surinam intercambia información sobre drogas desde 1976 en el marco de un acuerdo de asistencia judicial. También tiene acuerdos bilaterales contra el narcotráfico con Brasil, Venezuela y Colombia.",
+    "Con Francia, el Senado francés señaló en 2020 que la débil cooperación judicial impedía a los investigadores franceses seguir los casos en la orilla surinamesa del Maroni. Desde entonces, Francia nombró un agregado de seguridad interior en su embajada en Paramaribo, y el Parlamento francés examinó un convenio de asistencia judicial en materia penal con Surinam."
+   ]
+  },
+  "en": {
+   "contexto": [
+    "The US State Department's 2025 drug control report (INCSR) describes Suriname as a transit country for drugs, mainly cocaine bound for Europe. Earlier reports by the same department say most of that cocaine leaves for Europe and Africa in containers, and that small fishing boats carry it to ships at sea. According to CSIS, Suriname is among the most frequent countries of departure for cocaine seized by customs in Western and Central Europe.",
+    "In January 2019, authorities found more than 2,300 kilos of cocaine hidden among bags of rice in eight containers at the port of Paramaribo. It is the largest seizure recorded in the country.",
+    "The French Senate has documented that large amounts of cocaine cross the Maroni River from Suriname into French Guiana, between Albina and Saint-Laurent-du-Maroni. From there, couriers (mules) take it to mainland France on commercial flights from Cayenne.",
+    "In 1999, a Dutch court convicted Dési Bouterse, a former military leader and president of Suriname from 2010 to 2020, in absentia and sentenced him to 11 years in prison for cocaine trafficking. Bouterse always denied the charges, and the sentence was never enforced because the two countries have no extradition treaty."
+   ],
+   "marco": [
+    "Drug legislation rests on the 1955 Opium Act and the 1998 Narcotics Act (Wet Verdovende Middelen, S.B. 1998 No. 14), which provides for its replacement. The Penal Code allows a judge to send a person convicted of these offences to treatment when their addiction warrants it.",
+    "Money laundering is governed by the Law on the Prevention and Combating of Money Laundering and Terrorist Financing of November 2022, amended in 2024 to address the recommendations of the Caribbean Financial Action Task Force (CFATF). In 2023, these offences were moved into the Penal Code. After its 2023 mutual evaluation, the CFATF placed Suriname in enhanced follow-up."
+   ],
+   "cooperacion": [
+    "With the United States, Suriname signed a maritime law enforcement cooperation agreement against drug trafficking in Paramaribo on 31 December 1998, in force since 26 August 1999. Two memoranda with the DEA created the Narcotics Intelligence Unit (NIU), a vetted unit of five to eight officers. A container control unit of the United Nations programme, funded by the United States, operates at the Nieuwe Haven terminal in Paramaribo.",
+    "With the Netherlands, Suriname has shared drug information since 1976 under a mutual legal assistance agreement. It also has bilateral agreements against drug trafficking with Brazil, Venezuela and Colombia.",
+    "With France, the French Senate noted in 2020 that weak judicial cooperation prevented French investigators from pursuing cases on the Surinamese bank of the Maroni. Since then, France has appointed an internal security attaché at its embassy in Paramaribo, and the French Parliament has examined a mutual legal assistance treaty in criminal matters with Suriname."
+   ]
+  },
+  "fuentes": [
+   {
+    "n": "Congressional Research Service: Suriname: Background and U.S. Relations (R48730)",
+    "u": "https://www.congress.gov/crs-product/R48730"
+   },
+   {
+    "n": "U.S. Department of State: 2016 INCSR, Suriname",
+    "u": "https://2009-2017.state.gov/j/inl/rls/nrcrpt/2016/vol1/253310.htm"
+   },
+   {
+    "n": "U.S. Department of State: 2015 INCSR, Suriname",
+    "u": "https://2009-2017.state.gov/j/inl/rls/nrcrpt/2015/vol1/239015.htm"
+   },
+   {
+    "n": "CSIS: Building Barriers and Bridges: The Need for International Cooperation to Counter the Caribbean-Europe Drug Trade",
+    "u": "https://www.csis.org/analysis/building-barriers-and-bridges-need-international-cooperation-counter-caribbean-europe-drug"
+   },
+   {
+    "n": "VOA / AP: Suriname Authorities Seize Record Amount of Cocaine at Port (Jan 2019)",
+    "u": "https://www.voanews.com/a/suriname-authorities-seize-record-amount-of-cocaine-at-port/4735966.html"
+   },
+   {
+    "n": "NOS: Ruim 2300 kilo coke tussen zakken rijst in haven Paramaribo (Jan 2019)",
+    "u": "https://nos.nl/artikel/2266666-ruim-2300-kilo-coke-tussen-zakken-rijst-in-haven-paramaribo"
+   },
+   {
+    "n": "Sénat (France): Mettre fin au trafic de cocaïne en Guyane : l'urgence d'une réponse plus ambitieuse (2020)",
+    "u": "https://www.senat.fr/rap/r19-707/r19-707_mono.html"
+   },
+   {
+    "n": "Sénat (France): Convention d'entraide judiciaire en matière pénale entre la France et le Suriname",
+    "u": "https://www.senat.fr/rap/l24-750/l24-7501.html"
+   },
+   {
+    "n": "Assemblée nationale (France): réponse à la question écrite n° 9973",
+    "u": "https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE9973.pdf"
+   },
+   {
+    "n": "InSight Crime: Suriname Court Upholds Ex-President's Historic Murder Conviction",
+    "u": "https://insightcrime.org/news/suriname-court-bouterse-conviction/"
+   },
+   {
+    "n": "UNODC: Suriname, Narcotics Act of 12 February 1998",
+    "u": "https://www.unodc.org/cld/uploads/res/document/sur/act-of-12-february-1998_html/suriname-act120298.pdf"
+   },
+   {
+    "n": "Law Library of Congress: drug legislation report (2021)",
+    "u": "https://tile.loc.gov/storage-services/service/ll/llglrd/2021700031/2021700031.pdf"
+   },
+   {
+    "n": "OAS / CICTE: Suriname Country Report (May 2025)",
+    "u": "http://scm.oas.org/Pdfs/2025/CICTE-Suriname%203.pdf"
+   },
+   {
+    "n": "CFATF: Suriname 2nd Enhanced Follow-up Report (Oct 2024)",
+    "u": "https://www.cbvs.sr/images/content/2025/DTZ2025/Integriteitstoezicht/2nd-FUR-October-2024.pdf"
+   },
+   {
+    "n": "S.B. 2024 no. 99: Wet wijziging Wet ter voorkoming en bestrijding van Money Laundering en Terrorismefinanciering",
+    "u": "https://www.sris.sr/wp-content/uploads/2024/08/S.B.-2024-no.-99-WET-wijziging-Wet-ter-voorkoming-en-bestrijding-van-Money-Laundering-en-Terrorismefinanciering.pdf"
+   },
+   {
+    "n": "U.S. Department of State: Suriname (13016), Agreement Concerning Cooperation in Maritime Law Enforcement (1998)",
+    "u": "https://2021-2025.state.gov/13016"
+   }
   ]
  }
 }
