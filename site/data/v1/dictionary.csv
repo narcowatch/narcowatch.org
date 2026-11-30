@@ -78,6 +78,16 @@ reports,incidentes / operaciones,lista de ids,Registros que incluye el informe.,
 reports,parcial,booleano,El periodo aún no termina.,The period is not over yet.
 reports,automatico,booleano,Generado a partir de los registros publicados.,Generated from published records.
 reports,fuentes,lista,Fuentes citadas.,Cited sources.
+agreements,id,texto,Identificador permanente NW-AC-AÑO-NNNN.,Permanent identifier NW-AC-YEAR-NNNN.
+agreements,tipo,categoría,"bilateral, multilateral o programa.","bilateral, multilateral or programa (joint programme)."
+agreements,partes,lista ISO 3166-1 alfa-3,Países firmantes; vacío en las convenciones universales.,Signatory countries; empty for universal conventions.
+agreements,materias,lista,"interdiccion_maritima, extradicion, asistencia_judicial, informacion, cooperacion_policial, capacitacion, fiscalizacion, crimen_organizado.",Subjects (codes in Spanish).
+agreements,firma / vigor,"fecha (AAAA, AAAA-MM o AAAA-MM-DD)",Fecha de firma y de entrada en vigor.,Signature and entry-into-force dates.
+agreements,estado,categoría,"vigente, vigente_sin_confirmar, en_tramite, anunciado, suspendido o terminado.","Status (codes in Spanish): in force, in force at last record, pending, announced, suspended or terminated."
+agreements,ultimo_registro,año,Año de la fuente más reciente que confirma el estado.,Year of the latest source confirming the status.
+agreements,ratificaciones,objeto,"En las convenciones, fechas de adhesión verificadas por país.","For conventions, verified accession dates by country."
+agreements,"titulo, resumen (_es / _en)",texto,Nombre y descripción.,Name and description.
+agreements,fuentes,lista de ids,Fuentes (ver sources).,Sources (see sources).
 corrections,id,texto,Identificador de la corrección.,Correction identifier.
 corrections,registro,texto,Registro corregido (NW-…).,Corrected record (NW-…).
 corrections,fecha,fecha,Fecha de la corrección.,Correction date.

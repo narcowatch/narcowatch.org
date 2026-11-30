@@ -21,7 +21,7 @@ const LANGS = ['es', 'en'];
 
 const db = (n) => JSON.parse(fs.readFileSync(path.join(ROOT, 'db', n + '.json'), 'utf8'));
 const LIVE = (r) => r.estado_editorial === 'publicado' || r.estado_editorial === 'corregido';
-const INC_ALL = db('incidents'), OPS_ALL = db('operations'), CORR = db('corrections');
+const INC_ALL = db('incidents'), OPS_ALL = db('operations'), CORR = db('corrections'), AGR = db('agreements');
 const INC = INC_ALL.filter(LIVE), OPS = OPS_ALL.filter(LIVE), STATS = db('statistics'), REPS = db('reports'), CTRY = db('countries'), ORGS = db('organizations'), SRCS = db('sources'), REVS = db('revisions'), VER = db('verification');
 const RUTAS = db('rutas'), DECS = db('decisiones'), PRECIOS = db('precios'), META = db('meta');
 const GEO = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'region.geo.json'), 'utf8'));
@@ -471,6 +471,7 @@ ${sec(T.c_official, offSrc.length ? `<ul>${offSrc.map((s) => `<li>${extLink(s.ur
 </div>
 ${sec(T.c_context, paras(prof.contexto))}
 <div class="two">${sec(T.c_legal, paras(prof.marco))}${sec(T.c_coop, paras(prof.cooperacion))}</div>
+${sec(T.ag_country_h, countryAgreements(L, c))}
 ${(prof.fuentes || []).length ? `<section class="sec prof-src"><h2>${esc(L === 'es' ? 'Fuentes del perfil' : 'Profile sources')}</h2><ol class="srcs">${prof.fuentes.map((s) => SRC[s] ? `<li>${srcBadge(L, SRC[s].tipo)} ${extLink(SRC[s].url, SRC[s].nombre || SRC[s].dominio)} <span class="dim">${esc(SRC[s].dominio)}</span></li>` : '').join('')}</ol><p class="dim">${esc(L === 'es' ? `Texto redactado a partir de estas fuentes abiertas. Revisado: ${fmtDate(L, prof.revisado)}. Si encuentras un error, escribe a contacto@narcowatch.org.` : `Text written from these open sources. Reviewed: ${fmtDate(L, prof.revisado)}. If you find an error, write to contacto@narcowatch.org.`)}</p></section>` : ''}
 ${sec(T.c_recent, `<ul class="latest">${[...inc.map((r) => ({ pub: r.fecha_publicacion, ev: r.fecha_evento, kind: 'incident', title: loc(r, 'titulo', L), url: u(L, `/incidents/${r.id}/`), country: name, mode: r.modalidad })), ...ops.map((o) => ({ pub: o.fecha_publicacion, ev: o.fecha, kind: 'operation', title: loc(o, 'nombre', L), url: u(L, `/operations/#${o.id}`), country: o.paises.map((p) => cName(L, p)).join(', '), mode: o.modalidad }))].sort((a, b) => (toDate(b.ev) || 0) - (toDate(a.ev) || 0)).slice(0, 8).map((x) => latestLi(L, x)).join('') || `<li class="nd">${esc(T.none_records)}</li>`}</ul>`)}
 ${sec(T.c_research, research.length ? `<ul>${research.map((d) => `<li><span class="mono">${esc(d.fecha)}</span> ${esc(loc(d, 'hecho', L))} — <a href="${u(L, '/analysis/#globo')}">${esc(T.an_balloon_h)}</a></li>`).join('')}</ul>` : `<p class="nd">${esc(L === 'es' ? 'Todavía no hay investigaciones del observatorio vinculadas a este país.' : 'There are no observatory investigations linked to this country yet.')}</p>`)}`;
@@ -613,6 +614,51 @@ ${r.automatico ? `<p class="dim">${esc(T.rep_auto)}</p>` : ''}
   return layout(L, { path: `/reports/${r.id}/`, section: '/reports/', title: loc(r, 'titulo', L), body });
 }
 
+
+// ---------- acuerdos contra el narcotráfico ----------
+const agDate = (L, d) => d ? esc(fmtDate(L, d)) : `<span class="nd">${esc(S[L].unknown)}</span>`;
+const agParties = (L, a) => a.partes.length ? a.partes.map((i) => (CBY[i]?.centroide ? `<a href="${u(L, `/countries/${CBY[i].slug}/`)}">${flag(i)}${esc(cByIso(L, i))}</a>` : `${flag(i)}${esc(cByIso(L, i))}`)).join(', ') : `<span class="dim">${esc(S[L].ag_universal)}</span>`;
+const agState = (L, a) => `<span class="badge ag-${esc(a.estado)}" title="${esc(S[L].ag_states_d[a.estado])}">${esc(S[L].ag_states[a.estado])}</span>`;
+function agRow(L, a) {
+  const T = S[L];
+  const text = [a.id, loc(a, 'titulo', L), loc(a, 'resumen', L), a.partes.map((i) => cByIso(L, i)).join(' ')].join(' ');
+  const ratif = Object.keys(a.ratificaciones || {}).length ? `<p class="dim">${esc(T.ag_ratif)}: ${Object.entries(a.ratificaciones).map(([i, d]) => `${esc(cByIso(L, i))} (${esc(fmtDate(L, d))})`).join(', ')}</p>` : '';
+  const srcs = a.fuentes.map((s) => SRC[s] ? `<li>${srcBadge(L, SRC[s].tipo)} ${extLink(SRC[s].url, SRC[s].nombre || SRC[s].dominio)}</li>` : '').join('');
+  return `<tr id="${esc(a.id)}" data-date="" data-f-pais="${esc(a.partes.join('|'))}" data-f-agtipo="${esc(a.tipo)}" data-f-materia="${esc(a.materias.join('|'))}" data-f-estado="${esc(a.estado)}" data-text="${esc(text)}">
+<td class="ag-name"><b>${esc(loc(a, 'titulo', L))}</b> <span class="op-id mono">${esc(a.id)}</span><br><span class="dim">${esc(T.ag_types[a.tipo])} · ${a.materias.map((m) => esc(T.ag_subjects[m])).join(' · ')}</span>
+<details class="ag-more"><summary>${esc(L === 'es' ? 'Detalle y fuentes' : 'Details and sources')}</summary><p>${esc(loc(a, 'resumen', L))}</p>${ratif}<p class="dim">${esc(T.ag_last)}: ${esc(a.ultimo_registro || '—')}</p><ul class="srcs">${srcs}</ul></details></td>
+<td>${agParties(L, a)}</td><td class="nowrap">${agDate(L, a.firma)}</td><td class="nowrap">${agDate(L, a.vigor)}</td><td>${agState(L, a)}</td></tr>`;
+}
+function pageAgreements(L) {
+  const T = S[L];
+  const opt = (vals, lab) => `<option value="">${esc(T.all)}</option>` + vals.map((v) => `<option value="${esc(v)}">${esc(lab(v))}</option>`).join('');
+  const parties = [...new Set(AGR.flatMap((a) => a.partes))].sort((a, b) => cByIso(L, a).localeCompare(cByIso(L, b), L));
+  const form = `<form class="filters" data-filter-form aria-label="${esc(T.filters)}" onsubmit="return false">
+<label>${esc(T.ag_partner)}<select name="pais">${opt(parties, (v) => cByIso(L, v))}</select></label>
+<label>${esc(L === 'es' ? 'Tipo de acuerdo' : 'Agreement type')}<select name="agtipo">${opt(Object.keys(T.ag_types), (v) => T.ag_types[v])}</select></label>
+<label>${esc(T.ag_subject)}<select name="materia">${opt(Object.keys(T.ag_subjects), (v) => T.ag_subjects[v])}</select></label>
+<label>${esc(T.ag_state)}<select name="estado">${opt(Object.keys(T.ag_states), (v) => T.ag_states[v])}</select></label>
+<label class="wide">${esc(T.f_q)}<input type="search" name="q" autocomplete="off"></label><button type="reset" class="btn-sec" data-reset>${esc(T.reset)}</button></form>
+<div class="f-status" aria-live="polite"><span data-count>${esc(T.results(AGR.length, AGR.length))}</span> <span data-active></span></div>`;
+  const legend = `<details class="alt"><summary>${esc(L === 'es' ? '¿Qué significa cada estado?' : 'What does each status mean?')}</summary><ul>${Object.keys(T.ag_states).map((k) => `<li>${agState(L, { estado: k })} ${esc(T.ag_states_d[k])}</li>`).join('')}</ul></details>`;
+  const csv = AGR.map((a) => ({ id: a.id, titulo: loc(a, 'titulo', L), tipo: T.ag_types[a.tipo], partes: a.partes.map((i) => cByIso(L, i)).join('; '), materias: a.materias.map((m) => T.ag_subjects[m]).join('; '), firma: a.firma, vigor: a.vigor, estado: T.ag_states[a.estado], ultimo_registro: a.ultimo_registro, fuentes: a.fuentes.map((s) => SRC[s]?.url).join(' ') }));
+  const body = `<h1 class="h1">${esc(T.ag_h)}</h1><p class="lead">${esc(T.ag_intro)}</p>${legend}
+${form}
+<div class="tbl"><table class="ops-table ag-table" data-filter-table data-page-size="25"><caption class="sr">${esc(T.ag_h)}</caption><thead><tr><th scope="col">${esc(L === 'es' ? 'Acuerdo' : 'Agreement')}</th><th scope="col">${esc(T.ag_parties)}</th><th scope="col">${esc(T.ag_signed)}</th><th scope="col">${esc(T.ag_force)}</th><th scope="col">${esc(T.ag_state)}</th></tr></thead><tbody>${AGR.map((a) => agRow(L, a)).join('')}</tbody></table></div>
+<script type="application/json" id="rows-data">${JSON.stringify(csv).replace(/</g, '\\u003c')}</script>
+<p class="fig-dl"><button type="button" class="btn-sec" data-dl="acuerdos">${esc(T.download_view)}</button> <a href="${BASE}/data/v1/agreements.json">JSON</a> · <a href="${BASE}/data/v1/agreements.csv">CSV (${L === 'es' ? 'completo' : 'full'})</a></p>
+<p class="dim">${esc(L === 'es' ? 'Si conoces un acuerdo que falta o un cambio en su vigencia, escribe a contacto@narcowatch.org con la fuente.' : 'If you know of a missing agreement or a change in its status, write to contacto@narcowatch.org with the source.')}</p>`;
+  return layout(L, { path: '/agreements/', section: '/agreements/', title: T.ag_h, body });
+}
+function countryAgreements(L, c) {
+  const T = S[L];
+  const own = AGR.filter((a) => a.partes.includes(c.iso3));
+  const uni = AGR.filter((a) => !a.partes.length);
+  if (!own.length) return `<p class="nd">${esc(T.ag_none)}</p><p><a class="more" href="${u(L, '/agreements/')}">${esc(T.ag_see_all)} →</a></p>`;
+  const li = own.map((a) => `<li><a href="${u(L, `/agreements/#${a.id}`)}">${esc(loc(a, 'titulo', L))}</a> ${agState(L, a)}<br><span class="dim">${esc(T.ag_types[a.tipo])} · ${a.partes.filter((i) => i !== c.iso3).map((i) => esc(cByIso(L, i))).join(', ')} · ${esc(T.ag_signed)}: ${a.firma ? esc(fmtDate(L, a.firma)) : esc(T.unknown)}</span></li>`).join('');
+  return `<ul class="ag-list">${li}</ul><p class="dim">${esc(L === 'es' ? `Además, ${uni.length} convenciones de alcance universal de la ONU.` : `Plus ${uni.length} UN conventions of universal scope.`)} <a href="${u(L, '/agreements/?agtipo=multilateral')}">${esc(T.ag_see_all)} →</a></p>`;
+}
+
 // ---------- datos abiertos ----------
 const DICT = {
   incidents: [['id', 'texto', 'Identificador permanente NW-PAÍS-AÑO-NNNN', 'Permanent identifier NW-COUNTRY-YEAR-NNNN'], ['fecha_evento', 'fecha (AAAA, AAAA-MM o AAAA-MM-DD)', 'Fecha del hecho; la precisión depende de la fuente', 'Event date; precision depends on the source'], ['fecha_publicacion', 'fecha', 'Fecha en que se incorporó al observatorio', 'Date added to the observatory'], ['pais / iso3 / region', 'texto', 'País donde ocurrió el hecho, código ISO 3166-1 alfa-3 y región', 'Country where the event occurred, ISO 3166-1 alpha-3 code and region'], ['modalidad', 'categoría', 'Aéreo, Marítimo o Terrestre', 'Air, Maritime or Land'], ['categoria', 'categoría', 'Tipo de acontecimiento (incautación)', 'Event type (seizure)'], ['sustancia', 'categoría', 'Sustancia (cocaína)', 'Substance (cocaine)'], ['cantidad / unidad', 'número / texto', 'Cantidad reportada por la fuente; vacío = no publicada (no es cero)', 'Quantity reported by the source; empty = not published (not zero)'], ['destino', 'categoría', 'Destino solo si la fuente lo dice explícitamente', 'Destination only if the source states it explicitly'], ['instituciones', 'lista de ids', 'Instituciones que reportan o intervienen (ver organizations)', 'Reporting or involved agencies (see organizations)'], ['fuentes', 'lista de ids', 'Fuentes asociadas (ver sources)', 'Linked sources (see sources)'], ['verificacion', 'categoría', 'varias_fuentes, fuente_unica o basado_en_resumen', 'varias_fuentes, fuente_unica or basado_en_resumen'], ['estado_editorial', 'categoría', 'borrador, en_revision, publicado, corregido o archivado', 'draft, under review, published, corrected or archived'], ['cuenta_en_estadisticas', 'booleano', 'Si se suma en los indicadores (falso si es duplicado de otro registro)', 'Whether it counts in indicators (false if it duplicates another record)']],
@@ -621,7 +667,7 @@ function writeData() {
   const v = 'v1';
   const coverage = [INC.map((r) => r.fecha_evento).sort()[0], INC.map((r) => r.fecha_evento).sort().slice(-1)[0]];
   const meta = { nombre: 'NarcoWatch', version: VERSION, generado: new Date().toISOString(), cobertura: coverage, licencia: 'CC-BY-4.0', licencia_url: 'https://creativecommons.org/licenses/by/4.0/', cita: 'NarcoWatch (narcowatch.org)' };
-  const sets = { incidents: INC.filter((r) => r.estado_editorial === 'publicado' || r.estado_editorial === 'corregido'), operations: OPS, statistics: STATS, reports: REPS, countries: CTRY, organizations: ORGS, sources: SRCS, verification: VER, revisions: REVS, corrections: CORR, routes: RUTAS };
+  const sets = { incidents: INC.filter((r) => r.estado_editorial === 'publicado' || r.estado_editorial === 'corregido'), operations: OPS, statistics: STATS, reports: REPS, countries: CTRY, organizations: ORGS, sources: SRCS, verification: VER, revisions: REVS, corrections: CORR, agreements: AGR, routes: RUTAS };
   const csvCell = (x) => { if (x == null) return ''; let s = Array.isArray(x) ? x.join('; ') : typeof x === 'object' ? JSON.stringify(x) : String(x); if (/^[=+\-@]/.test(s) && isNaN(+s)) s = "'" + s; return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
   for (const [k, rows] of Object.entries(sets)) {
     write(`data/${v}/${k}.json`, JSON.stringify({ meta: { ...meta, conjunto: k, registros: rows.length }, data: rows }, null, 1));
@@ -717,6 +763,7 @@ function searchIndex(L) {
   ORGS.forEach((o) => { const slug = CBY[o.iso3]?.slug; add({ type: 'organization', title: loc(o, 'nombre', L), text: `${o.nombre_es} ${o.nombre_en} ${o.id}`, country: cByIso(L, o.iso3), date: '', cat: L === 'es' ? o.tipo : o.tipo_en, inst: '', src: '', url: slug && CBY[o.iso3]?.centroide ? u(L, `/countries/${slug}/`) : u(L, `/operations/?inst=${o.id}`) }); });
   SRCS.forEach((s) => add({ type: 'source', title: s.nombre || s.dominio, text: `${s.dominio}`, country: '', date: '', cat: T.src_types[s.tipo], inst: '', src: '', url: s.url }));
   REPS.forEach((r) => add({ type: 'report', title: loc(r, 'titulo', L), text: `${loc(r, 'resumen', L)} ${r.id}`, country: repPlace(L, r), date: r.fecha, cat: T.rep_types[r.tipo], inst: '', src: '', url: u(L, `/reports/${r.id}/`) }));
+  AGR.forEach((a) => add({ type: 'page', title: loc(a, 'titulo', L), text: `${loc(a, 'resumen', L)} ${a.id} ${a.partes.map((i) => cByIso(L, i)).join(' ')}`, country: a.partes.map((i) => cByIso(L, i)).join(', '), date: a.firma || '', cat: T.ag_h, inst: '', src: '', url: u(L, `/agreements/#${a.id}`) }));
   Object.entries(T.nav).forEach(([p, name]) => add({ type: 'page', title: name, text: '', country: '', date: '', cat: '', inst: '', src: '', url: u(L, p) }));
   add({ type: 'page', title: T.an_balloon_h, text: L === 'es' ? 'efecto globo Venezuela Guyana Brasil Roraima Amapá Surinam desplazamiento rutas' : 'balloon effect Venezuela Guyana Brazil Roraima Amapá Suriname displacement routes', country: '', date: '', cat: T.analysis_label, inst: '', src: '', url: u(L, '/analysis/#globo') });
   add({ type: 'page', title: T.an_value_h, text: L === 'es' ? 'valor precio kilo dólares destino Estados Unidos Europa' : 'value price kilo dollars destination United States Europe', country: '', date: '', cat: T.analysis_label, inst: '', src: '', url: u(L, '/analysis/#valor') });
@@ -806,6 +853,7 @@ function main() {
     put(`${L}/analysis/index.html`, pageAnalysis(L));
     put(`${L}/reports/index.html`, pageReports(L));
     REPS.forEach((r) => put(`${L}/reports/${r.id}/index.html`, pageReport(L, r)));
+    put(`${L}/agreements/index.html`, pageAgreements(L));
     put(`${L}/data/index.html`, pageData(L, info));
     put(`${L}/methodology/index.html`, pageMethodology(L));
     put(`${L}/about/index.html`, pageAbout(L));

@@ -242,4 +242,14 @@ summary { padding-block: 3px; min-height: 24px; }
   .map-wrap .map-svg { width: 720px; height: 450px; max-width: none; }
   .map-hint { display: block; }
 }
+/* acuerdos */
+.ag-table .ag-name { min-width: 300px; }
+.ag-table td { vertical-align: top; }
+.ag-more summary { cursor: pointer; color: var(--accent-ink); font-size: .85rem; }
+.ag-more p { margin: .4em 0; }
+.ag-list { padding-left: 1.1em; display: grid; gap: var(--s2); }
+.badge.ag-vigente { color: var(--ok); border-color: var(--ok); }
+.badge.ag-vigente_sin_confirmar { color: var(--warning-ink); border-color: var(--warning); white-space: normal; border-radius: 4px; max-width: 12em; }
+.badge.ag-en_tramite, .badge.ag-anunciado { color: var(--secondary); border-style: dashed; }
+.badge.ag-suspendido, .badge.ag-terminado { color: var(--critical); border-color: var(--critical); }
 [hidden] { display: none !important; }

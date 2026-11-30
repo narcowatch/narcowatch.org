@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.11.30",
-  "generado": "2026-11-30T14:51:05.584Z",
+  "generado": "2026-11-30T15:32:24.998Z",
   "cobertura": [
    "2024-03",
    "2026-11"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "countries",
-  "registros": 20
+  "registros": 23
  },
  "data": [
   {
@@ -1268,6 +1268,39 @@
    "slug": "netherlands",
    "nombre_es": "Países Bajos",
    "nombre_en": "Netherlands",
+   "region": "Europa",
+   "region_en": "Europe",
+   "centroide": null,
+   "perfil_es": null,
+   "perfil_en": null
+  },
+  {
+   "iso3": "FRA",
+   "slug": "france",
+   "nombre_es": "Francia",
+   "nombre_en": "France",
+   "region": "Europa",
+   "region_en": "Europe",
+   "centroide": null,
+   "perfil_es": null,
+   "perfil_en": null
+  },
+  {
+   "iso3": "GBR",
+   "slug": "united-kingdom",
+   "nombre_es": "Reino Unido",
+   "nombre_en": "United Kingdom",
+   "region": "Europa",
+   "region_en": "Europe",
+   "centroide": null,
+   "perfil_es": null,
+   "perfil_en": null
+  },
+  {
+   "iso3": "RUS",
+   "slug": "russia",
+   "nombre_es": "Rusia",
+   "nombre_en": "Russia",
    "region": "Europa",
    "region_en": "Europe",
    "centroide": null,

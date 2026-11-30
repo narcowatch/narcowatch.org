@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.11.30",
-  "generado": "2026-11-30T14:51:05.584Z",
+  "generado": "2026-11-30T15:32:24.998Z",
   "cobertura": [
    "2024-03",
    "2026-11"
@@ -51,6 +51,10 @@
   "reports": {
    "descripcion_es": "Informes publicados: boletines diarios, informes semanales, mensuales y especiales.",
    "descripcion_en": "Published reports: daily bulletins, weekly, monthly and special reports."
+  },
+  "agreements": {
+   "descripcion_es": "Acuerdos bilaterales y multilaterales contra el narcotráfico que involucran a los países del observatorio.",
+   "descripcion_en": "Bilateral and multilateral counter-narcotics agreements involving the observatory's countries."
   },
   "corrections": {
    "descripcion_es": "Registro público de correcciones y archivos, con el valor anterior, el nuevo y el motivo.",
@@ -610,6 +614,76 @@
    "tipo": "lista",
    "descripcion_es": "Fuentes citadas.",
    "descripcion_en": "Cited sources."
+  },
+  {
+   "conjunto": "agreements",
+   "variable": "id",
+   "tipo": "texto",
+   "descripcion_es": "Identificador permanente NW-AC-AÑO-NNNN.",
+   "descripcion_en": "Permanent identifier NW-AC-YEAR-NNNN."
+  },
+  {
+   "conjunto": "agreements",
+   "variable": "tipo",
+   "tipo": "categoría",
+   "descripcion_es": "bilateral, multilateral o programa.",
+   "descripcion_en": "bilateral, multilateral or programa (joint programme)."
+  },
+  {
+   "conjunto": "agreements",
+   "variable": "partes",
+   "tipo": "lista ISO 3166-1 alfa-3",
+   "descripcion_es": "Países firmantes; vacío en las convenciones universales.",
+   "descripcion_en": "Signatory countries; empty for universal conventions."
+  },
+  {
+   "conjunto": "agreements",
+   "variable": "materias",
+   "tipo": "lista",
+   "descripcion_es": "interdiccion_maritima, extradicion, asistencia_judicial, informacion, cooperacion_policial, capacitacion, fiscalizacion, crimen_organizado.",
+   "descripcion_en": "Subjects (codes in Spanish)."
+  },
+  {
+   "conjunto": "agreements",
+   "variable": "firma / vigor",
+   "tipo": "fecha (AAAA, AAAA-MM o AAAA-MM-DD)",
+   "descripcion_es": "Fecha de firma y de entrada en vigor.",
+   "descripcion_en": "Signature and entry-into-force dates."
+  },
+  {
+   "conjunto": "agreements",
+   "variable": "estado",
+   "tipo": "categoría",
+   "descripcion_es": "vigente, vigente_sin_confirmar, en_tramite, anunciado, suspendido o terminado.",
+   "descripcion_en": "Status (codes in Spanish): in force, in force at last record, pending, announced, suspended or terminated."
+  },
+  {
+   "conjunto": "agreements",
+   "variable": "ultimo_registro",
+   "tipo": "año",
+   "descripcion_es": "Año de la fuente más reciente que confirma el estado.",
+   "descripcion_en": "Year of the latest source confirming the status."
+  },
+  {
+   "conjunto": "agreements",
+   "variable": "ratificaciones",
+   "tipo": "objeto",
+   "descripcion_es": "En las convenciones, fechas de adhesión verificadas por país.",
+   "descripcion_en": "For conventions, verified accession dates by country."
+  },
+  {
+   "conjunto": "agreements",
+   "variable": "titulo, resumen (_es / _en)",
+   "tipo": "texto",
+   "descripcion_es": "Nombre y descripción.",
+   "descripcion_en": "Name and description."
+  },
+  {
+   "conjunto": "agreements",
+   "variable": "fuentes",
+   "tipo": "lista de ids",
+   "descripcion_es": "Fuentes (ver sources).",
+   "descripcion_en": "Sources (see sources)."
   },
   {
    "conjunto": "corrections",

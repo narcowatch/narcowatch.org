@@ -61,9 +61,13 @@ COUNTRIES = [
     ('México', 'Mexico', 'MEX', 'mexico', 'Norteamérica', [-92.5, 16.8]),
     ('EE.UU.', 'United States', 'USA', 'united-states', 'Norteamérica', None),
     ('Países Bajos', 'Netherlands', 'NLD', 'netherlands', 'Europa', None),
+    ('Francia', 'France', 'FRA', 'france', 'Europa', None),
+    ('Reino Unido', 'United Kingdom', 'GBR', 'united-kingdom', 'Europa', None),
+    ('Rusia', 'Russia', 'RUS', 'russia', 'Europa', None),
 ]
 REGION_EN = {'Guayanas': 'The Guianas', 'Sudamérica': 'South America', 'Centroamérica': 'Central America', 'Caribe': 'Caribbean', 'Norteamérica': 'North America', 'Europa': 'Europe'}
 BY_NAME = {c[0]: c for c in COUNTRIES}
+BY_ISO = {c[2]: c for c in COUNTRIES}
 
 
 def iso(pais):
@@ -116,8 +120,8 @@ def find_orgs(*texts):
 
 
 # ---------------- fuentes ----------------
-OFICIAL = re.compile(r'(ttparliament|fgr\.gob\.sv|cla\.org\.jm|jis\.gov\.jm|mirex\.gob|minpre\.gob|\.go\.cr|bco\.wimp\.bz|agm\.gov\.bz|senat\.fr|assemblee-nationale\.fr|cbvs\.sr|sris\.sr|\.gov(\.|/|$)|\.gob(\.|/|$)|\.mil(\.|/|$)|dea\.gov|ice\.gov|treasury\.gov|southcom|agn\.gt|agenciagov|agenciabrasil|canu\.gov)', re.I)
-ANALISIS = re.compile(r'(insightcrime|ocindex|news\.un\.org|occrp|crisisgroup|coha\.org|unav\.edu|researchgate|transformdrugs|wola\.org|cato\.org|csis\.org|oas\.org|fatf-gafi|cfatf|globalinitiative|unodc|africacenter|bisi\.org|acleddata|justsecurity|cimcon\.armada)', re.I)
+OFICIAL = re.compile(r'(laws\.gov\.ag|treaties\.un\.org|ttparliament|fgr\.gob\.sv|cla\.org\.jm|jis\.gov\.jm|mirex\.gob|minpre\.gob|\.go\.cr|bco\.wimp\.bz|agm\.gov\.bz|senat\.fr|assemblee-nationale\.fr|cbvs\.sr|sris\.sr|\.gov(\.|/|$)|\.gob(\.|/|$)|\.mil(\.|/|$)|dea\.gov|ice\.gov|treasury\.gov|southcom|agn\.gt|agenciagov|agenciabrasil|canu\.gov)', re.I)
+ANALISIS = re.compile(r'(insightcrime|capacity4dev|ocindex|news\.un\.org|occrp|crisisgroup|coha\.org|unav\.edu|researchgate|transformdrugs|wola\.org|cato\.org|csis\.org|oas\.org|fatf-gafi|cfatf|globalinitiative|unodc|africacenter|bisi\.org|acleddata|justsecurity|cimcon\.armada)', re.I)
 sources = {}
 
 
@@ -362,6 +366,32 @@ def profile(i3, L):
     return {**p[L], 'fuentes': srcs, 'revisado': p.get('revisado')}
 
 
+# ---------------- acuerdos contra el narcotráfico (data/acuerdos.json) ----------------
+ACUERDOS = load(os.path.join(DATA, 'acuerdos.json'), []) or []
+AG_PARTIES = {i for a in ACUERDOS for i in a.get('partes', [])} | {i for a in ACUERDOS for i in (a.get('ratificaciones') or {})}
+AG_STATES = {'vigente', 'vigente_sin_confirmar', 'en_tramite', 'anunciado', 'suspendido', 'terminado'}
+AG_TYPES = {'bilateral', 'multilateral', 'programa'}
+AG_SUBJECTS = {'interdiccion_maritima', 'extradicion', 'asistencia_judicial', 'informacion', 'cooperacion_policial', 'capacitacion', 'fiscalizacion', 'crimen_organizado'}
+
+
+def agreements():
+    out = []
+    for a in ACUERDOS:
+        if a['estado'] not in AG_STATES or a['tipo'] not in AG_TYPES or not set(a['materias']) <= AG_SUBJECTS:
+            sys.exit(f"ERROR: acuerdo {a['clave']} con estado, tipo o materia no válidos")
+        for i in a['partes'] + list((a.get('ratificaciones') or {})):
+            if i not in BY_ISO:
+                sys.exit(f"ERROR: acuerdo {a['clave']}: país desconocido {i}")
+        year = str(a.get('firma') or '0000')[:4]
+        nid = perm_id('AC-' + a['clave'], 'NW-AC', year)
+        out.append({'id': nid, 'clave': a['clave'], 'tipo': a['tipo'], 'partes': a['partes'], 'materias': a['materias'],
+                    'titulo_es': a['titulo_es'], 'titulo_en': a['titulo_en'], 'firma': a.get('firma'), 'vigor': a.get('vigor'),
+                    'estado': a['estado'], 'ultimo_registro': a.get('ultimo_registro'), 'ratificaciones': a.get('ratificaciones') or {},
+                    'resumen_es': a['resumen_es'], 'resumen_en': a['resumen_en'],
+                    'fuentes': [s for s in (source(f['u'], f['n']) for f in a['fuentes']) if s]})
+    return sorted(out, key=lambda x: (x['tipo'] != 'multilateral', str(x['firma'] or '9999')))
+
+
 def main():
     ev = load(os.path.join(DATA, 'eventos.json'), [])
     ops = load(os.path.join(DATA, 'operaciones.json'), [])
@@ -481,7 +511,7 @@ def main():
         inc = [r for r in incidents if r['iso3'] == i3]
         opn = [o for o in operations if i3 in o['iso3']]
         st = [s for s in statistics if s['iso3'] == i3]
-        if not (inc or opn or st) and i3 not in ('GUY', 'SUR') and i3 not in PERFILES:
+        if not (inc or opn or st) and i3 not in ('GUY', 'SUR') and i3 not in PERFILES and i3 not in AG_PARTIES:
             continue
         countries.append({'iso3': i3, 'slug': sl, 'nombre_es': n_es, 'nombre_en': n_en, 'region': reg, 'region_en': REGION_EN.get(reg, reg), 'centroide': cen,
                           'perfil_es': profile(i3, 'es'), 'perfil_en': profile(i3, 'en')})
@@ -500,7 +530,7 @@ def main():
 
     orgs = [{'id': o[0], 'nombre_es': o[1], 'nombre_en': o[2], 'iso3': o[3], 'tipo': o[4], 'tipo_en': ORG_TYPE_EN.get(o[4], o[4])} for o in ORGS]
     for name, obj in [('incidents', incidents), ('operations', operations), ('statistics', statistics), ('reports', reports), ('countries', countries),
-                      ('organizations', orgs), ('sources', sorted(sources.values(), key=lambda s: s['id'])), ('verification', verification), ('revisions', revisions), ('corrections', corrections),
+                      ('organizations', orgs), ('sources', sorted(sources.values(), key=lambda s: s['id'])), ('verification', verification), ('revisions', revisions), ('corrections', corrections), ('agreements', agreements()),
                       ('duplicados', dups), ('ids', ids)]:
         save(name, obj)
     # conjuntos sin cambios de modelo

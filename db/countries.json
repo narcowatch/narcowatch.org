@@ -1258,5 +1258,38 @@
   "centroide": null,
   "perfil_es": null,
   "perfil_en": null
+ },
+ {
+  "iso3": "FRA",
+  "slug": "france",
+  "nombre_es": "Francia",
+  "nombre_en": "France",
+  "region": "Europa",
+  "region_en": "Europe",
+  "centroide": null,
+  "perfil_es": null,
+  "perfil_en": null
+ },
+ {
+  "iso3": "GBR",
+  "slug": "united-kingdom",
+  "nombre_es": "Reino Unido",
+  "nombre_en": "United Kingdom",
+  "region": "Europa",
+  "region_en": "Europe",
+  "centroide": null,
+  "perfil_es": null,
+  "perfil_en": null
+ },
+ {
+  "iso3": "RUS",
+  "slug": "russia",
+  "nombre_es": "Rusia",
+  "nombre_en": "Russia",
+  "region": "Europa",
+  "region_en": "Europe",
+  "centroide": null,
+  "perfil_es": null,
+  "perfil_en": null
  }
 ]
