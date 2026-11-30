@@ -27,6 +27,11 @@ const RUTAS = db('rutas'), DECS = db('decisiones'), PRECIOS = db('precios'), MET
 const GEO = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'region.geo.json'), 'utf8'));
 const SRC = Object.fromEntries(SRCS.map((s) => [s.id, s]));
 const ORG = Object.fromEntries(ORGS.map((o) => [o.id, o]));
+// Identidad de cada país: bandera (flag-icons, MIT) y un color de su bandera. Es decorativo: los datos nunca se codifican con estos colores.
+const CID = { GUY: ['gy', '#009E49'], SUR: ['sr', '#B40A2D'], VEN: ['ve', '#F2B800'], COL: ['co', '#003893'], BRA: ['br', '#009739'], ECU: ['ec', '#E8C400'], PAN: ['pa', '#DA121A'],
+  CRI: ['cr', '#002B7F'], HND: ['hn', '#00A3E0'], GTM: ['gt', '#4997D0'], BLZ: ['bz', '#C8102E'], JAM: ['jm', '#1A1A1A'], HTI: ['ht', '#00209F'], DOM: ['do', '#CE1126'], USA: ['us', '#3C3B6E'], NLD: ['nl', '#AE1C28'] };
+const flag = (iso3, cls = 'flag', w = 24) => CID[iso3] ? `<img class="${cls}" src="/assets/flags/${CID[iso3][0]}.svg" width="${w}" height="${Math.round(w * 0.75)}" alt="" loading="lazy" decoding="async">` : '';
+const ccol = (iso3) => CID[iso3] ? ` style="--c:${CID[iso3][1]}"` : '';
 const CBY = Object.fromEntries(CTRY.map((c) => [c.iso3, c]));
 const CNAME = Object.fromEntries(CTRY.map((c) => [c.nombre_es, c]));
 const REF = META.actualizado; // fecha de referencia de los periodos
@@ -275,7 +280,7 @@ function pageHome(L) {
   };
   const tableRows = (p) => { const by = {}; INC.filter((r) => r.cuenta_en_estadisticas && r.cantidad != null && inPeriod(r.fecha_evento, p)).forEach((r) => { by[r.iso3] = (by[r.iso3] || 0) + r.cantidad; }); return Object.entries(by).sort((a, b) => b[1] - a[1]).map(([i, kg]) => `<tr data-p="${p}"${p === 'all' ? '' : ' hidden'}><td><a href="${u(L, `/countries/${CBY[i].slug}/`)}">${esc(cByIso(L, i))}</a></td><td class="num">${nf(L, kg)} kg</td></tr>`).join(''); };
   const latest = latestItems(L).slice(0, 6).map((x) => latestLi(L, x)).join('');
-  const ctry = CTRY.filter((c) => c.centroide).map((c) => { const n = INC.filter((r) => r.iso3 === c.iso3).length; return `<li><a href="${u(L, `/countries/${c.slug}/`)}"><b>${esc(L === 'es' ? c.nombre_es : c.nombre_en)}</b><span>${n} ${esc(n === 1 ? (L === 'es' ? 'caso' : 'incident') : S[L].types.incident.toLowerCase())}</span></a></li>`; }).join('');
+  const ctry = CTRY.filter((c) => c.centroide).map((c) => { const n = INC.filter((r) => r.iso3 === c.iso3).length; return `<li><a href="${u(L, `/countries/${c.slug}/`)}"${ccol(c.iso3)}><b>${flag(c.iso3)}${esc(L === 'es' ? c.nombre_es : c.nombre_en)}</b><span>${n} ${esc(n === 1 ? (L === 'es' ? 'caso' : 'incident') : S[L].types.incident.toLowerCase())}</span></a></li>`; }).join('');
   const rep = REPS.filter((r) => r.tipo !== 'diario').sort((a, b) => b.fecha.localeCompare(a.fecha) || REP_ORDER.indexOf(a.tipo) - REP_ORDER.indexOf(b.tipo)).slice(0, 3).map((r) => `<li><span class="tag">${esc(T.rep_types[r.tipo])}</span> <a href="${u(L, `/reports/${r.id}/`)}">${esc(loc(r, 'titulo', L))}</a> <span class="dim">${esc(fmtDate(L, r.fecha))}</span></li>`).join('')
     + `<li><span class="tag tag-an">${esc(T.analysis_label)}</span> <a href="${u(L, '/analysis/#globo')}">${esc(T.an_balloon_h)}</a></li><li><span class="tag tag-an">${esc(T.analysis_label)}</span> <a href="${u(L, '/analysis/#valor')}">${esc(T.an_value_h)}</a></li>`;
   const body = `
@@ -393,7 +398,7 @@ function pageCountries(L) {
   const cards = CTRY.filter((c) => c.centroide).map((c) => {
     const inc = INC.filter((r) => r.iso3 === c.iso3), ops = OPS.filter((o) => o.iso3.includes(c.iso3));
     const kg = inc.filter((r) => r.cantidad != null && r.cuenta_en_estadisticas).reduce((s, r) => s + r.cantidad, 0);
-    return `<li><a href="${u(L, `/countries/${c.slug}/`)}"><b>${esc(L === 'es' ? c.nombre_es : c.nombre_en)}</b><span class="dim">${esc(L === 'es' ? c.region : c.region_en)}</span><span>${inc.length} ${esc(inc.length === 1 ? (L === 'es' ? 'caso' : 'incident') : T.types.incident.toLowerCase())} · ${ops.length} ${esc(ops.length === 1 ? (L === 'es' ? 'operación' : 'operation') : T.types.operation.toLowerCase())}${kg ? ` · ${nf(L, kg)} kg` : ''}</span></a></li>`;
+    return `<li><a href="${u(L, `/countries/${c.slug}/`)}"${ccol(c.iso3)}><b>${flag(c.iso3, 'flag', 32)}${esc(L === 'es' ? c.nombre_es : c.nombre_en)}</b><span class="dim">${esc(L === 'es' ? c.region : c.region_en)}</span><span>${inc.length} ${esc(inc.length === 1 ? (L === 'es' ? 'caso' : 'incident') : T.types.incident.toLowerCase())} · ${ops.length} ${esc(ops.length === 1 ? (L === 'es' ? 'operación' : 'operation') : T.types.operation.toLowerCase())}${kg ? ` · ${nf(L, kg)} kg` : ''}</span></a></li>`;
   }).join('');
   const body = `<h1 class="h1">${esc(T.nav['/countries/'])}</h1><p class="lead">${esc(T.countries_intro)}</p><ul class="ctry-grid big">${cards}</ul>`;
   return layout(L, { path: '/countries/', section: '/countries/', title: T.nav['/countries/'], body });
@@ -421,7 +426,7 @@ function pageCountry(L, c) {
   const pending = `<p class="nd">${esc(T.c_pending)}</p>`;
   const annualChart = annual.length ? barChart(L, { id: `anual-${c.slug}`, title: T.c_annual, units: L === 'es' ? 'toneladas' : 'tonnes', period: `${annual[0].anio}–${annual[annual.length - 1].anio}`, universe: L === 'es' ? 'Total nacional oficial de cocaína incautada, todas las vías.' : 'Official national total of cocaine seized, all routes.', source: [...new Set(annual.map((s) => extLink(SRC[s.fuentes[0]]?.url, SRC[s.fuentes[0]]?.nombre)))].join(', '), notes: esc(T.c_annual_note + (annual.some((s) => s.nota_es) ? ' ' + annual.filter((s) => s.nota_es).map((s) => `${s.anio}: ${s.nota_es}`).join(' ') : '')), rows: annual.map((s) => ({ label: String(s.anio), v: s.valor, txt: `${nf(L, s.valor, 1)} t` })), c1: L === 'es' ? 'Año' : 'Year', c2: 't', ml: 60 }) : '';
   const body = `<nav class="crumbs" aria-label="breadcrumb"><a href="${u(L, '/countries/')}">${esc(T.nav['/countries/'])}</a> / ${esc(name)}</nav>
-<h1 class="h1">${esc(name)}</h1><p class="dim">${esc(L === 'es' ? c.region : c.region_en)}</p>
+<header class="ctry-head"${ccol(c.iso3)}>${flag(c.iso3, 'flag-lg', 72).replace(' loading="lazy"', '')}<div><h1 class="h1">${esc(name)}</h1><p class="dim">${esc(L === 'es' ? c.region : c.region_en)}</p></div></header>
 <div class="two country-top"><div>
 ${sec(T.c_summary, `<p class="label-fact">${esc(T.fact_label)}</p><p>${esc(auto)}</p>${prof.resumen ? `<p>${esc(prof.resumen)}</p>` : ''}`)}
 ${sec(T.c_stats, `<dl class="facts"><div><dt>${esc(T.k_cases)}</dt><dd class="num">${inc.length}</dd></div><div><dt>${esc(T.k_kg)}</dt><dd class="num">${kg ? nf(L, kg) + ' kg' : `<span class="nd">${esc(T.not_published)}</span>`}</dd></div><div><dt>${esc(T.k_ops)}</dt><dd class="num">${ops.length}</dd></div><div><dt>${esc(T.c_strips)}</dt><dd>${strips.length ? strips.map((s) => `${s.valor == null ? '—' : nf(L, s.valor)} (${esc(loc(s, 'periodo', L))}, ${esc(s.fecha)})`).join('<br>') : `<span class="nd">${esc(T.none_records)}</span>`}</dd></div></dl>${annualChart}`)}
@@ -661,6 +666,7 @@ function pageAbout(L) {
 <p>${esc(L === 'es' ? 'NarcoWatch es un observatorio independiente. Registra incautaciones, operaciones, pistas clandestinas y rutas a partir de fuentes abiertas, y publica cada dato con su fuente para que cualquiera pueda verificarlo.' : 'NarcoWatch is an independent observatory. It records seizures, operations, clandestine airstrips and routes from open sources, and publishes every data point with its source so anyone can verify it.')}</p>
 <p>${esc(L === 'es' ? 'No tiene afiliación con ningún gobierno, fuerza de seguridad ni organismo oficial, ni relación con observatorios oficiales como el Observatorio Interamericano sobre Drogas (OEA) o el Observatorio de Drogas de Colombia.' : 'It has no affiliation with any government, security force or official body, and no relation to official observatories such as the OAS Inter-American Observatory on Drugs or the Colombian Drug Observatory.')}</p>
 <p>${esc(L === 'es' ? 'No publica datos personales de particulares ni información que pueda comprometer operaciones en curso.' : 'It does not publish personal data of private individuals or information that could compromise ongoing operations.')}</p>
+<p class="dim">${esc(L === 'es' ? 'Banderas: flag-icons (licencia MIT). Mapas: Natural Earth (dominio público). Tipografías: IBM Plex (licencia OFL).' : 'Flags: flag-icons (MIT licence). Maps: Natural Earth (public domain). Typefaces: IBM Plex (OFL licence).')} <a href="/assets/flags/LICENSE-flag-icons.txt">${L === 'es' ? 'Licencia de las banderas' : 'Flag licence'}</a></p>
 <p>${esc(T.contact)}: contacto@narcowatch.org · <a href="${u(L, '/privacy/')}">${esc(T.privacy)}</a> · <a href="${u(L, '/methodology/')}">${esc(T.meth_h)}</a></p></div>`;
   return layout(L, { path: '/about/', section: '/about/', title: T.about_h, body });
 }
@@ -739,6 +745,7 @@ function launchFiles(paths) {
   const cp = (rel) => { const d = path.join(OUT, rel); fs.mkdirSync(path.dirname(d), { recursive: true }); fs.copyFileSync(path.join(ROOT, rel), d); };
   for (const f of fs.readdirSync(path.join(ROOT, 'assets', 'fonts'))) cp(`assets/fonts/${f}`);
   ['assets/favicon.svg', 'assets/og-es.png', 'assets/og-en.png'].forEach(cp);
+  for (const f of fs.readdirSync(path.join(ROOT, 'assets', 'flags'))) cp(`assets/flags/${f}`);
   write('CNAME', fs.readFileSync(path.join(ROOT, 'CNAME'), 'utf8'));
 }
 // ---------- principal ----------
