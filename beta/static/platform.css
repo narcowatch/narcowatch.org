@@ -228,4 +228,18 @@ summary { padding-block: 3px; min-height: 24px; }
 .ctry-head .h1, .ctry-head p { margin: 0; }
 .flag-lg { flex: none; width: 72px; height: 54px; border-radius: 3px; box-shadow: 0 0 0 1px rgba(16,29,44,.15); object-fit: cover; }
 @media (max-width: 480px) { .flag-lg { width: 52px; height: 39px; } }
+/* nombres de países, islas y mares en el mapa */
+.map-labels { pointer-events: none; font-family: var(--f); }
+.map-labels text { paint-order: stroke; stroke: var(--sea); stroke-width: 3px; stroke-linejoin: round; }
+.map-labels .ml-c { font-size: 12px; font-weight: 600; fill: var(--secondary); stroke: rgba(240,244,248,.85); }
+.map-labels .ml-i { font-size: 10px; fill: var(--ink); }
+.map-labels .ml-s { font-size: 12px; font-style: italic; letter-spacing: .08em; fill: #4E6E8E; }
+.map-labels .ml-line { fill: none; stroke: #8A97A5; stroke-width: .7; }
+.map-labels .ml-dot { fill: var(--secondary); }
+.map-hint { display: none; font-size: .8rem; color: var(--muted); margin: 4px 0 0; }
+@media (max-width: 700px) {
+  .map-wrap { aspect-ratio: auto; overflow-x: auto; overscroll-behavior-x: contain; }
+  .map-wrap .map-svg { width: 720px; height: 450px; max-width: none; }
+  .map-hint { display: block; }
+}
 [hidden] { display: none !important; }

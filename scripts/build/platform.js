@@ -194,6 +194,9 @@
   });
   document.addEventListener('click', (e) => { if (!e.target.closest('.search')) close(); });
 
+  // ---------- mapa desplazable en pantallas chicas: empieza centrado en el Caribe ----------
+  $$('.map-wrap').forEach((w) => { if (w.scrollWidth > w.clientWidth) w.scrollLeft = Math.round((w.scrollWidth - w.clientWidth) * 0.45); });
+
   // ---------- menú móvil: Escape lo cierra y devuelve el foco ----------
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape') return;

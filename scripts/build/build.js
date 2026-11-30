@@ -119,6 +119,38 @@ ${o.scripts || ''}
 }
 
 // ---------- mapa (SVG generado en el servidor) ----------
+// ---------- nombres en el mapa regional ----------
+// [es, en, lon, lat, tipo, ancla]. Tipos: c = país, i = isla, s = mar. Posiciones elegidas a mano para no tapar las burbujas.
+const MAP_LABELS = [
+  ['México', 'Mexico', -90.6, 19.4, 'c'], ['Guatemala', 'Guatemala', -90.6, 15.4, 'c'], ['Belice', 'Belize', -88.55, 17.6, 'c', 'start'],
+  ['Honduras', 'Honduras', -86.6, 14.75, 'c'], ['Nicaragua', 'Nicaragua', -85.2, 12.75, 'c'], ['Costa Rica', 'Costa Rica', -85.6, 9.0, 'c', 'end'],
+  ['Panamá', 'Panama', -80.4, 7.25, 'c'], ['Colombia', 'Colombia', -73.2, 3.6, 'c'], ['Venezuela', 'Venezuela', -66.0, 6.4, 'c'],
+  ['Guyana', 'Guyana', -59.0, 4.3, 'c'], ['Surinam', 'Suriname', -55.8, 3.3, 'c'], ['Guayana Fr.', 'French Guiana', -52.9, 2.6, 'c'],
+  ['Brasil', 'Brazil', -59.0, 0.2, 'c'], ['Ecuador', 'Ecuador', -78.3, -0.9, 'c'], ['EE.UU.', 'United States', -82.6, 25.0, 'c', 'end'],
+  ['Cuba', 'Cuba', -78.6, 21.75, 'i'], ['Jamaica', 'Jamaica', -77.3, 17.45, 'i'], ['Haití', 'Haiti', -72.7, 18.15, 'i', 'end'],
+  ['Rep. Dominicana', 'Dominican Rep.', -70.3, 19.85, 'i'], ['Puerto Rico', 'Puerto Rico', -66.4, 17.55, 'i'], ['Bahamas', 'Bahamas', -76.2, 24.6, 'i'],
+  ['Islas Caimán', 'Cayman Islands', -81.2, 19.75, 'i'], ['Turcas y Caicos', 'Turks and Caicos', -71.7, 22.2, 'i'],
+  ['Aruba', 'Aruba', -70.3, 12.35, 'i', 'end'], ['Curazao', 'Curaçao', -69.0, 13.05, 'i'], ['Bonaire', 'Bonaire', -67.95, 11.95, 'i', 'start'],
+  ['Trinidad y Tobago', 'Trinidad and Tobago', -61.3, 9.45, 'i'],
+  ['Mar Caribe', 'Caribbean Sea', -75.5, 14.6, 's'], ['Océano Pacífico', 'Pacific Ocean', -86.5, 4.5, 's'], ['Océano Atlántico', 'Atlantic Ocean', -52.5, 21.5, 's'], ['Golfo de México', 'Gulf of Mexico', -90.5, 24.2, 's'],
+];
+// Antillas Menores y otras islas pequeñas: nombre en una columna sobre el Atlántico, con una línea hasta la isla.
+const MAP_CALLOUTS = [
+  ['Islas Vírgenes', 'Virgin Islands', -64.75, 18.35], ['Anguila', 'Anguilla', -63.05, 18.22], ['San Martín', 'Saint Martin', -63.06, 18.06],
+  ['San Bartolomé', 'Saint Barthélemy', -62.83, 17.9], ['San Cristóbal y Nieves', 'Saint Kitts and Nevis', -62.75, 17.3], ['Antigua y Barbuda', 'Antigua and Barbuda', -61.8, 17.08],
+  ['Montserrat', 'Montserrat', -62.19, 16.74], ['Guadalupe', 'Guadeloupe', -61.55, 16.2], ['Dominica', 'Dominica', -61.36, 15.42], ['Martinica', 'Martinique', -61.02, 14.64],
+  ['Santa Lucía', 'Saint Lucia', -60.97, 13.9], ['Barbados', 'Barbados', -59.55, 13.17], ['San Vicente y las Granadinas', 'Saint Vincent and the Grenadines', -61.2, 13.25], ['Granada', 'Grenada', -61.68, 12.12],
+];
+const EL_SALVADOR = ['El Salvador', 'El Salvador', -88.9, 13.75, -89.6, 12.3];
+function mapLabels(L, proj, W) {
+  const i = L === 'es' ? 0 : 1;
+  const txt = (x, y, s, cls, anchor = 'middle') => `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" class="${cls}" text-anchor="${anchor}">${esc(s)}</text>`;
+  let out = MAP_LABELS.map((l) => { const [x, y] = proj([l[2], l[3]]); return txt(x, y, l[i], l[4] === 'c' ? 'ml-c' : l[4] === 'i' ? 'ml-i' : 'ml-s', l[5] || 'middle'); }).join('');
+  { const [a, b] = proj([EL_SALVADOR[2], EL_SALVADOR[3]]), [c, d] = proj([EL_SALVADOR[4], EL_SALVADOR[5]]); out += `<path class="ml-line" d="M${a.toFixed(1)},${b.toFixed(1)}L${c.toFixed(1)},${(d - 9).toFixed(1)}"/>` + txt(c, d, EL_SALVADOR[i], 'ml-c'); }
+  const colX = proj([-57.6, 0])[0], top = proj([0, 20.4])[1], step = 13.5;
+  out += MAP_CALLOUTS.map((l, k) => { const [x, y] = proj([l[2], l[3]]); const ly = top + k * step; return `<circle class="ml-dot" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="1.6"/><path class="ml-line" d="M${(x + 2).toFixed(1)},${y.toFixed(1)}L${(colX - 4).toFixed(1)},${(ly - 3).toFixed(1)}"/>` + txt(colX, ly, l[i], 'ml-i', 'start'); }).join('');
+  return `<g class="map-labels" aria-hidden="true">${out}</g>`;
+}
 function mapSvg(L, opts = {}) {
   const W = 800, H = 500;
   const frame = { type: 'Feature', geometry: { type: 'MultiPoint', coordinates: [[-93.5, -1.5], [-49, 25.5]] } };
@@ -151,7 +183,7 @@ function mapSvg(L, opts = {}) {
   if (opts.strips) {
     strips = STATS.filter((s) => s.tipo === 'pistas_reporte' && s.lat != null && (!hl || s.iso3 === hl)).map((s) => { const [x, y] = proj([s.lon, s.lat]); return `<path class="x${s.narco ? '' : ' faint'}" d="M${x - 5},${y - 5}L${x + 5},${y + 5}M${x + 5},${y - 5}L${x - 5},${y + 5}"><title>${esc(`${cByIso(L, s.iso3)} · ${loc(s, 'zona', L)}: ${s.valor ?? '—'} · ${loc(s, 'periodo', L)}`)}</title></path>`; }).join('');
   }
-  return `<svg viewBox="0 0 ${W} ${H}" class="map-svg" role="group" data-a11y-equivalent="tabla" aria-labelledby="${opts.id || 'map'}-t"><title id="${opts.id || 'map'}-t">${esc(opts.label || S[L].map_h)}</title>${land}<g class="routes">${routes}</g>${bubbles}<g>${strips}</g></svg>`;
+  return `<svg viewBox="0 0 ${W} ${H}" class="map-svg" role="group" data-a11y-equivalent="tabla" aria-labelledby="${opts.id || 'map'}-t"><title id="${opts.id || 'map'}-t">${esc(opts.label || S[L].map_h)}</title>${land}<g class="routes">${routes}</g>${bubbles}<g>${strips}</g>${opts.labels === false ? '' : mapLabels(L, proj, W)}</svg>`;
 }
 
 // ---------- gráficos (SVG generado en el servidor, con metadatos completos) ----------
@@ -294,7 +326,7 @@ function pageHome(L) {
   <p class="note">${esc(T.k_note)}</p>
 </section>
 <section class="sec" aria-labelledby="h-map"><h2 id="h-map">${esc(T.map_h)}</h2><p class="note">${esc(T.map_note)}</p>
-  <div class="map-wrap">${mapSvg(L, { periods, strips: false, id: 'home' })}</div>
+  <div class="map-wrap" tabindex="0" role="region" aria-label="${esc(S[L].map_h)}">${mapSvg(L, { periods, strips: false, id: 'home' })}</div><p class="map-hint">${esc(L === 'es' ? 'Desliza el mapa hacia los lados para verlo completo.' : 'Swipe the map sideways to see all of it.')}</p>
   <div class="legend"><span><i class="lg bub"></i>${L === 'es' ? 'Cocaína incautada por país' : 'Cocaine seized by country'}</span><span><i class="lg m-air"></i>${esc(T.modes['Aéreo'])}</span><span><i class="lg m-sea"></i>${esc(T.modes['Marítimo'])}</span><span><i class="lg m-land"></i>${esc(T.modes['Terrestre'])}</span></div>
   <details class="alt"><summary>${esc(T.map_table)}</summary><div class="tbl"><table><thead><tr><th>${esc(T.col.country)}</th><th class="num">${esc(T.col.kg)}</th></tr></thead><tbody>${periods.map(tableRows).join('')}</tbody></table></div></details>
 </section>
@@ -430,7 +462,7 @@ function pageCountry(L, c) {
 <div class="two country-top"><div>
 ${sec(T.c_summary, `<p class="label-fact">${esc(T.fact_label)}</p><p>${esc(auto)}</p>${prof.resumen ? `<p>${esc(prof.resumen)}</p>` : ''}`)}
 ${sec(T.c_stats, `<dl class="facts"><div><dt>${esc(T.k_cases)}</dt><dd class="num">${inc.length}</dd></div><div><dt>${esc(T.k_kg)}</dt><dd class="num">${kg ? nf(L, kg) + ' kg' : `<span class="nd">${esc(T.not_published)}</span>`}</dd></div><div><dt>${esc(T.k_ops)}</dt><dd class="num">${ops.length}</dd></div><div><dt>${esc(T.c_strips)}</dt><dd>${strips.length ? strips.map((s) => `${s.valor == null ? '—' : nf(L, s.valor)} (${esc(loc(s, 'periodo', L))}, ${esc(s.fecha)})`).join('<br>') : `<span class="nd">${esc(T.none_records)}</span>`}</dd></div></dl>${annualChart}`)}
-</div><div class="map-wrap small">${mapSvg(L, { highlight: c.iso3, strips: true, id: 'c-' + c.slug, label: name })}</div></div>
+</div><div><div class="map-wrap small" tabindex="0" role="region" aria-label="${esc(S[L].map_h + ': ' + name)}">${mapSvg(L, { highlight: c.iso3, strips: true, id: 'c-' + c.slug, label: name })}</div><p class="map-hint">${esc(L === 'es' ? 'Desliza el mapa hacia los lados para verlo completo.' : 'Swipe the map sideways to see all of it.')}</p></div></div>
 ${sec(T.c_modes, `<div class="tbl"><table><thead><tr><th>${esc(T.col.mode)}</th><th class="num">${esc(T.m_cases)}</th><th class="num">${esc(T.col.kg)}</th></tr></thead><tbody>${byMode.map((x) => `<tr><td>${modePill(L, x.m)}</td><td class="num">${x.n}</td><td class="num">${x.kg ? nf(L, x.kg) + ' kg' : (x.n ? `<span class="nd">${esc(T.not_published)}</span>` : '0')}</td></tr>`).join('')}</tbody></table></div>${routes.length ? `<h3>${esc(T.c_routes)}</h3><ul>${routes.map((r) => `<li>${modePill(L, r.modalidad)} ${esc(loc(r, 'o', L))} → ${esc(loc(r, 'd', L))} <span class="dim">(${esc(T.trend[r.estado.es] || r.estado[L])})</span></li>`).join('')}</ul>` : ''}`)}
 <div class="two">
 ${sec(T.c_inst, insts.length || foreign.length ? `<ul>${insts.map((o) => `<li>${esc(loc(o, 'nombre', L))}</li>`).join('')}</ul>${foreign.length ? `<p class="dim">${L === 'es' ? 'Agencias extranjeras o multinacionales con actuación documentada' : 'Foreign or multinational agencies with documented activity'}:</p><ul>${foreign.map((o) => `<li>${esc(loc(o, 'nombre', L))}</li>`).join('')}</ul>` : ''}` : pending)}
