@@ -552,6 +552,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-624658053d",
+  "nombre": "Agência Gov (Polícia Federal)",
+  "url": "https://agenciagov.ebc.com.br/noticias/202611/pf-combate-garimpo-ilegal-e-crimes-transfronteiricos-no-amapa",
+  "dominio": "agenciagov.ebc.com.br",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-64cb9e96ad",
   "nombre": "Cato Institute: Trump's Venezuela Gambit: An Incoherent Encore in a Failed Drug War",
   "url": "https://www.cato.org/blog/trumps-venezuela-gambit-incoherent-encore-failed-drug-war",
@@ -932,6 +940,14 @@
   "nombre": "Diálogo Américas: FUSINA Destroys 28 Narco Airstrips in Honduras",
   "url": "https://dialogo-americas.com/articles/fusina-destroys-28-narco-airstrips-in-honduras/",
   "dominio": "dialogo-americas.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-9d4eae9ef5",
+  "nombre": "Revista Sociedade Militar",
+  "url": "https://www.sociedademilitar.com.br/2026/11/roraima-mobiliza-42-policiais-militares-nas-fronteiras-com-venezuela-e-guiana-e-cerca-de-40-bombeiros-contra-queimadas-em-operacao-que-tera-nova-etapa-ate-dezembro-nbd.html",
+  "dominio": "sociedademilitar.com.br",
   "tipo": "prensa",
   "consultado": "2026-11"
  },
@@ -1476,6 +1492,14 @@
   "nombre": "CNW Network",
   "url": "https://www.caribbeannationalweekly.com/news/guyana-seizes-over-370kg-of-narcotics-in-first-quarter-of-2026/",
   "dominio": "caribbeannationalweekly.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-f7a05564f9",
+  "nombre": "De Bubuia (estudio GI-TOC)",
+  "url": "https://www.debubuia.com.br/noticia/pcc-e-cv-usam-amapa-como-rota-de-cocaina-para-a-europa-revela-estudo-internacional",
+  "dominio": "debubuia.com.br",
   "tipo": "prensa",
   "consultado": "2026-11"
  },

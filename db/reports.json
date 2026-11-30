@@ -31,6 +31,39 @@
   "estado_editorial": "publicado"
  },
  {
+  "id": "NW-REP-GUY-2026-W49",
+  "tipo": "semanal",
+  "tema": "guyana",
+  "fecha": "2026-11-30",
+  "titulo_es": "Semana sin incautaciones de cocaína ni pistas ilegales reportadas en Guyana; en la frontera brasileña, operativos centrados en la minería ilegal",
+  "titulo_en": "A week with no reported cocaine seizures or illegal airstrips in Guyana; on the Brazilian border, operations focused on illegal mining",
+  "resumen_es": "Entre el 23 y el 30 de noviembre de 2026 no se encontraron en fuentes abiertas incautaciones de cocaína, pistas destruidas ni vuelos ilegales nuevos en Guyana, ni balances oficiales nuevos de CANU o anuncios de cooperación con DEA, JIATF-Sur o la Guardia Costera de EE.UU. En la frontera de Brasil hubo una operación trinacional con Surinam y la Guayana Francesa en Amapá, centrada en la minería ilegal, y un despliegue policial de Roraima en las fronteras con Venezuela y Guyana. Sobre el efecto globo no hay datos nuevos; solo análisis previos.",
+  "resumen_en": "Between 23 and 30 November 2026, no cocaine seizures, destroyed airstrips or new illegal flights in Guyana were found in open sources, nor new official CANU figures or announcements of cooperation with the DEA, JIATF-South or the U.S. Coast Guard. On the Brazilian border there was a tri-national operation with Suriname and French Guiana in Amapá, focused on illegal mining, and a Roraima police deployment on the borders with Venezuela and Guyana. There is no new data on the balloon effect; only earlier analyses.",
+  "puntos_es": [
+   "Sin novedades verificables esta semana sobre pistas o vuelos ilegales en la Región 1 (Barima-Waini), la Región 9 (Rupununi) o el Esequibo (aéreo), ni sobre rutas fluviales desde Delta Amacuro o envíos hacia Trinidad, Europa o África Occidental (marítimo).",
+   "Los casos más recientes publicados en Guyana siguen siendo los del 19 de noviembre (un hallazgo de 20,64 g de cocaína en Georgetown y unos 9 kg de cannabis en barriles en el muelle de GNSC), ya recogidos en el informe anterior.",
+   "Terrestre y fluvial (Brasil–Surinam): la Policía Federal de Brasil dirigió del 16 al 20 de noviembre una operación en la frontera de Amapá con Surinam y la Guayana Francesa, enfocada en la minería ilegal; según la Agência Gov hubo una detención en flagrante por tráfico de drogas, sin cantidad de cocaína informada.",
+   "Terrestre (Roraima): la Policía Militar de Roraima mantuvo hasta el 25 de noviembre un despliegue en las fronteras con Venezuela y Guyana (Pacaraima y Bonfim), con una nueva etapa prevista para diciembre; la fuente no informa decomisos de droga.",
+   "Efecto globo, contexto previo (no de esta semana): InSight Crime afirma que, tras los ataques de EE.UU. a lanchas, las redes desplazaron rutas hacia Guyana, Surinam y Brasil, y GI-TOC señala a Amapá como ruta creciente de cocaína hacia Europa. Como inferencia propia del observatorio, la ausencia de incautaciones esta semana no prueba que el flujo haya disminuido."
+  ],
+  "puntos_en": [
+   "No verifiable developments this week on illegal airstrips or flights in Region 1 (Barima-Waini), Region 9 (Rupununi) or Essequibo (air), nor on river routes from Delta Amacuro or shipments to Trinidad, Europe or West Africa (maritime).",
+   "The most recent cases published in Guyana are still those of 19 November (a find of 20.64 g of cocaine in Georgetown and about 9 kg of cannabis in barrels at the GNSC wharf), already covered in the previous report.",
+   "Land and river (Brazil–Suriname): Brazil's Federal Police led an operation from 16 to 20 November on the Amapá border with Suriname and French Guiana, focused on illegal mining; according to Agência Gov there was one arrest in flagrante for drug trafficking, with no cocaine quantity reported.",
+   "Land (Roraima): the Roraima Military Police maintained a deployment on the borders with Venezuela and Guyana (Pacaraima and Bonfim) until 25 November, with a new phase planned for December; the source reports no drug seizures.",
+   "Balloon effect, earlier context (not from this week): InSight Crime states that, after the U.S. strikes on boats, networks shifted routes toward Guyana, Suriname and Brazil, and GI-TOC points to Amapá as a growing cocaine route to Europe. As the observatory's own inference, the absence of seizures this week does not prove that the flow has decreased."
+  ],
+  "fuentes": [
+   "S-624658053d",
+   "S-9d4eae9ef5",
+   "S-d3b3dc8922",
+   "S-5e1fa7acca",
+   "S-85c9f642c9",
+   "S-f7a05564f9"
+  ],
+  "estado_editorial": "publicado"
+ },
+ {
   "id": "NW-REP-DIA-2026-11-26",
   "tipo": "diario",
   "tema": "region",
@@ -517,9 +550,9 @@
   "id": "NW-REP-MES-2026-11",
   "tipo": "mensual",
   "tema": "region",
-  "fecha": "2026-11-27",
+  "fecha": "2026-11-30",
   "desde": "2026-11-01",
-  "hasta": "2026-11-27",
+  "hasta": "2026-11-30",
   "parcial": true,
   "titulo_es": "Informe mensual: noviembre de 2026 (parcial)",
   "titulo_en": "Monthly report: November 2026 (partial)",
