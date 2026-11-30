@@ -1,0 +1,192 @@
+{
+ "meta": {
+  "nombre": "NarcoWatch",
+  "version": "2026.11.27",
+  "generado": "2026-11-30T01:27:28.271Z",
+  "cobertura": [
+   "2024-03",
+   "2026-11"
+  ],
+  "licencia": "CC-BY-4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "cita": "NarcoWatch (narcowatch.org)",
+  "conjunto": "verification",
+  "registros": 19
+ },
+ "data": [
+  {
+   "registro": "NW-GUY-2024-0001",
+   "estado": "fuente_unica",
+   "fuentes": [
+    "S-4c0e38ef61"
+   ],
+   "fecha": "2026-11-25",
+   "metodo": "revisión editorial de la fuente enlazada"
+  },
+  {
+   "registro": "NW-GUY-2024-0002",
+   "estado": "varias_fuentes",
+   "fuentes": [
+    "S-48d376a528",
+    "S-ed148eba3b"
+   ],
+   "fecha": "2026-11-25",
+   "metodo": "revisión editorial de la fuente enlazada"
+  },
+  {
+   "registro": "NW-PAN-2025-0001",
+   "estado": "fuente_unica",
+   "fuentes": [
+    "S-79c2d5d335"
+   ],
+   "fecha": "2026-11-25",
+   "metodo": "revisión editorial de la fuente enlazada"
+  },
+  {
+   "registro": "NW-CRI-2025-0001",
+   "estado": "fuente_unica",
+   "fuentes": [
+    "S-00536bc261"
+   ],
+   "fecha": "2026-11-25",
+   "metodo": "revisión editorial de la fuente enlazada"
+  },
+  {
+   "registro": "NW-GUY-2025-0001",
+   "estado": "fuente_unica",
+   "fuentes": [
+    "S-a9f8b4a677"
+   ],
+   "fecha": "2026-11-25",
+   "metodo": "revisión editorial de la fuente enlazada"
+  },
+  {
+   "registro": "NW-PAN-2025-0002",
+   "estado": "fuente_unica",
+   "fuentes": [
+    "S-cd9419d1ef"
+   ],
+   "fecha": "2026-11-25",
+   "metodo": "revisión editorial de la fuente enlazada"
+  },
+  {
+   "registro": "NW-HTI-2025-0001",
+   "estado": "fuente_unica",
+   "fuentes": [
+    "S-b1ae7f3bf4"
+   ],
+   "fecha": "2026-11-25",
+   "metodo": "revisión editorial de la fuente enlazada"
+  },
+  {
+   "registro": "NW-BRA-2025-0001",
+   "estado": "fuente_unica",
+   "fuentes": [
+    "S-40dbd5ca92"
+   ],
+   "fecha": "2026-11-25",
+   "metodo": "revisión editorial de la fuente enlazada"
+  },
+  {
+   "registro": "NW-DOM-2026-0001",
+   "estado": "fuente_unica",
+   "fuentes": [
+    "S-add649d882"
+   ],
+   "fecha": "2026-11-25",
+   "metodo": "revisión editorial de la fuente enlazada"
+  },
+  {
+   "registro": "NW-JAM-2026-0001",
+   "estado": "fuente_unica",
+   "fuentes": [
+    "S-e5b262b897"
+   ],
+   "fecha": "2026-11-25",
+   "metodo": "revisión editorial de la fuente enlazada"
+  },
+  {
+   "registro": "NW-BLZ-2026-0001",
+   "estado": "varias_fuentes",
+   "fuentes": [
+    "S-6aa0a733f3",
+    "S-687f3afecc"
+   ],
+   "fecha": "2026-11-25",
+   "metodo": "revisión editorial de la fuente enlazada"
+  },
+  {
+   "registro": "NW-DOM-2026-0002",
+   "estado": "fuente_unica",
+   "fuentes": [
+    "S-b2765ab268"
+   ],
+   "fecha": "2026-11-25",
+   "metodo": "revisión editorial de la fuente enlazada"
+  },
+  {
+   "registro": "NW-BRA-2026-0001",
+   "estado": "fuente_unica",
+   "fuentes": [
+    "S-8051df7810"
+   ],
+   "fecha": "2026-11-25",
+   "metodo": "revisión editorial de la fuente enlazada"
+  },
+  {
+   "registro": "NW-JAM-2026-0002",
+   "estado": "fuente_unica",
+   "fuentes": [
+    "S-1cc89e0176"
+   ],
+   "fecha": "2026-11-25",
+   "metodo": "revisión editorial de la fuente enlazada"
+  },
+  {
+   "registro": "NW-PAN-2026-0001",
+   "estado": "basado_en_resumen",
+   "fuentes": [
+    "S-5412098ed9"
+   ],
+   "fecha": "2026-11-27",
+   "metodo": "revisión editorial de la fuente enlazada"
+  },
+  {
+   "registro": "NW-CRI-2026-0001",
+   "estado": "basado_en_resumen",
+   "fuentes": [
+    "S-175b233658"
+   ],
+   "fecha": "2026-11-26",
+   "metodo": "revisión editorial de la fuente enlazada"
+  },
+  {
+   "registro": "NW-HND-2026-0001",
+   "estado": "basado_en_resumen",
+   "fuentes": [
+    "S-5ceb34bedd",
+    "S-27af5a74cb"
+   ],
+   "fecha": "2026-11-27",
+   "metodo": "revisión editorial de la fuente enlazada"
+  },
+  {
+   "registro": "NW-CRI-2026-0002",
+   "estado": "basado_en_resumen",
+   "fuentes": [
+    "S-463a78dcd2"
+   ],
+   "fecha": "2026-11-27",
+   "metodo": "revisión editorial de la fuente enlazada"
+  },
+  {
+   "registro": "NW-CRI-2026-0003",
+   "estado": "basado_en_resumen",
+   "fuentes": [
+    "S-5189b79a83"
+   ],
+   "fecha": "2026-11-27",
+   "metodo": "revisión editorial de la fuente enlazada"
+  }
+ ]
+}

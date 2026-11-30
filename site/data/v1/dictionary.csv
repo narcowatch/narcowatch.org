@@ -1,0 +1,87 @@
+﻿conjunto,variable,tipo,descripcion_es,descripcion_en
+incidents,id,texto,Identificador permanente con formato NW-PAÍS-AÑO-NNNN (país ISO 3166-1 alfa-3 y año del hecho). No cambia nunca.,Permanent identifier NW-COUNTRY-YEAR-NNNN (ISO 3166-1 alpha-3 country and event year). Never changes.
+incidents,legacy_id,texto,Identificador en la versión anterior del sitio (trazabilidad de la migración).,Identifier in the previous version of the site (migration traceability).
+incidents,titulo_es / titulo_en,texto,Título descriptivo en español e inglés.,Descriptive title in Spanish and English.
+incidents,fecha_evento,fecha,"Fecha del hecho: AAAA, AAAA-MM o AAAA-MM-DD según la precisión de la fuente.","Event date: YYYY, YYYY-MM or YYYY-MM-DD depending on source precision."
+incidents,fecha_publicacion,fecha,Fecha en que el registro se incorporó al observatorio (distinta de la fecha del hecho).,Date the record was added to the observatory (distinct from the event date).
+incidents,fecha_actualizacion,fecha,Última modificación del registro.,Last modification of the record.
+incidents,pais / iso3 / region,texto,"País donde ocurrió el hecho, su código ISO 3166-1 alfa-3 y la región.","Country where the event occurred, its ISO 3166-1 alpha-3 code and region."
+incidents,modalidad,categoría,"Vía de transporte: Aéreo, Marítimo o Terrestre.","Transport route: Air (Aéreo), Maritime (Marítimo) or Land (Terrestre)."
+incidents,categoria,categoría,Tipo de acontecimiento. Valor actual: incautacion.,Event type. Current value: incautacion (seizure).
+incidents,sustancia,categoría,Sustancia incautada. Valor actual: cocaína.,Seized substance. Current value: cocaína (cocaine).
+incidents,cantidad,número,Cantidad reportada por la fuente. Vacío significa que la fuente no la publica; no equivale a cero.,Quantity reported by the source. Empty means the source does not publish it; it is not zero.
+incidents,unidad,texto,Unidad de la cantidad (kg).,Unit of the quantity (kg).
+incidents,destino,categoría,"Destino de la droga solo si la fuente lo dice expresamente: EE.UU., Europa, Asia y Oceanía, África, EE.UU. y Europa, o Sin informar.","Drug destination only if the source states it explicitly: US, Europe, Asia and Oceania, Africa, US and Europe, or not reported (Sin informar)."
+incidents,resumen_es / resumen_en,texto,Resumen factual del hecho.,Factual summary of the event.
+incidents,instituciones,lista,Identificadores de las instituciones que reportan o intervienen (ver organizations).,Identifiers of the reporting or involved agencies (see organizations).
+incidents,fuentes,lista,Identificadores de las fuentes asociadas (ver sources). Un caso puede tener varias.,Identifiers of the linked sources (see sources). An incident can have several.
+incidents,verificacion,categoría,"varias_fuentes, fuente_unica o basado_en_resumen.","varias_fuentes (multiple sources), fuente_unica (single source) or basado_en_resumen (summary only)."
+incidents,estado_editorial,categoría,"borrador, en_revision, publicado, corregido o archivado. Solo se exportan publicados y corregidos.","borrador, en_revision, publicado, corregido or archivado. Only published and corrected records are exported."
+incidents,limitaciones_es / limitaciones_en,lista,Limitaciones conocidas de la información.,Known limitations of the information.
+incidents,operaciones_relacionadas,lista,Operaciones que describen el mismo hecho (no se suman dos veces).,Operations describing the same event (not counted twice).
+incidents,cuenta_en_estadisticas,booleano,Si el registro se suma en los indicadores.,Whether the record counts in the indicators.
+operations,id,texto,Identificador permanente NW-OP-PAÍS-AÑO-NNNN.,Permanent identifier NW-OP-COUNTRY-YEAR-NNNN.
+operations,nombre_es / nombre_en,texto,Nombre oficial o descriptivo.,Official or descriptive name.
+operations,fecha,fecha,Fecha de la operación o del balance.,Date of the operation or tally.
+operations,fecha_publicacion,fecha,Fecha de incorporación al observatorio.,Date added to the observatory.
+operations,paises / iso3,lista,Países participantes o afectados.,Participating or affected countries.
+operations,instituciones / agencias_es / agencias_en,lista,Instituciones participantes (identificadores y nombres).,Participating agencies (identifiers and names).
+operations,zona_es / zona_en,texto,Zona de la operación.,Area of the operation.
+operations,modalidad,categoría,"Aéreo, Marítimo, Terrestre o Sin precisar.","Air, Maritime, Land or Unspecified (Sin precisar)."
+operations,resultados_es / resultados_en,texto,"Resultados públicos: droga, detenidos, embarcaciones, aeronaves, pistas.","Public results: drugs, arrests, vessels, aircraft, airstrips."
+operations,cantidad / unidad,número / texto,Cocaína incautada en kg; vacío si no se publica.,Cocaine seized in kg; empty if not published.
+operations,incidente_relacionado,texto,"Caso que describe el mismo hecho, si existe.","Incident describing the same event, if any."
+operations,cuenta_en_estadisticas,booleano,Falso si ya se cuenta como caso.,False if already counted as an incident.
+operations,fuentes / verificacion / estado_editorial,—,Igual que en incidents.,Same as in incidents.
+statistics,id,texto,Identificador del dato (ST-...).,Data point identifier (ST-...).
+statistics,tipo,categoría,"incautacion_anual, incautacion_anual_via, pistas_serie, pistas_reporte o balance_institucional.","incautacion_anual, incautacion_anual_via, pistas_serie, pistas_reporte or balance_institucional."
+statistics,pais / iso3,texto,País del dato.,Country of the data point.
+statistics,anio / fecha / periodo_es / periodo_en,fecha / texto,"Periodo que cubre la cifra; puede ser un año, un acumulado o una operación.","Period the figure covers; may be a year, a cumulative total or one operation."
+statistics,valor / unidad,número / texto,"Valor reportado y su unidad (t, kg, pistas).","Reported value and its unit (t, kg, airstrips)."
+statistics,lat / lon,número,"Coordenadas aproximadas de la zona (solo pistas), redondeadas a nivel regional.","Approximate coordinates of the area (airstrips only), rounded to regional level."
+statistics,motivo / narco,texto / booleano,Motivo de la destrucción de pistas: narcotráfico o minería ilegal.,Reason for airstrip destruction: drug trafficking or illegal mining.
+statistics,fuentes,lista,Fuentes asociadas.,Linked sources.
+countries,iso3,texto,Código ISO 3166-1 alfa-3.,ISO 3166-1 alpha-3 code.
+countries,slug,texto,Identificador usado en las direcciones web.,Identifier used in web addresses.
+countries,nombre_es / nombre_en,texto,Nombre del país.,Country name.
+countries,region / region_en,texto,Región.,Region.
+countries,centroide,lista,"Punto [longitud, latitud] usado para ubicar el país en el mapa.","Point [longitude, latitude] used to place the country on the map."
+organizations,id,texto,Identificador.,Identifier.
+organizations,nombre_es / nombre_en,texto,Nombre.,Name.
+organizations,iso3,texto,País de la institución.,Country of the agency.
+organizations,tipo / tipo_en,categoría,"agencia, militar, aduana, policía, fiscalía o inteligencia.","agency, military, customs, police, prosecutor or intelligence."
+sources,id,texto,Identificador estable derivado de la dirección.,Stable identifier derived from the address.
+sources,nombre,texto,Nombre del medio o institución.,Name of the outlet or agency.
+sources,url / dominio,texto,Dirección y dominio.,Address and domain.
+sources,tipo,categoría,"oficial, analisis o prensa, según el dominio.","oficial (official), analisis (think tank or international body) or prensa (press), by domain."
+sources,consultado,fecha,Mes de consulta.,Month consulted.
+verification,registro,texto,Caso verificado.,Verified incident.
+verification,estado,categoría,Estado de verificación.,Verification status.
+verification,fuentes,lista,Fuentes revisadas.,Sources reviewed.
+verification,fecha / metodo,fecha / texto,Fecha y método de verificación.,Verification date and method.
+revisions,registro,texto,Registro afectado (* = todos).,Affected record (* = all).
+revisions,fecha,fecha,Fecha del cambio.,Date of the change.
+revisions,tipo,categoría,"creacion, correccion o migracion.","creacion (creation), correccion (correction) or migracion (migration)."
+revisions,nota_es / nota_en,texto,Motivo del cambio.,Reason for the change.
+routes,id,texto,Identificador.,Identifier.
+routes,"o_es / o_en, d_es / d_en",texto,Origen y destino.,Origin and destination.
+routes,"o_lat, o_lon, d_lat, d_lon",número,Coordenadas aproximadas.,Approximate coordinates.
+routes,modalidad,categoría,Vía.,Route type.
+routes,estado,objeto,"Tendencia según la fuente: En aumento, Activa, En declive, Indicios.","Trend per source: rising, active, declining, signs."
+routes,paises,lista,Países que toca la ruta.,Countries the route touches.
+reports,id,texto,"Identificador: NW-REP-DIA-AAAA-MM-DD, NW-REP-GUY-AAAA-Wss, NW-REP-MES-AAAA-MM o NW-REP-ESP-AAAA-NNNN.","Identifier: NW-REP-DIA-YYYY-MM-DD, NW-REP-GUY-YYYY-Www, NW-REP-MES-YYYY-MM or NW-REP-ESP-YYYY-NNNN."
+reports,tipo,categoría,"diario, semanal, mensual o especial.","daily (diario), weekly (semanal), monthly (mensual) or special (especial)."
+reports,fecha / desde / hasta,fecha,Fecha del informe y periodo que cubre.,Report date and period covered.
+reports,"titulo, resumen, puntos, hechos, analisis (_es / _en)",texto,"Contenido; en los especiales, hechos documentados y análisis van separados.","Content; in special reports, documented facts and analysis are kept separate."
+reports,kpis / kpis_mes_anterior,objeto,"Indicadores del periodo (casos, kg, operaciones, países, por vía) y del mes anterior.","Indicators for the period (incidents, kg, operations, countries, by mode) and the previous month."
+reports,incidentes / operaciones,lista de ids,Registros que incluye el informe.,Records included in the report.
+reports,parcial,booleano,El periodo aún no termina.,The period is not over yet.
+reports,automatico,booleano,Generado a partir de los registros publicados.,Generated from published records.
+reports,fuentes,lista,Fuentes citadas.,Cited sources.
+corrections,id,texto,Identificador de la corrección.,Correction identifier.
+corrections,registro,texto,Registro corregido (NW-…).,Corrected record (NW-…).
+corrections,fecha,fecha,Fecha de la corrección.,Correction date.
+corrections,accion,categoría,corregir o archivar.,corregir (correct) or archivar (archive).
+corrections,campo / campo_es / campo_en,texto,Dato corregido.,Corrected field.
+corrections,antes / despues_es / despues_en,texto,Valor anterior y nuevo.,Previous and new value.
+corrections,motivo_es / motivo_en,texto,Motivo publicado.,Published reason.

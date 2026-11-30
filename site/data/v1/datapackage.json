@@ -1,0 +1,91 @@
+{
+ "nombre": "NarcoWatch",
+ "version": "2026.11.27",
+ "generado": "2026-11-30T01:27:28.271Z",
+ "cobertura": [
+  "2024-03",
+  "2026-11"
+ ],
+ "licencia": "CC-BY-4.0",
+ "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+ "cita": "NarcoWatch (narcowatch.org)",
+ "resources": [
+  {
+   "name": "incidents",
+   "path": "incidents.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "registros": 19
+  },
+  {
+   "name": "operations",
+   "path": "operations.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "registros": 14
+  },
+  {
+   "name": "statistics",
+   "path": "statistics.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "registros": 32
+  },
+  {
+   "name": "reports",
+   "path": "reports.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "registros": 12
+  },
+  {
+   "name": "countries",
+   "path": "countries.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "registros": 16
+  },
+  {
+   "name": "organizations",
+   "path": "organizations.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "registros": 32
+  },
+  {
+   "name": "sources",
+   "path": "sources.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "registros": 49
+  },
+  {
+   "name": "verification",
+   "path": "verification.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "registros": 19
+  },
+  {
+   "name": "revisions",
+   "path": "revisions.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "registros": 39
+  },
+  {
+   "name": "corrections",
+   "path": "corrections.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "registros": 0
+  },
+  {
+   "name": "routes",
+   "path": "routes.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "registros": 19
+  }
+ ]
+}

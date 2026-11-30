@@ -1,0 +1,664 @@
+{
+ "meta": {
+  "nombre": "NarcoWatch",
+  "version": "2026.11.27",
+  "generado": "2026-11-30T01:27:28.271Z",
+  "cobertura": [
+   "2024-03",
+   "2026-11"
+  ],
+  "licencia": "CC-BY-4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "cita": "NarcoWatch (narcowatch.org)"
+ },
+ "conjuntos": {
+  "incidents": {
+   "descripcion_es": "Casos: acontecimientos individuales (incautaciones) documentados por al menos una fuente abierta.",
+   "descripcion_en": "Incidents: individual events (seizures) documented by at least one open source."
+  },
+  "operations": {
+   "descripcion_es": "Operaciones contra el narcotráfico con resultados públicos.",
+   "descripcion_en": "Counter-narcotics operations with public results."
+  },
+  "statistics": {
+   "descripcion_es": "Estadísticas y agregados: totales nacionales anuales, series de pistas, reportes de pistas y balances institucionales. Se guardan aparte de los casos.",
+   "descripcion_en": "Statistics and aggregates: national annual totals, airstrip series, airstrip reports and institutional tallies. Stored separately from incidents."
+  },
+  "countries": {
+   "descripcion_es": "Países cubiertos y su región.",
+   "descripcion_en": "Covered countries and their region."
+  },
+  "organizations": {
+   "descripcion_es": "Instituciones que reportan o participan.",
+   "descripcion_en": "Reporting or participating agencies."
+  },
+  "sources": {
+   "descripcion_es": "Fuentes abiertas citadas.",
+   "descripcion_en": "Cited open sources."
+  },
+  "verification": {
+   "descripcion_es": "Registros de verificación por caso.",
+   "descripcion_en": "Verification records per incident."
+  },
+  "revisions": {
+   "descripcion_es": "Historial de cambios y correcciones.",
+   "descripcion_en": "History of changes and corrections."
+  },
+  "routes": {
+   "descripcion_es": "Rutas descritas por las fuentes (esquema, no trayectorias exactas).",
+   "descripcion_en": "Routes described by sources (schematic, not exact paths)."
+  },
+  "reports": {
+   "descripcion_es": "Informes publicados: boletines diarios, informes semanales, mensuales y especiales.",
+   "descripcion_en": "Published reports: daily bulletins, weekly, monthly and special reports."
+  },
+  "corrections": {
+   "descripcion_es": "Registro público de correcciones y archivos, con el valor anterior, el nuevo y el motivo.",
+   "descripcion_en": "Public log of corrections and archivals, with the previous value, the new one and the reason."
+  }
+ },
+ "variables": [
+  {
+   "conjunto": "incidents",
+   "variable": "id",
+   "tipo": "texto",
+   "descripcion_es": "Identificador permanente con formato NW-PAÍS-AÑO-NNNN (país ISO 3166-1 alfa-3 y año del hecho). No cambia nunca.",
+   "descripcion_en": "Permanent identifier NW-COUNTRY-YEAR-NNNN (ISO 3166-1 alpha-3 country and event year). Never changes."
+  },
+  {
+   "conjunto": "incidents",
+   "variable": "legacy_id",
+   "tipo": "texto",
+   "descripcion_es": "Identificador en la versión anterior del sitio (trazabilidad de la migración).",
+   "descripcion_en": "Identifier in the previous version of the site (migration traceability)."
+  },
+  {
+   "conjunto": "incidents",
+   "variable": "titulo_es / titulo_en",
+   "tipo": "texto",
+   "descripcion_es": "Título descriptivo en español e inglés.",
+   "descripcion_en": "Descriptive title in Spanish and English."
+  },
+  {
+   "conjunto": "incidents",
+   "variable": "fecha_evento",
+   "tipo": "fecha",
+   "descripcion_es": "Fecha del hecho: AAAA, AAAA-MM o AAAA-MM-DD según la precisión de la fuente.",
+   "descripcion_en": "Event date: YYYY, YYYY-MM or YYYY-MM-DD depending on source precision."
+  },
+  {
+   "conjunto": "incidents",
+   "variable": "fecha_publicacion",
+   "tipo": "fecha",
+   "descripcion_es": "Fecha en que el registro se incorporó al observatorio (distinta de la fecha del hecho).",
+   "descripcion_en": "Date the record was added to the observatory (distinct from the event date)."
+  },
+  {
+   "conjunto": "incidents",
+   "variable": "fecha_actualizacion",
+   "tipo": "fecha",
+   "descripcion_es": "Última modificación del registro.",
+   "descripcion_en": "Last modification of the record."
+  },
+  {
+   "conjunto": "incidents",
+   "variable": "pais / iso3 / region",
+   "tipo": "texto",
+   "descripcion_es": "País donde ocurrió el hecho, su código ISO 3166-1 alfa-3 y la región.",
+   "descripcion_en": "Country where the event occurred, its ISO 3166-1 alpha-3 code and region."
+  },
+  {
+   "conjunto": "incidents",
+   "variable": "modalidad",
+   "tipo": "categoría",
+   "descripcion_es": "Vía de transporte: Aéreo, Marítimo o Terrestre.",
+   "descripcion_en": "Transport route: Air (Aéreo), Maritime (Marítimo) or Land (Terrestre)."
+  },
+  {
+   "conjunto": "incidents",
+   "variable": "categoria",
+   "tipo": "categoría",
+   "descripcion_es": "Tipo de acontecimiento. Valor actual: incautacion.",
+   "descripcion_en": "Event type. Current value: incautacion (seizure)."
+  },
+  {
+   "conjunto": "incidents",
+   "variable": "sustancia",
+   "tipo": "categoría",
+   "descripcion_es": "Sustancia incautada. Valor actual: cocaína.",
+   "descripcion_en": "Seized substance. Current value: cocaína (cocaine)."
+  },
+  {
+   "conjunto": "incidents",
+   "variable": "cantidad",
+   "tipo": "número",
+   "descripcion_es": "Cantidad reportada por la fuente. Vacío significa que la fuente no la publica; no equivale a cero.",
+   "descripcion_en": "Quantity reported by the source. Empty means the source does not publish it; it is not zero."
+  },
+  {
+   "conjunto": "incidents",
+   "variable": "unidad",
+   "tipo": "texto",
+   "descripcion_es": "Unidad de la cantidad (kg).",
+   "descripcion_en": "Unit of the quantity (kg)."
+  },
+  {
+   "conjunto": "incidents",
+   "variable": "destino",
+   "tipo": "categoría",
+   "descripcion_es": "Destino de la droga solo si la fuente lo dice expresamente: EE.UU., Europa, Asia y Oceanía, África, EE.UU. y Europa, o Sin informar.",
+   "descripcion_en": "Drug destination only if the source states it explicitly: US, Europe, Asia and Oceania, Africa, US and Europe, or not reported (Sin informar)."
+  },
+  {
+   "conjunto": "incidents",
+   "variable": "resumen_es / resumen_en",
+   "tipo": "texto",
+   "descripcion_es": "Resumen factual del hecho.",
+   "descripcion_en": "Factual summary of the event."
+  },
+  {
+   "conjunto": "incidents",
+   "variable": "instituciones",
+   "tipo": "lista",
+   "descripcion_es": "Identificadores de las instituciones que reportan o intervienen (ver organizations).",
+   "descripcion_en": "Identifiers of the reporting or involved agencies (see organizations)."
+  },
+  {
+   "conjunto": "incidents",
+   "variable": "fuentes",
+   "tipo": "lista",
+   "descripcion_es": "Identificadores de las fuentes asociadas (ver sources). Un caso puede tener varias.",
+   "descripcion_en": "Identifiers of the linked sources (see sources). An incident can have several."
+  },
+  {
+   "conjunto": "incidents",
+   "variable": "verificacion",
+   "tipo": "categoría",
+   "descripcion_es": "varias_fuentes, fuente_unica o basado_en_resumen.",
+   "descripcion_en": "varias_fuentes (multiple sources), fuente_unica (single source) or basado_en_resumen (summary only)."
+  },
+  {
+   "conjunto": "incidents",
+   "variable": "estado_editorial",
+   "tipo": "categoría",
+   "descripcion_es": "borrador, en_revision, publicado, corregido o archivado. Solo se exportan publicados y corregidos.",
+   "descripcion_en": "borrador, en_revision, publicado, corregido or archivado. Only published and corrected records are exported."
+  },
+  {
+   "conjunto": "incidents",
+   "variable": "limitaciones_es / limitaciones_en",
+   "tipo": "lista",
+   "descripcion_es": "Limitaciones conocidas de la información.",
+   "descripcion_en": "Known limitations of the information."
+  },
+  {
+   "conjunto": "incidents",
+   "variable": "operaciones_relacionadas",
+   "tipo": "lista",
+   "descripcion_es": "Operaciones que describen el mismo hecho (no se suman dos veces).",
+   "descripcion_en": "Operations describing the same event (not counted twice)."
+  },
+  {
+   "conjunto": "incidents",
+   "variable": "cuenta_en_estadisticas",
+   "tipo": "booleano",
+   "descripcion_es": "Si el registro se suma en los indicadores.",
+   "descripcion_en": "Whether the record counts in the indicators."
+  },
+  {
+   "conjunto": "operations",
+   "variable": "id",
+   "tipo": "texto",
+   "descripcion_es": "Identificador permanente NW-OP-PAÍS-AÑO-NNNN.",
+   "descripcion_en": "Permanent identifier NW-OP-COUNTRY-YEAR-NNNN."
+  },
+  {
+   "conjunto": "operations",
+   "variable": "nombre_es / nombre_en",
+   "tipo": "texto",
+   "descripcion_es": "Nombre oficial o descriptivo.",
+   "descripcion_en": "Official or descriptive name."
+  },
+  {
+   "conjunto": "operations",
+   "variable": "fecha",
+   "tipo": "fecha",
+   "descripcion_es": "Fecha de la operación o del balance.",
+   "descripcion_en": "Date of the operation or tally."
+  },
+  {
+   "conjunto": "operations",
+   "variable": "fecha_publicacion",
+   "tipo": "fecha",
+   "descripcion_es": "Fecha de incorporación al observatorio.",
+   "descripcion_en": "Date added to the observatory."
+  },
+  {
+   "conjunto": "operations",
+   "variable": "paises / iso3",
+   "tipo": "lista",
+   "descripcion_es": "Países participantes o afectados.",
+   "descripcion_en": "Participating or affected countries."
+  },
+  {
+   "conjunto": "operations",
+   "variable": "instituciones / agencias_es / agencias_en",
+   "tipo": "lista",
+   "descripcion_es": "Instituciones participantes (identificadores y nombres).",
+   "descripcion_en": "Participating agencies (identifiers and names)."
+  },
+  {
+   "conjunto": "operations",
+   "variable": "zona_es / zona_en",
+   "tipo": "texto",
+   "descripcion_es": "Zona de la operación.",
+   "descripcion_en": "Area of the operation."
+  },
+  {
+   "conjunto": "operations",
+   "variable": "modalidad",
+   "tipo": "categoría",
+   "descripcion_es": "Aéreo, Marítimo, Terrestre o Sin precisar.",
+   "descripcion_en": "Air, Maritime, Land or Unspecified (Sin precisar)."
+  },
+  {
+   "conjunto": "operations",
+   "variable": "resultados_es / resultados_en",
+   "tipo": "texto",
+   "descripcion_es": "Resultados públicos: droga, detenidos, embarcaciones, aeronaves, pistas.",
+   "descripcion_en": "Public results: drugs, arrests, vessels, aircraft, airstrips."
+  },
+  {
+   "conjunto": "operations",
+   "variable": "cantidad / unidad",
+   "tipo": "número / texto",
+   "descripcion_es": "Cocaína incautada en kg; vacío si no se publica.",
+   "descripcion_en": "Cocaine seized in kg; empty if not published."
+  },
+  {
+   "conjunto": "operations",
+   "variable": "incidente_relacionado",
+   "tipo": "texto",
+   "descripcion_es": "Caso que describe el mismo hecho, si existe.",
+   "descripcion_en": "Incident describing the same event, if any."
+  },
+  {
+   "conjunto": "operations",
+   "variable": "cuenta_en_estadisticas",
+   "tipo": "booleano",
+   "descripcion_es": "Falso si ya se cuenta como caso.",
+   "descripcion_en": "False if already counted as an incident."
+  },
+  {
+   "conjunto": "operations",
+   "variable": "fuentes / verificacion / estado_editorial",
+   "tipo": "—",
+   "descripcion_es": "Igual que en incidents.",
+   "descripcion_en": "Same as in incidents."
+  },
+  {
+   "conjunto": "statistics",
+   "variable": "id",
+   "tipo": "texto",
+   "descripcion_es": "Identificador del dato (ST-...).",
+   "descripcion_en": "Data point identifier (ST-...)."
+  },
+  {
+   "conjunto": "statistics",
+   "variable": "tipo",
+   "tipo": "categoría",
+   "descripcion_es": "incautacion_anual, incautacion_anual_via, pistas_serie, pistas_reporte o balance_institucional.",
+   "descripcion_en": "incautacion_anual, incautacion_anual_via, pistas_serie, pistas_reporte or balance_institucional."
+  },
+  {
+   "conjunto": "statistics",
+   "variable": "pais / iso3",
+   "tipo": "texto",
+   "descripcion_es": "País del dato.",
+   "descripcion_en": "Country of the data point."
+  },
+  {
+   "conjunto": "statistics",
+   "variable": "anio / fecha / periodo_es / periodo_en",
+   "tipo": "fecha / texto",
+   "descripcion_es": "Periodo que cubre la cifra; puede ser un año, un acumulado o una operación.",
+   "descripcion_en": "Period the figure covers; may be a year, a cumulative total or one operation."
+  },
+  {
+   "conjunto": "statistics",
+   "variable": "valor / unidad",
+   "tipo": "número / texto",
+   "descripcion_es": "Valor reportado y su unidad (t, kg, pistas).",
+   "descripcion_en": "Reported value and its unit (t, kg, airstrips)."
+  },
+  {
+   "conjunto": "statistics",
+   "variable": "lat / lon",
+   "tipo": "número",
+   "descripcion_es": "Coordenadas aproximadas de la zona (solo pistas), redondeadas a nivel regional.",
+   "descripcion_en": "Approximate coordinates of the area (airstrips only), rounded to regional level."
+  },
+  {
+   "conjunto": "statistics",
+   "variable": "motivo / narco",
+   "tipo": "texto / booleano",
+   "descripcion_es": "Motivo de la destrucción de pistas: narcotráfico o minería ilegal.",
+   "descripcion_en": "Reason for airstrip destruction: drug trafficking or illegal mining."
+  },
+  {
+   "conjunto": "statistics",
+   "variable": "fuentes",
+   "tipo": "lista",
+   "descripcion_es": "Fuentes asociadas.",
+   "descripcion_en": "Linked sources."
+  },
+  {
+   "conjunto": "countries",
+   "variable": "iso3",
+   "tipo": "texto",
+   "descripcion_es": "Código ISO 3166-1 alfa-3.",
+   "descripcion_en": "ISO 3166-1 alpha-3 code."
+  },
+  {
+   "conjunto": "countries",
+   "variable": "slug",
+   "tipo": "texto",
+   "descripcion_es": "Identificador usado en las direcciones web.",
+   "descripcion_en": "Identifier used in web addresses."
+  },
+  {
+   "conjunto": "countries",
+   "variable": "nombre_es / nombre_en",
+   "tipo": "texto",
+   "descripcion_es": "Nombre del país.",
+   "descripcion_en": "Country name."
+  },
+  {
+   "conjunto": "countries",
+   "variable": "region / region_en",
+   "tipo": "texto",
+   "descripcion_es": "Región.",
+   "descripcion_en": "Region."
+  },
+  {
+   "conjunto": "countries",
+   "variable": "centroide",
+   "tipo": "lista",
+   "descripcion_es": "Punto [longitud, latitud] usado para ubicar el país en el mapa.",
+   "descripcion_en": "Point [longitude, latitude] used to place the country on the map."
+  },
+  {
+   "conjunto": "organizations",
+   "variable": "id",
+   "tipo": "texto",
+   "descripcion_es": "Identificador.",
+   "descripcion_en": "Identifier."
+  },
+  {
+   "conjunto": "organizations",
+   "variable": "nombre_es / nombre_en",
+   "tipo": "texto",
+   "descripcion_es": "Nombre.",
+   "descripcion_en": "Name."
+  },
+  {
+   "conjunto": "organizations",
+   "variable": "iso3",
+   "tipo": "texto",
+   "descripcion_es": "País de la institución.",
+   "descripcion_en": "Country of the agency."
+  },
+  {
+   "conjunto": "organizations",
+   "variable": "tipo / tipo_en",
+   "tipo": "categoría",
+   "descripcion_es": "agencia, militar, aduana, policía, fiscalía o inteligencia.",
+   "descripcion_en": "agency, military, customs, police, prosecutor or intelligence."
+  },
+  {
+   "conjunto": "sources",
+   "variable": "id",
+   "tipo": "texto",
+   "descripcion_es": "Identificador estable derivado de la dirección.",
+   "descripcion_en": "Stable identifier derived from the address."
+  },
+  {
+   "conjunto": "sources",
+   "variable": "nombre",
+   "tipo": "texto",
+   "descripcion_es": "Nombre del medio o institución.",
+   "descripcion_en": "Name of the outlet or agency."
+  },
+  {
+   "conjunto": "sources",
+   "variable": "url / dominio",
+   "tipo": "texto",
+   "descripcion_es": "Dirección y dominio.",
+   "descripcion_en": "Address and domain."
+  },
+  {
+   "conjunto": "sources",
+   "variable": "tipo",
+   "tipo": "categoría",
+   "descripcion_es": "oficial, analisis o prensa, según el dominio.",
+   "descripcion_en": "oficial (official), analisis (think tank or international body) or prensa (press), by domain."
+  },
+  {
+   "conjunto": "sources",
+   "variable": "consultado",
+   "tipo": "fecha",
+   "descripcion_es": "Mes de consulta.",
+   "descripcion_en": "Month consulted."
+  },
+  {
+   "conjunto": "verification",
+   "variable": "registro",
+   "tipo": "texto",
+   "descripcion_es": "Caso verificado.",
+   "descripcion_en": "Verified incident."
+  },
+  {
+   "conjunto": "verification",
+   "variable": "estado",
+   "tipo": "categoría",
+   "descripcion_es": "Estado de verificación.",
+   "descripcion_en": "Verification status."
+  },
+  {
+   "conjunto": "verification",
+   "variable": "fuentes",
+   "tipo": "lista",
+   "descripcion_es": "Fuentes revisadas.",
+   "descripcion_en": "Sources reviewed."
+  },
+  {
+   "conjunto": "verification",
+   "variable": "fecha / metodo",
+   "tipo": "fecha / texto",
+   "descripcion_es": "Fecha y método de verificación.",
+   "descripcion_en": "Verification date and method."
+  },
+  {
+   "conjunto": "revisions",
+   "variable": "registro",
+   "tipo": "texto",
+   "descripcion_es": "Registro afectado (* = todos).",
+   "descripcion_en": "Affected record (* = all)."
+  },
+  {
+   "conjunto": "revisions",
+   "variable": "fecha",
+   "tipo": "fecha",
+   "descripcion_es": "Fecha del cambio.",
+   "descripcion_en": "Date of the change."
+  },
+  {
+   "conjunto": "revisions",
+   "variable": "tipo",
+   "tipo": "categoría",
+   "descripcion_es": "creacion, correccion o migracion.",
+   "descripcion_en": "creacion (creation), correccion (correction) or migracion (migration)."
+  },
+  {
+   "conjunto": "revisions",
+   "variable": "nota_es / nota_en",
+   "tipo": "texto",
+   "descripcion_es": "Motivo del cambio.",
+   "descripcion_en": "Reason for the change."
+  },
+  {
+   "conjunto": "routes",
+   "variable": "id",
+   "tipo": "texto",
+   "descripcion_es": "Identificador.",
+   "descripcion_en": "Identifier."
+  },
+  {
+   "conjunto": "routes",
+   "variable": "o_es / o_en, d_es / d_en",
+   "tipo": "texto",
+   "descripcion_es": "Origen y destino.",
+   "descripcion_en": "Origin and destination."
+  },
+  {
+   "conjunto": "routes",
+   "variable": "o_lat, o_lon, d_lat, d_lon",
+   "tipo": "número",
+   "descripcion_es": "Coordenadas aproximadas.",
+   "descripcion_en": "Approximate coordinates."
+  },
+  {
+   "conjunto": "routes",
+   "variable": "modalidad",
+   "tipo": "categoría",
+   "descripcion_es": "Vía.",
+   "descripcion_en": "Route type."
+  },
+  {
+   "conjunto": "routes",
+   "variable": "estado",
+   "tipo": "objeto",
+   "descripcion_es": "Tendencia según la fuente: En aumento, Activa, En declive, Indicios.",
+   "descripcion_en": "Trend per source: rising, active, declining, signs."
+  },
+  {
+   "conjunto": "routes",
+   "variable": "paises",
+   "tipo": "lista",
+   "descripcion_es": "Países que toca la ruta.",
+   "descripcion_en": "Countries the route touches."
+  },
+  {
+   "conjunto": "reports",
+   "variable": "id",
+   "tipo": "texto",
+   "descripcion_es": "Identificador: NW-REP-DIA-AAAA-MM-DD, NW-REP-GUY-AAAA-Wss, NW-REP-MES-AAAA-MM o NW-REP-ESP-AAAA-NNNN.",
+   "descripcion_en": "Identifier: NW-REP-DIA-YYYY-MM-DD, NW-REP-GUY-YYYY-Www, NW-REP-MES-YYYY-MM or NW-REP-ESP-YYYY-NNNN."
+  },
+  {
+   "conjunto": "reports",
+   "variable": "tipo",
+   "tipo": "categoría",
+   "descripcion_es": "diario, semanal, mensual o especial.",
+   "descripcion_en": "daily (diario), weekly (semanal), monthly (mensual) or special (especial)."
+  },
+  {
+   "conjunto": "reports",
+   "variable": "fecha / desde / hasta",
+   "tipo": "fecha",
+   "descripcion_es": "Fecha del informe y periodo que cubre.",
+   "descripcion_en": "Report date and period covered."
+  },
+  {
+   "conjunto": "reports",
+   "variable": "titulo, resumen, puntos, hechos, analisis (_es / _en)",
+   "tipo": "texto",
+   "descripcion_es": "Contenido; en los especiales, hechos documentados y análisis van separados.",
+   "descripcion_en": "Content; in special reports, documented facts and analysis are kept separate."
+  },
+  {
+   "conjunto": "reports",
+   "variable": "kpis / kpis_mes_anterior",
+   "tipo": "objeto",
+   "descripcion_es": "Indicadores del periodo (casos, kg, operaciones, países, por vía) y del mes anterior.",
+   "descripcion_en": "Indicators for the period (incidents, kg, operations, countries, by mode) and the previous month."
+  },
+  {
+   "conjunto": "reports",
+   "variable": "incidentes / operaciones",
+   "tipo": "lista de ids",
+   "descripcion_es": "Registros que incluye el informe.",
+   "descripcion_en": "Records included in the report."
+  },
+  {
+   "conjunto": "reports",
+   "variable": "parcial",
+   "tipo": "booleano",
+   "descripcion_es": "El periodo aún no termina.",
+   "descripcion_en": "The period is not over yet."
+  },
+  {
+   "conjunto": "reports",
+   "variable": "automatico",
+   "tipo": "booleano",
+   "descripcion_es": "Generado a partir de los registros publicados.",
+   "descripcion_en": "Generated from published records."
+  },
+  {
+   "conjunto": "reports",
+   "variable": "fuentes",
+   "tipo": "lista",
+   "descripcion_es": "Fuentes citadas.",
+   "descripcion_en": "Cited sources."
+  },
+  {
+   "conjunto": "corrections",
+   "variable": "id",
+   "tipo": "texto",
+   "descripcion_es": "Identificador de la corrección.",
+   "descripcion_en": "Correction identifier."
+  },
+  {
+   "conjunto": "corrections",
+   "variable": "registro",
+   "tipo": "texto",
+   "descripcion_es": "Registro corregido (NW-…).",
+   "descripcion_en": "Corrected record (NW-…)."
+  },
+  {
+   "conjunto": "corrections",
+   "variable": "fecha",
+   "tipo": "fecha",
+   "descripcion_es": "Fecha de la corrección.",
+   "descripcion_en": "Correction date."
+  },
+  {
+   "conjunto": "corrections",
+   "variable": "accion",
+   "tipo": "categoría",
+   "descripcion_es": "corregir o archivar.",
+   "descripcion_en": "corregir (correct) or archivar (archive)."
+  },
+  {
+   "conjunto": "corrections",
+   "variable": "campo / campo_es / campo_en",
+   "tipo": "texto",
+   "descripcion_es": "Dato corregido.",
+   "descripcion_en": "Corrected field."
+  },
+  {
+   "conjunto": "corrections",
+   "variable": "antes / despues_es / despues_en",
+   "tipo": "texto",
+   "descripcion_es": "Valor anterior y nuevo.",
+   "descripcion_en": "Previous and new value."
+  },
+  {
+   "conjunto": "corrections",
+   "variable": "motivo_es / motivo_en",
+   "tipo": "texto",
+   "descripcion_es": "Motivo publicado.",
+   "descripcion_en": "Published reason."
+  }
+ ]
+}

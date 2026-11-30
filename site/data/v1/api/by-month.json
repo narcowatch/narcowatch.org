@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "nombre": "NarcoWatch",
+  "version": "2026.11.27",
+  "generado": "2026-11-30T01:27:28.271Z",
+  "cobertura": [
+   "2024-03",
+   "2026-11"
+  ],
+  "licencia": "CC-BY-4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "cita": "NarcoWatch (narcowatch.org)"
+ },
+ "nota": "Solo casos con fecha de mes; los casos con fecha solo anual están en by-year.",
+ "datos": {
+  "2024-03": {
+   "casos": 1,
+   "kg": 2370,
+   "casos_sin_peso": 0
+  },
+  "2024-08": {
+   "casos": 1,
+   "kg": 4400,
+   "casos_sin_peso": 0
+  },
+  "2025-03": {
+   "casos": 1,
+   "kg": 182,
+   "casos_sin_peso": 0
+  },
+  "2025-06": {
+   "casos": 1,
+   "kg": 0,
+   "casos_sin_peso": 1
+  },
+  "2025-07": {
+   "casos": 1,
+   "kg": 1045,
+   "casos_sin_peso": 0
+  },
+  "2025-11": {
+   "casos": 1,
+   "kg": 1382,
+   "casos_sin_peso": 0
+  },
+  "2026-02": {
+   "casos": 1,
+   "kg": 2000,
+   "casos_sin_peso": 0
+  },
+  "2026-03": {
+   "casos": 1,
+   "kg": 2500,
+   "casos_sin_peso": 0
+  },
+  "2026-04": {
+   "casos": 2,
+   "kg": 2259,
+   "casos_sin_peso": 0
+  },
+  "2026-05": {
+   "casos": 1,
+   "kg": 0,
+   "casos_sin_peso": 1
+  },
+  "2026-08": {
+   "casos": 1,
+   "kg": 2000,
+   "casos_sin_peso": 0
+  },
+  "2026-11": {
+   "casos": 5,
+   "kg": 1617,
+   "casos_sin_peso": 1
+  }
+ }
+}

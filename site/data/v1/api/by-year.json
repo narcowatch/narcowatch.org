@@ -1,0 +1,31 @@
+{
+ "meta": {
+  "nombre": "NarcoWatch",
+  "version": "2026.11.27",
+  "generado": "2026-11-30T01:27:28.271Z",
+  "cobertura": [
+   "2024-03",
+   "2026-11"
+  ],
+  "licencia": "CC-BY-4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "cita": "NarcoWatch (narcowatch.org)"
+ },
+ "datos": {
+  "2024": {
+   "casos": 2,
+   "kg": 6770,
+   "casos_sin_peso": 0
+  },
+  "2025": {
+   "casos": 6,
+   "kg": 16421,
+   "casos_sin_peso": 1
+  },
+  "2026": {
+   "casos": 11,
+   "kg": 10376,
+   "casos_sin_peso": 2
+  }
+ }
+}

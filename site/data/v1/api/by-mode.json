@@ -1,0 +1,31 @@
+{
+ "meta": {
+  "nombre": "NarcoWatch",
+  "version": "2026.11.27",
+  "generado": "2026-11-30T01:27:28.271Z",
+  "cobertura": [
+   "2024-03",
+   "2026-11"
+  ],
+  "licencia": "CC-BY-4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "cita": "NarcoWatch (narcowatch.org)"
+ },
+ "datos": {
+  "Marítimo": {
+   "casos": 10,
+   "kg": 25855,
+   "casos_sin_peso": 1
+  },
+  "Aéreo": {
+   "casos": 4,
+   "kg": 6333,
+   "casos_sin_peso": 1
+  },
+  "Terrestre": {
+   "casos": 5,
+   "kg": 1379,
+   "casos_sin_peso": 1
+  }
+ }
+}

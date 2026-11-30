@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://narcowatch.org/sitemap.xml
