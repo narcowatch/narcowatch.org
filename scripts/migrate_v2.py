@@ -56,6 +56,7 @@ COUNTRIES = [
     ('Jamaica', 'Jamaica', 'JAM', 'jamaica', 'Caribe', [-77.3, 18.1]),
     ('Haití', 'Haiti', 'HTI', 'haiti', 'Caribe', [-72.6, 19.0]),
     ('República Dominicana', 'Dominican Republic', 'DOM', 'dominican-republic', 'Caribe', [-70.3, 18.8]),
+    ('Bahamas', 'The Bahamas', 'BHS', 'bahamas', 'Caribe', [-77.4, 24.6]),
     ('Trinidad y Tobago', 'Trinidad and Tobago', 'TTO', 'trinidad-and-tobago', 'Caribe', [-61.3, 10.5]),
     ('México', 'Mexico', 'MEX', 'mexico', 'Norteamérica', [-92.5, 16.8]),
     ('EE.UU.', 'United States', 'USA', 'united-states', 'Norteamérica', None),
@@ -115,8 +116,8 @@ def find_orgs(*texts):
 
 
 # ---------------- fuentes ----------------
-OFICIAL = re.compile(r'(cla\.org\.jm|jis\.gov\.jm|mirex\.gob|minpre\.gob|\.go\.cr|bco\.wimp\.bz|agm\.gov\.bz|senat\.fr|assemblee-nationale\.fr|cbvs\.sr|sris\.sr|\.gov(\.|/|$)|\.gob(\.|/|$)|\.mil(\.|/|$)|dea\.gov|ice\.gov|treasury\.gov|southcom|agn\.gt|agenciagov|agenciabrasil|canu\.gov)', re.I)
-ANALISIS = re.compile(r'(insightcrime|news\.un\.org|occrp|crisisgroup|coha\.org|unav\.edu|researchgate|transformdrugs|wola\.org|cato\.org|csis\.org|oas\.org|fatf-gafi|cfatf|globalinitiative|unodc|africacenter|bisi\.org|acleddata|justsecurity|cimcon\.armada)', re.I)
+OFICIAL = re.compile(r'(ttparliament|fgr\.gob\.sv|cla\.org\.jm|jis\.gov\.jm|mirex\.gob|minpre\.gob|\.go\.cr|bco\.wimp\.bz|agm\.gov\.bz|senat\.fr|assemblee-nationale\.fr|cbvs\.sr|sris\.sr|\.gov(\.|/|$)|\.gob(\.|/|$)|\.mil(\.|/|$)|dea\.gov|ice\.gov|treasury\.gov|southcom|agn\.gt|agenciagov|agenciabrasil|canu\.gov)', re.I)
+ANALISIS = re.compile(r'(insightcrime|ocindex|news\.un\.org|occrp|crisisgroup|coha\.org|unav\.edu|researchgate|transformdrugs|wola\.org|cato\.org|csis\.org|oas\.org|fatf-gafi|cfatf|globalinitiative|unodc|africacenter|bisi\.org|acleddata|justsecurity|cimcon\.armada)', re.I)
 sources = {}
 
 
@@ -480,7 +481,7 @@ def main():
         inc = [r for r in incidents if r['iso3'] == i3]
         opn = [o for o in operations if i3 in o['iso3']]
         st = [s for s in statistics if s['iso3'] == i3]
-        if not (inc or opn or st) and i3 not in ('GUY', 'SUR'):
+        if not (inc or opn or st) and i3 not in ('GUY', 'SUR') and i3 not in PERFILES:
             continue
         countries.append({'iso3': i3, 'slug': sl, 'nombre_es': n_es, 'nombre_en': n_en, 'region': reg, 'region_en': REGION_EN.get(reg, reg), 'centroide': cen,
                           'perfil_es': profile(i3, 'es'), 'perfil_en': profile(i3, 'en')})

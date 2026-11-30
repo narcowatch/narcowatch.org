@@ -632,6 +632,62 @@
   }
  },
  {
+  "iso3": "NIC",
+  "slug": "nicaragua",
+  "nombre_es": "Nicaragua",
+  "nombre_en": "Nicaragua",
+  "region": "Centroamérica",
+  "region_en": "Central America",
+  "centroide": [
+   -85.2,
+   12.9
+  ],
+  "perfil_es": {
+   "contexto": [
+    "La costa caribe de Nicaragua es un corredor para la cocaína que sube desde Colombia hacia el norte. Según InSight Crime, las lanchas rápidas cargadas con toneladas de cocaína encuentran apoyo logístico y refugio en distintos puntos de la costa oriental, con Bluefields como centro y presencia en las dos regiones autónomas del Caribe. El Índice Global de Crimen Organizado de 2025 describe al país como un corredor clave de tránsito de cocaína de Colombia hacia EE.UU.",
+    "El Gobierno de Daniel Ortega rechaza esa caracterización: el presidente ha dicho que por Nicaragua pasa menos droga que por muchos barrios de EE.UU. La acusación de EE.UU. contra Nicolás Maduro menciona a Nicaragua como punto de tránsito, aunque no implica directamente a funcionarios nicaragüenses."
+   ],
+   "marco": [
+    "La Ley 285 de 1999 reguló los estupefacientes y psicotrópicos. Algunas de sus disposiciones siguen vigentes, como la prohibición de cultivar cannabis sin autorización del Ministerio de Salud. NarcoWatch no pudo confirmar en fuentes oficiales qué normas posteriores reemplazaron el resto de esa ley."
+   ],
+   "cooperacion": [
+    "Según el informe antidrogas de 2025 del Departamento de Estado de EE.UU., la DEA dejaría de operar en Nicaragua ese año por falta de cooperación del Gobierno, y el informe advierte que la ubicación del país y la débil aplicación de la ley atraen a las organizaciones de narcotráfico. Mientras tanto, Nicaragua firmó con Rusia un acuerdo, vigente entre 2025 y 2027, que contempla colaboración de su Policía Nacional y su Aduana con el Servicio Federal de Aduanas ruso."
+   ],
+   "fuentes": [
+    "S-6ea953a894",
+    "S-e099424333",
+    "S-473351468f",
+    "S-5fd542b440",
+    "S-040774f962",
+    "S-caf0862856",
+    "S-5563dc7c4d"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "Nicaragua's Caribbean coast is a corridor for cocaine moving north from Colombia. According to InSight Crime, go-fast boats loaded with tonnes of cocaine find logistical support and refuge at various points on the eastern coast, with Bluefields as a hub and presence in both Caribbean autonomous regions. The 2025 Global Organized Crime Index describes the country as a key transit corridor for cocaine from Colombia to the US.",
+    "The government of Daniel Ortega rejects that characterization: the president has said less drugs pass through Nicaragua than through many US neighbourhoods. The US indictment against Nicolás Maduro mentions Nicaragua as a transit point, although it does not directly implicate Nicaraguan officials."
+   ],
+   "marco": [
+    "Law 285 of 1999 regulated narcotics and psychotropic substances. Some of its provisions remain in force, such as the ban on growing cannabis without authorization from the Ministry of Health. NarcoWatch could not confirm in official sources which later laws replaced the rest of that law."
+   ],
+   "cooperacion": [
+    "According to the US State Department's 2025 drug control report, the DEA would stop operating in Nicaragua that year for lack of government cooperation, and the report warns that the country's location and weak law enforcement attract trafficking organizations. Meanwhile, Nicaragua signed an agreement with Russia, in force from 2025 to 2027, providing for cooperation between its National Police and Customs and the Russian Federal Customs Service."
+   ],
+   "fuentes": [
+    "S-6ea953a894",
+    "S-e099424333",
+    "S-473351468f",
+    "S-5fd542b440",
+    "S-040774f962",
+    "S-caf0862856",
+    "S-5563dc7c4d"
+   ],
+   "revisado": "2026-12-01"
+  }
+ },
+ {
   "iso3": "HND",
   "slug": "honduras",
   "nombre_es": "Honduras",
@@ -695,6 +751,60 @@
     "S-7b12bbe938"
    ],
    "revisado": "2026-11-30"
+  }
+ },
+ {
+  "iso3": "SLV",
+  "slug": "el-salvador",
+  "nombre_es": "El Salvador",
+  "nombre_en": "El Salvador",
+  "region": "Centroamérica",
+  "region_en": "Central America",
+  "centroide": [
+   -88.9,
+   13.7
+  ],
+  "perfil_es": {
+   "contexto": [
+    "El Salvador está en la ruta marítima del Pacífico que lleva cocaína de Sudamérica hacia Guatemala y México. Según InSight Crime, la Marina salvadoreña logró incautaciones récord en 2017 y 2018; después, la ruta pareció quedar inactiva durante algunos años y luego reactivarse. El país sirve como punto de reabastecimiento y escala temporal para las lanchas que siguen hacia el norte.",
+    "En 2026 la actividad volvió a crecer: hasta junio se habían incautado más de 13 toneladas de cocaína, entre ellas más de seis en una sola operación en el Pacífico, según la agencia Al Arabiya. La mayor parte se intercepta en lanchas rápidas en aguas del Pacífico, frente a la costa salvadoreña."
+   ],
+   "marco": [
+    "La Ley Reguladora de las Actividades Relativas a las Drogas (Decreto Legislativo n.º 153, del 2 de octubre de 2003, publicado el 7 de noviembre de 2003) es la norma principal. Sus reformas endurecieron las penas cuando los delitos los cometen miembros, colaboradores o financistas de maras o pandillas. Su artículo 27 obliga al Estado a buscar cooperación internacional en investigación, prevención y capacitación."
+   ],
+   "cooperacion": [
+    "La mayor parte de las incautaciones ocurre en alta mar, en operaciones de interdicción en el Pacífico. NarcoWatch no pudo confirmar con fuentes verificables los acuerdos bilaterales vigentes en esta materia; se incorporarán al registro de acuerdos cuando se verifiquen."
+   ],
+   "fuentes": [
+    "S-71ff7f098a",
+    "S-e22dfaabe4",
+    "S-8036f14711",
+    "S-23bc23eec9",
+    "S-7f4b5d39d0",
+    "S-4aa9631edc"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "El Salvador lies on the Pacific maritime route that carries cocaine from South America towards Guatemala and Mexico. According to InSight Crime, the Salvadoran Navy made record seizures in 2017 and 2018; afterwards the route seemed dormant for some years and then revived. The country serves as a refuelling and temporary staging point for boats heading north.",
+    "Activity grew again in 2026: by June more than 13 tonnes of cocaine had been seized, including more than six in a single Pacific operation, according to Al Arabiya. Most is intercepted on go-fast boats in Pacific waters off the Salvadoran coast."
+   ],
+   "marco": [
+    "The Law Regulating Drug-Related Activities (Legislative Decree No. 153 of 2 October 2003, published on 7 November 2003) is the main statute. Its amendments toughened penalties when offences are committed by members, collaborators or financiers of gangs (maras or pandillas). Its Article 27 requires the State to seek international cooperation in investigation, prevention and training."
+   ],
+   "cooperacion": [
+    "Most seizures take place on the high seas, in interdiction operations in the Pacific. NarcoWatch could not confirm the bilateral agreements in force on this matter with verifiable sources; they will be added to the agreements register once verified."
+   ],
+   "fuentes": [
+    "S-71ff7f098a",
+    "S-e22dfaabe4",
+    "S-8036f14711",
+    "S-23bc23eec9",
+    "S-7f4b5d39d0",
+    "S-4aa9631edc"
+   ],
+   "revisado": "2026-12-01"
   }
  },
  {
@@ -1015,6 +1125,116 @@
     "S-d967ccfacd"
    ],
    "revisado": "2026-11-30"
+  }
+ },
+ {
+  "iso3": "BHS",
+  "slug": "bahamas",
+  "nombre_es": "Bahamas",
+  "nombre_en": "The Bahamas",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -77.4,
+   24.6
+  ],
+  "perfil_es": {
+   "contexto": [
+    "Bahamas es un archipiélago de unas 700 islas entre el Caribe y Florida, lo que dificulta mucho detectar e interceptar los envíos, según el informe antidrogas de 2025 del Departamento de Estado de EE.UU. La cocaína sudamericana suele pasar por República Dominicana o Haití antes de llegar a Bahamas, y de allí sigue hacia Florida en embarcaciones de recreo, como yates de pesca deportiva y veleros, que se confunden con el tráfico legal.",
+    "Los traficantes también lanzan cargamentos desde avionetas o usan pistas remotas para llevar cocaína desde Venezuela y Colombia a Bahamas y a las Islas Turcas y Caicos. Según el Departamento de Estado, redes haitianas y haitiano-bahameñas, apoyadas en la numerosa diáspora haitiana en Bahamas, participan en el movimiento de la droga."
+   ],
+   "marco": [
+    "La Ley de Drogas Peligrosas (Dangerous Drugs Act) regula los delitos de drogas. El Departamento de Estado señala que las interceptaciones y detenciones no siempre terminan en condenas."
+   ],
+   "cooperacion": [
+    "Desde 1982 funciona la Operación Bahamas, Turcas y Caicos (OPBAT), un esfuerzo conjunto de EE.UU., Bahamas y las Islas Turcas y Caicos para frenar el paso de cocaína y marihuana por el norte del Caribe. Opera bajo un acuerdo tripartito entre EE.UU., Bahamas y el Reino Unido, en nombre de Turcas y Caicos. La lidera la DEA, con la Guardia Costera y Aduanas de EE.UU. y las policías locales. En marzo de 2024, la policía bahameña y la DEA incautaron unos 391 kilos de cocaína de una avioneta en Mayaguana."
+   ],
+   "fuentes": [
+    "S-1e7a93d9b8",
+    "S-e5504b0cb0",
+    "S-834055c9ae",
+    "S-d7f5ff42aa",
+    "S-a58efa5010",
+    "S-539cfe2df6"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "The Bahamas is an archipelago of some 700 islands between the Caribbean and Florida, which makes detecting and intercepting shipments very difficult, according to the US State Department's 2025 drug control report. South American cocaine usually passes through the Dominican Republic or Haiti before reaching The Bahamas, and from there continues to Florida on pleasure craft, such as sport fishing boats and sailboats, that blend into legitimate traffic.",
+    "Traffickers also airdrop loads from small planes or use remote airstrips to bring cocaine from Venezuela and Colombia to The Bahamas and the Turks and Caicos Islands. According to the State Department, Haitian and Haitian-Bahamian networks, relying on the large Haitian diaspora in The Bahamas, take part in moving the drug."
+   ],
+   "marco": [
+    "The Dangerous Drugs Act governs drug offences. The State Department notes that interdictions and arrests do not always lead to convictions."
+   ],
+   "cooperacion": [
+    "Since 1982, Operation Bahamas, Turks and Caicos (OPBAT) has been a joint effort by the US, The Bahamas and the Turks and Caicos Islands to stop cocaine and marijuana moving through the northern Caribbean. It operates under a tripartite agreement between the US, The Bahamas and the United Kingdom, on behalf of Turks and Caicos. It is led by the DEA, with the US Coast Guard and Customs and local police. In March 2024, Bahamian police and the DEA seized about 391 kilos of cocaine from a plane on Mayaguana."
+   ],
+   "fuentes": [
+    "S-1e7a93d9b8",
+    "S-e5504b0cb0",
+    "S-834055c9ae",
+    "S-d7f5ff42aa",
+    "S-a58efa5010",
+    "S-539cfe2df6"
+   ],
+   "revisado": "2026-12-01"
+  }
+ },
+ {
+  "iso3": "TTO",
+  "slug": "trinidad-and-tobago",
+  "nombre_es": "Trinidad y Tobago",
+  "nombre_en": "Trinidad and Tobago",
+  "region": "Caribe",
+  "region_en": "Caribbean",
+  "centroide": [
+   -61.3,
+   10.5
+  ],
+  "perfil_es": {
+   "contexto": [
+    "Trinidad y Tobago está a pocos kilómetros de Venezuela, al otro lado del golfo de Paria. Según los informes antidrogas del Departamento de Estado de EE.UU., su ubicación, sus fronteras porosas y sus rutas directas hacia Europa, África Occidental, Canadá y EE.UU. la convierten en un punto ideal para el transbordo de cocaína y marihuana. Las organizaciones de traficantes aprovechan, además, la capacidad limitada de las fuerzas de seguridad y la corrupción en la policía, los controles fronterizos y el servicio postal, según el Servicio de Investigación del Congreso de EE.UU.",
+    "Trinidad y Tobago también es destino de la ruta que sale de la costa de Guyana: el observatorio registra un buque salido de Guyana con 182 kilos interceptado en sus aguas. En 2025, el Gobierno de la primera ministra Kamla Persad-Bissessar respaldó el despliegue militar de EE.UU. en el Caribe: recibió un buque de guerra estadounidense y, a petición propia, aceptó la instalación temporal de un radar militar de EE.UU. en Tobago, operado por marines. El Gobierno afirma que no participó en los ataques a embarcaciones."
+   ],
+   "marco": [
+    "La Ley de Drogas Peligrosas (Dangerous Drugs Act) es la norma principal. Su reforma de 2019 (Ley n.º 24 de 2019), vigente desde el 23 de diciembre de ese año, eliminó las penas por la posesión de hasta 30 gramos de cannabis y el cultivo de hasta cuatro plantas para uso personal. Cantidades mayores siguen siendo delito. La Ley de Control del Cannabis de 2020 creó la autoridad que concede licencias para esa actividad."
+   ],
+   "cooperacion": [
+    "Con Estados Unidos tiene un tratado de extradición vigente desde 1999 y tratados de asistencia judicial, también con Canadá y el Reino Unido, según el Departamento de Estado, que destaca además el intercambio de inteligencia con los países de origen, tránsito y destino de la droga."
+   ],
+   "fuentes": [
+    "S-f0026dfb7a",
+    "S-13a710e89c",
+    "S-2af224f24c",
+    "S-4804565a41",
+    "S-4ae6058807",
+    "S-b0375efdc2",
+    "S-aec80a597c"
+   ],
+   "revisado": "2026-12-01"
+  },
+  "perfil_en": {
+   "contexto": [
+    "Trinidad and Tobago lies a few kilometres from Venezuela, across the Gulf of Paria. According to the US State Department's drug control reports, its location, porous borders and direct routes to Europe, West Africa, Canada and the US make it an ideal location for cocaine and marijuana transshipment. Trafficking organizations also exploit limited law enforcement capacity and corruption in the police, border controls and the postal service, according to the US Congressional Research Service.",
+    "Trinidad and Tobago is also a destination on the route leaving the Guyanese coast: the observatory records a ship from Guyana with 182 kilos intercepted in its waters. In 2025, the government of Prime Minister Kamla Persad-Bissessar backed the US military deployment in the Caribbean: it received a US warship and, at its own request, accepted the temporary installation of a US military radar in Tobago, operated by Marines. The government says it took no part in the strikes on vessels."
+   ],
+   "marco": [
+    "The Dangerous Drugs Act is the main statute. Its 2019 amendment (Act No. 24 of 2019), in force since 23 December that year, removed penalties for possession of up to 30 grams of cannabis and cultivation of up to four plants for personal use. Larger amounts remain criminal. The Cannabis Control Act 2020 created the authority that licenses that activity."
+   ],
+   "cooperacion": [
+    "With the United States it has an extradition treaty in force since 1999 and mutual legal assistance treaties, also with Canada and the United Kingdom, according to the State Department, which also highlights intelligence sharing with countries of origin, transit and destination."
+   ],
+   "fuentes": [
+    "S-f0026dfb7a",
+    "S-13a710e89c",
+    "S-2af224f24c",
+    "S-4804565a41",
+    "S-4ae6058807",
+    "S-b0375efdc2",
+    "S-aec80a597c"
+   ],
+   "revisado": "2026-12-01"
   }
  },
  {

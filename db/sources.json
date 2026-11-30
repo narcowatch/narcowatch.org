@@ -24,6 +24,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-040774f962",
+  "nombre": "Confidencial: La DEA se retirará de Nicaragua en 2025 por falta de cooperación del régimen",
+  "url": "https://confidencial.digital/nacion/la-dea-se-retirara-de-nicaragua-en-2025-por-falta-de-cooperacion-del-regimen/",
+  "dominio": "confidencial.digital",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-04fc65a1b2",
   "nombre": "Polícia Federal: FICCO/RR prende quatro pessoas e apreende drogas, armas e dinheiro em Roraima (Jul 2026)",
   "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/07/ficco-rr-prende-quatro-pessoas-e-apreende-quase-8-kg-de-drogas-armas-e-dinheiro-em-roraima",
@@ -77,6 +85,14 @@
   "url": "https://demerarawaves.com/2025/12/09/us-guyana-agree-to-expand-military-cooperation/",
   "dominio": "demerarawaves.com",
   "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-13a710e89c",
+  "nombre": "U.S. Department of State: 2016 INCSR, Trinidad and Tobago",
+  "url": "https://2009-2017.state.gov/j/inl/rls/nrcrpt/2016/vol1/253315.htm",
+  "dominio": "2009-2017.state.gov",
+  "tipo": "oficial",
   "consultado": "2026-11"
  },
  {
@@ -208,6 +224,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-23bc23eec9",
+  "nombre": "Fiscalía General de la República: Ley Reguladora de las Actividades Relativas a las Drogas, con sus reformas incorporadas",
+  "url": "https://jurisprudenciaylegislacion.fgr.gob.sv/ley-reguladora-de-las-actividades-relativas-a-las-drogas-con-sus-reformas-incorporadas/",
+  "dominio": "jurisprudenciaylegislacion.fgr.gob.sv",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-2435c5b343",
   "nombre": "Stabroek News: Drug traffickers able to operate here 'without significant interference' (INCSR 2011)",
   "url": "https://www.stabroeknews.com/2011/03/03/news/guyana/drug-traffickers-able-to-operate-here-without-significant-interference%e2%80%99/",
@@ -284,6 +308,14 @@
   "nombre": "AGN Guatemala",
   "url": "https://agn.gt/defensa-da-seguimiento-a-pistas-clandestinas-identificadas-en-el-pais/",
   "dominio": "agn.gt",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-2af224f24c",
+  "nombre": "Congressional Research Service: Trinidad and Tobago (IF10914)",
+  "url": "https://www.congress.gov/crs_external_products/IF/HTML/IF10914.web.html",
+  "dominio": "congress.gov",
   "tipo": "oficial",
   "consultado": "2026-11"
  },
@@ -384,6 +416,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-473351468f",
+  "nombre": "Global Organized Crime Index: Nicaragua profile (2025)",
+  "url": "https://ocindex.net/assets/downloads/2025/english/ocindex_profile_nicaragua_2025.pdf",
+  "dominio": "ocindex.net",
+  "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-47442a932f",
   "nombre": "SECCATID: ¿Qué es CCATID?",
   "url": "https://seccatid.gob.gt/que-es-ccatid",
@@ -396,6 +436,14 @@
   "nombre": "La Prensa (Honduras): Fuerzas Armadas inhabilita narcopista en Mosquitia hondureña",
   "url": "https://www.laprensa.hn/sucesos/fuerzas-armadas-inhabilita-narcopista-mosquitia-hondurena-AVLP1450440",
   "dominio": "laprensa.hn",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-4804565a41",
+  "nombre": "PBS NewsHour / AP: U.S. warship docks in Trinidad and Tobago, ramping up pressure on Venezuela (Oct 2025)",
+  "url": "https://www.pbs.org/newshour/world/u-s-warship-docks-in-trinidad-and-tobago-ramping-up-pressure-on-venezuela",
+  "dominio": "pbs.org",
   "tipo": "prensa",
   "consultado": "2026-11"
  },
@@ -429,6 +477,22 @@
   "url": "https://www.unodc.org/rocol/es/noticias/colombia/gobierno-de-colombia-y-unodc-lanzan-informe-de-monitoreo-de-cultivos-de-coca-2024-y-presentan-hoja-de-ruta-para-fortalecer-la-metodologia-de-estimacion-del-potencial-de-produccion-de-clorhidrato-de-cocaina-en-colombia.html",
   "dominio": "unodc.org",
   "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-4aa9631edc",
+  "nombre": "UNODC SHERLOC: Ley reguladora de actividades relativas a las drogas (El Salvador, 2003)",
+  "url": "https://www.unodc.org/cld/es/document/slv/2003/ley_reguladora_de_actividades_relativas_a_las_drogas.html",
+  "dominio": "unodc.org",
+  "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-4ae6058807",
+  "nombre": "Stabroek News: Trinidad PM defends silence on US Marines in Tobago, radar work (Nov 2025)",
+  "url": "https://www.stabroeknews.com/2025/11/29/news/regional/trinidad/trinidad-pm-defends-silence-on-us-marines-in-tobago-radar-work/",
+  "dominio": "stabroeknews.com",
+  "tipo": "prensa",
   "consultado": "2026-11"
  },
  {
@@ -488,10 +552,26 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-539cfe2df6",
+  "nombre": "U.S. Coast Guard: Joint operation leads to cocaine seizure in Bahamas (Mar 2024)",
+  "url": "https://www.news.uscg.mil/Press-Releases/Article/3724627/joint-operation-leads-to-cocaine-seizure-in-bahamas/",
+  "dominio": "news.uscg.mil",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-5412098ed9",
   "nombre": "Info7 / SENAN",
   "url": "https://www.info7.mx/internacional/incauta-senan-600-paquetes-de-droga-en-puerto-de-panama/7721873145",
   "dominio": "info7.mx",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-5563dc7c4d",
+  "nombre": "Cannigma: Cannabis laws in Nicaragua (Ley 285)",
+  "url": "https://cannigma.com/regulation/cannabis-laws-in-nicaragua/",
+  "dominio": "cannigma.com",
   "tipo": "prensa",
   "consultado": "2026-11"
  },
@@ -589,6 +669,14 @@
   "url": "https://agenciagov.ebc.com.br/noticias/202606/operacao-201cflecha-noturna-v201d-desarticula-infraestrutura-do-garimpo-ilegal-em-terra-indigena",
   "dominio": "agenciagov.ebc.com.br",
   "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-5fd542b440",
+  "nombre": "Confidencial: Nicaragua on the Drug Trafficking Route, According to U.S. Indictment Against Nicolás Maduro",
+  "url": "https://confidencial.digital/en/english/nicaragua-on-the-drug-trafficking-route-according-to-u-s-indictment-against-nicolas-maduro/",
+  "dominio": "confidencial.digital",
+  "tipo": "prensa",
   "consultado": "2026-11"
  },
  {
@@ -728,9 +816,25 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-6ea953a894",
+  "nombre": "InSight Crime: Bluefields: Nicaragua's Cocaine Hub",
+  "url": "https://insightcrime.org/investigations/bluefields-nicaraguas-cocaine-hub/",
+  "dominio": "insightcrime.org",
+  "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-70e64ade74",
   "nombre": "U.S. Department of State: 2023 INCSR, Vol. I",
   "url": "https://insightcrime.org/wp-content/uploads/2023/03/INCSR-2023-Vol-1.pdf",
+  "dominio": "insightcrime.org",
+  "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-71ff7f098a",
+  "nombre": "InSight Crime: Do El Salvador Seizures Signal Pacific Cocaine Surge?",
+  "url": "https://insightcrime.org/news/el-salvador-pacific-cocaine-surge/",
   "dominio": "insightcrime.org",
   "tipo": "analisis",
   "consultado": "2026-11"
@@ -848,11 +952,27 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-7f4b5d39d0",
+  "nombre": "Fiscalía General de la República: Decreto n.º 153, Ley Reguladora de las Actividades Relativas a las Drogas",
+  "url": "https://portaldetransparencia.fgr.gob.sv/documentos/Ley%20Reguladora%20de%20las%20Actividades%20Relativas%20a%20las%20Drogas.pdf",
+  "dominio": "portaldetransparencia.fgr.gob.sv",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-7f618a1826",
   "nombre": "Comando General de las Fuerzas Militares: Estrategia multinacional Orión luchará contra el crimen transnacional los 365 días",
   "url": "https://www.cgfm.mil.co/es/multimedia/noticias/estrategia-multinacional-orion-luchara-contra-el-crimen-transnacional-los-365",
   "dominio": "cgfm.mil.co",
   "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-8036f14711",
+  "nombre": "Latin Post: What El Salvador's $48 Million Cocaine Network Reveals About the Pacific Drug Corridor (Oct 2026)",
+  "url": "https://www.latinpost.com/articles/167611/20261010/what-el-salvadors-48-million-cocaine-network-reveals-about-pacific-drug-corridor.htm",
+  "dominio": "latinpost.com",
+  "tipo": "prensa",
   "consultado": "2026-11"
  },
  {
@@ -869,6 +989,14 @@
   "url": "https://www2.camara.leg.br/legin/fed/lei/2006/lei-11343-23-agosto-2006-545399-normaatualizada-pl.html",
   "dominio": "www2.camara.leg.br",
   "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-834055c9ae",
+  "nombre": "U.S. Department of State: 2015 INCSR, The Bahamas",
+  "url": "https://2009-2017.state.gov/j/inl/rls/nrcrpt/2015/vol1/238945.htm",
+  "dominio": "2009-2017.state.gov",
+  "tipo": "oficial",
   "consultado": "2026-11"
  },
  {
@@ -1144,6 +1272,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-a58efa5010",
+  "nombre": "The Tribune (Bahamas): OPBAT framework allows US counter-drug operations (Sep 2026)",
+  "url": "https://www.tribune242.com/news/2026/sep/24/opbat-framework-allows-us-counter-drug-operations/",
+  "dominio": "tribune242.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-a5cfdc693d",
   "nombre": "Court Library of Jamaica: The Dangerous Drugs (Amendment) Act, 2015",
   "url": "https://cla.org.jm/sites/default/files/documents/The%20Dangerous%20Drugs%20(Amendment)%20Act,%202015.pdf",
@@ -1264,11 +1400,27 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-aec80a597c",
+  "nombre": "Parliament of Trinidad and Tobago: The Dangerous Drugs (Amendment) Act, 2019",
+  "url": "https://www.ttparliament.org/wp-content/uploads/2022/01/a2019-24g.pdf",
+  "dominio": "ttparliament.org",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-af91b14e3f",
   "nombre": "InSight Crime: Venezuela's Opaque Drug-Seizure Figures Don't Add Up",
   "url": "https://insightcrime.org/news/venezuela-opaque-drug-seizure-figures/",
   "dominio": "insightcrime.org",
   "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-b0375efdc2",
+  "nombre": "The Irish Times: US radar in Trinidad triggers fears Caribbean could be dragged into Venezuela crisis (Dec 2025)",
+  "url": "https://www.irishtimes.com/world/americas/2025/12/02/us-radar-in-trinidad-triggers-fears-caribbean-could-be-dragged-into-venezuela-crisis/",
+  "dominio": "irishtimes.com",
+  "tipo": "prensa",
   "consultado": "2026-11"
  },
  {
@@ -1440,6 +1592,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-caf0862856",
+  "nombre": "Bloomberg Línea: Mientras EE.UU. retira a la DEA de Nicaragua, el Gobierno refuerza alianzas con Rusia y China (Jun 2025)",
+  "url": "https://www.bloomberglinea.com/2025/06/13/mientras-eeuu-retira-a-la-dea-de-nicaragua-el-gobierno-refuerza-alianzas-con-rusia-y-china/",
+  "dominio": "bloomberglinea.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-cccd4866c9",
   "nombre": "Al Jazeera: Colombia's President Petro decries US claim Bogota failing to fight drugs (Sep 2025)",
   "url": "https://www.aljazeera.com/news/2025/9/16/colombias-president-petro-decries-us-claim-bogota-failing-to-fight-drugs",
@@ -1520,6 +1680,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-d7f5ff42aa",
+  "nombre": "Coast Guard Aviation History: 1982, OPBAT (Operation Bahamas, Turks and Caicos) initiated",
+  "url": "https://cgaviationhistory.org/1982-opbat-operation-bahamas-turks-and-caicos-a-cooperative-drug-interdiction-operation-initiated/",
+  "dominio": "cgaviationhistory.org",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-d924eb5d4c",
   "nombre": "U.S. Attorney's Office SDNY: Ecuadorian politicians, business executives and narcotraffickers arrested on narcotics charges",
   "url": "https://www.justice.gov/usao-sdny/pr/ecuadorian-politicians-business-executives-and-narcotraffickers-arrested-narcotics",
@@ -1576,6 +1744,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-e099424333",
+  "nombre": "InSight Crime: Nicaragua Not Spared As Cocaine Flows Through Central America",
+  "url": "https://insightcrime.org/news/nicaragua-cocaine-flows/",
+  "dominio": "insightcrime.org",
+  "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-e135e75d43",
   "nombre": "Misión Verdad",
   "url": "https://www.misionverdad.com/venezuela/fanb-neutraliza-conspiraciones-y-zonas-grises-en-la-frontera-occidental",
@@ -1592,11 +1768,27 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-e22dfaabe4",
+  "nombre": "Al Arabiya: El Salvador seizes over six tons of cocaine in Pacific Ocean (Jun 2026)",
+  "url": "https://english.alarabiya.net/News/world/2026/06/20/el-salvador-seizes-over-six-tons-of-cocaine-in-pacific-ocean",
+  "dominio": "english.alarabiya.net",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-e40cf6d50b",
   "nombre": "Jus.com.br: Lei do abate de aeronaves",
   "url": "https://jus.com.br/artigos/91038/lei-do-abate",
   "dominio": "jus.com.br",
   "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-e5504b0cb0",
+  "nombre": "U.S. Department of State: 2016 INCSR, The Bahamas",
+  "url": "https://2009-2017.state.gov/j/inl/rls/nrcrpt/2016/vol1/253240.htm",
+  "dominio": "2009-2017.state.gov",
+  "tipo": "oficial",
   "consultado": "2026-11"
  },
  {
@@ -1668,6 +1860,14 @@
   "nombre": "U.S. Treasury (OFAC): Treasury Targets Network Trafficking Cocaine to the United States and Europe (5 Jun 2025)",
   "url": "https://home.treasury.gov/news/press-releases/sb0156",
   "dominio": "home.treasury.gov",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-f0026dfb7a",
+  "nombre": "U.S. Department of State: 2014 INCSR, Trinidad and Tobago",
+  "url": "https://2009-2017.state.gov/j/inl/rls/nrcrpt/2014/vol1/223080.htm",
+  "dominio": "2009-2017.state.gov",
   "tipo": "oficial",
   "consultado": "2026-11"
  },

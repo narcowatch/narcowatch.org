@@ -34,7 +34,7 @@ PAIS_EN = {
     'Guyana': 'Guyana', 'Brasil': 'Brazil', 'Surinam': 'Suriname', 'Venezuela': 'Venezuela', 'Colombia': 'Colombia',
     'Belice': 'Belize', 'Costa Rica': 'Costa Rica', 'El Salvador': 'El Salvador', 'Guatemala': 'Guatemala',
     'Haití': 'Haiti', 'Honduras': 'Honduras', 'Jamaica': 'Jamaica', 'Nicaragua': 'Nicaragua', 'Panamá': 'Panama',
-    'República Dominicana': 'Dominican Republic', 'Trinidad y Tobago': 'Trinidad and Tobago', 'Otro': 'Other',
+    'República Dominicana': 'Dominican Republic', 'Trinidad y Tobago': 'Trinidad and Tobago', 'Bahamas': 'The Bahamas', 'Otro': 'Other',
     'EE.UU.': 'United States', 'Países Bajos': 'Netherlands', 'Ecuador': 'Ecuador', 'México': 'Mexico',
     'Francia': 'France', 'Reino Unido': 'United Kingdom', 'Cuba': 'Cuba', 'Puerto Rico': 'Puerto Rico',
 }

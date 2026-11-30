@@ -29,7 +29,7 @@ const SRC = Object.fromEntries(SRCS.map((s) => [s.id, s]));
 const ORG = Object.fromEntries(ORGS.map((o) => [o.id, o]));
 // Identidad de cada país: bandera (flag-icons, MIT) y un color de su bandera. Es decorativo: los datos nunca se codifican con estos colores.
 const CID = { GUY: ['gy', '#009E49'], SUR: ['sr', '#B40A2D'], VEN: ['ve', '#F2B800'], COL: ['co', '#003893'], BRA: ['br', '#009739'], ECU: ['ec', '#E8C400'], PAN: ['pa', '#DA121A'],
-  CRI: ['cr', '#002B7F'], HND: ['hn', '#00A3E0'], GTM: ['gt', '#4997D0'], BLZ: ['bz', '#C8102E'], JAM: ['jm', '#1A1A1A'], HTI: ['ht', '#00209F'], DOM: ['do', '#CE1126'], USA: ['us', '#3C3B6E'], NLD: ['nl', '#AE1C28'] };
+  CRI: ['cr', '#002B7F'], HND: ['hn', '#00A3E0'], GTM: ['gt', '#4997D0'], BLZ: ['bz', '#C8102E'], JAM: ['jm', '#1A1A1A'], HTI: ['ht', '#00209F'], DOM: ['do', '#CE1126'], TTO: ['tt', '#DA1A35'], SLV: ['sv', '#0F47AF'], NIC: ['ni', '#3E8ED0'], BHS: ['bs', '#00778B'], USA: ['us', '#3C3B6E'], NLD: ['nl', '#AE1C28'] };
 const flag = (iso3, cls = 'flag', w = 24) => CID[iso3] ? `<img class="${cls}" src="/assets/flags/${CID[iso3][0]}.svg" width="${w}" height="${Math.round(w * 0.75)}" alt="" loading="lazy" decoding="async">` : '';
 const ccol = (iso3) => CID[iso3] ? ` style="--c:${CID[iso3][1]}"` : '';
 const CBY = Object.fromEntries(CTRY.map((c) => [c.iso3, c]));
@@ -157,7 +157,7 @@ function mapSvg(L, opts = {}) {
   const proj = d3.geoMercator().fitExtent([[6, 6], [W - 6, H - 6]], frame).clipExtent([[0, 0], [W, H]]);
   const gp = d3.geoPath(proj);
   const hl = opts.highlight;
-  const geoName = { GUY: 'Guyana', SUR: 'Suriname', VEN: 'Venezuela', COL: 'Colombia', BRA: 'Brazil', PAN: 'Panama', CRI: 'Costa Rica', HND: 'Honduras', GTM: 'Guatemala', BLZ: 'Belize', JAM: 'Jamaica', HTI: 'Haiti', DOM: 'Dominican Rep.', TTO: 'Trinidad and Tobago', MEX: 'Mexico', NIC: 'Nicaragua', SLV: 'El Salvador', ECU: 'Ecuador' };
+  const geoName = { BHS: 'Bahamas',  GUY: 'Guyana', SUR: 'Suriname', VEN: 'Venezuela', COL: 'Colombia', BRA: 'Brazil', PAN: 'Panama', CRI: 'Costa Rica', HND: 'Honduras', GTM: 'Guatemala', BLZ: 'Belize', JAM: 'Jamaica', HTI: 'Haiti', DOM: 'Dominican Rep.', TTO: 'Trinidad and Tobago', MEX: 'Mexico', NIC: 'Nicaragua', SLV: 'El Salvador', ECU: 'Ecuador' };
   const land = GEO.features.map((f) => [f, gp(f)]).filter(([, d]) => d).map(([f, d]) => `<path d="${d}" class="land${hl && geoName[hl] === f.properties.name ? ' hl' : ''}"/>`).join('');
   let routes = '';
   if (opts.routes !== false) {
@@ -466,8 +466,8 @@ ${sec(T.c_stats, `<dl class="facts"><div><dt>${esc(T.k_cases)}</dt><dd class="nu
 </div><div><div class="map-wrap small" tabindex="0" role="region" aria-label="${esc(S[L].map_h + ': ' + name)}">${mapSvg(L, { highlight: c.iso3, strips: true, id: 'c-' + c.slug, label: name })}</div><p class="map-hint">${esc(L === 'es' ? 'Desliza el mapa hacia los lados para verlo completo.' : 'Swipe the map sideways to see all of it.')}</p></div></div>
 ${sec(T.c_modes, `<div class="tbl"><table><thead><tr><th>${esc(T.col.mode)}</th><th class="num">${esc(T.m_cases)}</th><th class="num">${esc(T.col.kg)}</th></tr></thead><tbody>${byMode.map((x) => `<tr><td>${modePill(L, x.m)}</td><td class="num">${x.n}</td><td class="num">${x.kg ? nf(L, x.kg) + ' kg' : (x.n ? `<span class="nd">${esc(T.not_published)}</span>` : '0')}</td></tr>`).join('')}</tbody></table></div>${routes.length ? `<h3>${esc(T.c_routes)}</h3><ul>${routes.map((r) => `<li>${modePill(L, r.modalidad)} ${esc(loc(r, 'o', L))} → ${esc(loc(r, 'd', L))} <span class="dim">(${esc(T.trend[r.estado.es] || r.estado[L])})</span></li>`).join('')}</ul>` : ''}`)}
 <div class="two">
-${sec(T.c_inst, insts.length || foreign.length ? `<ul>${insts.map((o) => `<li>${esc(loc(o, 'nombre', L))}</li>`).join('')}</ul>${foreign.length ? `<p class="dim">${L === 'es' ? 'Agencias extranjeras o multinacionales con actuación documentada' : 'Foreign or multinational agencies with documented activity'}:</p><ul>${foreign.map((o) => `<li>${esc(loc(o, 'nombre', L))}</li>`).join('')}</ul>` : ''}` : pending)}
-${sec(T.c_official, offSrc.length ? `<ul>${offSrc.map((s) => `<li>${extLink(s.url, s.nombre)} <span class="dim">${esc(s.dominio)}</span></li>`).join('')}</ul>` : pending)}
+${sec(T.c_inst, insts.length || foreign.length ? `<ul>${insts.map((o) => `<li>${esc(loc(o, 'nombre', L))}</li>`).join('')}</ul>${foreign.length ? `<p class="dim">${L === 'es' ? 'Agencias extranjeras o multinacionales con actuación documentada' : 'Foreign or multinational agencies with documented activity'}:</p><ul>${foreign.map((o) => `<li>${esc(loc(o, 'nombre', L))}</li>`).join('')}</ul>` : ''}` : `<p class="nd">${esc(L === 'es' ? 'El observatorio todavía no registra casos ni operaciones con instituciones de este país.' : 'The observatory has not yet recorded incidents or operations involving agencies from this country.')}</p>`)}
+${sec(T.c_official, offSrc.length ? `<ul>${offSrc.map((s) => `<li>${extLink(s.url, s.nombre)} <span class="dim">${esc(s.dominio)}</span></li>`).join('')}</ul>` : `<p class="nd">${esc(L === 'es' ? 'Todavía no hay fuentes oficiales registradas para este país.' : 'No official sources are recorded for this country yet.')}</p>`)}
 </div>
 ${sec(T.c_context, paras(prof.contexto))}
 <div class="two">${sec(T.c_legal, paras(prof.marco))}${sec(T.c_coop, paras(prof.cooperacion))}</div>
