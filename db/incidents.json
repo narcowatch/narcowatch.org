@@ -224,7 +224,9 @@
   "destino": "Sin informar",
   "resumen_es": "Incautación frente a Isla Tortuga: la mayor en más de tres décadas",
   "resumen_en": "Seizure off Tortuga Island: the largest in more than three decades",
-  "instituciones": [],
+  "instituciones": [
+   "pnh"
+  ],
   "fuentes": [
    "S-b1ae7f3bf4"
   ],

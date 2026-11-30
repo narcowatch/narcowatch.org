@@ -200,6 +200,14 @@
   "tipo_en": "customs"
  },
  {
+  "id": "pnh",
+  "nombre_es": "Policía Nacional de Haití (BLTS)",
+  "nombre_en": "Haitian National Police (BLTS)",
+  "iso3": "HTI",
+  "tipo": "policía",
+  "tipo_en": "police"
+ },
+ {
   "id": "dncd",
   "nombre_es": "DNCD (Dirección Nacional de Control de Drogas, Rep. Dominicana)",
   "nombre_en": "DNCD (Dominican National Drug Control Directorate)",

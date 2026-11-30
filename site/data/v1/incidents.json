@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.11.30",
-  "generado": "2026-11-30T12:25:58.048Z",
+  "generado": "2026-11-30T14:35:12.823Z",
   "cobertura": [
    "2024-03",
    "2026-11"
@@ -239,7 +239,9 @@
    "destino": "Sin informar",
    "resumen_es": "Incautación frente a Isla Tortuga: la mayor en más de tres décadas",
    "resumen_en": "Seizure off Tortuga Island: the largest in more than three decades",
-   "instituciones": [],
+   "instituciones": [
+    "pnh"
+   ],
    "fuentes": [
     "S-b1ae7f3bf4"
    ],

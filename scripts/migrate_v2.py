@@ -97,6 +97,7 @@ ORGS = [
     ('jioc-bz', 'Centro Conjunto de Inteligencia de Belice (JIOC)', 'Belize Joint Intelligence Operations Centre (JIOC)', 'BLZ', 'inteligencia', [r'JIOC']),
     ('jdf', 'Fuerza de Defensa de Jamaica (Guardia Costera)', 'Jamaica Defence Force (Coast Guard)', 'JAM', 'militar', [r'Fuerza de Defensa de Jamaica', r'Guardia Costera frente a Treasure']),
     ('jca', 'Agencia de Aduanas de Jamaica', 'Jamaica Customs Agency', 'JAM', 'aduana', [r'KFTL']),
+    ('pnh', 'Policía Nacional de Haití (BLTS)', 'Haitian National Police (BLTS)', 'HTI', 'policía', [r'Polic[ií]a Nacional de Hait', r'\bBLTS\b', r'Isla Tortuga']),
     ('dncd', 'DNCD (Dirección Nacional de Control de Drogas, Rep. Dominicana)', 'DNCD (Dominican National Drug Control Directorate)', 'DOM', 'policía', [r'DNCD']),
     ('armada-rd', 'Armada de República Dominicana', 'Dominican Navy', 'DOM', 'militar', [r'Armada de República Dominicana']),
     ('policia-col', 'Policía Nacional de Colombia', 'Colombian National Police', 'COL', 'policía', [r'Policía Nacional de Colombia']),
@@ -114,8 +115,8 @@ def find_orgs(*texts):
 
 
 # ---------------- fuentes ----------------
-OFICIAL = re.compile(r'(\.go\.cr|bco\.wimp\.bz|agm\.gov\.bz|senat\.fr|assemblee-nationale\.fr|cbvs\.sr|sris\.sr|\.gov(\.|/|$)|\.gob(\.|/|$)|\.mil(\.|/|$)|dea\.gov|ice\.gov|treasury\.gov|southcom|agn\.gt|agenciagov|agenciabrasil|canu\.gov)', re.I)
-ANALISIS = re.compile(r'(insightcrime|crisisgroup|coha\.org|unav\.edu|researchgate|transformdrugs|wola\.org|cato\.org|csis\.org|oas\.org|fatf-gafi|cfatf|globalinitiative|unodc|africacenter|bisi\.org|acleddata|justsecurity|cimcon\.armada)', re.I)
+OFICIAL = re.compile(r'(cla\.org\.jm|jis\.gov\.jm|mirex\.gob|minpre\.gob|\.go\.cr|bco\.wimp\.bz|agm\.gov\.bz|senat\.fr|assemblee-nationale\.fr|cbvs\.sr|sris\.sr|\.gov(\.|/|$)|\.gob(\.|/|$)|\.mil(\.|/|$)|dea\.gov|ice\.gov|treasury\.gov|southcom|agn\.gt|agenciagov|agenciabrasil|canu\.gov)', re.I)
+ANALISIS = re.compile(r'(insightcrime|news\.un\.org|occrp|crisisgroup|coha\.org|unav\.edu|researchgate|transformdrugs|wola\.org|cato\.org|csis\.org|oas\.org|fatf-gafi|cfatf|globalinitiative|unodc|africacenter|bisi\.org|acleddata|justsecurity|cimcon\.armada)', re.I)
 sources = {}
 
 

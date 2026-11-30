@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.11.30",
-  "generado": "2026-11-30T12:25:58.048Z",
+  "generado": "2026-11-30T14:35:12.823Z",
   "cobertura": [
    "2024-03",
    "2026-11"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "organizations",
-  "registros": 32
+  "registros": 33
  },
  "data": [
   {
@@ -213,6 +213,14 @@
    "iso3": "JAM",
    "tipo": "aduana",
    "tipo_en": "customs"
+  },
+  {
+   "id": "pnh",
+   "nombre_es": "Policía Nacional de Haití (BLTS)",
+   "nombre_en": "Haitian National Police (BLTS)",
+   "iso3": "HTI",
+   "tipo": "policía",
+   "tipo_en": "police"
   },
   {
    "id": "dncd",

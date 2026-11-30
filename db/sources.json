@@ -128,6 +128,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-18e8b7b1ae",
+  "nombre": "The Gleaner: Basil Jarrett, fear of a new cocaine epidemic (Jul 2026)",
+  "url": "https://jamaica-gleaner.com/article/commentary/20260723/basil-jarrett-fear-new-cocaine-epidemic",
+  "dominio": "jamaica-gleaner.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-1cc89e0176",
   "nombre": "Jamaica Gleaner",
   "url": "https://jamaica-gleaner.com/article/news/20260814/jca-says-two-tonnes-cocaine-plus-ganja-seized-kftl",
@@ -172,6 +180,22 @@
   "nombre": "Caribbean National Weekly: Guyana passes legislation removing custodial sentences for certain amounts of marijuana (2021)",
   "url": "https://www.caribbeannationalweekly.com/posts/guyana-passes-legislation-removing-custodial-sentences-for-certain-amounts-of-marijuana",
   "dominio": "caribbeannationalweekly.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-1ffaf37731",
+  "nombre": "Embajada de la República Dominicana en EE.UU.: Acuerdos y tratados",
+  "url": "https://usa.mirex.gob.do/acuerdos-y-tratados/",
+  "dominio": "usa.mirex.gob.do",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-229993568c",
+  "nombre": "Al Jazeera: Dominican Republic says it seized 1,000kg of cocaine from boat US bombed (Sep 2025)",
+  "url": "https://www.aljazeera.com/news/2025/9/22/dominican-republic-says-it-seized-1000kg-of-cocaine-from-boat-us-bombed",
+  "dominio": "aljazeera.com",
   "tipo": "prensa",
   "consultado": "2026-11"
  },
@@ -264,10 +288,34 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-2c4bc6c168",
+  "nombre": "The Gleaner: Ganja amendment law comes into effect today (Apr 2015)",
+  "url": "http://past.jamaica-gleaner.com/article/news/20150415/ganja-amendment-law-comes-effect-today",
+  "dominio": "past.jamaica-gleaner.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-2d7d6d1a06",
+  "nombre": "UN News: Record cocaine seizure in Haitian waters underlines country's pivotal trafficking role (Nov 2025)",
+  "url": "https://news.un.org/en/story/2025/11/1166460",
+  "dominio": "news.un.org",
+  "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-2e2d17bf7b",
   "nombre": "La Estrella de Panamá: Salas-Becker, inconstitucional y nulo (opinión)",
   "url": "https://laestrella.com.pa/opinion/columnistas/190225/nulo-salas-becker-inconstitucional",
   "dominio": "laestrella.com.pa",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-2f5c3ba998",
+  "nombre": "Diálogo Américas: Haiti: The Caribbean New Epicenter for Drug Trafficking",
+  "url": "https://dialogo-americas.com/articles/haiti-the-caribbean-new-epicenter-for-drug-trafficking/",
+  "dominio": "dialogo-americas.com",
   "tipo": "prensa",
   "consultado": "2026-11"
  },
@@ -349,6 +397,14 @@
   "url": "https://www.laprensa.hn/sucesos/fuerzas-armadas-inhabilita-narcopista-mosquitia-hondurena-AVLP1450440",
   "dominio": "laprensa.hn",
   "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-4865bb3aa4",
+  "nombre": "International Crisis Group: Undoing Haiti's Deadly Gang Alliance (Dec 2025)",
+  "url": "https://www.crisisgroup.org/sites/default/files/2025-12/110-haiti-deadly-gang-alliance%20(1).pdf",
+  "dominio": "crisisgroup.org",
+  "tipo": "analisis",
   "consultado": "2026-11"
  },
  {
@@ -600,6 +656,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-6956268a9d",
+  "nombre": "Jurifinance Haïti: Décret de 2023 sanctionnant le blanchiment de capitaux et le financement du terrorisme",
+  "url": "https://jurifinancehaiti.com/2025/11/13/elementor-639/",
+  "dominio": "jurifinancehaiti.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-69d4c60e59",
   "nombre": "VOA / AP: Suriname Authorities Seize Record Amount of Cocaine at Port (Jan 2019)",
   "url": "https://www.voanews.com/a/suriname-authorities-seize-record-amount-of-cocaine-at-port/4735966.html",
@@ -776,6 +840,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-7c92481529",
+  "nombre": "WDAM / AP: Coast Guard offloads nearly $65M in illicit narcotics intercepted in the Western Caribbean Sea (Sep 2025)",
+  "url": "https://www.wdam.com/2025/09/24/coast-guard-offloads-nearly-65m-illicit-narcotics-intercepted-western-caribbean-sea/?outputType=amp",
+  "dominio": "wdam.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-7f618a1826",
   "nombre": "Comando General de las Fuerzas Militares: Estrategia multinacional Orión luchará contra el crimen transnacional los 365 días",
   "url": "https://www.cgfm.mil.co/es/multimedia/noticias/estrategia-multinacional-orion-luchara-contra-el-crimen-transnacional-los-365",
@@ -816,6 +888,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-84ffac86b7",
+  "nombre": "Listín Diario: Los detalles del acuerdo firmado por Balaguer y ampliado, que permite el uso de aeropuertos de RD (Nov 2025)",
+  "url": "https://listindiario.com/la-republica/20251127/acuerdo-firmado-balaguer-antecedente-colaboracion-antidrogas-estados-unidos_884043.html",
+  "dominio": "listindiario.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-85c9f642c9",
   "nombre": "InSight Crime",
   "url": "https://insightcrime.org/news/us-strikes-guyana-drug-trafficking-hub/",
@@ -832,6 +912,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-87454e316e",
+  "nombre": "The Maritime Executive: Haitian Gangs are Setting Up Shop for Seaborne Drug Smuggling",
+  "url": "https://maritime-executive.com/article/haitian-gangs-are-setting-up-shop-for-seaborne-drug-smuggling",
+  "dominio": "maritime-executive.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-88504d13de",
   "nombre": "InSight Crime: Juan Orlando Hernández Drug Trafficking Conviction: 2026 Update",
   "url": "https://insightcrime.org/honduras-organized-crime-news/juan-orlando-hernandez/",
@@ -845,6 +933,14 @@
   "url": "https://www.sris.sr/wp-content/uploads/2024/08/S.B.-2024-no.-99-WET-wijziging-Wet-ter-voorkoming-en-bestrijding-van-Money-Laundering-en-Terrorismefinanciering.pdf",
   "dominio": "sris.sr",
   "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-8905798aaf",
+  "nombre": "7 Días: República Dominicana sigue en la lista de tránsito ilícito de drogas según Estados Unidos (Sep 2025)",
+  "url": "https://7dias.com.do/2025/09/16/republica-dominicana-sigue-en-la-lista-de-transito-ilicito-de-drogas-segun-estados-unidos/",
+  "dominio": "7dias.com.do",
+  "tipo": "prensa",
   "consultado": "2026-11"
  },
  {
@@ -880,6 +976,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-8f13b86e9e",
+  "nombre": "Diálogo Américas: The Dominican Republic: A Regional Leader in Burden Sharing and Counternarcotics Excellence",
+  "url": "https://dialogo-americas.com/articles/the-dominican-republic-a-regional-leader-in-burden-sharing-and-counternarcotics-excellence/",
+  "dominio": "dialogo-americas.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-92c5996439",
   "nombre": "ICD: Ley 8204, reforma integral de la Ley sobre estupefacientes",
   "url": "https://www.icd.go.cr/portalicd/index.php/ley-8204",
@@ -901,6 +1005,14 @@
   "url": "https://www.crisisgroup.org/sites/default/files/2025-11/109-ecuador-organised-crime%20(1)_0.pdf",
   "dominio": "crisisgroup.org",
   "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-952f7b9215",
+  "nombre": "Ministerio de la Presidencia (RD): memorias institucionales, Ley 50-88",
+  "url": "https://memorias.minpre.gob.do/api/documents/643/download",
+  "dominio": "memorias.minpre.gob.do",
+  "tipo": "oficial",
   "consultado": "2026-11"
  },
  {
@@ -933,6 +1045,14 @@
   "url": "https://www.washingtonpost.com/world/2020/07/05/guatemala-cocaine-trafficking-laguna-del-tigre/",
   "dominio": "washingtonpost.com",
   "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-9b8d80862d",
+  "nombre": "OCCRP: UN Sounds Alarm on Haiti's Growing Role in Global Drug Trade",
+  "url": "https://www.occrp.org/en/news/un-sounds-alarm-on-haitis-growing-role-in-global-drug-trade",
+  "dominio": "occrp.org",
+  "tipo": "analisis",
   "consultado": "2026-11"
  },
  {
@@ -1000,6 +1120,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-a3a4d6504a",
+  "nombre": "U.S. Department of State: 2024 INCSR, Vol. I",
+  "url": "https://www.state.gov/wp-content/uploads/2025/01/2024-INCSR-Vol-1-Drug-and-Chemical-Control-Accessible-Version.pdf",
+  "dominio": "state.gov",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-a3ac42baf2",
   "nombre": "PBS NewsHour: Maduro makes first appearance in U.S. court after capture (Jan 2026)",
   "url": "https://www.pbs.org/newshour/politics/live-updates-removed-venezuelan-leader-maduro-makes-first-appearance-in-u-s-court-after-capture",
@@ -1013,6 +1141,14 @@
   "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/armada-de-colombia-lidero-redada-mundial-contra-el-narcotrafico-con-la-incautacion-de-196-toneladas-de-cocaina-y-164-toneladas-de-marihuana-3358581",
   "dominio": "eltiempo.com",
   "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-a5cfdc693d",
+  "nombre": "Court Library of Jamaica: The Dangerous Drugs (Amendment) Act, 2015",
+  "url": "https://cla.org.jm/sites/default/files/documents/The%20Dangerous%20Drugs%20(Amendment)%20Act,%202015.pdf",
+  "dominio": "cla.org.jm",
+  "tipo": "oficial",
   "consultado": "2026-11"
  },
  {
@@ -1088,6 +1224,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-ad70e4d39a",
+  "nombre": "El Mitin: ¿De qué se tratan los acuerdos de interdicción marítima y aérea con Estados Unidos?",
+  "url": "https://elmitin.do/en/analisis/de-que-se-tratan-los-acuerdos-de-interdiccion-maritima-y-aerea-de-republica-dominicana-con-estados-unidos/",
+  "dominio": "elmitin.do",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-adaff1c683",
   "nombre": "InSight Crime",
   "url": "https://insightcrime.org/news/insight-crimes-2024-cocaine-seizure-round-up/",
@@ -1132,6 +1276,14 @@
   "nombre": "The Watch / UNODC",
   "url": "https://thewatch-journal.com/2026/04/07/haiti-the-new-caribbean-epicenter-for-drug-trafficking/",
   "dominio": "thewatch-journal.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-b1c5c9fcb0",
+  "nombre": "DR1: DR consolidates its regional leadership in narcotics seizures with over 48 tons confiscated in 2025 (Jan 2026)",
+  "url": "https://dr1.com/news/2026/01/06/dr-consolidates-its-regional-leadership-in-narcotics-seizures-with-over-48-tons-confiscated-in-2025/",
+  "dominio": "dr1.com",
   "tipo": "prensa",
   "consultado": "2026-11"
  },
@@ -1205,6 +1357,14 @@
   "url": "https://www.sunad.gob.ve/wp-content/uploads/2022/09/Informe-Nacional-Drogas-Venezuela-2022-IMPRENTA.pdf",
   "dominio": "sunad.gob.ve",
   "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-bb75ffcb04",
+  "nombre": "Fox 5 NY / AP: 12-hour boat chase in the Caribbean leads to seizure of 1.5 tons of cocaine (Jul 2025)",
+  "url": "https://www.fox5ny.com/news/dominican-republic-cocaine-boat-chase",
+  "dominio": "fox5ny.com",
+  "tipo": "prensa",
   "consultado": "2026-11"
  },
  {
@@ -1304,6 +1464,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-cf42b41d5e",
+  "nombre": "Jamaica Information Service: Dangerous Drugs (Amendment) Act fact sheet",
+  "url": "https://jis.gov.jm/media/Fact-Sheet-Booklet-weed.pdf",
+  "dominio": "jis.gov.jm",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-cf71beb093",
   "nombre": "CNN: Petro arrives in Washington for key encounter with Trump (Feb 2026)",
   "url": "https://www.cnn.com/2026/02/02/americas/colombia-petro-president-trump-meeting-latam-intl",
@@ -1357,6 +1525,14 @@
   "url": "https://www.justice.gov/usao-sdny/pr/ecuadorian-politicians-business-executives-and-narcotraffickers-arrested-narcotics",
   "dominio": "justice.gov",
   "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-d967ccfacd",
+  "nombre": "Prensa Latina: Partido Comunista dominicano alerta riesgos de acuerdo con EEUU (Nov 2025)",
+  "url": "https://www.prensa-latina.cu/2025/11/27/partido-comunista-dominicano-alerta-riesgos-de-acuerdo-con-eeuu/",
+  "dominio": "prensa-latina.cu",
+  "tipo": "prensa",
   "consultado": "2026-11"
  },
  {
@@ -1448,11 +1624,35 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-e8a527e3f9",
+  "nombre": "OAS / CICAD: Mecanismo de Evaluación Multilateral, Haïti",
+  "url": "https://www.oas.org/ext/DesktopModules/MVC/OASDnnModules/Views/Item/Download.aspx?type=1&id=618&lang=4",
+  "dominio": "oas.org",
+  "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-eaf2435ad7",
+  "nombre": "Le Nouvelliste: Des résidences des narcotrafiquants saisies par la CONALD",
+  "url": "https://lenouvelliste.com/article/63885/des-residences-des-narcotrafiquants-saisies-par-la-conald",
+  "dominio": "lenouvelliste.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-ebf650a436",
   "nombre": "GI-TOC: Brazilian Amazon: New trafficking corridors and expanding criminal control (Sep 2026)",
   "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Gabriel-Funari-Brazilian-Amazon-New-trafficking-corridors-and-expanding-criminal-control-GI-TOC-September-2026-1.pdf",
   "dominio": "globalinitiative.net",
   "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-ec7c2da4e8",
+  "nombre": "Diálogo Américas: Jamaica and the Shifting Geography of Caribbean Cocaine Trafficking",
+  "url": "https://dialogo-americas.com/articles/jamaica-and-the-shifting-geography-of-caribbean-cocaine-trafficking/",
+  "dominio": "dialogo-americas.com",
+  "tipo": "prensa",
   "consultado": "2026-11"
  },
  {
@@ -1476,6 +1676,14 @@
   "nombre": "El Mundo (El Salvador): Guatemala decomisa 29 toneladas de cocaína con apoyo de la DEA",
   "url": "https://diario.elmundo.sv/el-mundo/guatemala-decomisa-29-toneladas-de-cocaina-con-apoyo-de-la-dea",
   "dominio": "diario.elmundo.sv",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-f5bb26f2e4",
+  "nombre": "The Haitian Times: For 36th year, US renews Haiti's designation as major drug transit route (Sep 2025)",
+  "url": "https://haitiantimes.com/2025/09/26/haiti-trump-drug-transit-designation/",
+  "dominio": "haitiantimes.com",
   "tipo": "prensa",
   "consultado": "2026-11"
  },
