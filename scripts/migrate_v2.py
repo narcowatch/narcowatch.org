@@ -115,7 +115,7 @@ def find_orgs(*texts):
 
 # ---------------- fuentes ----------------
 OFICIAL = re.compile(r'(\.gov(\.|/|$)|\.gob(\.|/|$)|\.mil(\.|/|$)|dea\.gov|ice\.gov|treasury\.gov|southcom|agn\.gt|agenciagov|agenciabrasil|canu\.gov)', re.I)
-ANALISIS = re.compile(r'(insightcrime|globalinitiative|unodc|africacenter|bisi\.org|acleddata|justsecurity|cimcon\.armada)', re.I)
+ANALISIS = re.compile(r'(insightcrime|fatf-gafi|cfatf|globalinitiative|unodc|africacenter|bisi\.org|acleddata|justsecurity|cimcon\.armada)', re.I)
 sources = {}
 
 
@@ -348,6 +348,18 @@ def special_reports():
     return out
 
 
+# ---------------- perfiles de país (texto con fuentes, data/perfiles.json) ----------------
+PERFILES = load(os.path.join(DATA, 'perfiles.json'), {}) or {}
+
+
+def profile(i3, L):
+    p = PERFILES.get(i3)
+    if not p:
+        return None
+    srcs = [s for s in (source(f['u'], f['n']) for f in p.get('fuentes', [])) if s]
+    return {**p[L], 'fuentes': srcs, 'revisado': p.get('revisado')}
+
+
 def main():
     ev = load(os.path.join(DATA, 'eventos.json'), [])
     ops = load(os.path.join(DATA, 'operaciones.json'), [])
@@ -470,7 +482,7 @@ def main():
         if not (inc or opn or st) and i3 not in ('GUY', 'SUR'):
             continue
         countries.append({'iso3': i3, 'slug': sl, 'nombre_es': n_es, 'nombre_en': n_en, 'region': reg, 'region_en': REGION_EN.get(reg, reg), 'centroide': cen,
-                          'perfil_es': None, 'perfil_en': None})
+                          'perfil_es': profile(i3, 'es'), 'perfil_en': profile(i3, 'en')})
 
     # detección de duplicados: mismo país, mismo mes y pesos parecidos (±15 %)
     dups = []

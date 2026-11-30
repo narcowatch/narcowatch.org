@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.11.27",
-  "generado": "2026-11-30T01:27:28.271Z",
+  "generado": "2026-11-30T01:35:13.176Z",
   "cobertura": [
    "2024-03",
    "2026-11"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "sources",
-  "registros": 49
+  "registros": 67
  },
  "data": [
   {
@@ -39,6 +39,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-11eae52d94",
+   "nombre": "Demerara Waves: acuerdo para ampliar la cooperación militar (dic 2025)",
+   "url": "https://demerarawaves.com/2025/12/09/us-guyana-agree-to-expand-military-cooperation/",
+   "dominio": "demerarawaves.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-175b233658",
    "nombre": "CR Prensa / OIJ",
    "url": "https://crprensa.com/2026/11/24/decomisan-410-kilos-de-aparente-cocaina-en-orotina/",
@@ -51,6 +59,38 @@
    "nombre": "Jamaica Gleaner",
    "url": "https://jamaica-gleaner.com/article/news/20260814/jca-says-two-tonnes-cocaine-plus-ganja-seized-kftl",
    "dominio": "jamaica-gleaner.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-1fe6ec479a",
+   "nombre": "Caribbean National Weekly: fin de la cárcel por pequeñas cantidades de cannabis (2021)",
+   "url": "https://www.caribbeannationalweekly.com/posts/guyana-passes-legislation-removing-custodial-sentences-for-certain-amounts-of-marijuana",
+   "dominio": "caribbeannationalweekly.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-23b29f67a1",
+   "nombre": "GAFI (FATF): declaración de octubre de 2015",
+   "url": "https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/Fatf-compliance-october-2015.html",
+   "dominio": "fatf-gafi.org",
+   "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-2435c5b343",
+   "nombre": "Stabroek News: informe INCSR 2011 sobre Guyana",
+   "url": "https://www.stabroeknews.com/2011/03/03/news/guyana/drug-traffickers-able-to-operate-here-without-significant-interference%e2%80%99/",
+   "dominio": "stabroeknews.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-25810054bd",
+   "nombre": "Stabroek News: republicación de la investigación de InSight Crime (11 jun 2025)",
+   "url": "https://www.stabroeknews.com/2025/06/11/news/guyana/no-mans-land-how-drug-trafficking-took-root-in-essequibo/",
+   "dominio": "stabroeknews.com",
    "tipo": "prensa",
    "consultado": "2026-11"
   },
@@ -75,6 +115,14 @@
    "nombre": "AGN Guatemala",
    "url": "https://agn.gt/defensa-da-seguimiento-a-pistas-clandestinas-identificadas-en-el-pais/",
    "dominio": "agn.gt",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-3531bd9ffc",
+   "nombre": "Ministerio de Asuntos Jurídicos de Guyana: Leyes de Guyana, vol. 4 (cap. 10:10)",
+   "url": "https://mola.gov.gy//laws/Volume%204%20Cap.%2010.08%20-%2012.211696971083.pdf",
+   "dominio": "mola.gov.gy",
    "tipo": "oficial",
    "consultado": "2026-11"
   },
@@ -119,6 +167,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-512784bc03",
+   "nombre": "Departamento de Estado de EE.UU.: acuerdo 20-918 con Guyana (tráfico ilícito por mar y aire)",
+   "url": "https://www.state.gov/guyana-20-918",
+   "dominio": "state.gov",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-5189b79a83",
    "nombre": "CR Prensa",
    "url": "https://crprensa.com/2026/11/23/costa-rica-decomisa-550-kilos-de-cocaina-en-dos-operativos-maritimos-y-detiene-a-ocho-personas/",
@@ -140,6 +196,14 @@
    "url": "https://eldiario.com/2026/03/27/fanb-derribo-aeronave-no-autorizada-en-apure/",
    "dominio": "eldiario.com",
    "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-5b229196b7",
+   "nombre": "Parlamento de Guyana: proyecto de reforma n.º 2 de 1999",
+   "url": "https://www.parliament.gov.gy/new2/documents/bills/7080-bill_no._2_of_1999_2.pdf",
+   "dominio": "parliament.gov.gy",
+   "tipo": "oficial",
    "consultado": "2026-11"
   },
   {
@@ -183,6 +247,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-6a575b52b2",
+   "nombre": "Caribbean National Weekly: memorando de cooperación en seguridad y antinarcóticos (2026)",
+   "url": "https://www.caribbeannationalweekly.com/posts/us-and-guyana-deepen-security-and-counter-narcotics-cooperation",
+   "dominio": "caribbeannationalweekly.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-6aa0a733f3",
    "nombre": "Por Esto",
    "url": "https://www.poresto.com/quintana-roo/sucesos/2026/4/11/belice-incauta-551-kilos-de-cocaina-cerca-de-quintana-roo-caen-dos-mexicanos-y-dos-belicenos.html",
@@ -215,6 +287,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-75c1315adc",
+   "nombre": "Embajada de EE.UU. en Guyana: más fondos y cooperación en seguridad (mar 2024)",
+   "url": "https://gy.usembassy.gov/the-united-states-and-guyana-deepen-law-enforcement-and-security-cooperation-through-increased-funding-and-capacity-building/",
+   "dominio": "gy.usembassy.gov",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-79c2d5d335",
    "nombre": "InSight Crime",
    "url": "https://insightcrime.org/news/insight-crimes-2025-cocaine-seizure-round-up/",
@@ -223,11 +303,27 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-7b50511db6",
+   "nombre": "CANU: quiénes somos",
+   "url": "https://canu.gov.gy/about-us/",
+   "dominio": "canu.gov.gy",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-8051df7810",
    "nombre": "FAB",
    "url": "https://www.fab.mil.br/noticias/operacional/15485/2026/05/fab-intercepta-aeronave-oriunda-da-venezuela-que-transportava-drogas/",
    "dominio": "fab.mil.br",
    "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-84a913cfae",
+   "nombre": "iNews Guyana: reforma de 2021 sobre drogas sintéticas",
+   "url": "https://inewsguyana.com/law-amended-to-include-offences-for-possession-of-synthetic-drugs",
+   "dominio": "inewsguyana.com",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -268,6 +364,14 @@
    "url": "https://www.elnacional.com/2026/11/la-fanb-anuncia-despliegue-militar-en-apure-para-desmantelar-campamentos-de-irregulares-y-pistas-clandestinas/",
    "dominio": "elnacional.com",
    "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-a159f1c0f1",
+   "nombre": "InSight Crime: No Man's Land, how drug trafficking took root in the disputed Essequibo (2025)",
+   "url": "https://insightcrime.org/investigations/drug-trafficking-disputed-essequibo/",
+   "dominio": "insightcrime.org",
+   "tipo": "analisis",
    "consultado": "2026-11"
   },
   {
@@ -335,6 +439,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-b8609aec2e",
+   "nombre": "Demerara Waves: nueva ley contra el lavado de dinero (abr 2026)",
+   "url": "https://demerarawaves.com/2026/04/27/guyana-to-get-new-anti-money-laundering-law/",
+   "dominio": "demerarawaves.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-be524b0834",
    "nombre": "INews Guyana",
    "url": "https://inewsguyana.com/over-519kg-narcotics-35-illegal-guns-699-ammo-seized-in-1st-half-of-2026-canu/",
@@ -348,6 +460,14 @@
    "url": "https://newsable.asianetnews.com/world/us-partners-seize-587kg-cocaine-disrupt-narco-terrorist-networks-articleshow-t5zh7ft",
    "dominio": "newsable.asianetnews.com",
    "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-c69c189ca2",
+   "nombre": "Departamento de Estado de EE.UU.: INCSR 2024, vol. I",
+   "url": "https://www.state.gov/wp-content/uploads/2025/01/2024-INCSR-Vol-1-Drug-and-Chemical-Control.pdf",
+   "dominio": "state.gov",
+   "tipo": "oficial",
    "consultado": "2026-11"
   },
   {
@@ -375,6 +495,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-de074c2f7b",
+   "nombre": "GAFIC (CFATF): informe de evaluación mutua de cuarta ronda de Guyana (2024)",
+   "url": "https://fiu.gov.gy/wp-content/uploads/2024/07/cftaf_4th_Rnd_MER_Guyana_Revised.pdf",
+   "dominio": "fiu.gov.gy",
+   "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-e135e75d43",
    "nombre": "Misión Verdad",
    "url": "https://www.misionverdad.com/venezuela/fanb-neutraliza-conspiraciones-y-zonas-grises-en-la-frontera-occidental",
@@ -391,11 +519,27 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-e80ce72721",
+   "nombre": "Stabroek News: sanciones de EE.UU. a seis personas (6 jun 2025)",
+   "url": "https://www.stabroeknews.com/2025/06/06/news/guyana/ex-region-one-police-commander-among-six-sanctioned-by-us-over-drugs/",
+   "dominio": "stabroeknews.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-ed148eba3b",
    "nombre": "CBC",
    "url": "https://www.cbc.bb/news/caribbean-news/guyana-us200-million-in-cocaine-found-near-airstrip/",
    "dominio": "cbc.bb",
    "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-ee2c918f17",
+   "nombre": "Departamento del Tesoro de EE.UU. (OFAC): sanciones a una red de tráfico de cocaína (5 jun 2025)",
+   "url": "https://home.treasury.gov/news/press-releases/sb0156",
+   "dominio": "home.treasury.gov",
+   "tipo": "oficial",
    "consultado": "2026-11"
   },
   {
