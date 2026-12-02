@@ -301,3 +301,4 @@ summary { padding-block: 3px; min-height: 24px; }
 .imap-panel h3 { margin: 6px 24px 6px 0; } .imap-panel p { margin: 0 0 6px; }
 .imap-x { position: absolute; right: 6px; top: 6px; width: 28px; height: 28px; border: 0; background: none; font-size: 1.2rem; cursor: pointer; color: var(--ink); }
 .imap-ctl button:focus-visible, .imap-map button:focus-visible, .imap-map svg:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.imap-map .end { pointer-events: none; }

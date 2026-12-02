@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.12.02",
-  "generado": "2026-12-02T22:15:12.714Z",
+  "generado": "2026-12-02T23:44:47.941Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -193,8 +193,8 @@
    "id": "R08",
    "o_es": "Costa de Guyana",
    "o_en": "Guyana coast",
-   "d_es": "Europa y África Occidental",
-   "d_en": "Europe and West Africa",
+   "d_es": "África Occidental y Europa",
+   "d_en": "West Africa and Europe",
    "o_lat": 6.8,
    "o_lon": -58.2,
    "d_lat": 13,
@@ -207,11 +207,57 @@
     "es": "En aumento",
     "en": "Rising"
    },
-   "desc_es": "Guyana usada como puerta hacia Europa y África Occidental",
-   "desc_en": "Guyana used as a gateway to Europe and West Africa",
+   "desc_es": "Según el jefe de la CANU, los carteles usan Guyana como puerta de la cocaína hacia Europa y África Occidental; la mayor parte llega desde Venezuela para ser reenviada. Trazado esquemático: la fuente no precisa puertos de destino",
+   "desc_en": "According to the head of CANU, cartels use Guyana as a cocaine gateway to Europe and West Africa; most of it arrives from Venezuela to be transshipped. Schematic path: the source does not name destination ports",
    "declive": false,
    "fuente": "Guyana Times",
-   "url": "https://guyanatimesgy.com/drug-cartels-target-guyana-as-cocaine-gateway-to-europe-north-america-west-africa-canu-head/"
+   "url": "https://guyanatimesgy.com/drug-cartels-target-guyana-as-cocaine-gateway-to-europe-north-america-west-africa-canu-head/",
+   "puntos": [
+    [
+     [
+      -58.2,
+      6.8
+     ],
+     [
+      -50,
+      9.5
+     ],
+     [
+      -36,
+      11.5
+     ],
+     [
+      -24,
+      12
+     ],
+     [
+      -16.6,
+      12.3
+     ]
+    ],
+    [
+     [
+      -58.2,
+      6.8
+     ],
+     [
+      -50,
+      12.5
+     ],
+     [
+      -37,
+      24
+     ],
+     [
+      -22,
+      36
+     ],
+     [
+      -9,
+      42.3
+     ]
+    ]
+   ]
   },
   {
    "id": "R09",

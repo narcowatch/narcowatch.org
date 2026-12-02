@@ -77,7 +77,7 @@
   const curve = (a0, b0, m) => { const a = P(a0), b = P(b0), mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, dx = b[0] - a[0], dy = b[1] - a[1], f = m === 'air' ? 0.22 : 0.12; return `M${a[0]},${a[1]} Q${mx - dy * f},${my + dx * f} ${b[0]},${b[1]}`; };
   const routes = D.routes.map((r) => Object.assign({}, r, {
     dd: r.pts ? r.pts.map((s) => line(s.map(P))).join(' ') : curve(r.a, r.b, r.m),
-    end: P(r.pts ? r.pts[r.pts.length - 1].slice(-1)[0] : r.b)
+    ends: r.pts ? r.pts.map((s) => P(s[s.length - 1])) : [P(r.b)]
   }));
   const visible = (r) => state[r.m] && (state.world || !r.w) && (state.decl || !r.decl);
 
@@ -102,12 +102,11 @@
     const g = vp.select('.g-rt').selectAll('g.r').data(vis, (r) => r.id).join((en) => {
       const e = en.append('g').attr('class', 'r');
       e.append('path').attr('class', 'v');
-      e.append('circle').attr('class', 'end');
       e.append('path').attr('class', 'hit').on('click', (ev, r) => { ev.stopPropagation(); state.sel = r.id; show(routeHTML(r)); draw(); }).append('title');
       return e;
     });
     g.select('path.v').attr('d', (r) => r.dd).attr('class', (r) => `v rt m-${r.m}${r.decl ? ' decl' : ''}${r.w ? ' world' : ''}${state.sel === r.id ? ' sel' : ''}`);
-    g.select('circle.end').attr('cx', (r) => r.end[0]).attr('cy', (r) => r.end[1]).attr('r', 3.2 / k).attr('class', (r) => 'end m-' + r.m);
+    g.selectAll('circle.end').data((r) => r.ends.map((e) => ({ e, m: r.m }))).join('circle').attr('cx', (d) => d.e[0]).attr('cy', (d) => d.e[1]).attr('r', 3.2 / k).attr('class', (d) => 'end m-' + d.m);
     g.select('path.hit').attr('d', (r) => r.dd).select('title').text((r) => `${r.o} → ${r.d} · ${D.modes[r.m]}`);
 
     const inc = D.inc[period()] || [];
