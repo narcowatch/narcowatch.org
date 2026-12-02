@@ -2,16 +2,16 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.12.02",
-  "generado": "2026-12-02T11:35:27.779Z",
+  "generado": "2026-12-02T19:50:45.873Z",
   "cobertura": [
    "2024-03",
-   "2026-11"
+   "2026-12"
   ],
   "licencia": "CC-BY-4.0",
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "revisions",
-  "registros": 40
+  "registros": 41
  },
  "data": [
   {
@@ -188,6 +188,13 @@
    "tipo": "correccion",
    "nota_es": "Redacción en tono neutro antes de publicar (\"basado solo en resúmenes de prensa\").",
    "nota_en": "Wording made neutral before publication (\"based only on press summaries\")."
+  },
+  {
+   "registro": "NW-HND-2026-0003",
+   "fecha": "2026-12-02",
+   "tipo": "creacion",
+   "nota_es": "Registro incorporado al observatorio.",
+   "nota_en": "Record added to the observatory."
   },
   {
    "registro": "*",

@@ -733,5 +733,43 @@
   ],
   "operaciones_relacionadas": [],
   "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-HND-2026-0003",
+  "legacy_id": "R-a-20261202-3",
+  "titulo_es": "9 kg de cocaína por vía terrestre en Honduras",
+  "titulo_en": "9 kg of cocaine via land route in Honduras",
+  "fecha_evento": "2026-12",
+  "fecha_publicacion": "2026-12-02",
+  "fecha_actualizacion": "2026-12-02",
+  "pais": "Honduras",
+  "iso3": "HND",
+  "region": "Centroamérica",
+  "modalidad": "Terrestre",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": 9,
+  "unidad": "kg",
+  "destino": "Sin informar",
+  "resumen_es": "Las Fuerzas Armadas, con la DLCN, decomisan unos 9 kg de supuesta cocaína en Azacualpa (Santa Bárbara) el 1 de diciembre; un enfrentamiento deja un herido y una persona detenida. Basado solo en resúmenes de prensa; la nota no detalla la vía.",
+  "resumen_en": "The Armed Forces, with the DLCN, seize about 9 kg of suspected cocaine in Azacualpa (Santa Bárbara) on 1 December; a clash leaves one person injured and one detained. Based only on press summaries; the report does not specify the route.",
+  "instituciones": [
+   "ffaa-hn"
+  ],
+  "fuentes": [
+   "S-06e15cf008"
+  ],
+  "verificacion": "basado_en_resumen",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "Basado solo en resúmenes de prensa; no se pudo consultar la nota completa.",
+   "La fuente no informa el destino de la droga."
+  ],
+  "limitaciones_en": [
+   "Based only on press summaries; the full article could not be consulted.",
+   "The source does not report the drug's destination."
+  ],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
  }
 ]

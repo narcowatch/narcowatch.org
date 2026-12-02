@@ -2,10 +2,10 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.12.02",
-  "generado": "2026-12-02T11:35:27.779Z",
+  "generado": "2026-12-02T19:50:45.873Z",
   "cobertura": [
    "2024-03",
-   "2026-11"
+   "2026-12"
   ],
   "licencia": "CC-BY-4.0",
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
@@ -23,8 +23,8 @@
    "casos_sin_peso": 1
   },
   "Terrestre": {
-   "casos": 6,
-   "kg": 1389,
+   "casos": 7,
+   "kg": 1398,
    "casos_sin_peso": 1
   }
  }

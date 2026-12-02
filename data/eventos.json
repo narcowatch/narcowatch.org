@@ -280,5 +280,19 @@
   "fuente": "TNH / Fuerzas Armadas de Honduras",
   "url": "https://tnh.gob.hn/television/operativo-militar-deja-el-decomiso-de-10-kilos-de-supuesta-cocaina-en-choluteca",
   "agregado": "2026-12-02"
+ },
+ {
+  "id": "R-a-20261202-3",
+  "fecha": "2026-12",
+  "pais": "Honduras",
+  "pais_en": "Honduras",
+  "modalidad": "Terrestre",
+  "destino": "Sin informar",
+  "kg": 9,
+  "desc_es": "Las Fuerzas Armadas, con la DLCN, decomisan unos 9 kg de supuesta cocaína en Azacualpa (Santa Bárbara) el 1 de diciembre; un enfrentamiento deja un herido y una persona detenida. Basado solo en resúmenes de prensa; la nota no detalla la vía.",
+  "desc_en": "The Armed Forces, with the DLCN, seize about 9 kg of suspected cocaine in Azacualpa (Santa Bárbara) on 1 December; a clash leaves one person injured and one detained. Based only on press summaries; the report does not specify the route.",
+  "fuente": "Hondudiario / Fuerzas Armadas de Honduras",
+  "url": "https://www.hondudiario.com/2026/12/01/decomisan-nueve-kilos-de-supuesta-cocaina-valorados-en-l-3-millones-en-santa-barbara/",
+  "agregado": "2026-12-02"
  }
 ]

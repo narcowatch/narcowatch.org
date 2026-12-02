@@ -2,17 +2,17 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.12.02",
-  "generado": "2026-12-02T11:35:27.779Z",
+  "generado": "2026-12-02T19:50:45.873Z",
   "cobertura": [
    "2024-03",
-   "2026-11"
+   "2026-12"
   ],
   "licencia": "CC-BY-4.0",
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)"
  },
- "casos": 20,
- "kg": 33577,
+ "casos": 21,
+ "kg": 33586,
  "operaciones": 14,
  "operaciones_contadas_aparte": 9,
  "paises": 9

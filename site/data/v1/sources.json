@@ -2,16 +2,16 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.12.02",
-  "generado": "2026-12-02T11:35:27.779Z",
+  "generado": "2026-12-02T19:50:45.873Z",
   "cobertura": [
    "2024-03",
-   "2026-11"
+   "2026-12"
   ],
   "licencia": "CC-BY-4.0",
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "sources",
-  "registros": 274
+  "registros": 275
  },
  "data": [
   {
@@ -68,6 +68,14 @@
    "url": "https://www.state.gov/wp-content/uploads/2019/02/12872-Barbados-Maritime-Matters-Conter-Narcotics-6.25.1997.pdf",
    "dominio": "state.gov",
    "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-06e15cf008",
+   "nombre": "Hondudiario / Fuerzas Armadas de Honduras",
+   "url": "https://www.hondudiario.com/2026/12/01/decomisan-nueve-kilos-de-supuesta-cocaina-valorados-en-l-3-millones-en-santa-barbara/",
+   "dominio": "hondudiario.com",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {

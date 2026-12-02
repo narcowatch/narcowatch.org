@@ -181,5 +181,14 @@
   ],
   "fecha": "2026-11-27",
   "metodo": "revisión editorial de la fuente enlazada"
+ },
+ {
+  "registro": "NW-HND-2026-0003",
+  "estado": "basado_en_resumen",
+  "fuentes": [
+   "S-06e15cf008"
+  ],
+  "fecha": "2026-12-02",
+  "metodo": "revisión editorial de la fuente enlazada"
  }
 ]
