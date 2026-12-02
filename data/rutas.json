@@ -1058,5 +1058,56 @@
    ]
   ],
   "alta": "2026-12-02"
+ },
+ {
+  "id": "R37",
+  "o_es": "Aeropuerto Cheddi Jagan (Timehri, Guyana)",
+  "o_en": "Cheddi Jagan Airport (Timehri, Guyana)",
+  "d_es": "Ámsterdam (Países Bajos), en vuelo comercial",
+  "d_en": "Amsterdam (Netherlands), on a commercial flight",
+  "o_lat": 6.5,
+  "o_lon": -58.25,
+  "d_lat": 52.31,
+  "d_lon": 4.76,
+  "modalidad": "Aéreo",
+  "paises": [
+   "Guyana"
+  ],
+  "estado": {
+   "es": "Documentada",
+   "en": "Documented"
+  },
+  "desc_es": "En septiembre de 2025 la CANU interceptó en el aeropuerto unos 66,8 kg de cocaína en 53 paquetes, a punto de cargarse en un vuelo de KLM a Ámsterdam; un empleado de una empresa de servicios en tierra fue detenido y la investigación se amplió con socios internacionales",
+  "desc_en": "In September 2025 CANU intercepted some 66.8 kg of cocaine in 53 parcels at the airport, about to be loaded onto a KLM flight to Amsterdam; a ground-handling employee was detained and the investigation was widened with international partners",
+  "declive": false,
+  "fuente": "Demerara Waves",
+  "url": "https://demerarawaves.com/2025/10/09/probe-into-the-netherlands-bound-cocaine-at-cji-airport-widens/",
+  "anio_fuente": "2025",
+  "ambito": "regional",
+  "puntos": [
+   [
+    [
+     -58.25,
+     6.5
+    ],
+    [
+     -45,
+     22
+    ],
+    [
+     -25,
+     40
+    ],
+    [
+     -8,
+     50
+    ],
+    [
+     4.76,
+     52.31
+    ]
+   ]
+  ],
+  "alta": "2026-12-02"
  }
 ]
