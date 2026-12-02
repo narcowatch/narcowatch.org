@@ -41,7 +41,7 @@ const CNAME = Object.fromEntries(CTRY.map((c) => [c.nombre_es, c]));
 const REF = META.actualizado; // fecha de referencia de los periodos
 const TODAY = new Date().toISOString().slice(0, 10);
 const VERSION = REF.replace(/-/g, '.');
-const MODES = ['Aéreo', 'Marítimo', 'Terrestre'];
+const MODES = ['Aéreo', 'Marítimo', 'Fluvial', 'Terrestre'];
 
 // ---------- utilidades ----------
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -57,7 +57,7 @@ const priceOf = (dest) => (PRECIOS.precios.find((x) => x.region === dest) || {})
 const write = (rel, content) => { const f = path.join(OUT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, content); };
 const kgTxt = (L, r) => r.cantidad == null ? `<span class="nd">${S[L].not_published}</span>` : `<span class="num">${nf(L, r.cantidad)}&nbsp;${esc(r.unidad || 'kg')}</span>`;
 const modePill = (L, m) => `<span class="pill m-${esc(slugMode(m))}">${esc(S[L].modes[m] || m)}</span>`;
-const slugMode = (m) => ({ 'Aéreo': 'air', 'Marítimo': 'sea', 'Terrestre': 'land' })[m] || 'na';
+const slugMode = (m) => ({ 'Aéreo': 'air', 'Marítimo': 'sea', 'Fluvial': 'river', 'Terrestre': 'land' })[m] || 'na';
 const verifBadge = (L, v) => `<span class="badge v-${esc(v)}" title="${esc(S[L].verif_d[v] || '')}">${esc(S[L].verif[v] || v)}</span>`;
 const srcBadge = (L, t) => `<span class="badge s-${esc(t)}">${esc(S[L].src_types[t] || t)}</span>`;
 const extLink = (url, text) => /^https?:\/\//.test(url || '') ? `<a href="${esc(url)}" rel="noopener noreferrer" target="_blank">${esc(text)}</a>` : esc(text);
@@ -165,7 +165,7 @@ function mapSvg(L, opts = {}) {
   const land = GEO.features.map((f) => [f, gp(f)]).filter(([, d]) => d).map(([f, d]) => `<path d="${d}" class="land${hl && geoName[hl] === f.properties.name ? ' hl' : ''}"/>`).join('');
   let routes = '';
   if (opts.routes !== false) {
-    routes = RUTAS.filter((r) => !hl || r.paises.includes(CBY[hl]?.nombre_es)).map((x) => {
+    routes = RUTAS.filter((r) => r.ambito !== 'mundial' && (!hl || r.paises.includes(CBY[hl]?.nombre_es))).map((x) => {
       const a = proj([x.o_lon, x.o_lat]), b = proj([x.d_lon, x.d_lat]);
       const mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, dx = b[0] - a[0], dy = b[1] - a[1], k = x.modalidad === 'Aéreo' ? 0.22 : 0.12;
       return `<path class="rt m-${slugMode(x.modalidad)}${x.declive ? ' decl' : ''}" d="M${a[0].toFixed(1)},${a[1].toFixed(1)} Q${(mx - dy * k).toFixed(1)},${(my + dx * k).toFixed(1)} ${b[0].toFixed(1)},${b[1].toFixed(1)}"><title>${esc(`${loc(x, 'o', L)} → ${loc(x, 'd', L)} · ${S[L].modes[x.modalidad]} · ${S[L].trend[x.estado.es] || x.estado[L]}`)}</title></path>`;
@@ -315,6 +315,17 @@ function pageHome(L) {
     return `<div class="kpis" data-p="${p}"${p === 'all' ? '' : ' hidden'}>${k(T.k_kg, `${nf(L, kg.reduce((s, r) => s + r.cantidad, 0))}&nbsp;kg`, u(L, `/incidents/${q}`))}${k(T.k_cases, nf(L, inc.length), u(L, `/incidents/${q}`))}${k(T.k_ops, nf(L, ops.length), u(L, `/operations/${q}`))}${k(T.k_countries, nf(L, cs.size), u(L, '/countries/'))}${k(T.k_value, kg.length ? usdShort(L, val) : '—', u(L, '/analysis/#valor'))}</div>`;
   };
   const tableRows = (p) => { const by = {}; INC.filter((r) => r.cuenta_en_estadisticas && r.cantidad != null && inPeriod(r.fecha_evento, p)).forEach((r) => { by[r.iso3] = (by[r.iso3] || 0) + r.cantidad; }); return Object.entries(by).sort((a, b) => b[1] - a[1]).map(([i, kg]) => `<tr data-p="${p}"${p === 'all' ? '' : ' hidden'}><td><a href="${u(L, `/countries/${CBY[i].slug}/`)}">${esc(cByIso(L, i))}</a></td><td class="num">${nf(L, kg)} kg</td></tr>`).join(''); };
+  // datos del mapa interactivo (static/map.js); sin JavaScript queda el mapa fijo
+  const ROUTES_ALL = RUTAS.map((r) => ({ id: r.id, m: slugMode(r.modalidad), o: loc(r, 'o', L), d: loc(r, 'd', L), est: T.trend[r.estado.es] || r.estado[L], decl: !!r.declive, w: r.ambito === 'mundial',
+    desc: loc(r, 'desc', L), f: r.fuente, u: r.url, y: r.anio_fuente || '', a: [r.o_lon, r.o_lat], b: [r.d_lon, r.d_lat], pts: r.puntos || null, ps: r.paises }));
+  const incBy = (p) => { const by = {}; INC.filter((r) => r.cuenta_en_estadisticas && r.cantidad != null && inPeriod(r.fecha_evento, p)).forEach((r) => { const b = by[r.iso3] || (by[r.iso3] = { kg: 0, n: 0, m: {} }); b.kg += r.cantidad; b.n++; b.m[r.modalidad] = (b.m[r.modalidad] || 0) + r.cantidad; });
+    return Object.entries(by).filter(([i]) => CBY[i]?.centroide).map(([i, v]) => ({ iso3: i, kg: v.kg, n: v.n, m: Object.entries(v.m).map(([k, kg]) => [T.modes[k] || k, kg]) })); };
+  const mapData = { lang: L, base: BASE, geo: `${BASE}/static/countries-50m.json`, routes: ROUTES_ALL,
+    inc: Object.fromEntries(periods.map((p) => [p, incBy(p)])),
+    pistas: STATS.filter((s) => s.tipo === 'pistas_reporte' && s.lat != null).map((s) => ({ n: cByIso(L, s.iso3), z: loc(s, 'zona', L), v: s.valor, a: loc(s, 'accion', L), per: loc(s, 'periodo', L), y: s.fecha, narco: s.narco !== false, c: [s.lon, s.lat] })),
+    paises: CTRY.filter((c) => c.centroide).map((c) => ({ iso3: c.iso3, n: L === 'es' ? c.nombre_es : c.nombre_en, ne: c.nombre_es, slug: c.slug, c: c.centroide })),
+    modes: Object.fromEntries(MODES.map((m) => [slugMode(m), T.modes[m]])) };
+  const routeRows = ROUTES_ALL.map((r) => `<tr data-rid="${r.id}"><td>${modePill(L, MODES.find((m) => slugMode(m) === r.m))}</td><td>${esc(r.o)} → ${esc(r.d)}${r.w ? ` <span class="dim">(${esc(L === 'es' ? 'mundial' : 'global')})</span>` : ''}</td><td><span class="badge t-${slugTrend(RUTAS.find((x) => x.id === r.id).estado.es)}">${esc(r.est)}</span></td><td>${extLink(r.u, r.f)}${r.y ? ` <span class="dim">(${esc(r.y)})</span>` : ''}</td></tr>`).join('');
   const latest = latestItems(L).slice(0, 6).map((x) => latestLi(L, x)).join('');
   const ctry = CTRY.filter((c) => c.centroide).map((c) => { const n = INC.filter((r) => r.iso3 === c.iso3).length; return `<li><a href="${u(L, `/countries/${c.slug}/`)}"${ccol(c.iso3)}><b>${flag(c.iso3)}${esc(L === 'es' ? c.nombre_es : c.nombre_en)}</b><span>${n} ${esc(n === 1 ? (L === 'es' ? 'caso' : 'incident') : S[L].types.incident.toLowerCase())}</span></a></li>`; }).join('');
   const rep = REPS.filter((r) => r.tipo !== 'diario').sort((a, b) => b.fecha.localeCompare(a.fecha) || REP_ORDER.indexOf(a.tipo) - REP_ORDER.indexOf(b.tipo)).slice(0, 3).map((r) => `<li><span class="tag">${esc(T.rep_types[r.tipo])}</span> <a href="${u(L, `/reports/${r.id}/`)}">${esc(loc(r, 'titulo', L))}</a> <span class="dim">${esc(fmtDate(L, r.fecha))}</span></li>`).join('')
@@ -329,10 +340,12 @@ function pageHome(L) {
   ${periods.map(kpiSet).join('')}
   <p class="note">${esc(T.k_note)}</p>
 </section>
-<section class="sec" aria-labelledby="h-map"><h2 id="h-map">${esc(T.map_h)}</h2><p class="note">${esc(T.map_note)}</p>
-  <div class="map-wrap" tabindex="0" role="region" aria-label="${esc(S[L].map_h)}">${mapSvg(L, { periods, strips: false, id: 'home' })}</div><p class="map-hint">${esc(L === 'es' ? 'Desliza el mapa hacia los lados para verlo completo.' : 'Swipe the map sideways to see all of it.')}</p>
-  <div class="legend"><span><i class="lg bub"></i>${L === 'es' ? 'Cocaína incautada por país' : 'Cocaine seized by country'}</span><span><i class="lg m-air"></i>${esc(T.modes['Aéreo'])}</span><span><i class="lg m-sea"></i>${esc(T.modes['Marítimo'])}</span><span><i class="lg m-land"></i>${esc(T.modes['Terrestre'])}</span></div>
+<section class="sec" id="mapa" aria-labelledby="h-map"><h2 id="h-map">${esc(T.map_h)}</h2><p class="note">${esc(T.map_note)}</p>
+  <div class="map-wrap" id="home-map" tabindex="0" role="region" aria-label="${esc(S[L].map_h)}">${mapSvg(L, { periods, strips: false, id: 'home' })}</div><p class="map-hint">${esc(L === 'es' ? 'Desliza el mapa hacia los lados para verlo completo.' : 'Swipe the map sideways to see all of it.')}</p>
+  <div class="legend"><span><i class="lg bub"></i>${L === 'es' ? 'Cocaína incautada por país' : 'Cocaine seized by country'}</span><span><i class="lg m-air"></i>${esc(T.modes['Aéreo'])}</span><span><i class="lg m-sea"></i>${esc(T.modes['Marítimo'])}</span><span><i class="lg m-river"></i>${esc(T.modes['Fluvial'])}</span><span><i class="lg m-land"></i>${esc(T.modes['Terrestre'])}</span></div>
   <details class="alt"><summary>${esc(T.map_table)}</summary><div class="tbl"><table><thead><tr><th>${esc(T.col.country)}</th><th class="num">${esc(T.col.kg)}</th></tr></thead><tbody>${periods.map(tableRows).join('')}</tbody></table></div></details>
+  <details class="alt" id="map-routes"><summary>${esc(L === 'es' ? 'Ver las rutas del mapa como tabla' : 'View the map routes as a table')} <span class="dim" data-route-count>(${ROUTES_ALL.length})</span></summary><div class="tbl"><table><thead><tr><th>${esc(T.col.mode)}</th><th>${esc(L === 'es' ? 'Ruta' : 'Route')}</th><th>${esc(L === 'es' ? 'Estado' : 'Status')}</th><th>${esc(L === 'es' ? 'Fuente' : 'Source')}</th></tr></thead><tbody>${routeRows}</tbody></table></div></details>
+<script type="application/json" id="map-data">${JSON.stringify(mapData).replace(/</g, '\\u003c')}</script>
 </section>
 <div class="two">
 <section class="sec" aria-labelledby="h-latest"><h2 id="h-latest">${esc(T.latest_h)}</h2><ul class="latest">${latest}</ul><p><a class="more" href="${u(L, '/latest/')}">${esc(T.all_latest)} →</a></p></section>
@@ -342,7 +355,7 @@ function pageHome(L) {
 <section class="sec" aria-labelledby="h-rep"><h2 id="h-rep">${esc(T.reports_h)}</h2><ul class="plain">${rep}</ul></section>
 <section class="sec cta" aria-labelledby="h-data"><h2 id="h-data">${esc(T.data_h)}</h2><p>${esc(T.data_cta)}</p><p><a class="btn" href="${u(L, '/data/')}">${esc(T.go_data)}</a></p></section>
 </div>`;
-  return layout(L, { path: '/', section: '/', body, jsonld: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'NarcoWatch', url: SITE + '/', inLanguage: L } });
+  return layout(L, { path: '/', section: '/', body, scripts: `<script src="${BASE}/static/d3.min.js" defer></script><script src="${BASE}/static/topojson-client.min.js" defer></script><script src="${BASE}/static/map.js" defer></script>`, jsonld: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'NarcoWatch', url: SITE + '/', inLanguage: L } });
 }
 
 function filterForm(L, kinds, count) {
@@ -357,7 +370,7 @@ function filterForm(L, kinds, count) {
     hasta: `<label>${esc(T.f_to)}<input type="date" name="hasta" min="2020-01-01" max="${REF}"></label>`,
     pais: `<label>${esc(T.f_country)}<select name="pais">${opt(countries, (v) => cName(L, v))}</select></label>`,
     region: `<label>${esc(T.f_region)}<select name="region">${opt(regions, regLab)}</select></label>`,
-    modo: `<label>${esc(T.f_mode)}<select name="modo">${opt(['Aéreo', 'Marítimo', 'Terrestre', 'Sin precisar'], (v) => T.modes[v])}</select></label>`,
+    modo: `<label>${esc(T.f_mode)}<select name="modo">${opt(['Aéreo', 'Marítimo', 'Fluvial', 'Terrestre', 'Sin precisar'], (v) => T.modes[v])}</select></label>`,
     sustancia: `<label>${esc(T.f_substance)}<select name="sustancia">${opt(['cocaína'], (v) => T.substances[v])}</select></label>`,
     tipo: `<label>${esc(T.f_type)}<select name="tipo">${opt(['incautacion'], (v) => T.cat[v])}</select></label>`,
     inst: `<label>${esc(T.f_inst)}<select name="inst">${opt(insts, (v) => loc(ORG[v], 'nombre', L))}</select></label>`,
@@ -511,7 +524,7 @@ function pageModes(L) {
     const inc = counted.filter((r) => r.modalidad === m).sort((a, b) => (toDate(b.fecha_evento) || 0) - (toDate(a.fecha_evento) || 0));
     return `<section class="sec" id="${slugMode(m)}"><h2>${modePill(L, m)} ${esc(T.modes[m])}</h2>
 <p>${rows.find((r) => r.m === m).n} ${esc(T.types.incident.toLowerCase())} · ${nf(L, rows.find((r) => r.m === m).kg)} kg</p>
-<h3>${esc(T.m_routes)}</h3><ul>${rs.map((r) => `<li>${esc(loc(r, 'o', L))} → ${esc(loc(r, 'd', L))} <span class="badge t-${slugTrend(r.estado.es)}">${esc(T.trend[r.estado.es] || r.estado[L])}</span> <span class="dim">${esc(loc(r, 'desc', L))}.</span> ${extLink(r.url, r.fuente)}</li>`).join('')}</ul>
+<h3>${esc(T.m_routes)}</h3><ul>${rs.map((r) => `<li>${esc(loc(r, 'o', L))} → ${esc(loc(r, 'd', L))} <span class="badge t-${slugTrend(r.estado.es)}">${esc(T.trend[r.estado.es] || r.estado[L])}</span> <span class="dim">${esc(loc(r, 'desc', L))}.</span> ${extLink(r.url, r.fuente)}${r.anio_fuente ? ` <span class="dim">(${esc(r.anio_fuente)})</span>` : ''}</li>`).join('')}</ul>
 <h3>${esc(T.m_cases)}</h3><ul>${inc.slice(0, 6).map((r) => `<li><a href="${u(L, `/incidents/${r.id}/`)}">${esc(loc(r, 'titulo', L))}</a> <span class="dim">${esc(fmtDate(L, r.fecha_evento))}</span></li>`).join('')}</ul></section>`;
   }).join('');
   const body = `<h1 class="h1">${esc(T.modes_h)}</h1><p class="lead">${esc(T.modes_intro)}</p>${chart}${per}${stripsSection(L)}`;
@@ -535,7 +548,7 @@ ${chart}
 <h3>${esc(es ? 'Todos los reportes' : 'All reports')}</h3>
 <div class="tbl"><table><caption class="sr">${esc(es ? 'Reportes de pistas clandestinas' : 'Clandestine airstrip reports')}</caption><thead><tr><th scope="col">${esc(T.col.date)}</th><th scope="col">${esc(T.col.country)}</th><th scope="col">${esc(es ? 'Zona' : 'Area')}</th><th scope="col" class="num">${esc(es ? 'Pistas' : 'Airstrips')}</th><th scope="col">${esc(es ? 'Acción y periodo' : 'Action and period')}</th><th scope="col">${esc(es ? 'Motivo' : 'Reason')}</th><th scope="col">${esc(es ? 'Instituciones y notas' : 'Agencies and notes')}</th><th scope="col">${esc(T.col.source)}</th></tr></thead><tbody>${rows}</tbody></table></div></section>`;
 }
-const slugTrend = (s) => ({ 'En aumento': 'up', 'En declive': 'down', 'Activa': 'active', 'Indicios': 'signs' })[s] || 'na';
+const slugTrend = (s) => ({ 'En aumento': 'up', 'En declive': 'down', 'Activa': 'active', 'Indicios': 'signs', 'Documentada': 'doc', 'Documentada, sin fuente reciente': 'old' })[s] || 'na';
 
 function pageOperations(L) {
   const T = S[L];
@@ -855,7 +868,10 @@ function launchFiles(paths) {
 function main() {
   fs.rmSync(OUT, { recursive: true, force: true });
   fs.mkdirSync(path.join(OUT, 'static'), { recursive: true });
-  for (const f of ['platform.css', 'platform.js']) fs.copyFileSync(path.join(__dirname, f), path.join(OUT, 'static', f));
+  for (const f of ['platform.css', 'platform.js', 'map.js']) fs.copyFileSync(path.join(__dirname, f), path.join(OUT, 'static', f));
+  fs.copyFileSync(path.join(ROOT, 'assets', 'd3.v7.9.0.min.js'), path.join(OUT, 'static', 'd3.min.js'));
+  fs.copyFileSync(path.join(ROOT, 'assets', 'vendor', 'topojson-client-3.1.0.min.js'), path.join(OUT, 'static', 'topojson-client.min.js'));
+  fs.copyFileSync(path.join(ROOT, 'assets', 'geo', 'countries-50m.json'), path.join(OUT, 'static', 'countries-50m.json'));
   fs.copyFileSync(path.join(ROOT, 'assets', 'vendor', 'minisearch-7.1.0.js'), path.join(OUT, 'static', 'minisearch.js'));
   const info = writeData();
   const pdfDir = path.join(ROOT, 'db', 'pdf');

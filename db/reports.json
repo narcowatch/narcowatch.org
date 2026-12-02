@@ -85,6 +85,7 @@
    "por_via": {
     "Aéreo": 0,
     "Marítimo": 0,
+    "Fluvial": 0,
     "Terrestre": 1
    }
   },
@@ -120,6 +121,7 @@
    "por_via": {
     "Aéreo": 0,
     "Marítimo": 2,
+    "Fluvial": 0,
     "Terrestre": 2
    }
   },
@@ -156,6 +158,7 @@
    "por_via": {
     "Aéreo": 0,
     "Marítimo": 0,
+    "Fluvial": 0,
     "Terrestre": 2
    }
   },
@@ -191,6 +194,7 @@
    "por_via": {
     "Aéreo": 0,
     "Marítimo": 1,
+    "Fluvial": 0,
     "Terrestre": 0
    }
   },
@@ -203,6 +207,7 @@
    "por_via": {
     "Aéreo": 0,
     "Marítimo": 0,
+    "Fluvial": 0,
     "Terrestre": 0
    }
   },
@@ -239,6 +244,7 @@
    "por_via": {
     "Aéreo": 0,
     "Marítimo": 1,
+    "Fluvial": 0,
     "Terrestre": 0
    }
   },
@@ -253,6 +259,7 @@
    "por_via": {
     "Aéreo": 0,
     "Marítimo": 1,
+    "Fluvial": 0,
     "Terrestre": 0
    }
   },
@@ -293,6 +300,7 @@
    "por_via": {
     "Aéreo": 1,
     "Marítimo": 1,
+    "Fluvial": 0,
     "Terrestre": 0
    }
   },
@@ -308,6 +316,7 @@
    "por_via": {
     "Aéreo": 0,
     "Marítimo": 1,
+    "Fluvial": 0,
     "Terrestre": 0
    }
   },
@@ -347,6 +356,7 @@
    "por_via": {
     "Aéreo": 1,
     "Marítimo": 0,
+    "Fluvial": 0,
     "Terrestre": 0
    }
   },
@@ -363,6 +373,7 @@
    "por_via": {
     "Aéreo": 1,
     "Marítimo": 1,
+    "Fluvial": 0,
     "Terrestre": 0
    }
   },
@@ -400,6 +411,7 @@
    "por_via": {
     "Aéreo": 0,
     "Marítimo": 0,
+    "Fluvial": 0,
     "Terrestre": 0
    }
   },
@@ -414,6 +426,7 @@
    "por_via": {
     "Aéreo": 1,
     "Marítimo": 0,
+    "Fluvial": 0,
     "Terrestre": 0
    }
   },
@@ -452,6 +465,7 @@
    "por_via": {
     "Aéreo": 0,
     "Marítimo": 0,
+    "Fluvial": 0,
     "Terrestre": 0
    }
   },
@@ -468,6 +482,7 @@
    "por_via": {
     "Aéreo": 0,
     "Marítimo": 0,
+    "Fluvial": 0,
     "Terrestre": 0
    }
   },
@@ -504,6 +519,7 @@
    "por_via": {
     "Aéreo": 0,
     "Marítimo": 1,
+    "Fluvial": 0,
     "Terrestre": 0
    }
   },
@@ -521,6 +537,7 @@
    "por_via": {
     "Aéreo": 0,
     "Marítimo": 0,
+    "Fluvial": 0,
     "Terrestre": 0
    }
   },
@@ -556,6 +573,7 @@
    "por_via": {
     "Aéreo": 0,
     "Marítimo": 0,
+    "Fluvial": 0,
     "Terrestre": 0
    }
   },
@@ -568,6 +586,7 @@
    "por_via": {
     "Aéreo": 0,
     "Marítimo": 0,
+    "Fluvial": 0,
     "Terrestre": 0
    }
   },
@@ -607,6 +626,7 @@
    "por_via": {
     "Aéreo": 0,
     "Marítimo": 2,
+    "Fluvial": 0,
     "Terrestre": 4
    }
   },
@@ -621,6 +641,7 @@
    "por_via": {
     "Aéreo": 0,
     "Marítimo": 0,
+    "Fluvial": 0,
     "Terrestre": 0
    }
   },
@@ -665,6 +686,7 @@
    "por_via": {
     "Aéreo": 0,
     "Marítimo": 0,
+    "Fluvial": 0,
     "Terrestre": 1
    }
   },
@@ -683,6 +705,7 @@
    "por_via": {
     "Aéreo": 0,
     "Marítimo": 2,
+    "Fluvial": 0,
     "Terrestre": 4
    }
   },

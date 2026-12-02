@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.12.02",
-  "generado": "2026-12-02T19:54:18.894Z",
+  "generado": "2026-12-02T22:12:18.078Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -100,6 +100,7 @@
     "por_via": {
      "Aéreo": 0,
      "Marítimo": 0,
+     "Fluvial": 0,
      "Terrestre": 1
     }
    },
@@ -135,6 +136,7 @@
     "por_via": {
      "Aéreo": 0,
      "Marítimo": 2,
+     "Fluvial": 0,
      "Terrestre": 2
     }
    },
@@ -171,6 +173,7 @@
     "por_via": {
      "Aéreo": 0,
      "Marítimo": 0,
+     "Fluvial": 0,
      "Terrestre": 2
     }
    },
@@ -206,6 +209,7 @@
     "por_via": {
      "Aéreo": 0,
      "Marítimo": 1,
+     "Fluvial": 0,
      "Terrestre": 0
     }
    },
@@ -218,6 +222,7 @@
     "por_via": {
      "Aéreo": 0,
      "Marítimo": 0,
+     "Fluvial": 0,
      "Terrestre": 0
     }
    },
@@ -254,6 +259,7 @@
     "por_via": {
      "Aéreo": 0,
      "Marítimo": 1,
+     "Fluvial": 0,
      "Terrestre": 0
     }
    },
@@ -268,6 +274,7 @@
     "por_via": {
      "Aéreo": 0,
      "Marítimo": 1,
+     "Fluvial": 0,
      "Terrestre": 0
     }
    },
@@ -308,6 +315,7 @@
     "por_via": {
      "Aéreo": 1,
      "Marítimo": 1,
+     "Fluvial": 0,
      "Terrestre": 0
     }
    },
@@ -323,6 +331,7 @@
     "por_via": {
      "Aéreo": 0,
      "Marítimo": 1,
+     "Fluvial": 0,
      "Terrestre": 0
     }
    },
@@ -362,6 +371,7 @@
     "por_via": {
      "Aéreo": 1,
      "Marítimo": 0,
+     "Fluvial": 0,
      "Terrestre": 0
     }
    },
@@ -378,6 +388,7 @@
     "por_via": {
      "Aéreo": 1,
      "Marítimo": 1,
+     "Fluvial": 0,
      "Terrestre": 0
     }
    },
@@ -415,6 +426,7 @@
     "por_via": {
      "Aéreo": 0,
      "Marítimo": 0,
+     "Fluvial": 0,
      "Terrestre": 0
     }
    },
@@ -429,6 +441,7 @@
     "por_via": {
      "Aéreo": 1,
      "Marítimo": 0,
+     "Fluvial": 0,
      "Terrestre": 0
     }
    },
@@ -467,6 +480,7 @@
     "por_via": {
      "Aéreo": 0,
      "Marítimo": 0,
+     "Fluvial": 0,
      "Terrestre": 0
     }
    },
@@ -483,6 +497,7 @@
     "por_via": {
      "Aéreo": 0,
      "Marítimo": 0,
+     "Fluvial": 0,
      "Terrestre": 0
     }
    },
@@ -519,6 +534,7 @@
     "por_via": {
      "Aéreo": 0,
      "Marítimo": 1,
+     "Fluvial": 0,
      "Terrestre": 0
     }
    },
@@ -536,6 +552,7 @@
     "por_via": {
      "Aéreo": 0,
      "Marítimo": 0,
+     "Fluvial": 0,
      "Terrestre": 0
     }
    },
@@ -571,6 +588,7 @@
     "por_via": {
      "Aéreo": 0,
      "Marítimo": 0,
+     "Fluvial": 0,
      "Terrestre": 0
     }
    },
@@ -583,6 +601,7 @@
     "por_via": {
      "Aéreo": 0,
      "Marítimo": 0,
+     "Fluvial": 0,
      "Terrestre": 0
     }
    },
@@ -622,6 +641,7 @@
     "por_via": {
      "Aéreo": 0,
      "Marítimo": 2,
+     "Fluvial": 0,
      "Terrestre": 4
     }
    },
@@ -636,6 +656,7 @@
     "por_via": {
      "Aéreo": 0,
      "Marítimo": 0,
+     "Fluvial": 0,
      "Terrestre": 0
     }
    },
@@ -680,6 +701,7 @@
     "por_via": {
      "Aéreo": 0,
      "Marítimo": 0,
+     "Fluvial": 0,
      "Terrestre": 1
     }
    },
@@ -698,6 +720,7 @@
     "por_via": {
      "Aéreo": 0,
      "Marítimo": 2,
+     "Fluvial": 0,
      "Terrestre": 4
     }
    },

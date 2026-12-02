@@ -1,7 +1,7 @@
 {
  "nombre": "NarcoWatch",
  "version": "2026.12.02",
- "generado": "2026-12-02T19:54:18.894Z",
+ "generado": "2026-12-02T22:12:18.078Z",
  "cobertura": [
   "2024-03",
   "2026-12"
@@ -92,7 +92,7 @@
    "path": "routes.csv",
    "format": "csv",
    "encoding": "utf-8",
-   "registros": 19
+   "registros": 36
   }
  ]
 }

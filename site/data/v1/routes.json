@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.12.02",
-  "generado": "2026-12-02T19:54:18.894Z",
+  "generado": "2026-12-02T22:12:18.078Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "routes",
-  "registros": 19
+  "registros": 36
  },
  "data": [
   {
@@ -492,6 +492,541 @@
    "declive": false,
    "fuente": "GI-TOC",
    "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Gabriel-Funari-Brazilian-Amazon-New-trafficking-corridors-and-expanding-criminal-control-GI-TOC-September-2026-1.pdf"
+  },
+  {
+   "id": "R20",
+   "o_es": "Catatumbo (Norte de Santander, Colombia)",
+   "o_en": "Catatumbo (Norte de Santander, Colombia)",
+   "d_es": "Zulia (Venezuela)",
+   "d_en": "Zulia (Venezuela)",
+   "o_lat": 8.6,
+   "o_lon": -73.1,
+   "d_lat": 10.2,
+   "d_lon": -71.9,
+   "modalidad": "Terrestre",
+   "paises": [
+    "Colombia",
+    "Venezuela"
+   ],
+   "estado": {
+    "es": "Documentada",
+    "en": "Documented"
+   },
+   "desc_es": "Corredor de cocaína entre el Catatumbo y Zulia, uno de los flujos más continuos del mundo según la fuente; la ofensiva del ELN dejó 117 muertos entre enero y mayo de 2025",
+   "desc_en": "Cocaine corridor between Catatumbo and Zulia, one of the most continuous flows in the world according to the source; the ELN offensive left 117 dead between January and May 2025",
+   "declive": false,
+   "fuente": "InSight Crime",
+   "url": "https://insightcrime.org/es/investigaciones/guerras-fronterizas-eln-toma-catatumbo/",
+   "anio_fuente": "2025",
+   "ambito": "regional",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "R21",
+   "o_es": "Arauca y llanos orientales (Colombia)",
+   "o_en": "Arauca and the eastern plains (Colombia)",
+   "d_es": "Apure (Venezuela)",
+   "d_en": "Apure (Venezuela)",
+   "o_lat": 6.6,
+   "o_lon": -71.2,
+   "d_lat": 7.4,
+   "d_lon": -68.6,
+   "modalidad": "Terrestre",
+   "paises": [
+    "Colombia",
+    "Venezuela"
+   ],
+   "estado": {
+    "es": "Documentada, sin fuente reciente",
+    "en": "Documented, no recent source"
+   },
+   "desc_es": "Eje por los llanos orientales hacia Apure, punto de partida de narcovuelos",
+   "desc_en": "Axis across the eastern plains into Apure, a departure point for drug flights",
+   "declive": false,
+   "fuente": "InSight Crime",
+   "url": "https://insightcrime.org/investigations/venezuela-eln-love-hate-relationship-drug-trafficking/",
+   "anio_fuente": null,
+   "ambito": "regional",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "R22",
+   "o_es": "Urabá (Colombia)",
+   "o_en": "Urabá (Colombia)",
+   "d_es": "Colón y ciudad de Panamá",
+   "d_en": "Colón and Panama City",
+   "o_lat": 8.1,
+   "o_lon": -76.7,
+   "d_lat": 9.4,
+   "d_lon": -79.6,
+   "modalidad": "Marítimo",
+   "paises": [
+    "Colombia",
+    "Panamá"
+   ],
+   "estado": {
+    "es": "Documentada, sin fuente reciente",
+    "en": "Documented, no recent source"
+   },
+   "desc_es": "Lanchas rápidas del Clan del Golfo con cargamentos recibidos por socios panameños",
+   "desc_en": "Gulf Clan go-fast boats with loads received by Panamanian partners",
+   "declive": false,
+   "fuente": "InSight Crime",
+   "url": "https://insightcrime.org/news/raids-uncover-urabenos-grasp-spread-panama/",
+   "anio_fuente": null,
+   "ambito": "regional",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "R23",
+   "o_es": "Acandí y Unguía (Chocó, Colombia)",
+   "o_en": "Acandí and Unguía (Chocó, Colombia)",
+   "d_es": "Darién (Panamá)",
+   "d_en": "Darién (Panama)",
+   "o_lat": 8.3,
+   "o_lon": -77.1,
+   "d_lat": 8,
+   "d_lon": -77.9,
+   "modalidad": "Terrestre",
+   "paises": [
+    "Colombia",
+    "Panamá"
+   ],
+   "estado": {
+    "es": "Documentada, sin fuente reciente",
+    "en": "Documented, no recent source"
+   },
+   "desc_es": "Rutas terrestres por el Darién controladas por el Clan del Golfo, separadas de las rutas migratorias",
+   "desc_en": "Land routes through the Darién controlled by the Gulf Clan, kept apart from migration routes",
+   "declive": false,
+   "fuente": "InSight Crime",
+   "url": "https://insightcrime.org/news/colombia-agc-squeezes-profits-control-key-migration-choke-point/",
+   "anio_fuente": null,
+   "ambito": "regional",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "R24",
+   "o_es": "Tumaco (Nariño, Colombia)",
+   "o_en": "Tumaco (Nariño, Colombia)",
+   "d_es": "Centroamérica y México",
+   "d_en": "Central America and Mexico",
+   "o_lat": 1.8,
+   "o_lon": -78.8,
+   "d_lat": 14.6,
+   "d_lon": -92.5,
+   "modalidad": "Marítimo",
+   "paises": [
+    "Colombia",
+    "México"
+   ],
+   "estado": {
+    "es": "Documentada, sin fuente reciente",
+    "en": "Documented, no recent source"
+   },
+   "desc_es": "Lanchas y semisumergibles por el Pacífico; uno incautado llevaba más de una tonelada para el Cártel de Jalisco, vínculo aún no probado",
+   "desc_en": "Go-fast boats and semi-submersibles along the Pacific; one seized vessel carried over a tonne for the Jalisco Cartel, a link not yet proven",
+   "declive": false,
+   "fuente": "InSight Crime",
+   "url": "https://insightcrime.org/es/noticias/vinculos-colombia-mexico-cocaina-semisumergible/",
+   "anio_fuente": null,
+   "ambito": "regional",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "R25",
+   "o_es": "Nariño y Putumayo (Colombia)",
+   "o_en": "Nariño and Putumayo (Colombia)",
+   "d_es": "Ecuador (costa del Pacífico y Guayaquil)",
+   "d_en": "Ecuador (Pacific coast and Guayaquil)",
+   "o_lat": 1.1,
+   "o_lon": -77.4,
+   "d_lat": -2.1,
+   "d_lon": -79.9,
+   "modalidad": "Terrestre",
+   "paises": [
+    "Colombia",
+    "Ecuador"
+   ],
+   "estado": {
+    "es": "Documentada",
+    "en": "Documented"
+   },
+   "desc_es": "La cocaína de Nariño entra por la ruta del Pacífico y la de Putumayo por Sucumbíos; los puertos de Guayaquil son las salidas más eficientes de la región para grandes cargamentos",
+   "desc_en": "Cocaine from Nariño enters via the Pacific route and from Putumayo via Sucumbíos; the ports of Guayaquil are the region’s most efficient exits for bulk shipments",
+   "declive": false,
+   "fuente": "International Crisis Group",
+   "url": "https://www.crisisgroup.org/sites/default/files/2025-11/109-ecuador-organised-crime%20%281%29_0.pdf",
+   "anio_fuente": "2025",
+   "ambito": "regional",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "R26",
+   "o_es": "Triple frontera (Leticia y Tabatinga)",
+   "o_en": "Tri-border area (Leticia and Tabatinga)",
+   "d_es": "Manaos (Brasil), por el río Amazonas",
+   "d_en": "Manaus (Brazil), along the Amazon River",
+   "o_lat": -4.2,
+   "o_lon": -69.95,
+   "d_lat": -3.1,
+   "d_lon": -60,
+   "modalidad": "Fluvial",
+   "paises": [
+    "Colombia",
+    "Perú",
+    "Brasil"
+   ],
+   "estado": {
+    "es": "Documentada, sin fuente reciente",
+    "en": "Documented, no recent source"
+   },
+   "desc_es": "La cocaína de Perú y Colombia baja por el Amazonas y sus afluentes hacia Brasil",
+   "desc_en": "Cocaine from Peru and Colombia travels down the Amazon and its tributaries into Brazil",
+   "declive": false,
+   "fuente": "InSight Crime",
+   "url": "https://insightcrime.org/investigations/expanding-drug-trafficking-peru-colombia-brazil-border/",
+   "anio_fuente": null,
+   "ambito": "regional",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "R27",
+   "o_es": "Vaupés (Colombia)",
+   "o_en": "Vaupés (Colombia)",
+   "d_es": "Manaos (Brasil), por los ríos Vaupés y Negro",
+   "d_en": "Manaus (Brazil), via the Vaupés and Negro rivers",
+   "o_lat": 1.2,
+   "o_lon": -70.2,
+   "d_lat": -3.1,
+   "d_lon": -60,
+   "modalidad": "Fluvial",
+   "paises": [
+    "Colombia",
+    "Brasil"
+   ],
+   "estado": {
+    "es": "Documentada, sin fuente reciente",
+    "en": "Documented, no recent source"
+   },
+   "desc_es": "Cruce en lancha hacia Brasil; desde Manaos se distribuye en el país o sigue a la exportación",
+   "desc_en": "Boat crossing into Brazil; from Manaus it is sold domestically or moved on for export",
+   "declive": false,
+   "fuente": "Diálogo Américas",
+   "url": "https://dialogo-americas.com/articles/amazon-brazilian-criminal-groups-and-farc-dissidents-join-forces-for-cocaine-trafficking/",
+   "anio_fuente": null,
+   "ambito": "regional",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "R28",
+   "o_es": "Manaos (Brasil)",
+   "o_en": "Manaus (Brazil)",
+   "d_es": "Puerto de Barcarena (Pará), para exportar",
+   "d_en": "Port of Barcarena (Pará), for export",
+   "o_lat": -3.1,
+   "o_lon": -60,
+   "d_lat": -1.5,
+   "d_lon": -48.6,
+   "modalidad": "Fluvial",
+   "paises": [
+    "Brasil"
+   ],
+   "estado": {
+    "es": "Documentada, sin fuente reciente",
+    "en": "Documented, no recent source"
+   },
+   "desc_es": "Tramo por el Amazonas hasta el puerto de Barcarena",
+   "desc_en": "Stretch along the Amazon to the port of Barcarena",
+   "declive": false,
+   "fuente": "Diálogo Américas",
+   "url": "https://dialogo-americas.com/articles/amazon-brazilian-criminal-groups-and-farc-dissidents-join-forces-for-cocaine-trafficking/",
+   "anio_fuente": null,
+   "ambito": "regional",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "R29",
+   "o_es": "Amazonía brasileña",
+   "o_en": "Brazilian Amazon",
+   "d_es": "Amapá y Guayana Francesa, rumbo a Europa",
+   "d_en": "Amapá and French Guiana, bound for Europe",
+   "o_lat": -3.1,
+   "o_lon": -60,
+   "d_lat": 0,
+   "d_lon": -51.1,
+   "modalidad": "Fluvial",
+   "paises": [
+    "Brasil",
+    "Guayana Francesa"
+   ],
+   "estado": {
+    "es": "Documentada",
+    "en": "Documented"
+   },
+   "desc_es": "Parte de los envíos se desvía hacia Amapá y la Guayana Francesa en vez de seguir el curso habitual del Amazonas; los barcos pesqueros son el principal medio hacia Europa",
+   "desc_en": "Some shipments are diverted towards Amapá and French Guiana instead of following the usual Amazon course; fishing boats are the main means of reaching Europe",
+   "declive": false,
+   "fuente": "GI-TOC",
+   "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Gabriel-Funari-Brazilian-Amazon-New-trafficking-corridors-and-expanding-criminal-control-GI-TOC-September-2026-1.pdf",
+   "anio_fuente": "2026",
+   "ambito": "regional",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "R30",
+   "o_es": "VRAEM (Perú)",
+   "o_en": "VRAEM (Peru)",
+   "d_es": "Bolivia",
+   "d_en": "Bolivia",
+   "o_lat": -12.6,
+   "o_lon": -73.9,
+   "d_lat": -14.8,
+   "d_lon": -65,
+   "modalidad": "Aéreo",
+   "paises": [
+    "Perú",
+    "Bolivia"
+   ],
+   "estado": {
+    "es": "Documentada",
+    "en": "Documented"
+   },
+   "desc_es": "Según inteligencia peruana citada por la prensa, unas 36 avionetas bolivianas al mes entran al VRAEM a cargar cocaína; la Fuerza Aérea del Perú registró la primera en marzo de 2025. Cifras no oficiales",
+   "desc_en": "According to Peruvian intelligence cited by the press, some 36 Bolivian light aircraft a month enter the VRAEM to load cocaine; the Peruvian Air Force recorded the first in March 2025. Unofficial figures",
+   "declive": false,
+   "fuente": "Diario UNO (Perú)",
+   "url": "https://diariouno.pe/2025/11/13/narcoavionetas-bolivianas-invaden-el-vraem-432-vuelos-anuales-transportan-172-toneladas-de-cocaina/",
+   "anio_fuente": "2025",
+   "ambito": "regional",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "R31",
+   "o_es": "Bolivia (Beni y Santa Cruz)",
+   "o_en": "Bolivia (Beni and Santa Cruz)",
+   "d_es": "Brasil (Mato Grosso y Pará)",
+   "d_en": "Brazil (Mato Grosso and Pará)",
+   "o_lat": -15.5,
+   "o_lon": -63.5,
+   "d_lat": -14.6,
+   "d_lon": -56.1,
+   "modalidad": "Aéreo",
+   "paises": [
+    "Bolivia",
+    "Brasil"
+   ],
+   "estado": {
+    "es": "Documentada",
+    "en": "Documented"
+   },
+   "desc_es": "Avionetas con cargas de 500 kg a 1 t interceptadas en Brasil en 2025 y 2026; en junio de 2026 la Policía Federal desarticuló una red con la Operación Mállku",
+   "desc_en": "Light aircraft carrying 500 kg to 1 t intercepted in Brazil in 2025 and 2026; in June 2026 the Federal Police dismantled a network in Operation Mállku",
+   "declive": false,
+   "fuente": "eju.tv / Policía Federal de Brasil",
+   "url": "https://eju.tv/2026/06/brasil-desarticula-red-que-ingresaba-cocaina-desde-bolivia-en-avionetas/",
+   "anio_fuente": "2026",
+   "ambito": "regional",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "R32",
+   "o_es": "Bolivia",
+   "o_en": "Bolivia",
+   "d_es": "Frontera Paraguay–Brasil (río Apa)",
+   "d_en": "Paraguay–Brazil border (Apa River)",
+   "o_lat": -19.5,
+   "o_lon": -62.5,
+   "d_lat": -22.1,
+   "d_lon": -57,
+   "modalidad": "Aéreo",
+   "paises": [
+    "Bolivia",
+    "Paraguay",
+    "Brasil"
+   ],
+   "estado": {
+    "es": "Documentada",
+    "en": "Documented"
+   },
+   "desc_es": "En octubre de 2026 la Fuerza Aérea Paraguaya detectó una avioneta boliviana con unos 477 kg, que siguió hasta una pista rural en Brasil",
+   "desc_en": "In October 2026 the Paraguayan Air Force detected a Bolivian light aircraft carrying some 477 kg, which flew on to a rural airstrip in Brazil",
+   "declive": false,
+   "fuente": "La Patria (Bolivia)",
+   "url": "https://lapatria.bo/actualidad/seguridad/avioneta-boliviana-interceptada-kilos-cocaina/",
+   "anio_fuente": "2026",
+   "ambito": "regional",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "R33",
+   "o_es": "Bolivia",
+   "o_en": "Bolivia",
+   "d_es": "Paraguay",
+   "d_en": "Paraguay",
+   "o_lat": -18.5,
+   "o_lon": -63.2,
+   "d_lat": -23,
+   "d_lon": -58.5,
+   "modalidad": "Terrestre",
+   "paises": [
+    "Bolivia",
+    "Paraguay"
+   ],
+   "estado": {
+    "es": "Documentada, sin fuente reciente",
+    "en": "Documented, no recent source"
+   },
+   "desc_es": "Entrada por tierra a Paraguay, eslabón hacia Brasil y los puertos del Atlántico",
+   "desc_en": "Overland entry into Paraguay, a link towards Brazil and the Atlantic ports",
+   "declive": false,
+   "fuente": "InSight Crime",
+   "url": "https://insightcrime.org/news/paraguay-shown-as-key-link-in-bolivia-europe-cocaine-route/",
+   "anio_fuente": null,
+   "ambito": "regional",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "R34",
+   "o_es": "Paraguay (frontera de Ponta Porã)",
+   "o_en": "Paraguay (Ponta Porã border)",
+   "d_es": "Puertos de Santos y Paranaguá (Brasil)",
+   "d_en": "Ports of Santos and Paranaguá (Brazil)",
+   "o_lat": -22.5,
+   "o_lon": -55.7,
+   "d_lat": -23.95,
+   "d_lon": -46.3,
+   "modalidad": "Terrestre",
+   "paises": [
+    "Paraguay",
+    "Brasil"
+   ],
+   "estado": {
+    "es": "Documentada",
+    "en": "Documented"
+   },
+   "desc_es": "Según la DEA, citada por la prensa paraguaya, un traficante ligado a la mafia italiana compra cocaína en Perú, Paraguay y Brasil y contrata al PCC para llevarla a Santos",
+   "desc_en": "According to the DEA, cited by the Paraguayan press, a trafficker linked to the Italian mafia buys cocaine in Peru, Paraguay and Brazil and hires the PCC to take it to Santos",
+   "declive": false,
+   "fuente": "Última Hora (Paraguay)",
+   "url": "https://www.ultimahora.com/dea-detras-negocios-conjuntos-pcc-y-mafia-italiana-paraguay-n3001739",
+   "anio_fuente": "2026",
+   "ambito": "regional",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "R35",
+   "o_es": "Ecuador (Guayaquil)",
+   "o_en": "Ecuador (Guayaquil)",
+   "d_es": "Puertos de Europa (Bélgica, Países Bajos, Alemania, España)",
+   "d_en": "European ports (Belgium, Netherlands, Germany, Spain)",
+   "o_lat": -2.2,
+   "o_lon": -79.9,
+   "d_lat": 51.2,
+   "d_lon": 4.4,
+   "modalidad": "Marítimo",
+   "paises": [
+    "Ecuador"
+   ],
+   "estado": {
+    "es": "Documentada",
+    "en": "Documented"
+   },
+   "desc_es": "Una red con base en Guayaquil enviaba cocaína a puertos de Bélgica, Alemania, Países Bajos y España",
+   "desc_en": "A Guayaquil-based network shipped cocaine to ports in Belgium, Germany, the Netherlands and Spain",
+   "declive": false,
+   "fuente": "Europol",
+   "url": "https://europol.europa.eu/media-press/newsroom/news/large-cocaine-bust-in-ecuador-36-arrested-after-73-tonnes-of-drugs-seized",
+   "anio_fuente": null,
+   "ambito": "mundial",
+   "puntos": [
+    [
+     [
+      -79.9,
+      -2.2
+     ],
+     [
+      -80.6,
+      4
+     ],
+     [
+      -79.6,
+      9.3
+     ],
+     [
+      -74,
+      15
+     ],
+     [
+      -62,
+      21
+     ],
+     [
+      -40,
+      34
+     ],
+     [
+      -14,
+      45
+     ],
+     [
+      4.4,
+      51.2
+     ]
+    ]
+   ],
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "R36",
+   "o_es": "Brasil (Santos y Paranaguá)",
+   "o_en": "Brazil (Santos and Paranaguá)",
+   "d_es": "Europa",
+   "d_en": "Europe",
+   "o_lat": -24,
+   "o_lon": -46.3,
+   "d_lat": 36.5,
+   "d_lon": -6.3,
+   "modalidad": "Marítimo",
+   "paises": [
+    "Brasil"
+   ],
+   "estado": {
+    "es": "Documentada",
+    "en": "Documented"
+   },
+   "desc_es": "Las incautaciones en Santos bajaron a 7,4 t en 2025; el PCC sigue enviando a Europa y los cargamentos grandes aparecen en Paranaguá, Salvador y Montevideo",
+   "desc_en": "Seizures in Santos fell to 7.4 t in 2025; the PCC still ships to Europe and large loads are turning up in Paranaguá, Salvador and Montevideo",
+   "declive": false,
+   "fuente": "InSight Crime",
+   "url": "https://insightcrime.org/news/brazil-biggest-port-winning-fight-against-traffickers/",
+   "anio_fuente": "2026",
+   "ambito": "mundial",
+   "puntos": [
+    [
+     [
+      -46.3,
+      -24
+     ],
+     [
+      -34,
+      -9
+     ],
+     [
+      -24,
+      11
+     ],
+     [
+      -14,
+      32
+     ],
+     [
+      -6.3,
+      36.5
+     ]
+    ]
+   ],
+   "alta": "2026-12-02"
   }
  ]
 }

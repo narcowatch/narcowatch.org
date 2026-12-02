@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.12.02",
-  "generado": "2026-12-02T19:54:18.894Z",
+  "generado": "2026-12-02T22:12:18.078Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -115,8 +115,8 @@
    "conjunto": "incidents",
    "variable": "modalidad",
    "tipo": "categoría",
-   "descripcion_es": "Vía de transporte: Aéreo, Marítimo o Terrestre.",
-   "descripcion_en": "Transport route: Air (Aéreo), Maritime (Marítimo) or Land (Terrestre)."
+   "descripcion_es": "Vía de transporte: Aéreo, Marítimo, Fluvial o Terrestre.",
+   "descripcion_en": "Transport route: Air (Aéreo), Maritime (Marítimo), River (Fluvial) or Land (Terrestre)."
   },
   {
    "conjunto": "incidents",
@@ -262,8 +262,8 @@
    "conjunto": "operations",
    "variable": "modalidad",
    "tipo": "categoría",
-   "descripcion_es": "Aéreo, Marítimo, Terrestre o Sin precisar.",
-   "descripcion_en": "Air, Maritime, Land or Unspecified (Sin precisar)."
+   "descripcion_es": "Aéreo, Marítimo, Fluvial, Terrestre o Sin precisar.",
+   "descripcion_en": "Air, Maritime, River (Fluvial), Land or Unspecified (Sin precisar)."
   },
   {
    "conjunto": "operations",
@@ -542,8 +542,8 @@
    "conjunto": "routes",
    "variable": "estado",
    "tipo": "objeto",
-   "descripcion_es": "Tendencia según la fuente: En aumento, Activa, En declive, Indicios.",
-   "descripcion_en": "Trend per source: rising, active, declining, signs."
+   "descripcion_es": "Tendencia según la fuente: En aumento, Activa, En declive, Indicios; o Documentada cuando la fuente describe la ruta sin indicar tendencia.",
+   "descripcion_en": "Trend per source: rising, active, declining, signs; or documented when the source describes the route without a trend."
   },
   {
    "conjunto": "routes",
@@ -551,6 +551,34 @@
    "tipo": "lista",
    "descripcion_es": "Países que toca la ruta.",
    "descripcion_en": "Countries the route touches."
+  },
+  {
+   "conjunto": "routes",
+   "variable": "anio_fuente",
+   "tipo": "texto",
+   "descripcion_es": "Año de la fuente más reciente; vacío si no hay fuente reciente.",
+   "descripcion_en": "Year of the most recent source; empty if there is no recent source."
+  },
+  {
+   "conjunto": "routes",
+   "variable": "ambito",
+   "tipo": "categoría",
+   "descripcion_es": "regional o mundial (rutas generales hacia otros continentes).",
+   "descripcion_en": "regional or mundial (general routes to other continents)."
+  },
+  {
+   "conjunto": "routes",
+   "variable": "puntos",
+   "tipo": "lista",
+   "descripcion_es": "Solo en rutas mundiales: puntos intermedios [lon, lat] del trazado esquemático.",
+   "descripcion_en": "Global routes only: intermediate [lon, lat] points of the schematic path."
+  },
+  {
+   "conjunto": "routes",
+   "variable": "alta",
+   "tipo": "fecha",
+   "descripcion_es": "Fecha en que se agregó la ruta.",
+   "descripcion_en": "Date the route was added."
   },
   {
    "conjunto": "reports",

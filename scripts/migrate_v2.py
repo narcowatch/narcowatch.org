@@ -205,8 +205,8 @@ TITLES = {
     'R-wuffb0ohqww2crkugm19': ('100 kg en un control de carretera en La Cruz, Costa Rica', '100 kg at a road checkpoint in La Cruz, Costa Rica'),
     'R-xnw25u3zjluxfdy4zrg8': ('550 kg en dos operativos marítimos en Costa Rica', '550 kg in two maritime operations in Costa Rica'),
 }
-MODE_ES = {'Aéreo': 'vía aérea', 'Marítimo': 'vía marítima', 'Terrestre': 'vía terrestre'}
-MODE_EN = {'Aéreo': 'air route', 'Marítimo': 'maritime route', 'Terrestre': 'land route'}
+MODE_ES = {'Aéreo': 'vía aérea', 'Marítimo': 'vía marítima', 'Fluvial': 'vía fluvial', 'Terrestre': 'vía terrestre'}
+MODE_EN = {'Aéreo': 'air route', 'Marítimo': 'maritime route', 'Fluvial': 'river route', 'Terrestre': 'land route'}
 
 
 def auto_title(e):
@@ -305,7 +305,7 @@ def _kpis(inc, ops):
     c = [r for r in inc if r['cuenta_en_estadisticas']]
     return {'casos': len(c), 'kg': sum(r['cantidad'] or 0 for r in c), 'casos_sin_peso': len([r for r in c if r['cantidad'] is None]),
             'operaciones': len(ops), 'paises': sorted({r['iso3'] for r in c} | {i for o in ops for i in o['iso3']}),
-            'por_via': {m: len([r for r in c if r['modalidad'] == m]) for m in ('Aéreo', 'Marítimo', 'Terrestre')}}
+            'por_via': {m: len([r for r in c if r['modalidad'] == m]) for m in ('Aéreo', 'Marítimo', 'Fluvial', 'Terrestre')}}
 
 
 def _fmt(n, L):
