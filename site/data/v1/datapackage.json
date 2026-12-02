@@ -1,7 +1,7 @@
 {
  "nombre": "NarcoWatch",
  "version": "2026.12.02",
- "generado": "2026-12-02T19:50:45.873Z",
+ "generado": "2026-12-02T19:54:18.894Z",
  "cobertura": [
   "2024-03",
   "2026-12"
@@ -71,14 +71,14 @@
    "path": "revisions.csv",
    "format": "csv",
    "encoding": "utf-8",
-   "registros": 41
+   "registros": 43
   },
   {
    "name": "corrections",
    "path": "corrections.csv",
    "format": "csv",
    "encoding": "utf-8",
-   "registros": 0
+   "registros": 2
   },
   {
    "name": "agreements",

@@ -742,7 +742,7 @@ function corrTable(L) {
   const T = S[L];
   const rows = REVS.filter((v) => v.tipo === 'correccion' || v.tipo === 'archivo').sort((a, b) => b.fecha.localeCompare(a.fecha) || a.registro.localeCompare(b.registro));
   if (!rows.length) return `<p class="nd">${esc(T.corr_none)}</p>`;
-  const link = (id) => INC_ALL.some((r) => r.id === id) ? `<a class="mono" href="${u(L, `/incidents/${id}/`)}">${esc(id)}</a>` : `<a class="mono" href="${u(L, `/operations/#${id}`)}">${esc(id)}</a>`;
+  const link = (id) => id.startsWith('ST-') ? `<a class="mono" href="${u(L, '/modes/#pistas')}">${esc(id)}</a>` : INC_ALL.some((r) => r.id === id) ? `<a class="mono" href="${u(L, `/incidents/${id}/`)}">${esc(id)}</a>` : `<a class="mono" href="${u(L, `/operations/#${id}`)}">${esc(id)}</a>`;
   return `<div class="tbl"><table><caption class="sr">${esc(T.corr_log)}</caption><thead><tr><th scope="col">${esc(T.corr_date)}</th><th scope="col">${esc(T.corr_record)}</th><th scope="col">${esc(T.corr_type)}</th><th scope="col">${esc(T.corr_detail)}</th></tr></thead><tbody>${rows.map((v) => `<tr><td class="nowrap mono">${esc(v.fecha)}</td><td>${link(v.registro)}</td><td>${esc(v.tipo === 'archivo' ? T.editorial.archivado : T.editorial.corregido)}</td><td>${esc(loc(v, 'nota', L))}</td></tr>`).join('')}</tbody></table></div>`;
 }
 function pageMethodology(L) {

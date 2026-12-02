@@ -1,1 +1,30 @@
-[]
+[
+ {
+  "id": "C-ed-20261202-1",
+  "registro": "NW-OP-VEN-2026-0001",
+  "fecha": "2026-12-02",
+  "accion": "corregir",
+  "campo": "fecha_evento",
+  "campo_es": "Fecha del hecho",
+  "campo_en": "Event date",
+  "antes": "2026",
+  "despues_es": "2025",
+  "despues_en": "2025",
+  "motivo_es": "La operación y el balance de la FANB (15 pistas, 8 campamentos, 298 detenidos) son de 2025, según la nota original y la publicación de la Milicia Bolivariana (milicia.mil.ve, 2025). Se había registrado por error con el año de carga. El identificador permanente no cambia.",
+  "motivo_en": "The operation and the FANB tally (15 airstrips, 8 camps, 298 detained) date from 2025, according to the original report and the Bolivarian Militia publication (milicia.mil.ve, 2025). It had been recorded by mistake with the year it was entered. The permanent identifier does not change."
+ },
+ {
+  "id": "C-ed-20261202-2",
+  "registro": "ST-P06",
+  "fecha": "2026-12-02",
+  "accion": "corregir",
+  "campo": "fecha_evento",
+  "campo_es": "Fecha del hecho",
+  "campo_en": "Event date",
+  "antes": "2026",
+  "despues_es": "2025",
+  "despues_en": "2025",
+  "motivo_es": "Las 15 pistas neutralizadas en la Zona Binacional 1 corresponden a la operación Relámpago del Catatumbo de 2025 (nota original y milicia.mil.ve, 2025), no a 2026.",
+  "motivo_en": "The 15 airstrips neutralized in Binational Zone 1 belong to the 2025 Relámpago del Catatumbo operation (original report and milicia.mil.ve, 2025), not to 2026."
+ }
+]

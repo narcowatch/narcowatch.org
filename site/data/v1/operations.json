@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.12.02",
-  "generado": "2026-12-02T19:50:45.873Z",
+  "generado": "2026-12-02T19:54:18.894Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -111,7 +111,7 @@
    "legacy_id": "O11",
    "nombre_es": "Relámpago del Catatumbo",
    "nombre_en": "Relámpago del Catatumbo",
-   "fecha": "2026",
+   "fecha": "2025",
    "fecha_publicacion": "2026-11-25",
    "paises": [
     "Venezuela"
@@ -141,8 +141,9 @@
    ],
    "incidente_relacionado": null,
    "cuenta_en_estadisticas": true,
-   "estado_editorial": "publicado",
-   "verificacion": "fuente_unica"
+   "estado_editorial": "corregido",
+   "verificacion": "fuente_unica",
+   "fecha_actualizacion": "2026-12-02"
   },
   {
    "id": "NW-OP-JAM-2026-0001",

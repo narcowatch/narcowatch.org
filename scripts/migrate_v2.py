@@ -234,11 +234,12 @@ FIELD_LABEL = {'titulo': ('Título', 'Title'), 'fecha_evento': ('Fecha del hecho
                'verificacion': ('Verificación', 'Verification'), 'fuente': ('Fuente agregada', 'Source added'), 'otro': ('Otro', 'Other')}
 
 
-def apply_corrections(incidents, operations, revisions, verification):
+def apply_corrections(incidents, operations, revisions, verification, statistics=()):
     """Aplica data/correcciones.json en orden de fecha. Devuelve el registro público de correcciones."""
     corr = load(os.path.join(DATA, 'correcciones.json'), []) or []
     by_id = {r['id']: ('inc', r) for r in incidents}
     by_id.update({o['id']: ('op', o) for o in operations})
+    by_id.update({s['id']: ('st', s) for s in statistics})
     log = []
     for c in sorted(corr, key=lambda x: (x['fecha'], x['id'])):
         if c['registro'] not in by_id:
@@ -258,7 +259,7 @@ def apply_corrections(incidents, operations, revisions, verification):
                 key = 'resumen' if kind == 'inc' else 'resultados'
                 antes = r[key + '_es']; r[key + '_es'], r[key + '_en'] = v_es, v_en
             elif f == 'fecha_evento':
-                key = 'fecha_evento' if kind == 'inc' else 'fecha'
+                key = 'fecha_evento' if kind == 'inc' else 'fecha'  # operaciones y estadísticas usan 'fecha'
                 antes = r[key]; r[key] = v_es
             elif f == 'pais' and kind == 'inc':
                 antes = r['pais']; r['pais'], r['iso3'] = v_es, iso(v_es); r['region'] = BY_NAME.get(v_es, (0, 0, 0, 0, 'Otra'))[4]
@@ -274,7 +275,7 @@ def apply_corrections(incidents, operations, revisions, verification):
                     r['fuentes'].append(sid)
                 if kind == 'inc' and r['verificacion'] == 'fuente_unica':
                     r['verificacion'] = 'varias_fuentes'
-            if r['estado_editorial'] != 'archivado':
+            if r.get('estado_editorial') != 'archivado':
                 r['estado_editorial'] = 'corregido'
             if f == 'verificacion' or f == 'fuente':
                 verification.append({'registro': r['id'], 'estado': r.get('verificacion'), 'fuentes': r['fuentes'], 'fecha': c['fecha'], 'metodo': 'corrección editorial'})
@@ -507,8 +508,6 @@ def main():
         })
         revisions.append({'registro': nid, 'fecha': o.get('agregado') or ADDED.get(o['id'], INITIAL_LOAD), 'tipo': 'creacion', 'nota_es': 'Registro incorporado al observatorio.', 'nota_en': 'Record added to the observatory.'})
 
-    corrections = apply_corrections(incidents, operations, revisions, verification)
-
     for r in pr:
         statistics.append({'id': 'ST-' + r['id'], 'tipo': 'pistas_reporte', 'pais': r['pais'], 'iso3': iso(r['pais']), 'fecha': r['fecha'],
                            'lat': r.get('lat'), 'lon': r.get('lon'), 'valor': r.get('pistas'), 'unidad': 'pistas',
@@ -531,6 +530,8 @@ def main():
                            'periodo_es': r['periodo_es'], 'periodo_en': r['periodo_en'], 'valor': r['cocaina_kg'], 'unidad': 'kg (cocaína)', 'cocaina_kg': r['cocaina_kg'],
                            'institucion_es': r['institucion_es'], 'institucion_en': r['institucion_en'], 'detalle_es': r.get('detalle_es', ''), 'detalle_en': r.get('detalle_en', ''),
                            'nota_es': r.get('nota_es', ''), 'nota_en': r.get('nota_en', ''), 'instituciones': find_orgs(r['institucion_es']), 'fuentes': [source(r['url'], r['fuente'])]})
+
+    corrections = apply_corrections(incidents, operations, revisions, verification, statistics)
 
     reports = []
     for r in informes:

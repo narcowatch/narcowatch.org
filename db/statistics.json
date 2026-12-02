@@ -183,7 +183,7 @@
   "tipo": "pistas_reporte",
   "pais": "Venezuela",
   "iso3": "VEN",
-  "fecha": "2026",
+  "fecha": "2025",
   "lat": 8.9,
   "lon": -72.6,
   "valor": 15,
@@ -208,7 +208,9 @@
   "fuentes": [
    "S-e135e75d43"
   ],
-  "legacy_id": "P06"
+  "legacy_id": "P06",
+  "estado_editorial": "corregido",
+  "fecha_actualizacion": "2026-12-02"
  },
  {
   "id": "ST-P07",
