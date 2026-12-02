@@ -336,6 +336,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-294636b8fc",
+  "nombre": "TNH / Fuerzas Armadas de Honduras",
+  "url": "https://tnh.gob.hn/television/operativo-militar-deja-el-decomiso-de-10-kilos-de-supuesta-cocaina-en-choluteca",
+  "dominio": "tnh.gob.hn",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-2990fde35a",
   "nombre": "Por Esto: Petro reconoce apoyo contundente de Maduro contra el narcotráfico en la frontera (Aug 2025)",
   "url": "https://www.poresto.com/internacional/2025/8/9/petro-reconoce-apoyo-contundente-de-maduro-contra-el-narcotrafico-en-la-frontera.amp",
@@ -1221,6 +1229,14 @@
   "url": "https://www.justice.gov/archive/ndic/pubs32/32788/32788p.pdf",
   "dominio": "justice.gov",
   "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-8fada411f4",
+  "nombre": "El Heraldo / Cambio / Presidencia de Colombia",
+  "url": "https://www.elheraldo.co/colombia/2026/12/01/destruyen-pista-clandestina-de-750-metros-utilizada-por-el-clan-del-golfo-y-el-eln-en-yondo-antioquia/",
+  "dominio": "elheraldo.co",
+  "tipo": "prensa",
   "consultado": "2026-11"
  },
  {
@@ -2116,6 +2132,14 @@
   "nombre": "De Bubuia (estudio GI-TOC)",
   "url": "https://www.debubuia.com.br/noticia/pcc-e-cv-usam-amapa-como-rota-de-cocaina-para-a-europa-revela-estudo-internacional",
   "dominio": "debubuia.com.br",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-f85fa982d6",
+  "nombre": "KCH FM / Fuerzas Armadas de Guatemala",
+  "url": "https://kchcomunicacion.com/2026/11/27/guatemala-fuerzas-armadas-incautan-8-765-kilos-de-cocaina-por-usd-156-millones/",
+  "dominio": "kchcomunicacion.com",
   "tipo": "prensa",
   "consultado": "2026-11"
  },

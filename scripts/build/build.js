@@ -446,6 +446,17 @@ ${terr.length ? `<h2 class="h2">${esc(L === 'es' ? 'Territorios no independiente
   return layout(L, { path: '/countries/', section: '/countries/', title: T.nav['/countries/'], body });
 }
 
+// balances oficiales: cifras acumuladas que reporta una institución (no se suman a los casos)
+function balancesSection(L, c) {
+  const es = L === 'es';
+  const rows = STATS.filter((s) => s.tipo === 'balance_institucional' && s.iso3 === c.iso3);
+  if (!rows.length) return '';
+  const inst = (s) => s.institucion_es ? loc(s, 'institucion', L) : (s.instituciones || []).map((i) => ORG[i] ? loc(ORG[i], 'nombre', L) : i).join(', ');
+  const fig = (s) => s.cocaina_kg != null && s.unidad !== 'kg (cocaína)' ? `${nf(L, s.valor)} kg ${es ? '(todas las drogas)' : '(all drugs)'}; ${nf(L, s.cocaina_kg)} kg ${es ? 'de cocaína' : 'cocaine'}` : `${nf(L, s.valor)} kg ${s.unidad === 'kg (cocaína)' ? (es ? 'de cocaína' : 'cocaine') : (es ? '(todas las drogas)' : '(all drugs)')}`;
+  const tr = rows.map((s) => `<tr><td>${esc(loc(s, 'periodo', L))}</td><td>${esc(inst(s))}</td><td class="num">${esc(fig(s))}</td><td>${esc([loc(s, 'detalle', L), loc(s, 'nota', L)].filter(Boolean).join(' '))}</td><td>${s.fuentes.map((f) => SRC[f] ? extLink(SRC[f].url, SRC[f].nombre || SRC[f].dominio) : '').join(' ')}</td></tr>`).join('');
+  return `<section class="sec"><h2>${esc(es ? 'Balances oficiales' : 'Official tallies')}</h2><p class="dim">${esc(es ? 'Cifras acumuladas que reportan las instituciones. No se suman a los casos del observatorio y, salvo que se indique, no tienen confirmación independiente.' : 'Cumulative figures reported by institutions. They are not added to the observatory\'s incidents and, unless stated, have no independent confirmation.')}</p>
+<div class="tbl"><table><caption class="sr">${esc(es ? 'Balances oficiales' : 'Official tallies')}</caption><thead><tr><th scope="col">${esc(es ? 'Periodo' : 'Period')}</th><th scope="col">${esc(es ? 'Institución' : 'Institution')}</th><th scope="col" class="num">${esc(es ? 'Cifra' : 'Figure')}</th><th scope="col">${esc(es ? 'Detalle y notas' : 'Details and notes')}</th><th scope="col">${esc(es ? 'Fuente' : 'Source')}</th></tr></thead><tbody>${tr}</tbody></table></div></section>`;
+}
 function pageCountry(L, c) {
   const T = S[L];
   const name = L === 'es' ? c.nombre_es : c.nombre_en;
@@ -479,6 +490,7 @@ ${sec(T.c_modes, `<div class="tbl"><table><thead><tr><th>${esc(T.col.mode)}</th>
 ${sec(T.c_inst, insts.length || foreign.length ? `<ul>${insts.map((o) => `<li>${esc(loc(o, 'nombre', L))}</li>`).join('')}</ul>${foreign.length ? `<p class="dim">${L === 'es' ? 'Agencias extranjeras o multinacionales con actuación documentada' : 'Foreign or multinational agencies with documented activity'}:</p><ul>${foreign.map((o) => `<li>${esc(loc(o, 'nombre', L))}</li>`).join('')}</ul>` : ''}` : `<p class="nd">${esc(L === 'es' ? 'El observatorio todavía no registra casos ni operaciones con instituciones de este país.' : 'The observatory has not yet recorded incidents or operations involving agencies from this country.')}</p>`)}
 ${sec(T.c_official, offSrc.length ? `<ul>${offSrc.map((s) => `<li>${extLink(s.url, s.nombre)} <span class="dim">${esc(s.dominio)}</span></li>`).join('')}</ul>` : `<p class="nd">${esc(L === 'es' ? 'Todavía no hay fuentes oficiales registradas para este país.' : 'No official sources are recorded for this country yet.')}</p>`)}
 </div>
+${balancesSection(L, c)}
 ${sec(T.c_context, paras(prof.contexto))}
 <div class="two">${sec(T.c_legal, paras(prof.marco))}${sec(T.c_coop, paras(prof.cooperacion))}</div>
 ${sec(T.ag_country_h, countryAgreements(L, c))}

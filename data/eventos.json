@@ -266,5 +266,19 @@
   "fuente": "CR Prensa",
   "url": "https://crprensa.com/2026/11/23/costa-rica-decomisa-550-kilos-de-cocaina-en-dos-operativos-maritimos-y-detiene-a-ocho-personas/",
   "destino": "Sin informar"
+ },
+ {
+  "id": "R-a-20261202-1",
+  "fecha": "2026-11",
+  "pais": "Honduras",
+  "pais_en": "Honduras",
+  "modalidad": "Terrestre",
+  "destino": "Sin informar",
+  "kg": 10,
+  "desc_es": "Una fuerza de tarea militar decomisa unos 10 kg de supuesta cocaína en Santa Martha, El Triunfo (Choluteca), cerca de la frontera con Nicaragua; el caso se remite al Ministerio Público con la DLCN y la ANCC. Basado solo en el resumen de la nota (28 nov).",
+  "desc_en": "A military task force seizes about 10 kg of suspected cocaine in Santa Martha, El Triunfo (Choluteca), near the border with Nicaragua; the case is referred to the Public Prosecutor's Office with the DLCN and ANCC. Based only on the news summary (28 Nov).",
+  "fuente": "TNH / Fuerzas Armadas de Honduras",
+  "url": "https://tnh.gob.hn/television/operativo-militar-deja-el-decomiso-de-10-kilos-de-supuesta-cocaina-en-choluteca",
+  "agregado": "2026-12-02"
  }
 ]

@@ -248,5 +248,30 @@
   "nota_en": "Fertilizer airdrops to disable strips with less risk to personnel",
   "fuente": "SOUTHCOM",
   "url": "https://www.southcom.mil/MEDIA/NEWS-ARTICLES/Article/4248424/571st-msas-leads-belize-defence-force-in-historic-airdrop-redefines-regional-se/"
+ },
+ {
+  "id": "R-a-20261202-2",
+  "fecha": "2026-11",
+  "pais": "Colombia",
+  "pais_en": "Colombia",
+  "lat": 7,
+  "lon": -73.91,
+  "pistas": 1,
+  "zona_es": "Yondó, Antioquia (Magdalena Medio)",
+  "zona_en": "Yondó, Antioquia (Magdalena Medio)",
+  "accion_es": "Destruidas",
+  "accion_en": "Destroyed",
+  "periodo_es": "Operativo puntual",
+  "periodo_en": "Single operation",
+  "motivo": "Narcotráfico y minería ilegal",
+  "motivo_en": "Drug trafficking and illegal mining",
+  "narco": true,
+  "agencias_es": "Policía Nacional; Fiscalía; Fuerzas Militares de Colombia",
+  "agencias_en": "National Police; Attorney General's Office; Colombian Military Forces",
+  "operacion": "",
+  "nota_es": "Pista de 750 m; según el presidente, sacaba cocaína y oro ilegal hacia Panamá y Centroamérica; un medio la liga al Clan del Golfo y el ELN. Basado solo en resúmenes de prensa; fecha exacta sin confirmar.",
+  "nota_en": "750 m airstrip; according to the president, it was used to move cocaine and illegal gold to Panama and Central America; one outlet links it to the Gulf Clan and the ELN. Based only on press summaries; exact date unconfirmed.",
+  "fuente": "El Heraldo / Cambio / Presidencia de Colombia",
+  "url": "https://www.elheraldo.co/colombia/2026/12/01/destruyen-pista-clandestina-de-750-metros-utilizada-por-el-clan-del-golfo-y-el-eln-en-yondo-antioquia/"
  }
 ]

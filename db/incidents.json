@@ -538,6 +538,44 @@
   "cuenta_en_estadisticas": true
  },
  {
+  "id": "NW-HND-2026-0002",
+  "legacy_id": "R-a-20261202-1",
+  "titulo_es": "10 kg de cocaína por vía terrestre en Honduras",
+  "titulo_en": "10 kg of cocaine via land route in Honduras",
+  "fecha_evento": "2026-11",
+  "fecha_publicacion": "2026-12-02",
+  "fecha_actualizacion": "2026-12-02",
+  "pais": "Honduras",
+  "iso3": "HND",
+  "region": "Centroamérica",
+  "modalidad": "Terrestre",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": 10,
+  "unidad": "kg",
+  "destino": "Sin informar",
+  "resumen_es": "Una fuerza de tarea militar decomisa unos 10 kg de supuesta cocaína en Santa Martha, El Triunfo (Choluteca), cerca de la frontera con Nicaragua; el caso se remite al Ministerio Público con la DLCN y la ANCC. Basado solo en el resumen de la nota (28 nov).",
+  "resumen_en": "A military task force seizes about 10 kg of suspected cocaine in Santa Martha, El Triunfo (Choluteca), near the border with Nicaragua; the case is referred to the Public Prosecutor's Office with the DLCN and ANCC. Based only on the news summary (28 Nov).",
+  "instituciones": [
+   "ffaa-hn"
+  ],
+  "fuentes": [
+   "S-294636b8fc"
+  ],
+  "verificacion": "basado_en_resumen",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "Basado solo en resúmenes de prensa; no se pudo consultar la nota completa.",
+   "La fuente no informa el destino de la droga."
+  ],
+  "limitaciones_en": [
+   "Based only on press summaries; the full article could not be consulted.",
+   "The source does not report the drug's destination."
+  ],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
+ },
+ {
   "id": "NW-CRI-2026-0001",
   "legacy_id": "R-c-20261126-orotina",
   "titulo_es": "410 kg en un carro abandonado tras un choque en Orotina, Costa Rica",

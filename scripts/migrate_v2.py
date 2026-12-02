@@ -525,6 +525,12 @@ def main():
     for r in canu:
         statistics.append({'id': f"ST-CANU-2026-{r['orden']}", 'tipo': 'balance_institucional', 'pais': 'Guyana', 'iso3': 'GUY', 'periodo_es': r['periodo_es'], 'periodo_en': r['periodo_en'],
                            'valor': r['narcoticos_kg'], 'unidad': 'kg (todas las drogas)', 'cocaina_kg': r.get('cocaina_kg'), 'instituciones': ['canu'], 'fuentes': [source(r['url'], r['fuente'])]})
+    # balances oficiales de otras instituciones (data/balances.json): cifras acumuladas, no casos
+    for r in load(os.path.join(DATA, 'balances.json'), []) or []:
+        statistics.append({'id': 'ST-BAL-' + r['id'], 'tipo': 'balance_institucional', 'pais': r['pais'], 'iso3': iso(r['pais']), 'fecha': r['fecha'],
+                           'periodo_es': r['periodo_es'], 'periodo_en': r['periodo_en'], 'valor': r['cocaina_kg'], 'unidad': 'kg (cocaína)', 'cocaina_kg': r['cocaina_kg'],
+                           'institucion_es': r['institucion_es'], 'institucion_en': r['institucion_en'], 'detalle_es': r.get('detalle_es', ''), 'detalle_en': r.get('detalle_en', ''),
+                           'nota_es': r.get('nota_es', ''), 'nota_en': r.get('nota_en', ''), 'instituciones': find_orgs(r['institucion_es']), 'fuentes': [source(r['url'], r['fuente'])]})
 
     reports = []
     for r in informes:

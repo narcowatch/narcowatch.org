@@ -340,6 +340,36 @@
   "legacy_id": "P10"
  },
  {
+  "id": "ST-R-a-20261202-2",
+  "tipo": "pistas_reporte",
+  "pais": "Colombia",
+  "iso3": "COL",
+  "fecha": "2026-11",
+  "lat": 7,
+  "lon": -73.91,
+  "valor": 1,
+  "unidad": "pistas",
+  "zona_es": "Yondó, Antioquia (Magdalena Medio)",
+  "zona_en": "Yondó, Antioquia (Magdalena Medio)",
+  "accion_es": "Destruidas",
+  "accion_en": "Destroyed",
+  "periodo_es": "Operativo puntual",
+  "periodo_en": "Single operation",
+  "motivo": "Narcotráfico y minería ilegal",
+  "motivo_en": "Drug trafficking and illegal mining",
+  "narco": true,
+  "instituciones": [],
+  "agencias_es": "Policía Nacional; Fiscalía; Fuerzas Militares de Colombia",
+  "agencias_en": "National Police; Attorney General's Office; Colombian Military Forces",
+  "operacion": "",
+  "nota_es": "Pista de 750 m; según el presidente, sacaba cocaína y oro ilegal hacia Panamá y Centroamérica; un medio la liga al Clan del Golfo y el ELN. Basado solo en resúmenes de prensa; fecha exacta sin confirmar.",
+  "nota_en": "750 m airstrip; according to the president, it was used to move cocaine and illegal gold to Panama and Central America; one outlet links it to the Gulf Clan and the ELN. Based only on press summaries; exact date unconfirmed.",
+  "fuentes": [
+   "S-8fada411f4"
+  ],
+  "legacy_id": "R-a-20261202-2"
+ },
+ {
   "id": "ST-INC-PAN-2024",
   "tipo": "incautacion_anual",
   "pais": "Panamá",
@@ -632,6 +662,28 @@
   ],
   "fuentes": [
    "S-28a62a04a1"
+  ]
+ },
+ {
+  "id": "ST-BAL-GTM-FFAA-2026-11-27",
+  "tipo": "balance_institucional",
+  "pais": "Guatemala",
+  "iso3": "GTM",
+  "fecha": "2026-11-27",
+  "periodo_es": "2026, hasta el 27 de noviembre",
+  "periodo_en": "2026, up to 27 November",
+  "valor": 8765.42,
+  "unidad": "kg (cocaína)",
+  "cocaina_kg": 8765.42,
+  "institucion_es": "Fuerzas Armadas de Guatemala",
+  "institucion_en": "Guatemalan Armed Forces",
+  "detalle_es": "5 narcolaboratorios destruidos y 5.616.979 arbustos de coca erradicados. El balance de 2025 fue de 8.831,20 kg de cocaína.",
+  "detalle_en": "5 drug laboratories destroyed and 5,616,979 coca bushes eradicated. The 2025 tally was 8,831.20 kg of cocaine.",
+  "nota_es": "Cifra oficial sin confirmación independiente. Basado solo en el resumen de la nota de prensa.",
+  "nota_en": "Official figure without independent confirmation. Based only on the press summary.",
+  "instituciones": [],
+  "fuentes": [
+   "S-f85fa982d6"
   ]
  }
 ]
