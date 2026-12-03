@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.12.02",
-  "generado": "2026-12-03T00:11:48.463Z",
+  "generado": "2026-12-03T12:16:53.574Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -37,7 +37,8 @@
    "desc_en": "Drug flights to clandestine strips; very few strips found since 2022",
    "declive": true,
    "fuente": "InSight Crime",
-   "url": "https://insightcrime.org/news/central-ameria-drug-flights-fall/"
+   "url": "https://insightcrime.org/news/central-ameria-drug-flights-fall/",
+   "anio_fuente": 2024
   },
   {
    "id": "R02",
@@ -62,7 +63,8 @@
    "desc_en": "No cocaine seized from air routes in 2024",
    "declive": true,
    "fuente": "InSight Crime",
-   "url": "https://insightcrime.org/news/central-ameria-drug-flights-fall/"
+   "url": "https://insightcrime.org/news/central-ameria-drug-flights-fall/",
+   "anio_fuente": 2024
   },
   {
    "id": "R03",
@@ -112,7 +114,8 @@
    "desc_en": "Landings on illegal strips and jungle bunkers",
    "declive": false,
    "fuente": "OFAC",
-   "url": "https://ofac.treasury.gov/media/934316/download"
+   "url": "https://ofac.treasury.gov/media/934316/download",
+   "anio_fuente": 2025
   },
   {
    "id": "R05",
@@ -137,7 +140,8 @@
    "desc_en": "Cocaine-laden aircraft intercepted in April 2026",
    "declive": false,
    "fuente": "Por Esto",
-   "url": "https://www.poresto.com/quintana-roo/sucesos/2026/4/11/belice-incauta-551-kilos-de-cocaina-cerca-de-quintana-roo-caen-dos-mexicanos-y-dos-belicenos.html"
+   "url": "https://www.poresto.com/quintana-roo/sucesos/2026/4/11/belice-incauta-551-kilos-de-cocaina-cerca-de-quintana-roo-caen-dos-mexicanos-y-dos-belicenos.html",
+   "anio_fuente": 2026
   },
   {
    "id": "R06",
@@ -162,7 +166,8 @@
    "desc_en": "Main entry route into Guyana via rivers and coast",
    "declive": false,
    "fuente": "InSight Crime",
-   "url": "https://insightcrime.org/investigations/drug-trafficking-disputed-essequibo/"
+   "url": "https://insightcrime.org/investigations/drug-trafficking-disputed-essequibo/",
+   "anio_fuente": 2025
   },
   {
    "id": "R07",
@@ -187,7 +192,8 @@
    "desc_en": "Cargo vessels departing Guyana",
    "declive": false,
    "fuente": "Newsroom Guyana",
-   "url": "https://newsroom.gy/2025/04/23/historic-drug-seizures-signal-strengthened-us-guyana-security-partnership-state-dept-report/"
+   "url": "https://newsroom.gy/2025/04/23/historic-drug-seizures-signal-strengthened-us-guyana-security-partnership-state-dept-report/",
+   "anio_fuente": 2025
   },
   {
    "id": "R08",
@@ -282,7 +288,8 @@
    "desc_en": "Tugboats and go-fast boats heading north",
    "declive": false,
    "fuente": "InSight Crime",
-   "url": "https://insightcrime.org/news/insight-crimes-2025-cocaine-seizure-round-up/"
+   "url": "https://insightcrime.org/news/insight-crimes-2025-cocaine-seizure-round-up/",
+   "anio_fuente": 2026
   },
   {
    "id": "R10",
@@ -308,7 +315,8 @@
    "desc_en": "Go-fast boats to Hispaniola",
    "declive": false,
    "fuente": "UNODC",
-   "url": "https://www.unodc.org/unodc/news/2025/December/record-cocaine-seizure-in-haitian-waters-underlines-countrys-pivotal-trafficking-role.html"
+   "url": "https://www.unodc.org/unodc/news/2025/December/record-cocaine-seizure-in-haitian-waters-underlines-countrys-pivotal-trafficking-role.html",
+   "anio_fuente": 2025
   },
   {
    "id": "R11",
@@ -333,7 +341,8 @@
    "desc_en": "Go-fast and fishing boats to St Elizabeth",
    "declive": false,
    "fuente": "Jamaica Gleaner",
-   "url": "https://jamaica-gleaner.com/article/news/20260322/three-arrested-jdf-seizes-massive-cocaine-shipment-offshore-treasure-beach-st"
+   "url": "https://jamaica-gleaner.com/article/news/20260322/three-arrested-jdf-seizes-massive-cocaine-shipment-offshore-treasure-beach-st",
+   "anio_fuente": 2026
   },
   {
    "id": "R12",
@@ -357,7 +366,8 @@
    "desc_en": "Transshipment to Puerto Rico and US territory",
    "declive": false,
    "fuente": "BISI",
-   "url": "https://bisi.org.uk/reports/cocaines-caribbean-gateway-to-america"
+   "url": "https://bisi.org.uk/reports/cocaines-caribbean-gateway-to-america",
+   "anio_fuente": 2026
   },
   {
    "id": "R13",
@@ -382,7 +392,8 @@
    "desc_en": "Vehicles through the Paso Canoas crossing on the Pan-American Highway",
    "declive": false,
    "fuente": "CRHoy",
-   "url": "https://crhoy.com/nacionales/decomisan-312-kilos-de-cocaina-en-la-frontera-sur/"
+   "url": "https://crhoy.com/nacionales/decomisan-312-kilos-de-cocaina-en-la-frontera-sur/",
+   "anio_fuente": 2026
   },
   {
    "id": "R14",
@@ -407,7 +418,8 @@
    "desc_en": "Crossings over the disputed jungle border",
    "declive": false,
    "fuente": "Village Voice",
-   "url": "https://villagevoicenews.com/2025/11/08/we-cant-become-a-narco-state-caught-between-corruption-and-the-cartels-in-south-americas-new-drug-war/"
+   "url": "https://villagevoicenews.com/2025/11/08/we-cant-become-a-narco-state-caught-between-corruption-and-the-cartels-in-south-americas-new-drug-war/",
+   "anio_fuente": 2025
   },
   {
    "id": "R15",
@@ -433,7 +445,8 @@
    "desc_en": "Small planes and helicopters carrying cocaine to Boa Vista",
    "declive": false,
    "fuente": "GI-TOC",
-   "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Gabriel-Funari-Brazilian-Amazon-New-trafficking-corridors-and-expanding-criminal-control-GI-TOC-September-2026-1.pdf"
+   "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Gabriel-Funari-Brazilian-Amazon-New-trafficking-corridors-and-expanding-criminal-control-GI-TOC-September-2026-1.pdf",
+   "anio_fuente": 2026
   },
   {
    "id": "R16",
@@ -511,7 +524,8 @@
    "desc_en": "Small-plane network dismantled by Operation 14 BIS",
    "declive": false,
    "fuente": "Portal Norte",
-   "url": "https://portalnorte.com.br/noticias/roraima/2025/11/12/pf-prende-grupo-que-usava-avioes-para-trazer-drogas-ao-brasil/"
+   "url": "https://portalnorte.com.br/noticias/roraima/2025/11/12/pf-prende-grupo-que-usava-avioes-para-trazer-drogas-ao-brasil/",
+   "anio_fuente": 2025
   },
   {
    "id": "R19",
@@ -537,7 +551,8 @@
    "desc_en": "Cocaine sent to Suriname by small plane or go-fast and forwarded to Amapá",
    "declive": false,
    "fuente": "GI-TOC",
-   "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Gabriel-Funari-Brazilian-Amazon-New-trafficking-corridors-and-expanding-criminal-control-GI-TOC-September-2026-1.pdf"
+   "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Gabriel-Funari-Brazilian-Amazon-New-trafficking-corridors-and-expanding-criminal-control-GI-TOC-September-2026-1.pdf",
+   "anio_fuente": 2026
   },
   {
    "id": "R20",
