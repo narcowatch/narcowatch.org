@@ -596,17 +596,18 @@
    "Panamá"
   ],
   "estado": {
-   "es": "Documentada, sin fuente reciente",
-   "en": "Documented, no recent source"
+   "es": "Documentada",
+   "en": "Documented"
   },
-  "desc_es": "Lanchas rápidas del Clan del Golfo con cargamentos recibidos por socios panameños",
-  "desc_en": "Gulf Clan go-fast boats with loads received by Panamanian partners",
+  "desc_es": "Según la Fiscalía panameña (caso Fisher, condenas en 2026), una red ligada al Clan del Golfo recibía en la costa de Colón cocaína llegada por el Caribe desde el golfo de Urabá y la movía en lanchas rápidas o vehículos",
+  "desc_en": "According to Panamanian prosecutors (Fisher case, convictions in 2026), a network linked to the Gulf Clan received on the Colón coast cocaine arriving through the Caribbean from the Gulf of Urabá and moved it by go-fast boat or vehicle",
   "declive": false,
-  "fuente": "InSight Crime",
-  "url": "https://insightcrime.org/news/raids-uncover-urabenos-grasp-spread-panama/",
-  "anio_fuente": null,
+  "fuente": "Eurasia Review",
+  "url": "https://www.eurasiareview.com/02122026-panamas-criminal-networks-evolve-into-more-sophisticated-mafia-style-organizations-analysis/",
+  "anio_fuente": 2026,
   "ambito": "regional",
-  "alta": "2026-12-02"
+  "alta": "2026-12-02",
+  "actualizada": "2026-12-03"
  },
  {
   "id": "R23",
@@ -905,17 +906,18 @@
    "Paraguay"
   ],
   "estado": {
-   "es": "Documentada, sin fuente reciente",
-   "en": "Documented, no recent source"
+   "es": "Activa",
+   "en": "Active"
   },
-  "desc_es": "Entrada por tierra a Paraguay, eslabón hacia Brasil y los puertos del Atlántico",
-  "desc_en": "Overland entry into Paraguay, a link towards Brazil and the Atlantic ports",
+  "desc_es": "Camiones procedentes de Bolivia entran por el Chaco; en octubre de 2026 la Senad halló 52 kg de cocaína en un camión con fertilizantes de Santa Cruz, en Mariscal Estigarribia. Paraguay es eslabón hacia Brasil y los puertos del Atlántico",
+  "desc_en": "Trucks from Bolivia enter through the Chaco; in October 2026 Senad found 52 kg of cocaine in a truck carrying fertiliser from Santa Cruz, in Mariscal Estigarribia. Paraguay is a link towards Brazil and the Atlantic ports",
   "declive": false,
-  "fuente": "InSight Crime",
-  "url": "https://insightcrime.org/news/paraguay-shown-as-key-link-in-bolivia-europe-cocaine-route/",
-  "anio_fuente": null,
+  "fuente": "La Nación (Paraguay)",
+  "url": "https://www.lanacion.com.py/pais/2026/10/12/senad-incauta-mas-de-52-kilos-de-cocaina-ocultos-en-un-camion-procedente-de-bolivia/",
+  "anio_fuente": 2026,
   "ambito": "regional",
-  "alta": "2026-12-02"
+  "alta": "2026-12-02",
+  "actualizada": "2026-12-03"
  },
  {
   "id": "R34",

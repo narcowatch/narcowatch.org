@@ -690,9 +690,13 @@ function countryAgreements(L, c) {
   const T = S[L];
   const own = AGR.filter((a) => a.partes.includes(c.iso3));
   const uni = AGR.filter((a) => !a.partes.length);
-  if (!own.length) return `<p class="nd">${esc(T.ag_none)}</p><p><a class="more" href="${u(L, '/agreements/')}">${esc(T.ag_see_all)} →</a></p>`;
   const li = own.map((a) => `<li><a href="${u(L, `/agreements/#${a.id}`)}">${esc(loc(a, 'titulo', L))}</a> ${agState(L, a)}<br><span class="dim">${esc(T.ag_types[a.tipo])} · ${a.partes.filter((i) => i !== c.iso3).map((i) => esc(cByIso(L, i))).join(', ')} · ${esc(T.ag_signed)}: ${a.firma ? esc(fmtDate(L, a.firma)) : esc(T.unknown)}</span></li>`).join('');
-  return `<ul class="ag-list">${li}</ul><p class="dim">${esc(L === 'es' ? `Además, ${uni.length} convenciones de alcance universal de la ONU.` : `Plus ${uni.length} UN conventions of universal scope.`)} <a href="${u(L, '/agreements/?agtipo=multilateral')}">${esc(T.ag_see_all)} →</a></p>`;
+  const known = uni.filter((a) => Object.keys(a.ratificaciones || {}).length);
+  const uniTxt = known.length && known.some((a) => a.ratificaciones[c.iso3])
+    ? `${esc(L === 'es' ? 'Convenciones de la ONU (ratificación o adhesión según el registro de la ONU)' : 'UN conventions (ratification or accession per the UN register)')}: ${known.map((a) => `<a href="${u(L, `/agreements/#${a.id}`)}">${esc(loc(a, 'titulo', L).replace(/\s*\(.*\)\s*$/, ''))}</a> ${a.ratificaciones[c.iso3] ? `(${esc(fmtDate(L, a.ratificaciones[c.iso3]))})` : `(${esc(L === 'es' ? 'no figura como parte' : 'not listed as a party')})`}`).join('; ')}.`
+    : esc(L === 'es' ? `Además, ${uni.length} convenciones de alcance universal de la ONU.` : `Plus ${uni.length} UN conventions of universal scope.`);
+  if (!own.length) return `<p class="nd">${esc(T.ag_none)}</p>${known.some((a) => a.ratificaciones[c.iso3]) ? `<p class="dim">${uniTxt}</p>` : ''}<p><a class="more" href="${u(L, '/agreements/')}">${esc(T.ag_see_all)} →</a></p>`;
+  return `<ul class="ag-list">${li}</ul><p class="dim">${uniTxt} <a href="${u(L, '/agreements/?agtipo=multilateral')}">${esc(T.ag_see_all)} →</a></p>`;
 }
 
 // ---------- datos abiertos ----------
