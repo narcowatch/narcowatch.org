@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.12.02",
-  "generado": "2026-12-03T12:16:53.574Z",
+  "generado": "2026-12-03T12:19:07.771Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -210,14 +210,14 @@
     "Guyana"
    ],
    "estado": {
-    "es": "En aumento",
-    "en": "Rising"
+    "es": "Activa",
+    "en": "Active"
    },
-   "desc_es": "Según el jefe de la CANU, los carteles usan Guyana como puerta de la cocaína hacia Europa y África Occidental; la mayor parte llega desde Venezuela para ser reenviada. Trazado esquemático: la fuente no precisa puertos de destino",
-   "desc_en": "According to the head of CANU, cartels use Guyana as a cocaine gateway to Europe and West Africa; most of it arrives from Venezuela to be transshipped. Schematic path: the source does not name destination ports",
+   "desc_es": "Según el director de la CANU (noviembre de 2025), la droga incinerada incluía grandes cargamentos de cocaína interceptados en ruta hacia Europa, África Occidental y el Caribe",
+   "desc_en": "According to the CANU director (November 2025), the drugs burned included large cocaine shipments intercepted en route to Europe, West Africa and the Caribbean",
    "declive": false,
-   "fuente": "Guyana Times",
-   "url": "https://guyanatimesgy.com/drug-cartels-target-guyana-as-cocaine-gateway-to-europe-north-america-west-africa-canu-head/",
+   "fuente": "Kaieteur News",
+   "url": "https://kaieteurnewsonline.com/2025/11/09/canu-torches-over-1b-in-cocaine-and-ganja/",
    "puntos": [
     [
      [
@@ -263,7 +263,9 @@
       42.3
      ]
     ]
-   ]
+   ],
+   "anio_fuente": 2025,
+   "actualizada": "2026-12-03"
   },
   {
    "id": "R09",
@@ -465,14 +467,15 @@
     "Brasil"
    ],
    "estado": {
-    "es": "Activa",
-    "en": "Active"
+    "es": "Documentada, sin fuente reciente",
+    "en": "Documented, no recent source"
    },
    "desc_es": "Cocaína colombiana que cruza Venezuela y entra por la frontera de Roraima",
    "desc_en": "Colombian cocaine crossing Venezuela into Roraima",
    "declive": false,
    "fuente": "Gazeta do Povo",
-   "url": "https://www.gazetadopovo.com.br/brasil/operacao-expoe-nucleo-politico-comando-vermelho-amazonas-consorcio-de-traficantes-rota-amazonica/"
+   "url": "https://www.gazetadopovo.com.br/brasil/operacao-expoe-nucleo-politico-comando-vermelho-amazonas-consorcio-de-traficantes-rota-amazonica/",
+   "actualizada": "2026-12-03"
   },
   {
    "id": "R17",
@@ -493,11 +496,13 @@
     "es": "Indicios",
     "en": "Signs"
    },
-   "desc_es": "Paso fronterizo con casos menores; sin decomisos grandes documentados",
-   "desc_en": "Border crossing with minor cases; no large seizures documented",
+   "desc_es": "La CANU reportó en mayo de 2025 tres hallazgos menores de cocaína y marihuana en dos días en Lethem y Tabatinga, zona fronteriza que describe como punto de tránsito; sin decomisos grandes documentados",
+   "desc_en": "CANU reported three minor finds of cocaine and cannabis over two days in Lethem and Tabatinga in May 2025, a border area it describes as a transit point; no large seizures documented",
    "declive": false,
-   "fuente": "Folha BV",
-   "url": "https://www.folhabv.com.br/tag/cocaina-2/"
+   "fuente": "Newsroom Guyana",
+   "url": "https://newsroom.gy/2025/05/13/lethem-three-drug-finds-in-two-days-canu-nets-almost-30lbs-of-ganja-cocaine",
+   "anio_fuente": 2025,
+   "actualizada": "2026-12-03"
   },
   {
    "id": "R18",
