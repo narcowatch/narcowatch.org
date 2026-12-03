@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.02",
-  "generado": "2026-12-03T12:19:07.771Z",
+  "version": "2026.12.03",
+  "generado": "2026-12-03T12:40:52.527Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "incidents",
-  "registros": 21
+  "registros": 22
  },
  "data": [
   {
@@ -773,6 +773,42 @@
    ],
    "fuentes": [
     "S-06e15cf008"
+   ],
+   "verificacion": "basado_en_resumen",
+   "estado_editorial": "publicado",
+   "limitaciones_es": [
+    "Basado solo en resúmenes de prensa; no se pudo consultar la nota completa.",
+    "La fuente no informa el destino de la droga."
+   ],
+   "limitaciones_en": [
+    "Based only on press summaries; the full article could not be consulted.",
+    "The source does not report the drug's destination."
+   ],
+   "operaciones_relacionadas": [],
+   "cuenta_en_estadisticas": true
+  },
+  {
+   "id": "NW-HND-2026-0004",
+   "legacy_id": "R-a-20261203-1",
+   "titulo_es": "67 kg de cocaína por vía terrestre en Honduras",
+   "titulo_en": "67 kg of cocaine via land route in Honduras",
+   "fecha_evento": "2026-12",
+   "fecha_publicacion": "2026-12-03",
+   "fecha_actualizacion": "2026-12-03",
+   "pais": "Honduras",
+   "iso3": "HND",
+   "region": "Centroamérica",
+   "modalidad": "Terrestre",
+   "categoria": "incautacion",
+   "sustancia": "cocaína",
+   "cantidad": 67,
+   "unidad": "kg",
+   "destino": "Sin informar",
+   "resumen_es": "La Dirección Policial Antidrogas decomisa 67 kg de presunta cocaína en un microbús en la CA-13, El Progreso (Yoro), el 2 dic; un detenido. Según la policía venía de Sudamérica con destino final Norteamérica. Basado en resúmenes de prensa.",
+   "resumen_en": "The Police Anti-Drug Directorate seizes 67 kg of suspected cocaine in a minibus on the CA-13 highway, El Progreso (Yoro), on 2 Dec; one person detained. According to police it came from South America with North America as its final destination. Based on press summaries.",
+   "instituciones": [],
+   "fuentes": [
+    "S-0f0aa32de0"
    ],
    "verificacion": "basado_en_resumen",
    "estado_editorial": "publicado",

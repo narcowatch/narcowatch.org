@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.02",
-  "generado": "2026-12-03T12:19:07.771Z",
+  "version": "2026.12.03",
+  "generado": "2026-12-03T12:40:52.527Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -688,17 +688,21 @@
     "México"
    ],
    "estado": {
-    "es": "Documentada, sin fuente reciente",
-    "en": "Documented, no recent source"
+    "es": "Activa",
+    "en": "Active"
    },
-   "desc_es": "Lanchas y semisumergibles por el Pacífico; uno incautado llevaba más de una tonelada para el Cártel de Jalisco, vínculo aún no probado",
-   "desc_en": "Go-fast boats and semi-submersibles along the Pacific; one seized vessel carried over a tonne for the Jalisco Cartel, a link not yet proven",
+   "desc_es": "Lanchas por el Pacífico hacia Centroamérica; a mediados de febrero de 2026 la Armada de Colombia interceptó a unas 135 millas de Tumaco una lancha con 2,3 t de cocaína que al parecer iba a Centroamérica",
+   "desc_en": "Boats through the Pacific towards Central America; in mid-February 2026 the Colombian Navy intercepted a boat with 2.3 t of cocaine about 135 miles off Tumaco, apparently bound for Central America",
    "declive": false,
-   "fuente": "InSight Crime",
-   "url": "https://insightcrime.org/es/noticias/vinculos-colombia-mexico-cocaina-semisumergible/",
-   "anio_fuente": null,
+   "fuente": "Armada de Colombia",
+   "url": "https://www.armada.mil.co/es/node/66229",
+   "anio_fuente": 2026,
    "ambito": "regional",
-   "alta": "2026-12-02"
+   "alta": "2026-12-02",
+   "panel_act": [
+    "a-20261203-3"
+   ],
+   "actualizada": "2026-12-03"
   },
   {
    "id": "R25",

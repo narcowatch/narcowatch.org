@@ -63,6 +63,12 @@ CAMPOS = {'titulo', 'fecha_evento', 'pais', 'modalidad', 'cantidad', 'destino', 
 VERIF = {'varias_fuentes', 'fuente_unica', 'basado_en_resumen'}
 
 
+
+def anio(v):
+    """Año de la fuente como número (el panel lo guarda como texto)."""
+    v = str(v or '').strip()[:4]
+    return int(v) if v.isdigit() else None
+
 def lines(s):
     return [x.strip() for x in str(s or '').split('\n') if x.strip()]
 
@@ -284,7 +290,7 @@ def merge(export_dir, tr_path):
             if act not in by_rid:
                 fail(f'{key}: la ruta {act} no existe')
             t = need(key, 'ruta_act'); r = by_rid[act]
-            r.update({'fuente': str(d.get('fuente', '')), 'url': url, 'anio_fuente': str(d.get('anio_fuente') or '') or None,
+            r.update({'fuente': str(d.get('fuente', '')), 'url': url, 'anio_fuente': anio(d.get('anio_fuente')),
                       'estado': {'es': estado, 'en': ESTADOS_RUTA[estado]}, 'declive': estado == 'En declive'})
             if d.get('descripcion'):
                 r['desc_es'], r['desc_en'] = str(t.get('desc_es') or d['descripcion']), str(t['desc_en'])
@@ -300,7 +306,7 @@ def merge(export_dir, tr_path):
             rutas.append({'id': f'R{n:02d}', 'o_es': str(d.get('origen', '')), 'o_en': str(t['o_en']), 'd_es': str(d.get('destino', '')), 'd_en': str(t['d_en']),
                           'o_lat': coords[0], 'o_lon': coords[1], 'd_lat': coords[2], 'd_lon': coords[3], 'modalidad': modo, 'paises': split(d.get('paises')),
                           'estado': {'es': estado, 'en': ESTADOS_RUTA[estado]}, 'desc_es': str(t.get('desc_es') or d.get('descripcion', '')), 'desc_en': str(t['desc_en']),
-                          'declive': estado == 'En declive', 'fuente': str(d.get('fuente', '')), 'url': url, 'anio_fuente': str(d.get('anio_fuente') or '') or None,
+                          'declive': estado == 'En declive', 'fuente': str(d.get('fuente', '')), 'url': url, 'anio_fuente': anio(d.get('anio_fuente')),
                           'ambito': 'mundial' if d.get('ambito') == 'mundial' else 'regional', 'alta': datetime.date.today().isoformat(), 'panel_id': doc_id})
             by_rid[rutas[-1]['id']] = rutas[-1]
         added['rutas'] += 1

@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.02",
-  "generado": "2026-12-03T12:19:07.771Z",
+  "version": "2026.12.03",
+  "generado": "2026-12-03T12:40:52.527Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "sources",
-  "registros": 275
+  "registros": 276
  },
  "data": [
   {
@@ -116,6 +116,14 @@
    "url": "https://2021-2025.state.gov/13016",
    "dominio": "2021-2025.state.gov",
    "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-0f0aa32de0",
+   "nombre": "Hondudiario",
+   "url": "https://www.hondudiario.com/2026/12/02/policia-decomisa-67-kilos-de-presunta-cocaina-valorados-en-mas-de-18-millones-de-lempiras/",
+   "dominio": "hondudiario.com",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {

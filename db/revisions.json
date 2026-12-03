@@ -182,6 +182,13 @@
   "nota_en": "Record added to the observatory."
  },
  {
+  "registro": "NW-HND-2026-0004",
+  "fecha": "2026-12-03",
+  "tipo": "creacion",
+  "nota_es": "Registro incorporado al observatorio.",
+  "nota_en": "Record added to the observatory."
+ },
+ {
   "registro": "*",
   "fecha": "2026-11-29",
   "tipo": "migracion",

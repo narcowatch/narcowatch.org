@@ -294,5 +294,19 @@
   "fuente": "Hondudiario / Fuerzas Armadas de Honduras",
   "url": "https://www.hondudiario.com/2026/12/01/decomisan-nueve-kilos-de-supuesta-cocaina-valorados-en-l-3-millones-en-santa-barbara/",
   "agregado": "2026-12-02"
+ },
+ {
+  "id": "R-a-20261203-1",
+  "fecha": "2026-12",
+  "pais": "Honduras",
+  "pais_en": "Honduras",
+  "modalidad": "Terrestre",
+  "destino": "Sin informar",
+  "kg": 67,
+  "desc_es": "La Dirección Policial Antidrogas decomisa 67 kg de presunta cocaína en un microbús en la CA-13, El Progreso (Yoro), el 2 dic; un detenido. Según la policía venía de Sudamérica con destino final Norteamérica. Basado en resúmenes de prensa.",
+  "desc_en": "The Police Anti-Drug Directorate seizes 67 kg of suspected cocaine in a minibus on the CA-13 highway, El Progreso (Yoro), on 2 Dec; one person detained. According to police it came from South America with North America as its final destination. Based on press summaries.",
+  "fuente": "Hondudiario",
+  "url": "https://www.hondudiario.com/2026/12/02/policia-decomisa-67-kilos-de-presunta-cocaina-valorados-en-mas-de-18-millones-de-lempiras/",
+  "agregado": "2026-12-03"
  }
 ]
