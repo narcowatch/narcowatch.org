@@ -17,11 +17,13 @@ por "Basado solo en resúmenes de prensa"), sin cambiar los hechos ni las cifras
 
 EXPORT_DIR es la carpeta donde ArtifactData guardó las colecciones con
 out_dir: EXPORT_DIR/data/registro/{casos,pistas,operaciones,informes_guyana,
-correcciones,informes_especiales}/<id>.json
+correcciones,informes_especiales,rutas}/<id>.json
 Cada archivo contiene solo los campos del documento; el nombre es su id.
 
 Estados editoriales: solo se sincronizan los registros publicados. Los que
 están en borrador o en revisión (estado_editorial) se quedan en el panel.
+Las rutas (nuevas, o con ruta_existente = R.. para actualizar fuente, año,
+estado y descripción de una existente) se guardan en data/rutas.json.
 Las correcciones se guardan en data/correcciones.json y las aplica
 scripts/migrate_v2.py; los informes especiales en data/informes_especiales.json.
 """
@@ -40,7 +42,8 @@ PAIS_EN = {
 }
 MOTIVO_EN = {'Narcotráfico': 'Drug trafficking', 'Minería ilegal': 'Illegal mining',
              'Narcotráfico y minería ilegal': 'Drug trafficking and illegal mining'}
-MODOS = {'Aéreo', 'Marítimo', 'Terrestre', 'Sin precisar'}
+MODOS = {'Aéreo', 'Marítimo', 'Fluvial', 'Terrestre', 'Sin precisar'}
+ESTADOS_RUTA = {'Activa': 'Active', 'En aumento': 'Rising', 'En declive': 'Declining', 'Indicios': 'Signs', 'Documentada': 'Documented'}
 DESTINOS = {'EE.UU.', 'Europa', 'Asia y Oceanía', 'África', 'EE.UU. y Europa', 'Sin informar'}
 
 # Campos en inglés que debe aportar la traducción, por tipo.
@@ -51,6 +54,8 @@ NEEDS = {
     'informe': ['titulo_en', 'resumen_en', 'puntos_en'],
     'correccion': ['motivo_en'],
     'especial': ['titulo_en', 'resumen_en', 'hechos_en'],
+    'ruta': ['o_en', 'd_en', 'desc_en'],
+    'ruta_act': ['desc_en'],
 }
 NO_PUBLICADO = {'borrador', 'en_revision', 'archivado'}
 CAMPOS_TEXTO = {'titulo', 'resumen'}  # correcciones cuyo valor también se traduce
@@ -137,6 +142,13 @@ def pending(export_dir):
         if fecha not in have_in:
             items.append({'id': fecha, 'tipo': 'informe', 'es': {'titulo': d.get('titulo', ''), 'resumen': d.get('resumen', ''), 'puntos': [p.strip() for p in str(d.get('puntos', '')).split('\n') if p.strip()]},
                           'necesita': NEEDS['informe'], 'nota': 'puntos_en debe ser una lista con el mismo número de elementos que puntos'})
+    rutas = load('rutas'); done = {x.get('panel_id') for x in rutas} | {u for x in rutas for u in x.get('panel_act', [])}
+    for doc_id, d in read_export(export_dir, 'rutas'):
+        if doc_id in done:
+            continue
+        act = str(d.get('ruta_existente') or '').strip()
+        es = {'descripcion': d.get('descripcion', '')} if act else {'origen': d.get('origen', ''), 'destino': d.get('destino', ''), 'descripcion': d.get('descripcion', '')}
+        items.append({'id': 'RT-' + doc_id, 'tipo': 'ruta_act' if act else 'ruta', 'es': es, 'necesita': NEEDS['ruta_act' if act else 'ruta']})
     have_co = {c['id'] for c in load_opt('correcciones')}
     for doc_id, d in read_export(export_dir, 'correcciones'):
         cid = 'C-' + doc_id
@@ -253,6 +265,46 @@ def merge(export_dir, tr_path):
                     'puntos_es': puntos_es, 'puntos_en': puntos_en, 'fuentes': fuentes})
         added['informes'] += 1
 
+    rutas = load('rutas'); by_rid = {x['id']: x for x in rutas}
+    done = {x.get('panel_id') for x in rutas} | {u for x in rutas for u in x.get('panel_act', [])}
+    added['rutas'] = 0
+    for doc_id, d in read_export(export_dir, 'rutas'):
+        if doc_id in done:
+            continue
+        key = 'RT-' + doc_id
+        act = str(d.get('ruta_existente') or '').strip()
+        modo = d.get('modalidad')
+        estado = str(d.get('estado') or 'Documentada')
+        if estado not in ESTADOS_RUTA:
+            fail(f'{key}: estado no válido {estado!r}')
+        url = safe_url(d.get('url'))
+        if not url:
+            fail(f'{key}: sin url https://')
+        if act:
+            if act not in by_rid:
+                fail(f'{key}: la ruta {act} no existe')
+            t = need(key, 'ruta_act'); r = by_rid[act]
+            r.update({'fuente': str(d.get('fuente', '')), 'url': url, 'anio_fuente': str(d.get('anio_fuente') or '') or None,
+                      'estado': {'es': estado, 'en': ESTADOS_RUTA[estado]}, 'declive': estado == 'En declive'})
+            if d.get('descripcion'):
+                r['desc_es'], r['desc_en'] = str(t.get('desc_es') or d['descripcion']), str(t['desc_en'])
+            r.setdefault('panel_act', []).append(doc_id); r['actualizada'] = datetime.date.today().isoformat()
+        else:
+            if modo not in MODOS - {'Sin precisar'}:
+                fail(f'{key}: modalidad no válida {modo!r}')
+            t = need(key, 'ruta')
+            coords = [num(d.get(k)) for k in ('o_lat', 'o_lon', 'd_lat', 'd_lon')]
+            if any(c is None for c in coords):
+                fail(f'{key}: faltan coordenadas')
+            n = max(int(x['id'][1:]) for x in rutas if re.match(r'^R\d+$', x['id'])) + 1
+            rutas.append({'id': f'R{n:02d}', 'o_es': str(d.get('origen', '')), 'o_en': str(t['o_en']), 'd_es': str(d.get('destino', '')), 'd_en': str(t['d_en']),
+                          'o_lat': coords[0], 'o_lon': coords[1], 'd_lat': coords[2], 'd_lon': coords[3], 'modalidad': modo, 'paises': split(d.get('paises')),
+                          'estado': {'es': estado, 'en': ESTADOS_RUTA[estado]}, 'desc_es': str(t.get('desc_es') or d.get('descripcion', '')), 'desc_en': str(t['desc_en']),
+                          'declive': estado == 'En declive', 'fuente': str(d.get('fuente', '')), 'url': url, 'anio_fuente': str(d.get('anio_fuente') or '') or None,
+                          'ambito': 'mundial' if d.get('ambito') == 'mundial' else 'regional', 'alta': datetime.date.today().isoformat(), 'panel_id': doc_id})
+            by_rid[rutas[-1]['id']] = rutas[-1]
+        added['rutas'] += 1
+
     co, esp = load_opt('correcciones'), load_opt('informes_especiales')
     have_co, have_es = {c['id'] for c in co}, {r['id'] for r in esp}
     added['correcciones'] = added['especiales'] = 0
@@ -318,7 +370,7 @@ def merge(export_dir, tr_path):
         print(json.dumps({'agregados': added, 'cambios': False}))
         return
     save('eventos', ev); save('pistas_reportes', pi); save('operaciones', op); save('informes', inf)
-    save('correcciones', co); save('informes_especiales', esp)
+    save('correcciones', co); save('informes_especiales', esp); save('rutas', rutas)
     save('meta', {'actualizado': datetime.date.today().isoformat()})
     validate()
     print(json.dumps({'agregados': added, 'cambios': True}))
