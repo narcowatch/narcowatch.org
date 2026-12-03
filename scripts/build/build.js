@@ -63,7 +63,7 @@ const srcBadge = (L, t) => `<span class="badge s-${esc(t)}">${esc(S[L].src_types
 const extLink = (url, text) => /^https?:\/\//.test(url || '') ? `<a href="${esc(url)}" rel="noopener noreferrer" target="_blank">${esc(text)}</a>` : esc(text);
 const incSrcType = (r) => { const t = (r.fuentes || []).map((s) => SRC[s]?.tipo); return t.includes('oficial') ? 'oficial' : t.includes('analisis') ? 'analisis' : 'prensa'; };
 const periodStart = (p) => { const r = toDate(REF); if (p === '90d') return new Date(r - 90 * 864e5); if (p === '12m') return new Date(r - 365 * 864e5); return null; };
-const inPeriod = (f, p) => { const s = periodStart(p); return !s || (toDate(f) || 0) >= s; };
+const inPeriod = (f, p) => { if (/^y\d{4}$/.test(p)) return String(f || '').slice(0, 4) === p.slice(1); const s = periodStart(p); return !s || (toDate(f) || 0) >= s; };
 const iso10 = (d) => d.toISOString().slice(0, 10);
 
 // ---------- plantilla ----------
@@ -322,6 +322,7 @@ function pageHome(L) {
     return Object.entries(by).filter(([i]) => CBY[i]?.centroide).map(([i, v]) => ({ iso3: i, kg: v.kg, n: v.n, m: Object.entries(v.m).map(([k, kg]) => [T.modes[k] || k, kg]) })); };
   const mapData = { lang: L, base: BASE, geo: `${BASE}/static/countries-50m.json`, routes: ROUTES_ALL,
     inc: Object.fromEntries(periods.map((p) => [p, incBy(p)])),
+    incY: Object.fromEntries([...new Set(INC.filter((r) => r.cuenta_en_estadisticas && r.cantidad != null && r.fecha_evento).map((r) => String(r.fecha_evento).slice(0, 4)))].sort().map((y) => [y, incBy('y' + y)])),
     pistas: STATS.filter((s) => s.tipo === 'pistas_reporte' && s.lat != null).map((s) => ({ n: cByIso(L, s.iso3), z: loc(s, 'zona', L), v: s.valor, a: loc(s, 'accion', L), per: loc(s, 'periodo', L), y: s.fecha, narco: s.narco !== false, c: [s.lon, s.lat] })),
     paises: CTRY.filter((c) => c.centroide).map((c) => ({ iso3: c.iso3, n: L === 'es' ? c.nombre_es : c.nombre_en, ne: c.nombre_es, slug: c.slug, c: c.centroide })),
     modes: Object.fromEntries(MODES.map((m) => [slugMode(m), T.modes[m]])) };

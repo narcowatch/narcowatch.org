@@ -9,7 +9,7 @@
   const T = ES ? {
     view: 'Vista', views: { guy: 'Guyana', car: 'Caribe y Centroamérica', sud: 'Suramérica y Brasil', ame: 'Américas', world: 'Mundo' },
     byMode: 'Rutas por vía', other: 'Otras capas', decl: 'Rutas en declive', world: 'Rutas mundiales', inc: 'Incautaciones', pis: 'Pistas clandestinas',
-    hint: 'Combine las vías libremente. Acerque con la rueda, con los dedos o con + y −; arrastre para moverse. Toque una ruta, burbuja, pista o país para ver el detalle.',
+    hint: 'Combine las vías libremente. Acerque con la rueda o con + y −; arrastre para moverse. En el teléfono, mueva y acerque el mapa con dos dedos. Toque una ruta, burbuja, pista o país para ver el detalle.',
     worldHint: 'Las rutas mundiales muestran salidas generales hacia otros continentes.',
     zin: 'Acercar', zout: 'Alejar', close: 'Cerrar detalle', loading: 'Cargando el mapa…', fail: 'No se pudo cargar el mapa interactivo. Se muestra el mapa fijo.',
     status: 'Estado', source: 'Fuente', profile: 'Ver el perfil del país', cases: (n) => n === 1 ? 'caso registrado' : 'casos registrados',
@@ -17,11 +17,14 @@
     strips: 'pistas', noNarco: 'sin vínculo confirmado con el narcotráfico', label: 'Mapa interactivo de rutas del tráfico de cocaína',
     places: [['Manaos', -60.0, -3.1], ['Leticia · Tabatinga', -69.95, -4.2], ['Santos', -46.3, -23.95], ['Barcarena', -48.6, -1.5], ['Tumaco', -78.8, 1.8], ['Urabá', -76.7, 8.1], ['VRAEM', -73.9, -12.6], ['Guayaquil', -79.9, -2.2], ['Ponta Porã', -55.7, -22.5], ['Macapá', -51.1, 0.0]],
     regions: [['Europa', 8, 50], ['África Occidental', -5, 13], ['Estados Unidos', -98, 38], ['México', -102, 23.5], ['Perú', -75, -9.5], ['Bolivia', -64.5, -16.5], ['Paraguay', -58.4, -23.4], ['Asia', 100, 35], ['Australia', 134, -25]],
-    none: 'Ninguna vía encendida.'
+    none: 'Ninguna vía encendida.',
+    year: 'Año (efecto globo)', allYears: 'Todos', play: 'Recorrer los años', stop: 'Detener',
+    yearHint: 'Con un año elegido, las burbujas y las pistas muestran solo ese año y reemplazan al periodo de arriba; se resaltan las rutas cuya fuente es de ese año y las demás quedan atenuadas. Las diferencias reflejan también cuánto se documentó cada año.',
+    twoFingers: 'Use dos dedos para mover el mapa', yearOf: (y) => `Año ${y}`
   } : {
     view: 'View', views: { guy: 'Guyana', car: 'Caribbean and Central America', sud: 'South America and Brazil', ame: 'Americas', world: 'World' },
     byMode: 'Routes by type', other: 'Other layers', decl: 'Declining routes', world: 'Global routes', inc: 'Seizures', pis: 'Clandestine airstrips',
-    hint: 'Combine route types freely. Zoom with the wheel, your fingers or + and −; drag to move. Tap a route, bubble, airstrip or country for details.',
+    hint: 'Combine route types freely. Zoom with the wheel or + and −; drag to move. On a phone, move and zoom the map with two fingers. Tap a route, bubble, airstrip or country for details.',
     worldHint: 'Global routes show general exits to other continents.',
     zin: 'Zoom in', zout: 'Zoom out', close: 'Close details', loading: 'Loading the map…', fail: 'The interactive map could not be loaded. Showing the static map.',
     status: 'Status', source: 'Source', profile: 'View the country profile', cases: (n) => n === 1 ? 'recorded incident' : 'recorded incidents',
@@ -29,7 +32,10 @@
     strips: 'airstrips', noNarco: 'no confirmed link to drug trafficking', label: 'Interactive map of cocaine trafficking routes',
     places: [['Manaus', -60.0, -3.1], ['Leticia · Tabatinga', -69.95, -4.2], ['Santos', -46.3, -23.95], ['Barcarena', -48.6, -1.5], ['Tumaco', -78.8, 1.8], ['Urabá', -76.7, 8.1], ['VRAEM', -73.9, -12.6], ['Guayaquil', -79.9, -2.2], ['Ponta Porã', -55.7, -22.5], ['Macapá', -51.1, 0.0]],
     regions: [['Europe', 8, 50], ['West Africa', -5, 13], ['United States', -98, 38], ['Mexico', -102, 23.5], ['Peru', -75, -9.5], ['Bolivia', -64.5, -16.5], ['Paraguay', -58.4, -23.4], ['Asia', 100, 35], ['Australia', 134, -25]],
-    none: 'No route type switched on.'
+    none: 'No route type switched on.',
+    year: 'Year (balloon effect)', allYears: 'All', play: 'Step through the years', stop: 'Stop',
+    yearHint: 'With a year selected, bubbles and airstrips show that year only and replace the period above; routes whose source is from that year are highlighted and the rest are dimmed. Differences also reflect how much was documented each year.',
+    twoFingers: 'Use two fingers to move the map', yearOf: (y) => `Year ${y}`
   };
   // códigos numéricos ISO 3166 de la geografía → ISO3 de los países con perfil
   const NUM = { '533': 'ABW', '660': 'AIA', '028': 'ATG', '044': 'BHS', '084': 'BLZ', '076': 'BRA', '052': 'BRB', '170': 'COL', '188': 'CRI', '192': 'CUB', '531': 'CUW', '136': 'CYM', '212': 'DMA', '214': 'DOM', '218': 'ECU', '308': 'GRD', '320': 'GTM', '328': 'GUY', '340': 'HND', '332': 'HTI', '388': 'JAM', '659': 'KNA', '662': 'LCA', '500': 'MSR', '558': 'NIC', '591': 'PAN', '630': 'PRI', '222': 'SLV', '740': 'SUR', '534': 'SXM', '796': 'TCA', '780': 'TTO', '670': 'VCT', '862': 'VEN', '092': 'VGB', '850': 'VIR' };
@@ -42,8 +48,10 @@
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const h = (tag, attrs, html) => { const e = document.createElement(tag); for (const k in attrs || {}) e.setAttribute(k, attrs[k]); if (html != null) e.innerHTML = html; return e; };
 
-  const state = { air: true, sea: true, river: true, land: true, decl: true, world: false, inc: true, pis: true, sel: null, view: 'guy' };
+  const state = { air: true, sea: true, river: true, land: true, decl: true, world: false, inc: true, pis: true, sel: null, view: 'guy', year: 'all' };
   const period = () => document.body.dataset.period || 'all';
+  const YEARS = Object.keys(D.incY || {}).sort();
+  const incNow = () => state.year === 'all' ? (D.inc[period()] || []) : (D.incY[state.year] || []);
 
   // ---------- interfaz ----------
   const box = h('div', { class: 'imap' });
@@ -53,10 +61,12 @@
   ctl.innerHTML = `<fieldset><legend>${esc(T.view)}</legend><div class="imap-views">${viewBtns}</div></fieldset>
 <fieldset><legend>${esc(T.byMode)}</legend><div class="imap-row">${MODE_ORDER.map((m) => chip(m, D.modes[m], 'lg m-' + m)).join('')}</div></fieldset>
 <fieldset><legend>${esc(T.other)}</legend><div class="imap-row">${chip('decl', T.decl, 'lg m-decl')}${chip('world', T.world, 'lg m-world')}${chip('inc', T.inc, 'lg bub')}${chip('pis', T.pis, 'lg lg-x')}</div><p class="imap-hint">${esc(T.worldHint)}</p></fieldset>
+${YEARS.length ? `<fieldset><legend>${esc(T.year)}</legend><div class="imap-row imap-years">${['all'].concat(YEARS).map((y) => `<button type="button" class="imap-yr" data-y="${y}" aria-pressed="${y === state.year}">${esc(y === 'all' ? T.allYears : y)}</button>`).join('')}<button type="button" class="imap-play" aria-pressed="false">▶ ${esc(T.play)}</button></div><p class="imap-hint">${esc(T.yearHint)}</p></fieldset>` : ''}
 <p class="imap-hint">${esc(T.hint)}</p>`;
   const stage = h('div', { class: 'imap-map' });
   stage.innerHTML = `<svg role="img" aria-label="${esc(T.label)}" tabindex="0"><g class="vp"><g class="g-land"></g><g class="g-rt"></g><g class="g-bub"></g><g class="g-pis"></g><g class="g-lbl"></g></g></svg>
 <div class="imap-zoom"><button type="button" data-z="in" aria-label="${esc(T.zin)}">+</button><button type="button" data-z="out" aria-label="${esc(T.zout)}">−</button></div>
+<p class="imap-year" hidden></p><p class="imap-touch" hidden>${esc(T.twoFingers)}</p>
 <p class="imap-load">${esc(T.loading)}</p>
 <div class="imap-panel" hidden aria-live="polite"><button type="button" class="imap-x" aria-label="${esc(T.close)}">×</button><div class="imap-pb"></div></div>`;
   box.append(ctl, stage);
@@ -89,7 +99,7 @@
   const pill = (m) => `<span class="pill m-${m}">${esc(D.modes[m])}</span>`;
   const routeHTML = (r) => `${pill(r.m)}<h3>${esc(r.o)} → ${esc(r.d)}</h3><p>${esc(r.desc)}.</p><p class="dim">${esc(T.status)}: ${esc(r.est)} · <span class="mono">${esc(r.id)}</span></p><p class="dim">${esc(T.source)}: <a href="${esc(r.u)}" rel="noopener" target="_blank">${esc(r.f)}</a>${r.y ? ` (${esc(r.y)})` : ''}</p>`;
   const countryHTML = (iso) => {
-    const p = PAIS[iso]; const i = (D.inc[period()] || []).find((x) => x.iso3 === iso);
+    const p = PAIS[iso]; const i = incNow().find((x) => x.iso3 === iso);
     const n = routes.filter((r) => r.ps.includes(p.ne)).length;
     return `<h3>${esc(p.n)}</h3>${i ? `<p><b>${nf(i.kg)} kg</b> · ${i.n} ${esc(T.cases(i.n))}</p><p class="dim">${esc(i.m.map(([m, kg]) => `${m}: ${nf(kg)} kg`).join(' · '))}</p>` : `<p class="dim">${esc(T.noKg)}</p>`}${n ? `<p class="dim">${esc(T.routesHere(n))}</p>` : ''}<p><a href="${D.base}/${D.lang}/countries/${p.slug}/">${esc(T.profile)}</a></p>`;
   };
@@ -105,18 +115,20 @@
       e.append('path').attr('class', 'hit').on('click', (ev, r) => { ev.stopPropagation(); state.sel = r.id; show(routeHTML(r)); draw(); }).append('title');
       return e;
     });
+    const yr = state.year === 'all' ? null : Number(state.year);
+    g.classed('yr-dim', (r) => yr != null && Number(r.y) !== yr).classed('yr-hit', (r) => yr != null && Number(r.y) === yr);
     g.select('path.v').attr('d', (r) => r.dd).attr('class', (r) => `v rt m-${r.m}${r.decl ? ' decl' : ''}${r.w ? ' world' : ''}${state.sel === r.id ? ' sel' : ''}`);
     g.selectAll('circle.end').data((r) => r.ends.map((e) => ({ e, m: r.m }))).join('circle').attr('cx', (d) => d.e[0]).attr('cy', (d) => d.e[1]).attr('r', 3.2 / k).attr('class', (d) => 'end m-' + d.m);
     g.select('path.hit').attr('d', (r) => r.dd).select('title').text((r) => `${r.o} → ${r.d} · ${D.modes[r.m]}`);
 
-    const inc = D.inc[period()] || [];
+    const inc = incNow();
     const max = d3.max(D.inc.all || inc, (d) => d.kg) || 1, rs = d3.scaleSqrt().domain([0, max]).range([0, 26]);
     vp.select('.g-bub').attr('display', state.inc ? null : 'none').selectAll('circle').data(inc, (d) => d.iso3).join((en) => en.append('circle').attr('class', 'bub')
       .on('click', (ev, d) => { ev.stopPropagation(); show(countryHTML(d.iso3)); }).call((c) => c.append('title')))
       .attr('cx', (d) => P(PAIS[d.iso3].c)[0]).attr('cy', (d) => P(PAIS[d.iso3].c)[1]).attr('r', (d) => Math.max(4, rs(d.kg)) / k)
       .select('title').text((d) => `${PAIS[d.iso3].n}: ${nf(d.kg)} kg`);
 
-    vp.select('.g-pis').attr('display', state.pis ? null : 'none').selectAll('g.px').data(D.pistas).join((en) => {
+    vp.select('.g-pis').attr('display', state.pis ? null : 'none').selectAll('g.px').data(state.year === 'all' ? D.pistas : D.pistas.filter((s) => String(s.y).slice(0, 4) === state.year), (s, i) => s.n + s.z + s.y + i).join((en) => {
       const e = en.append('g').attr('class', 'px').on('click', (ev, s) => { ev.stopPropagation(); show(`<h3>${esc(s.n)} · ${esc(s.z)}</h3><p><b>${s.v == null ? '—' : s.v}</b> ${esc(T.strips)} · ${esc(s.a)}</p><p class="dim">${esc(s.per)} · ${esc(s.y)}${s.narco ? '' : ' · ' + esc(T.noNarco)}</p>`); });
       e.append('path').attr('class', 'xh').attr('d', 'M-5,-5L5,5M5,-5L-5,5');
       e.append('path').attr('class', 'x').attr('d', 'M-5,-5L5,5M5,-5L-5,5');
@@ -135,10 +147,11 @@
     const ids = new Set(vis.map((r) => r.id));
     rowsTbl.forEach((tr) => { tr.hidden = !ids.has(tr.dataset.rid); });
     if (countEl) countEl.textContent = `(${vis.length})`;
+    const yb = stage.querySelector('.imap-year'); yb.hidden = state.year === 'all'; yb.textContent = state.year === 'all' ? '' : T.yearOf(state.year);
   }
 
   // ---------- zoom ----------
-  const zoom = d3.zoom().scaleExtent([0.9, 60]).on('zoom', (ev) => { const t = ev.transform, ch = Math.abs(t.k - k) > 1e-3; vp.attr('transform', t); k = t.k; if (ch) draw(); });
+  const zoom = d3.zoom().scaleExtent([0.9, 60]).filter((ev) => !ev.type.startsWith('touch') && (!ev.ctrlKey || ev.type === 'wheel') && !ev.button).on('zoom', (ev) => { const t = ev.transform, ch = Math.abs(t.k - k) > 1e-3; vp.attr('transform', t); k = t.k; if (ch) draw(); });
   svg.call(zoom).on('dblclick.zoom', null).on('click', () => { if (!panel.hidden) hide(); });
   const reduce = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   const tr = (ms) => reduce() ? svg : svg.transition().duration(ms);
@@ -163,6 +176,33 @@
     if (l === 'world' && state.world) goto('world', true);
     draw();
   }));
+  // ---------- teléfono: un dedo baja la página, dos dedos mueven y acercan el mapa ----------
+  const tip = stage.querySelector('.imap-touch'); let tipT = 0, g0 = null;
+  const mid = (ts) => { const r = svgEl.getBoundingClientRect(); return [((ts[0].clientX + ts[1].clientX) / 2) - r.left, ((ts[0].clientY + ts[1].clientY) / 2) - r.top]; };
+  const dist = (ts) => Math.hypot(ts[0].clientX - ts[1].clientX, ts[0].clientY - ts[1].clientY) || 1;
+  svgEl.addEventListener('touchstart', (e) => {
+    if (e.touches.length >= 2) { const t = d3.zoomTransform(svgEl); const m = mid(e.touches); g0 = { t, d: dist(e.touches), p: t.invert(m) }; tip.hidden = true; }
+  }, { passive: true });
+  svgEl.addEventListener('touchmove', (e) => {
+    if (e.touches.length >= 2 && g0) {
+      e.preventDefault();
+      const m = mid(e.touches), s = Math.max(0.9, Math.min(60, g0.t.k * dist(e.touches) / g0.d));
+      svg.call(zoom.transform, d3.zoomIdentity.translate(m[0] - g0.p[0] * s, m[1] - g0.p[1] * s).scale(s));
+    } else if (e.touches.length === 1) { tip.hidden = false; clearTimeout(tipT); tipT = setTimeout(() => { tip.hidden = true; }, 1200); }
+  }, { passive: false });
+  svgEl.addEventListener('touchend', (e) => { if (e.touches.length < 2) g0 = null; });
+
+  // ---------- año ----------
+  let playT = 0; const playBtn = ctl.querySelector('.imap-play');
+  const setYear = (y) => { state.year = y; ctl.querySelectorAll('[data-y]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.y === y))); draw(); };
+  const stopPlay = () => { clearInterval(playT); playT = 0; if (playBtn) { playBtn.setAttribute('aria-pressed', 'false'); playBtn.textContent = '▶ ' + T.play; } };
+  ctl.querySelectorAll('[data-y]').forEach((b) => b.addEventListener('click', () => { stopPlay(); setYear(b.dataset.y); }));
+  if (playBtn) playBtn.addEventListener('click', () => {
+    if (playT) { stopPlay(); return; }
+    let i = 0; setYear(YEARS[0]); playBtn.setAttribute('aria-pressed', 'true'); playBtn.textContent = '■ ' + T.stop;
+    playT = setInterval(() => { i++; if (i >= YEARS.length) { stopPlay(); return; } setYear(YEARS[i]); }, reduce() ? 3000 : 1800);
+  });
+
   new MutationObserver(draw).observe(document.body, { attributes: true, attributeFilter: ['data-period'] });
 
   draw();
