@@ -91,5 +91,10 @@
  "AC-col-esp-1998": "NW-AC-1998-0004",
  "R-a-20261202-1": "NW-HND-2026-0002",
  "R-a-20261202-3": "NW-HND-2026-0003",
- "R-a-20261203-1": "NW-HND-2026-0004"
+ "R-a-20261203-1": "NW-HND-2026-0004",
+ "R-o-20260730-koffer-wechseln": "NW-OP-BRA-2026-0001",
+ "R-o-20260731-guarulhos-400kg": "NW-OP-BRA-2026-0002",
+ "R-o-20260804-echec-de-livraison": "NW-OP-BRA-2026-0003",
+ "R-o-202609-eldorado-operadores": "NW-OP-COL-2026-0002",
+ "R-o-20261201-ponto-cego": "NW-OP-BRA-2026-0004"
 }

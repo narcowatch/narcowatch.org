@@ -452,6 +452,152 @@
   "verificacion": "fuente_unica"
  },
  {
+  "id": "NW-OP-BRA-2026-0001",
+  "legacy_id": "R-o-20260730-koffer-wechseln",
+  "nombre_es": "Operação Koffer Wechseln (PF Brasil)",
+  "nombre_en": "Operation Koffer Wechseln (Brazilian Federal Police)",
+  "fecha": "2026-07-30",
+  "fecha_publicacion": "2026-12-04",
+  "paises": [
+   "Brasil"
+  ],
+  "iso3": [
+   "BRA"
+  ],
+  "instituciones": [],
+  "agencias_es": [
+   "Polícia Federal de Brasil"
+  ],
+  "agencias_en": [
+   "Brazilian Federal Police"
+  ],
+  "zona_es": "Aeropuerto Internacional de São Paulo/Guarulhos",
+  "zona_en": "São Paulo/Guarulhos International Airport",
+  "modalidad": "Aéreo",
+  "resultados_es": "Una orden de registro y una de prisión temporal contra una funcionaria del aeropuerto de Guarulhos, investigada por tráfico internacional de drogas. La fuente no informa cantidad ni destino. Basado en el resumen del comunicado de la PF.",
+  "resultados_en": "One search warrant and one temporary arrest warrant against a Guarulhos airport employee under investigation for international drug trafficking. The source does not report quantity or destination. Based on the summary of the Federal Police statement.",
+  "cantidad": null,
+  "unidad": null,
+  "sustancia": "cocaína",
+  "fuentes": [
+   "S-0b7d28104e"
+  ],
+  "incidente_relacionado": null,
+  "cuenta_en_estadisticas": true,
+  "estado_editorial": "publicado",
+  "verificacion": "fuente_unica"
+ },
+ {
+  "id": "NW-OP-BRA-2026-0002",
+  "legacy_id": "R-o-20260731-guarulhos-400kg",
+  "nombre_es": "Intento de embarcar cocaína en una aeronave (PF, Guarulhos)",
+  "nombre_en": "Attempt to load cocaine onto an aircraft (Federal Police, Guarulhos)",
+  "fecha": "2026-07-31",
+  "fecha_publicacion": "2026-12-04",
+  "paises": [
+   "Brasil"
+  ],
+  "iso3": [
+   "BRA"
+  ],
+  "instituciones": [],
+  "agencias_es": [
+   "Polícia Federal de Brasil"
+  ],
+  "agencias_en": [
+   "Brazilian Federal Police"
+  ],
+  "zona_es": "Aeropuerto Internacional de São Paulo/Guarulhos",
+  "zona_en": "São Paulo/Guarulhos International Airport",
+  "modalidad": "Aéreo",
+  "resultados_es": "Cerca de 400 kg de cocaína en cinco maletas ya cargadas en el avión y en cuatro cajas que los criminales abandonaron. Que las maletas llegaran a la bodega sugiere acceso a zonas restringidas, pero la fuente no lo atribuye a funcionarios: infiltración presunta. Basado en el resumen del comunicado de la PF.",
+  "resultados_en": "About 400 kg of cocaine in five suitcases already loaded onto the plane and in four boxes abandoned by the criminals. That the suitcases reached the hold suggests access to restricted areas, but the source does not attribute it to employees: presumed infiltration. Based on the summary of the Federal Police statement.",
+  "cantidad": 400,
+  "unidad": "kg",
+  "sustancia": "cocaína",
+  "fuentes": [
+   "S-c1d1a86d68"
+  ],
+  "incidente_relacionado": null,
+  "cuenta_en_estadisticas": true,
+  "estado_editorial": "publicado",
+  "verificacion": "fuente_unica"
+ },
+ {
+  "id": "NW-OP-BRA-2026-0003",
+  "legacy_id": "R-o-20260804-echec-de-livraison",
+  "nombre_es": "Operação Échec de Livraison (PF Brasil)",
+  "nombre_en": "Operation Échec de Livraison (Brazilian Federal Police)",
+  "fecha": "2026-08-04",
+  "fecha_publicacion": "2026-12-04",
+  "paises": [
+   "Brasil"
+  ],
+  "iso3": [
+   "BRA"
+  ],
+  "instituciones": [],
+  "agencias_es": [
+   "Polícia Federal de Brasil"
+  ],
+  "agencias_en": [
+   "Brazilian Federal Police"
+  ],
+  "zona_es": "Aeropuerto Internacional de São Paulo/Guarulhos → Europa",
+  "zona_en": "São Paulo/Guarulhos International Airport → Europe",
+  "modalidad": "Aéreo",
+  "resultados_es": "Busca desarticular una organización que enviaba cocaína a Europa en equipaje facturado desde Guarulhos. El resumen disponible no precisa si había funcionarios implicados ni la cantidad. Basado en el resumen del comunicado de la PF.",
+  "resultados_en": "Aims to dismantle an organization that sent cocaine to Europe in checked baggage from Guarulhos. The available summary does not specify whether employees were involved or the quantity. Based on the summary of the Federal Police statement.",
+  "cantidad": null,
+  "unidad": null,
+  "sustancia": "cocaína",
+  "fuentes": [
+   "S-c3b38e7f83"
+  ],
+  "incidente_relacionado": null,
+  "cuenta_en_estadisticas": true,
+  "estado_editorial": "publicado",
+  "verificacion": "fuente_unica"
+ },
+ {
+  "id": "NW-OP-COL-2026-0002",
+  "legacy_id": "R-o-202609-eldorado-operadores",
+  "nombre_es": "Captura de dos operadores logísticos en El Dorado (Policía de Bogotá)",
+  "nombre_en": "Arrest of two logistics operators at El Dorado (Bogotá Police)",
+  "fecha": "2026-09",
+  "fecha_publicacion": "2026-12-04",
+  "paises": [
+   "Colombia"
+  ],
+  "iso3": [
+   "COL"
+  ],
+  "instituciones": [
+   "policia-col"
+  ],
+  "agencias_es": [
+   "Policía Nacional de Colombia"
+  ],
+  "agencias_en": [
+   "Colombian National Police"
+  ],
+  "zona_es": "Aeropuerto Internacional El Dorado, Bogotá (zona de carga)",
+  "zona_en": "El Dorado International Airport, Bogotá (cargo area)",
+  "modalidad": "Aéreo",
+  "resultados_es": "Las cámaras de seguridad detectaron a dos operadores logísticos que metieron una maleta en la zona de carga; se hallaron 7 kg de cocaína en los casilleros que usaban. Según las indagaciones preliminares, la droga iba a salir en un vuelo internacional (destino no informado). Reportado el 24 sep 2026. Basado en resúmenes de prensa.",
+  "resultados_en": "Security cameras detected two logistics operators bringing a suitcase into the cargo area; 7 kg of cocaine were found in the lockers they used. According to preliminary inquiries, the drugs were to leave on an international flight (destination not reported). Reported on 24 Sep 2026. Based on press summaries.",
+  "cantidad": 7,
+  "unidad": "kg",
+  "sustancia": "cocaína",
+  "fuentes": [
+   "S-6161d40933"
+  ],
+  "incidente_relacionado": null,
+  "cuenta_en_estadisticas": true,
+  "estado_editorial": "publicado",
+  "verificacion": "basado_en_resumen"
+ },
+ {
   "id": "NW-OP-HND-2026-0001",
   "legacy_id": "O03",
   "nombre_es": "Erradicación de coca en Honduras",
@@ -615,5 +761,45 @@
   "cuenta_en_estadisticas": true,
   "estado_editorial": "publicado",
   "verificacion": "basado_en_resumen"
+ },
+ {
+  "id": "NW-OP-BRA-2026-0004",
+  "legacy_id": "R-o-20261201-ponto-cego",
+  "nombre_es": "Operação Ponto Cego (PF Brasil)",
+  "nombre_en": "Operation Ponto Cego (Brazilian Federal Police)",
+  "fecha": "2026-12-01",
+  "fecha_publicacion": "2026-12-04",
+  "paises": [
+   "Brasil",
+   "Portugal"
+  ],
+  "iso3": [
+   "BRA",
+   "OTR"
+  ],
+  "instituciones": [],
+  "agencias_es": [
+   "Polícia Federal de Brasil",
+   "Polícia Judiciária de Portugal"
+  ],
+  "agencias_en": [
+   "Brazilian Federal Police",
+   "Portuguese Judicial Police"
+  ],
+  "zona_es": "Aeropuerto de Fortaleza (vuelos domésticos) → vuelos internacionales → Aeropuerto de Lisboa",
+  "zona_en": "Fortaleza Airport (domestic flights) → international flights → Lisbon Airport",
+  "modalidad": "Aéreo",
+  "resultados_es": "8 órdenes de prisión preventiva y 9 de registro; entre los objetivos, funcionarios del aeropuerto. La red pasaba maletas con cocaína de vuelos domésticos a aviones con destino a Europa, sin pasar por los controles internacionales. Los ~110 kg asociados se incautaron en Lisboa el 12 sep 2026 (PJ Portugal); no se suman aquí para no contarlos dos veces. Modalidad emergente: uso de canales logísticos legales (aviación comercial) con infiltración aeroportuaria en origen y destino. Origen de la droga y vínculo con Colombia sin establecer. Basado en el post de la PF y resúmenes de prensa.",
+  "resultados_en": "8 pre-trial detention orders and 9 search warrants; targets included airport employees. The network moved suitcases with cocaine from domestic flights onto planes bound for Europe, bypassing international controls. The ~110 kg linked to the case were seized in Lisbon on 12 Sep 2026 (Portuguese Judicial Police); they are not added here to avoid double counting. Emerging modality: use of legal logistics channels (commercial aviation) with airport infiltration at origin and destination. Origin of the drugs and link to Colombia not established. Based on the Federal Police post and press summaries.",
+  "cantidad": null,
+  "unidad": null,
+  "sustancia": "cocaína",
+  "fuentes": [
+   "S-9e8fadc21e"
+  ],
+  "incidente_relacionado": null,
+  "cuenta_en_estadisticas": true,
+  "estado_editorial": "publicado",
+  "verificacion": "fuente_unica"
  }
 ]

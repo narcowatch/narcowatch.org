@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.03",
-  "generado": "2026-12-03T12:40:52.527Z",
+  "version": "2026.12.04",
+  "generado": "2026-12-04T12:24:59.501Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "reports",
-  "registros": 16
+  "registros": 18
  },
  "data": [
   {
@@ -216,6 +216,46 @@
     "NW-HND-2026-0004"
    ],
    "operaciones": [],
+   "fuentes": [],
+   "estado_editorial": "publicado",
+   "automatico": true
+  },
+  {
+   "id": "NW-REP-DIA-2026-12-04",
+   "tipo": "diario",
+   "tema": "region",
+   "fecha": "2026-12-04",
+   "desde": "2026-12-04",
+   "hasta": "2026-12-04",
+   "titulo_es": "Boletín diario del 4 de diciembre de 2026",
+   "titulo_en": "Daily bulletin, December 4, 2026",
+   "resumen_es": "Registros incorporados al observatorio este día: 5 operaciones.",
+   "resumen_en": "Records added to the observatory on this day: 5 operations.",
+   "kpis": {
+    "casos": 0,
+    "kg": 0,
+    "casos_sin_peso": 0,
+    "operaciones": 5,
+    "paises": [
+     "BRA",
+     "COL",
+     "OTR"
+    ],
+    "por_via": {
+     "Aéreo": 0,
+     "Marítimo": 0,
+     "Fluvial": 0,
+     "Terrestre": 0
+    }
+   },
+   "incidentes": [],
+   "operaciones": [
+    "NW-OP-BRA-2026-0001",
+    "NW-OP-BRA-2026-0002",
+    "NW-OP-BRA-2026-0003",
+    "NW-OP-COL-2026-0002",
+    "NW-OP-BRA-2026-0004"
+   ],
    "fuentes": [],
    "estado_editorial": "publicado",
    "automatico": true
@@ -498,14 +538,15 @@
    "parcial": false,
    "titulo_es": "Informe mensual: julio de 2026",
    "titulo_en": "Monthly report: July 2026",
-   "resumen_es": "El observatorio documenta 0 casos con fecha en julio de 2026 y 2 operaciones: la misma cantidad de casos que en junio. Son hechos documentados en fuentes abiertas, no el total real del tráfico.",
-   "resumen_en": "The observatory documents 0 cases dated July 2026 and 2 operations: the same number of cases as in June. These are events documented in open sources, not the real total of trafficking.",
+   "resumen_es": "El observatorio documenta 0 casos con fecha en julio de 2026 y 4 operaciones: la misma cantidad de casos que en junio. Son hechos documentados en fuentes abiertas, no el total real del tráfico.",
+   "resumen_en": "The observatory documents 0 cases dated July 2026 and 4 operations: the same number of cases as in June. These are events documented in open sources, not the real total of trafficking.",
    "kpis": {
     "casos": 0,
     "kg": 0,
     "casos_sin_peso": 0,
-    "operaciones": 2,
+    "operaciones": 4,
     "paises": [
+     "BRA",
      "COL",
      "CRI",
      "ECU",
@@ -539,7 +580,9 @@
    "incidentes": [],
    "operaciones": [
     "NW-OP-ECU-2026-0001",
-    "NW-OP-CRI-2026-0001"
+    "NW-OP-CRI-2026-0001",
+    "NW-OP-BRA-2026-0001",
+    "NW-OP-BRA-2026-0002"
    ],
    "fuentes": [],
    "estado_editorial": "publicado",
@@ -555,14 +598,15 @@
    "parcial": false,
    "titulo_es": "Informe mensual: agosto de 2026",
    "titulo_en": "Monthly report: August 2026",
-   "resumen_es": "El observatorio documenta 1 caso con fecha en agosto de 2026 (2.000 kg de cocaína con peso publicado) y 0 operaciones: 1 caso más que en julio. Son hechos documentados en fuentes abiertas, no el total real del tráfico.",
-   "resumen_en": "The observatory documents 1 case dated August 2026 (2,000 kg of cocaine with published weight) and 0 operations: 1 case more than in July. These are events documented in open sources, not the real total of trafficking.",
+   "resumen_es": "El observatorio documenta 1 caso con fecha en agosto de 2026 (2.000 kg de cocaína con peso publicado) y 1 operación: 1 caso más que en julio. Son hechos documentados en fuentes abiertas, no el total real del tráfico.",
+   "resumen_en": "The observatory documents 1 case dated August 2026 (2,000 kg of cocaine with published weight) and 1 operation: 1 case more than in July. These are events documented in open sources, not the real total of trafficking.",
    "kpis": {
     "casos": 1,
     "kg": 2000,
     "casos_sin_peso": 0,
-    "operaciones": 0,
+    "operaciones": 1,
     "paises": [
+     "BRA",
      "JAM"
     ],
     "por_via": {
@@ -576,8 +620,9 @@
     "casos": 0,
     "kg": 0,
     "casos_sin_peso": 0,
-    "operaciones": 2,
+    "operaciones": 4,
     "paises": [
+     "BRA",
      "COL",
      "CRI",
      "ECU",
@@ -594,7 +639,61 @@
    "incidentes": [
     "NW-JAM-2026-0002"
    ],
-   "operaciones": [],
+   "operaciones": [
+    "NW-OP-BRA-2026-0003"
+   ],
+   "fuentes": [],
+   "estado_editorial": "publicado",
+   "automatico": true
+  },
+  {
+   "id": "NW-REP-MES-2026-09",
+   "tipo": "mensual",
+   "tema": "region",
+   "fecha": "2026-09-30",
+   "desde": "2026-09-01",
+   "hasta": "2026-09-30",
+   "parcial": false,
+   "titulo_es": "Informe mensual: septiembre de 2026",
+   "titulo_en": "Monthly report: September 2026",
+   "resumen_es": "El observatorio documenta 0 casos con fecha en septiembre de 2026 y 1 operación: 1 caso menos que en agosto. Son hechos documentados en fuentes abiertas, no el total real del tráfico.",
+   "resumen_en": "The observatory documents 0 cases dated September 2026 and 1 operation: 1 case fewer than in August. These are events documented in open sources, not the real total of trafficking.",
+   "kpis": {
+    "casos": 0,
+    "kg": 0,
+    "casos_sin_peso": 0,
+    "operaciones": 1,
+    "paises": [
+     "COL"
+    ],
+    "por_via": {
+     "Aéreo": 0,
+     "Marítimo": 0,
+     "Fluvial": 0,
+     "Terrestre": 0
+    }
+   },
+   "kpis_mes_anterior": {
+    "casos": 1,
+    "kg": 2000,
+    "casos_sin_peso": 0,
+    "operaciones": 1,
+    "paises": [
+     "BRA",
+     "JAM"
+    ],
+    "por_via": {
+     "Aéreo": 0,
+     "Marítimo": 1,
+     "Fluvial": 0,
+     "Terrestre": 0
+    }
+   },
+   "mes_anterior": "2026-08",
+   "incidentes": [],
+   "operaciones": [
+    "NW-OP-COL-2026-0002"
+   ],
    "fuentes": [],
    "estado_editorial": "publicado",
    "automatico": true
@@ -630,8 +729,10 @@
     "casos": 0,
     "kg": 0,
     "casos_sin_peso": 0,
-    "operaciones": 0,
-    "paises": [],
+    "operaciones": 1,
+    "paises": [
+     "COL"
+    ],
     "por_via": {
      "Aéreo": 0,
      "Marítimo": 0,
@@ -716,21 +817,23 @@
    "id": "NW-REP-MES-2026-12",
    "tipo": "mensual",
    "tema": "region",
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-04",
    "desde": "2026-12-01",
-   "hasta": "2026-12-03",
+   "hasta": "2026-12-04",
    "parcial": true,
    "titulo_es": "Informe mensual: diciembre de 2026 (parcial)",
    "titulo_en": "Monthly report: December 2026 (partial)",
-   "resumen_es": "El observatorio documenta 2 casos con fecha en diciembre de 2026 (76 kg de cocaína con peso publicado) y 0 operaciones: 4 casos menos que en noviembre. El mes aún no termina. Son hechos documentados en fuentes abiertas, no el total real del tráfico.",
-   "resumen_en": "The observatory documents 2 cases dated December 2026 (76 kg of cocaine with published weight) and 0 operations: 4 cases fewer than in November. The month is not over yet. These are events documented in open sources, not the real total of trafficking.",
+   "resumen_es": "El observatorio documenta 2 casos con fecha en diciembre de 2026 (76 kg de cocaína con peso publicado) y 1 operación: 4 casos menos que en noviembre. El mes aún no termina. Son hechos documentados en fuentes abiertas, no el total real del tráfico.",
+   "resumen_en": "The observatory documents 2 cases dated December 2026 (76 kg of cocaine with published weight) and 1 operation: 4 cases fewer than in November. The month is not over yet. These are events documented in open sources, not the real total of trafficking.",
    "kpis": {
     "casos": 2,
     "kg": 76,
     "casos_sin_peso": 0,
-    "operaciones": 0,
+    "operaciones": 1,
     "paises": [
-     "HND"
+     "BRA",
+     "HND",
+     "OTR"
     ],
     "por_via": {
      "Aéreo": 0,
@@ -763,7 +866,9 @@
     "NW-HND-2026-0003",
     "NW-HND-2026-0004"
    ],
-   "operaciones": [],
+   "operaciones": [
+    "NW-OP-BRA-2026-0004"
+   ],
    "fuentes": [],
    "estado_editorial": "publicado",
    "automatico": true
