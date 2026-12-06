@@ -146,6 +146,15 @@
   "metodo": "revisión editorial de la fuente enlazada"
  },
  {
+  "registro": "NW-PAN-2026-0002",
+  "estado": "fuente_unica",
+  "fuentes": [
+   "S-1ba4fb7c4f"
+  ],
+  "fecha": "2026-12-06",
+  "metodo": "revisión editorial de la fuente enlazada"
+ },
+ {
   "registro": "NW-CRI-2026-0001",
   "estado": "basado_en_resumen",
   "fuentes": [
@@ -183,6 +192,15 @@
   "metodo": "revisión editorial de la fuente enlazada"
  },
  {
+  "registro": "NW-PAN-2026-0003",
+  "estado": "fuente_unica",
+  "fuentes": [
+   "S-5433f67750"
+  ],
+  "fecha": "2026-12-06",
+  "metodo": "revisión editorial de la fuente enlazada"
+ },
+ {
   "registro": "NW-HND-2026-0003",
   "estado": "basado_en_resumen",
   "fuentes": [
@@ -198,6 +216,33 @@
    "S-0f0aa32de0"
   ],
   "fecha": "2026-12-03",
+  "metodo": "revisión editorial de la fuente enlazada"
+ },
+ {
+  "registro": "NW-ECU-2026-0001",
+  "estado": "basado_en_resumen",
+  "fuentes": [
+   "S-e73e04df96"
+  ],
+  "fecha": "2026-12-06",
+  "metodo": "revisión editorial de la fuente enlazada"
+ },
+ {
+  "registro": "NW-PRI-2026-0001",
+  "estado": "basado_en_resumen",
+  "fuentes": [
+   "S-623ba3f829"
+  ],
+  "fecha": "2026-12-06",
+  "metodo": "revisión editorial de la fuente enlazada"
+ },
+ {
+  "registro": "NW-DOM-2026-0003",
+  "estado": "fuente_unica",
+  "fuentes": [
+   "S-417bb54894"
+  ],
+  "fecha": "2026-12-06",
   "metodo": "revisión editorial de la fuente enlazada"
  }
 ]

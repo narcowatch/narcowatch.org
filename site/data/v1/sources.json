@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.04",
-  "generado": "2026-12-04T12:24:59.501Z",
+  "version": "2026.12.06",
+  "generado": "2026-12-06T12:27:50.659Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "sources",
-  "registros": 281
+  "registros": 289
  },
  "data": [
   {
@@ -92,6 +92,14 @@
    "url": "https://coha.org/belize-on-drug-trafficking/",
    "dominio": "coha.org",
    "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-0b3e4d9824",
+   "nombre": "Stars and Stripes",
+   "url": "https://www.stripes.com/branches/coast_guard/2026-12-04/coast-guard-cutter-mohawk-seizures-cocaine-23661628.html",
+   "dominio": "stripes.com",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -220,6 +228,14 @@
    "url": "https://features.csis.org/tracking-transatlantic-drug-flows-cocaines-path-from-south-america-across-the-caribbean-to-europe/",
    "dominio": "features.csis.org",
    "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-1ba4fb7c4f",
+   "nombre": "SENAN vía Mi Diario / EFE",
+   "url": "https://www.midiario.com/policiales/interceptan-cargamento-ilicito-con-destino-a-australia-en-la-ruta-maritima-del-pacifico/",
+   "dominio": "midiario.com",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -503,6 +519,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-417bb54894",
+   "nombre": "N Digital",
+   "url": "https://n.com.do/2026/12/03/dncd-ocupa-laminas-de-presunta-cocaina-ocultas-en-caja-de-hamacas-con-destino-a-miami/",
+   "dominio": "n.com.do",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-421358e838",
    "nombre": "CNN en Español: Honduras podrá derribar aeronaves que sospeche que transportan droga (Jan 2014)",
    "url": "https://cnnespanol.cnn.com/2014/01/18/honduras-podra-derribar-aeronaves-que-sospeche-que-transportan-droga",
@@ -695,6 +719,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-5433f67750",
+   "nombre": "Crítica (Panamá)",
+   "url": "https://www.critica.com.pa/sucesos/decomisan-74-paquetes-de-droga-de-contenedor-la-merca-iba-para-australia-519144",
+   "dominio": "critica.com.pa",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-5563dc7c4d",
    "nombre": "Cannigma: Cannabis laws in Nicaragua (Ley 285)",
    "url": "https://cannigma.com/regulation/cannabis-laws-in-nicaragua/",
@@ -844,6 +876,14 @@
    "url": "https://www.southcom.mil/MEDIA/NEWS-ARTICLES/Article/4248424/571st-msas-leads-belize-defence-force-in-historic-airdrop-redefines-regional-se/",
    "dominio": "southcom.mil",
    "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-623ba3f829",
+   "nombre": "Noticias SIN",
+   "url": "https://noticiassin.com/mundo/mundo-general/2026/12/04/decomisan-mas-de-12-toneladas-de-cocaina-en-el-aeropuerto-de-puerto-rico-2182619",
+   "dominio": "noticiassin.com",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -1292,6 +1332,14 @@
    "url": "https://trumpwhitehouse.archives.gov/wp-content/uploads/2020/06/2020-NDCS-Caribbean-Border-Strategy.pdf",
    "dominio": "trumpwhitehouse.archives.gov",
    "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-925ea1dcd1",
+   "nombre": "AP (vía Yahoo News)",
+   "url": "https://www.yahoo.com/news/us/articles/us-coast-guard-ramps-presence-203820938.html",
+   "dominio": "yahoo.com",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -1879,6 +1927,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-cea52039b3",
+   "nombre": "La Prensa (Panamá)",
+   "url": "https://www.prensa.com/judiciales/operacion-oro-34-aprehendidos-por-presuntos-vinculos-con-el-clan-del-golfo/",
+   "dominio": "prensa.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-cf42b41d5e",
    "nombre": "Jamaica Information Service: Dangerous Drugs (Amendment) Act fact sheet",
    "url": "https://jis.gov.jm/media/Fact-Sheet-Booklet-weed.pdf",
@@ -2091,6 +2147,14 @@
    "nombre": "Jamaica Gleaner",
    "url": "https://jamaica-gleaner.com/article/news/20260322/three-arrested-jdf-seizes-massive-cocaine-shipment-offshore-treasure-beach-st",
    "dominio": "jamaica-gleaner.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-e73e04df96",
+   "nombre": "Vistazo",
+   "url": "https://www.vistazo.com/seguridad/2026-12-01-policia-decomisa-tonelada-cocaina-posorja-DH11348380",
+   "dominio": "vistazo.com",
    "tipo": "prensa",
    "consultado": "2026-11"
   },

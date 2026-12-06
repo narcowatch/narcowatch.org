@@ -119,6 +119,13 @@
   "nota_en": "Record added to the observatory."
  },
  {
+  "registro": "NW-PAN-2026-0002",
+  "fecha": "2026-12-06",
+  "tipo": "creacion",
+  "nota_es": "Registro incorporado al observatorio.",
+  "nota_en": "Record added to the observatory."
+ },
+ {
   "registro": "NW-CRI-2026-0001",
   "fecha": "2026-11-26",
   "tipo": "creacion",
@@ -173,6 +180,13 @@
   "tipo": "correccion",
   "nota_es": "Redacción en tono neutro antes de publicar (\"basado solo en resúmenes de prensa\").",
   "nota_en": "Wording made neutral before publication (\"based only on press summaries\")."
+ },
+ {
+  "registro": "NW-PAN-2026-0003",
+  "fecha": "2026-12-06",
+  "tipo": "creacion",
+  "nota_es": "Registro incorporado al observatorio.",
+  "nota_en": "Record added to the observatory."
  },
  {
   "registro": "NW-HND-2026-0003",
@@ -184,6 +198,27 @@
  {
   "registro": "NW-HND-2026-0004",
   "fecha": "2026-12-03",
+  "tipo": "creacion",
+  "nota_es": "Registro incorporado al observatorio.",
+  "nota_en": "Record added to the observatory."
+ },
+ {
+  "registro": "NW-ECU-2026-0001",
+  "fecha": "2026-12-06",
+  "tipo": "creacion",
+  "nota_es": "Registro incorporado al observatorio.",
+  "nota_en": "Record added to the observatory."
+ },
+ {
+  "registro": "NW-PRI-2026-0001",
+  "fecha": "2026-12-06",
+  "tipo": "creacion",
+  "nota_es": "Registro incorporado al observatorio.",
+  "nota_en": "Record added to the observatory."
+ },
+ {
+  "registro": "NW-DOM-2026-0003",
+  "fecha": "2026-12-06",
   "tipo": "creacion",
   "nota_es": "Registro incorporado al observatorio.",
   "nota_en": "Record added to the observatory."
@@ -301,6 +336,13 @@
   "nota_en": "Record added to the observatory."
  },
  {
+  "registro": "NW-OP-COL-2026-0003",
+  "fecha": "2026-12-06",
+  "tipo": "creacion",
+  "nota_es": "Registro incorporado al observatorio.",
+  "nota_en": "Record added to the observatory."
+ },
+ {
   "registro": "NW-OP-HND-2026-0002",
   "fecha": "2026-11-25",
   "tipo": "creacion",
@@ -317,6 +359,20 @@
  {
   "registro": "NW-OP-CRI-2026-0002",
   "fecha": "2026-11-25",
+  "tipo": "creacion",
+  "nota_es": "Registro incorporado al observatorio.",
+  "nota_en": "Record added to the observatory."
+ },
+ {
+  "registro": "NW-OP-PAN-2026-0001",
+  "fecha": "2026-12-06",
+  "tipo": "creacion",
+  "nota_es": "Registro incorporado al observatorio.",
+  "nota_en": "Record added to the observatory."
+ },
+ {
+  "registro": "NW-OP-PRI-2026-0001",
+  "fecha": "2026-12-06",
   "tipo": "creacion",
   "nota_es": "Registro incorporado al observatorio.",
   "nota_en": "Record added to the observatory."

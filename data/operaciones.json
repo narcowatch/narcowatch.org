@@ -515,5 +515,87 @@
   "fuente": "Polícia Federal (X) / Diário do Nordeste",
   "url": "https://diariodonordeste.verdesmares.com.br/seguranca/do-check-in-ao-conteiner-do-voo-como-agia-a-quadrilha-que-enviava-drogas-de-fortaleza-a-lisboa-1.3809290",
   "agregado": "2026-12-04"
+ },
+ {
+  "id": "R-1n8zm5j8rlv1e2o9nykw",
+  "fecha": "2026-11",
+  "orden": 1007,
+  "nombre_es": "Operation Pacific Viper: guardacostas Mohawk",
+  "nombre_en": "Operation Pacific Viper: cutter Mohawk",
+  "paises": [
+   "Colombia"
+  ],
+  "agencias_es": [
+   "Guardia Costera de EE.UU."
+  ],
+  "agencias_en": [
+   "U.S. Coast Guard"
+  ],
+  "zona_es": "Pacífico oriental, aguas internacionales frente a Colombia",
+  "zona_en": "Eastern Pacific, international waters off Colombia",
+  "modalidad": "Marítimo",
+  "res_es": "Entre el 27 y el 30 nov, el guardacostas Mohawk interceptó dos lanchas rápidas: unas 19.195 libras (unos 8.707 kg) de cocaína y seis colombianos detenidos; un helicóptero disparó al motor de una lancha, luego hundida. Basado en resúmenes de prensa.",
+  "res_en": "Between 27 and 30 Nov, the cutter Mohawk intercepted two go-fast boats: about 19,195 pounds (about 8,707 kg) of cocaine and six Colombians detained; a helicopter fired at one boat's engine, and the boat was later sunk. Based on press summaries.",
+  "kg": 8707,
+  "fuente": "Stars and Stripes",
+  "url": "https://www.stripes.com/branches/coast_guard/2026-12-04/coast-guard-cutter-mohawk-seizures-cocaine-23661628.html",
+  "agregado": "2026-12-06"
+ },
+ {
+  "id": "R-34bdwal1tajikdb3tpdm",
+  "fecha": "2026-12",
+  "orden": 1008,
+  "nombre_es": "Operación Oro",
+  "nombre_en": "Operation Oro",
+  "paises": [
+   "Panamá",
+   "Colombia"
+  ],
+  "agencias_es": [
+   "Ministerio Público de Panamá",
+   "Policía Nacional de Panamá",
+   "DEA"
+  ],
+  "agencias_en": [
+   "Public Prosecutor's Office of Panama",
+   "National Police of Panama",
+   "DEA"
+  ],
+  "zona_es": "Panamá, Colón y Panamá Oeste",
+  "zona_en": "Panama, Colón and Panamá Oeste",
+  "modalidad": "Sin precisar",
+  "res_es": "Más de 40 allanamientos contra una red ligada al Clan del Golfo: 34 aprehendidos (4 pedidos en extradición por EE.UU.), 12 vehículos; 604 paquetes de cocaína en una vivienda y un centro de embalaje desmantelado. Cifra total discrepante (3.139 paquetes o 3 t).",
+  "res_en": "More than 40 raids against a network linked to the Clan del Golfo: 34 arrested (4 sought for extradition by the US), 12 vehicles; 604 packages of cocaine in a house and a packing centre dismantled. Total figure inconsistent (3,139 packages or 3 t).",
+  "kg": null,
+  "fuente": "La Prensa (Panamá)",
+  "url": "https://www.prensa.com/judiciales/operacion-oro-34-aprehendidos-por-presuntos-vinculos-con-el-clan-del-golfo/",
+  "agregado": "2026-12-06"
+ },
+ {
+  "id": "R-a-20261203-2",
+  "fecha": "2026-12-01",
+  "orden": 1009,
+  "nombre_es": "Balance de la Guardia Costera en Puerto Rico (año fiscal 2026)",
+  "nombre_en": "U.S. Coast Guard results in Puerto Rico (fiscal year 2026)",
+  "paises": [
+   "Puerto Rico",
+   "Islas Vírgenes de EE.UU.",
+   "Venezuela"
+  ],
+  "agencias_es": [
+   "Guardia Costera de EE.UU."
+  ],
+  "agencias_en": [
+   "U.S. Coast Guard"
+  ],
+  "zona_es": "Sur de Puerto Rico e Islas Vírgenes de EE.UU.",
+  "zona_en": "South of Puerto Rico and U.S. Virgin Islands",
+  "modalidad": "Marítimo",
+  "res_es": "Según AP, 14.500 kg de cocaína incautados en el año fiscal 2026 frente a más de 38.500 en 2025 (ámbito de la cifra sin confirmar). El comandante dice que el flujo desde Venezuela cayó pero persisten intentos por el sur de Puerto Rico e Islas Vírgenes. Basado en versiones sindicadas.",
+  "res_en": "According to AP, 14,500 kg of cocaine seized in fiscal year 2026 versus more than 38,500 in 2025 (scope of the figure unconfirmed). The commander says the flow from Venezuela has fallen but attempts persist south of Puerto Rico and the Virgin Islands. Based on syndicated reports.",
+  "kg": 14500,
+  "fuente": "AP (vía Yahoo News)",
+  "url": "https://www.yahoo.com/news/us/articles/us-coast-guard-ramps-presence-203820938.html",
+  "agregado": "2026-12-06"
  }
 ]

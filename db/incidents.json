@@ -576,6 +576,42 @@
   "cuenta_en_estadisticas": true
  },
  {
+  "id": "NW-PAN-2026-0002",
+  "legacy_id": "R-a-20261202-4",
+  "titulo_es": "Incautación por vía marítima en Panamá (peso no publicado)",
+  "titulo_en": "Seizure via maritime route in Panama (weight not published)",
+  "fecha_evento": "2026-11",
+  "fecha_publicacion": "2026-12-06",
+  "fecha_actualizacion": "2026-12-06",
+  "pais": "Panamá",
+  "iso3": "PAN",
+  "region": "Centroamérica",
+  "modalidad": "Marítimo",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": null,
+  "unidad": null,
+  "destino": "Asia y Oceanía",
+  "resumen_es": "SENAN y fiscalía antidrogas incautan 160 paquetes de presunta droga en un contenedor llegado de San Vicente (Chile), en transbordo en una terminal del Pacífico panameño con destino a Sídney (Operación Escudo Protector). Sustancia y peso por determinar.",
+  "resumen_en": "SENAN and the anti-drug prosecutor's office seize 160 packages of suspected drugs in a container arriving from San Vicente (Chile), in transshipment at a terminal on Panama's Pacific coast bound for Sydney (Operation Escudo Protector). Substance and weight to be determined.",
+  "instituciones": [
+   "senan"
+  ],
+  "fuentes": [
+   "S-1ba4fb7c4f"
+  ],
+  "verificacion": "fuente_unica",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "La fuente no publica el peso."
+  ],
+  "limitaciones_en": [
+   "The source does not publish the weight."
+  ],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
+ },
+ {
   "id": "NW-CRI-2026-0001",
   "legacy_id": "R-c-20261126-orotina",
   "titulo_es": "410 kg en un carro abandonado tras un choque en Orotina, Costa Rica",
@@ -735,6 +771,42 @@
   "cuenta_en_estadisticas": true
  },
  {
+  "id": "NW-PAN-2026-0003",
+  "legacy_id": "R-a-20261202-5",
+  "titulo_es": "Incautación por vía marítima en Panamá (peso no publicado)",
+  "titulo_en": "Seizure via maritime route in Panama (weight not published)",
+  "fecha_evento": "2026-11-02",
+  "fecha_publicacion": "2026-12-06",
+  "fecha_actualizacion": "2026-12-06",
+  "pais": "Panamá",
+  "iso3": "PAN",
+  "region": "Centroamérica",
+  "modalidad": "Marítimo",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": null,
+  "unidad": null,
+  "destino": "Asia y Oceanía",
+  "resumen_es": "El SENAN decomisa 74 paquetes de presunta droga ocultos entre la carga de un contenedor procedente de Savannah (EE.UU.), en transbordo en Panamá con destino a Sídney (Australia). Sustancia y peso por determinar.",
+  "resumen_en": "SENAN seizes 74 packages of suspected drugs hidden in the cargo of a container from Savannah (USA), in transshipment in Panama bound for Sydney (Australia). Substance and weight to be determined.",
+  "instituciones": [
+   "senan"
+  ],
+  "fuentes": [
+   "S-5433f67750"
+  ],
+  "verificacion": "fuente_unica",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "La fuente no publica el peso."
+  ],
+  "limitaciones_en": [
+   "The source does not publish the weight."
+  ],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
+ },
+ {
   "id": "NW-HND-2026-0003",
   "legacy_id": "R-a-20261202-3",
   "titulo_es": "9 kg de cocaína por vía terrestre en Honduras",
@@ -804,6 +876,114 @@
   "limitaciones_en": [
    "Based only on press summaries; the full article could not be consulted.",
    "The source does not report the drug's destination."
+  ],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-ECU-2026-0001",
+  "legacy_id": "R-csumx16cmljhbc29kkp1",
+  "titulo_es": "1.078 kg de cocaína por vía marítima en Ecuador",
+  "titulo_en": "1,078 kg of cocaine via maritime route in Ecuador",
+  "fecha_evento": "2026-12",
+  "fecha_publicacion": "2026-12-06",
+  "fecha_actualizacion": "2026-12-06",
+  "pais": "Ecuador",
+  "iso3": "ECU",
+  "region": "Sudamérica",
+  "modalidad": "Marítimo",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": 1078,
+  "unidad": "kg",
+  "destino": "Europa",
+  "resumen_es": "Policía Nacional decomisa 1.078 kg de cocaína en contenedores con cajas de fruta en el puerto de Posorja (Guayas) el 1 dic, con destino a Países Bajos. Basado solo en resúmenes de prensa; otros medios redondean a una tonelada.",
+  "resumen_en": "National Police seize 1,078 kg of cocaine in containers with fruit boxes at the port of Posorja (Guayas) on 1 Dec, bound for the Netherlands. Based only on press summaries; other outlets round it to one tonne.",
+  "instituciones": [
+   "marina-nl"
+  ],
+  "fuentes": [
+   "S-e73e04df96"
+  ],
+  "verificacion": "basado_en_resumen",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "Basado solo en resúmenes de prensa; no se pudo consultar la nota completa."
+  ],
+  "limitaciones_en": [
+   "Based only on press summaries; the full article could not be consulted."
+  ],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-PRI-2026-0001",
+  "legacy_id": "R-hpuly3o7hq0m2x203awe",
+  "titulo_es": "12 kg de cocaína por vía aérea en Puerto Rico",
+  "titulo_en": "12 kg of cocaine via air route in Puerto Rico",
+  "fecha_evento": "2026-12",
+  "fecha_publicacion": "2026-12-06",
+  "fecha_actualizacion": "2026-12-06",
+  "pais": "Puerto Rico",
+  "iso3": "PRI",
+  "region": "Caribe",
+  "modalidad": "Aéreo",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": 12.45,
+  "unidad": "kg",
+  "destino": "EE.UU.",
+  "resumen_es": "Autoridades federales decomisan unos 12,45 kg de cocaína en el aeropuerto Luis Muñoz Marín (Carolina) el 3 dic, con destino a Nueva York; un detenido. Un titular habla de 12 toneladas; se usa la cifra menor. Basado solo en resúmenes.",
+  "resumen_en": "Federal authorities seize about 12.45 kg of cocaine at Luis Muñoz Marín airport (Carolina) on 3 Dec, bound for New York; one arrest. One headline cites 12 tonnes; the lower figure is used. Based only on summaries.",
+  "instituciones": [],
+  "fuentes": [
+   "S-623ba3f829"
+  ],
+  "verificacion": "basado_en_resumen",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "Basado solo en resúmenes de prensa; no se pudo consultar la nota completa.",
+   "Las fuentes difieren en la cifra; se usa la menor u oficial."
+  ],
+  "limitaciones_en": [
+   "Based only on press summaries; the full article could not be consulted.",
+   "Sources differ on the figure; the lower or official one is used."
+  ],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-DOM-2026-0003",
+  "legacy_id": "R-oh1svtpfz19xi260jo0c",
+  "titulo_es": "Incautación por vía aérea en República Dominicana (peso no publicado)",
+  "titulo_en": "Seizure via air route in Dominican Republic (weight not published)",
+  "fecha_evento": "2026-12",
+  "fecha_publicacion": "2026-12-06",
+  "fecha_actualizacion": "2026-12-06",
+  "pais": "República Dominicana",
+  "iso3": "DOM",
+  "region": "Caribe",
+  "modalidad": "Aéreo",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": null,
+  "unidad": null,
+  "destino": "EE.UU.",
+  "resumen_es": "DNCD y Ministerio Público hallan 8 láminas de presunta cocaína en doble fondo de una caja con hamacas, en un depósito de courier internacional en el Distrito Nacional, rumbo a Miami. Peso por determinar (Inacif). Vía aérea probable.",
+  "resumen_en": "DNCD and the Public Prosecutor's Office find 8 slabs of suspected cocaine in the false bottom of a box of hammocks at an international courier warehouse in the Distrito Nacional, bound for Miami. Weight to be determined (Inacif). Air route likely.",
+  "instituciones": [
+   "dncd"
+  ],
+  "fuentes": [
+   "S-417bb54894"
+  ],
+  "verificacion": "fuente_unica",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "La fuente no publica el peso."
+  ],
+  "limitaciones_en": [
+   "The source does not publish the weight."
   ],
   "operaciones_relacionadas": [],
   "cuenta_en_estadisticas": true

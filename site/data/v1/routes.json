@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.04",
-  "generado": "2026-12-04T12:24:59.501Z",
+  "version": "2026.12.06",
+  "generado": "2026-12-06T12:27:50.659Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "routes",
-  "registros": 37
+  "registros": 38
  },
  "data": [
   {
@@ -467,15 +467,19 @@
     "Brasil"
    ],
    "estado": {
-    "es": "Documentada, sin fuente reciente",
-    "en": "Documented, no recent source"
+    "es": "Indicios",
+    "en": "Signs"
    },
-   "desc_es": "Cocaína colombiana que cruza Venezuela y entra por la frontera de Roraima",
-   "desc_en": "Colombian cocaine crossing Venezuela into Roraima",
+   "desc_es": "Nota de enero de 2026 que cita a la Gazeta do Povo: informes de inteligencia indican que rutas transfronterizas con Venezuela por Roraima se usan desde hace años para mover cocaína y armas. No da incautaciones recientes en Pacaraima. Basado en resumen.",
+   "desc_en": "January 2026 report citing Gazeta do Povo: intelligence reports indicate cross-border routes with Venezuela through Roraima have been used for years to move cocaine and weapons. It gives no recent seizures in Pacaraima. Based on a summary.",
    "declive": false,
-   "fuente": "Gazeta do Povo",
-   "url": "https://www.gazetadopovo.com.br/brasil/operacao-expoe-nucleo-politico-comando-vermelho-amazonas-consorcio-de-traficantes-rota-amazonica/",
-   "actualizada": "2026-12-03"
+   "fuente": "Jornal Além Paraíba (cita a Gazeta do Povo)",
+   "url": "https://www.jornalalemparahyba.com.br/2026/01/acao-dos-eua-na-venezuela-eleva-risco-de-fuga-de-traficantes-para-o-brasil/",
+   "actualizada": "2026-12-06",
+   "anio_fuente": 2026,
+   "panel_act": [
+    "i63aj0228x2tyxx0cd71"
+   ]
   },
   {
    "id": "R17",
@@ -749,17 +753,21 @@
     "Brasil"
    ],
    "estado": {
-    "es": "Documentada, sin fuente reciente",
-    "en": "Documented, no recent source"
+    "es": "Activa",
+    "en": "Active"
    },
-   "desc_es": "La cocaína de Perú y Colombia baja por el Amazonas y sus afluentes hacia Brasil",
-   "desc_en": "Cocaine from Peru and Colombia travels down the Amazon and its tributaries into Brazil",
+   "desc_es": "Bloomberg (oct. 2025) describe la ruta del Solimões desde laboratorios de Colombia y Perú hacia puertos brasileños, controlada en gran parte por el Comando Vermelho, con cocaína oculta en barcazas de petróleo y soja. Basado solo en resúmenes.",
+   "desc_en": "Bloomberg (Oct. 2025) describes the Solimões route from labs in Colombia and Peru to Brazilian ports, largely controlled by the Comando Vermelho, with cocaine hidden in oil and soy barges. Based only on summaries.",
    "declive": false,
-   "fuente": "InSight Crime",
-   "url": "https://insightcrime.org/investigations/expanding-drug-trafficking-peru-colombia-brazil-border/",
-   "anio_fuente": null,
+   "fuente": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/features/2025-10-30/cocaine-smuggled-on-oil-barges-threatens-to-draw-trump-anger-to-brazil",
+   "anio_fuente": 2025,
    "ambito": "regional",
-   "alta": "2026-12-02"
+   "alta": "2026-12-02",
+   "panel_act": [
+    "8ruwfn3aueedouowezee"
+   ],
+   "actualizada": "2026-12-06"
   },
   {
    "id": "R27",
@@ -1150,6 +1158,40 @@
     ]
    ],
    "alta": "2026-12-02"
+  },
+  {
+   "id": "R38",
+   "o_es": "Costa Caribe de Colombia",
+   "o_en": "Caribbean coast of Colombia",
+   "d_es": "Europa occidental",
+   "d_en": "Western Europe",
+   "o_lat": 11,
+   "o_lon": -74.8,
+   "d_lat": 51.22,
+   "d_lon": 4.4,
+   "modalidad": "Marítimo",
+   "paises": [
+    "Colombia",
+    "Venezuela",
+    "República Dominicana",
+    "Antigua y Barbuda",
+    "Santa Lucía",
+    "San Vicente y las Granadinas",
+    "Granada"
+   ],
+   "estado": {
+    "es": "En aumento",
+    "en": "Rising"
+   },
+   "desc_es": "Según GI-TOC (oct. 2026), el Caribe colombiano resurge como corredor marítimo de cocaína hacia Europa, con creciente papel de Venezuela, República Dominicana y las Antillas Menores como tránsito. Basado solo en resúmenes del informe.",
+   "desc_en": "According to GI-TOC (Oct. 2026), the Colombian Caribbean is re-emerging as a maritime cocaine corridor to Europe, with a growing role for Venezuela, the Dominican Republic and the Lesser Antilles as transit. Based only on summaries of the report.",
+   "declive": false,
+   "fuente": "Global Initiative against Transnational Organized Crime (GI-TOC)",
+   "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Lina-Maria-Asprilla-and-Andres-Aponte-Colombia-Caribbean-routes-revive-as-cocaine-flows-shift-towards-European-markets-GI-TOC-October-2026.pdf",
+   "anio_fuente": 2026,
+   "ambito": "mundial",
+   "alta": "2026-12-06",
+   "panel_id": "k01b4yny6yd1uj6uybiu"
   }
  ]
 }
