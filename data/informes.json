@@ -84,5 +84,44 @@
     "u": "https://www.debubuia.com.br/noticia/pcc-e-cv-usam-amapa-como-rota-de-cocaina-para-a-europa-revela-estudo-internacional"
    }
   ]
+ },
+ {
+  "fecha": "2026-12-07",
+  "titulo_es": "Segunda semana sin incautaciones de cocaína ni pistas ilegales reportadas en Guyana; en Roraima y la Amazonía, solo destrucción de droga antigua y análisis de rutas",
+  "titulo_en": "Second week with no reported cocaine seizures or illegal airstrips in Guyana; in Roraima and the Amazon, only destruction of old drug stocks and route analysis",
+  "resumen_es": "Entre el 30 de noviembre y el 7 de diciembre de 2026 no se encontraron en fuentes abiertas incautaciones de cocaína, pistas destruidas ni vuelos ilegales nuevos en Guyana, ni balances nuevos de CANU o anuncios de cooperación con DEA, JIATF-Sur o la Guardia Costera de EE.UU. En Roraima, la Policía Federal incineró unos 700 kg de droga incautada entre 2019 y 2026, sin nuevas incautaciones informadas. Sobre el efecto globo solo hay análisis, no hechos nuevos de la semana.",
+  "resumen_en": "Between 30 November and 7 December 2026, no new cocaine seizures, destroyed airstrips or illegal flights in Guyana were found in open sources, nor any new CANU figures or announcements of cooperation with the DEA, JIATF-South or the US Coast Guard. In Roraima, the Federal Police incinerated about 700 kg of drugs seized between 2019 and 2026, with no new seizures reported. On the balloon effect there is only analysis, not new facts from this week.",
+  "puntos_es": [
+   "Sin novedades verificables esta semana sobre pistas o vuelos ilegales en la Región 1 (Barima-Waini), la Región 9 (Rupununi) o el Esequibo (aéreo), ni sobre rutas fluviales desde Delta Amacuro o envíos marítimos hacia Trinidad, Europa o África Occidental.",
+   "Terrestre (Roraima): la Policía Federal y la FICCO/RR incineraron el 1 de diciembre cerca de 700 kg de drogas (marihuana, cocaína y sintéticas) incautadas en el estado entre 2019 y 2026; es destrucción de decomisos antiguos, no una incautación nueva.",
+   "Terrestre (corredor Brasil–Guyana–Venezuela): Diálogo Américas (4 dic) describe, con base en GI-TOC, que el oro ilegal ahora fluye desde Brasil y Guyana hacia Venezuela por Pacaraima y el cruce Lethem–Bonfim; se refiere al oro, no a la cocaína, pero muestra el uso activo de esos pasos.",
+   "Fluvial (efecto globo hacia Brasil): según Amazon Underworld, citado por La Silla Vacía, tras los ataques de EE.UU. a lanchas en el Caribe y el Pacífico (sep.-dic. 2025) el tráfico se desplazó a rutas amazónicas y el río Negro, en la triple frontera Colombia–Venezuela–Brasil, es uno de los corredores que más creció. La fecha exacta de la nota no está confirmada.",
+   "Venezuela (terrestre): la FANB informó el 5 de diciembre la incautación de unos 99 kg de presunta cocaína en Jesús María Semprún (Zulia), frontera con Colombia; cifra solo oficial. Como inferencia del observatorio, la presión en el occidente venezolano no permite por sí sola afirmar un desplazamiento hacia Guyana esta semana."
+  ],
+  "puntos_en": [
+   "No verifiable developments this week on illegal airstrips or flights in Region 1 (Barima-Waini), Region 9 (Rupununi) or the Essequibo (air), nor on river routes from Delta Amacuro or maritime shipments to Trinidad, Europe or West Africa.",
+   "Land (Roraima): on 1 December the Federal Police and FICCO/RR incinerated about 700 kg of drugs (marijuana, cocaine and synthetics) seized in the state between 2019 and 2026; this is destruction of past seizures, not a new seizure.",
+   "Land (Brazil–Guyana–Venezuela corridor): Diálogo Américas (4 Dec), drawing on GI-TOC, describes illegal gold now flowing from Brazil and Guyana into Venezuela via Pacaraima and the Lethem–Bonfim crossing; it refers to gold, not cocaine, but shows those crossings are actively used.",
+   "River (balloon effect towards Brazil): according to Amazon Underworld, cited by La Silla Vacía, after the US strikes on boats in the Caribbean and the Pacific (Sep.-Dec. 2025) trafficking shifted to Amazon routes, and the Negro River, at the Colombia–Venezuela–Brazil tri-border, is one of the corridors that grew the most. The exact date of the article is not confirmed.",
+   "Venezuela (land): on 5 December the FANB reported the seizure of about 99 kg of suspected cocaine in Jesús María Semprún (Zulia), on the border with Colombia; official figure only. As an inference by the observatory, pressure in western Venezuela does not by itself support claiming a displacement towards Guyana this week."
+  ],
+  "fuentes": [
+   {
+    "n": "Notícia e Fatos (PF y FICCO/RR)",
+    "u": "https://noticiaefatos.com.br/policia-federal-e-ficco-rr-incineram-cerca-de-700-kg-de-entorpecentes-apreendidos-em-roraima/"
+   },
+   {
+    "n": "Diálogo Américas",
+    "u": "https://dialogo-americas.com/articles/from-brazil-and-guyana-to-venezuela-the-shifting-routes-of-illicit-gold-in-the-amazon/"
+   },
+   {
+    "n": "La Silla Vacía (Amazon Underworld)",
+    "u": "https://www.lasillavacia.com/silla-amazonia/ataques-de-trump-al-narcotrafico-intensificaron-rutas-en-la-amazonia/"
+   },
+   {
+    "n": "Diario VEA",
+    "u": "https://diariovea.com.ve/incautan-mas-de-99-kilos-de-presunta-cocaina-y-armamento-de-guerra/"
+   }
+  ]
  }
 ]

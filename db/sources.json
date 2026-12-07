@@ -448,6 +448,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-2f166a5d78",
+  "nombre": "La Silla Vacía (Amazon Underworld)",
+  "url": "https://www.lasillavacia.com/silla-amazonia/ataques-de-trump-al-narcotrafico-intensificaron-rutas-en-la-amazonia/",
+  "dominio": "lasillavacia.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-2f5c3ba998",
   "nombre": "Diálogo Américas: Haiti: The Caribbean New Epicenter for Drug Trafficking",
   "url": "https://dialogo-americas.com/articles/haiti-the-caribbean-new-epicenter-for-drug-trafficking/",
@@ -688,6 +696,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-52b2ebc1af",
+  "nombre": "Diálogo Américas",
+  "url": "https://dialogo-americas.com/articles/from-brazil-and-guyana-to-venezuela-the-shifting-routes-of-illicit-gold-in-the-amazon/",
+  "dominio": "dialogo-americas.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-539cfe2df6",
   "nombre": "U.S. Coast Guard: Joint operation leads to cocaine seizure in Bahamas (Mar 2024)",
   "url": "https://www.news.uscg.mil/Press-Releases/Article/3724627/joint-operation-leads-to-cocaine-seizure-in-bahamas/",
@@ -765,6 +781,14 @@
   "url": "https://www.parliament.gov.gy/new2/documents/bills/7080-bill_no._2_of_1999_2.pdf",
   "dominio": "parliament.gov.gy",
   "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-5b76067aff",
+  "nombre": "Notícia e Fatos (PF y FICCO/RR)",
+  "url": "https://noticiaefatos.com.br/policia-federal-e-ficco-rr-incineram-cerca-de-700-kg-de-entorpecentes-apreendidos-em-roraima/",
+  "dominio": "noticiaefatos.com.br",
+  "tipo": "prensa",
   "consultado": "2026-11"
  },
  {
@@ -2036,6 +2060,14 @@
   "nombre": "RCI: Trafic de cocaïne, les Antilles françaises « plaques tournantes » selon l'OFAST",
   "url": "https://rci.fm/node/5411173",
   "dominio": "rci.fm",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-dbad927224",
+  "nombre": "Diario VEA",
+  "url": "https://diariovea.com.ve/incautan-mas-de-99-kilos-de-presunta-cocaina-y-armamento-de-guerra/",
+  "dominio": "diariovea.com.ve",
   "tipo": "prensa",
   "consultado": "2026-11"
  },
