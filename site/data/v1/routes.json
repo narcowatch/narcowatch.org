@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.12.11",
-  "generado": "2026-12-11T13:19:10.335Z",
+  "generado": "2026-12-11T13:23:44.694Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -587,7 +587,7 @@
    "declive": false,
    "fuente": "InSight Crime",
    "url": "https://insightcrime.org/es/investigaciones/guerras-fronterizas-eln-toma-catatumbo/",
-   "anio_fuente": "2025",
+   "anio_fuente": 2025,
    "ambito": "regional",
    "alta": "2026-12-02"
   },
@@ -732,7 +732,7 @@
    "declive": false,
    "fuente": "International Crisis Group",
    "url": "https://www.crisisgroup.org/sites/default/files/2025-11/109-ecuador-organised-crime%20%281%29_0.pdf",
-   "anio_fuente": "2025",
+   "anio_fuente": 2025,
    "ambito": "regional",
    "alta": "2026-12-02"
   },
@@ -852,7 +852,7 @@
    "declive": false,
    "fuente": "GI-TOC",
    "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Gabriel-Funari-Brazilian-Amazon-New-trafficking-corridors-and-expanding-criminal-control-GI-TOC-September-2026-1.pdf",
-   "anio_fuente": "2026",
+   "anio_fuente": 2026,
    "ambito": "regional",
    "alta": "2026-12-02"
   },
@@ -880,7 +880,7 @@
    "declive": false,
    "fuente": "Diario UNO (Perú)",
    "url": "https://diariouno.pe/2025/11/13/narcoavionetas-bolivianas-invaden-el-vraem-432-vuelos-anuales-transportan-172-toneladas-de-cocaina/",
-   "anio_fuente": "2025",
+   "anio_fuente": 2025,
    "ambito": "regional",
    "alta": "2026-12-02"
   },
@@ -908,7 +908,7 @@
    "declive": false,
    "fuente": "eju.tv / Policía Federal de Brasil",
    "url": "https://eju.tv/2026/06/brasil-desarticula-red-que-ingresaba-cocaina-desde-bolivia-en-avionetas/",
-   "anio_fuente": "2026",
+   "anio_fuente": 2026,
    "ambito": "regional",
    "alta": "2026-12-02"
   },
@@ -937,7 +937,7 @@
    "declive": false,
    "fuente": "La Patria (Bolivia)",
    "url": "https://lapatria.bo/actualidad/seguridad/avioneta-boliviana-interceptada-kilos-cocaina/",
-   "anio_fuente": "2026",
+   "anio_fuente": 2026,
    "ambito": "regional",
    "alta": "2026-12-02"
   },
@@ -994,7 +994,7 @@
    "declive": false,
    "fuente": "Última Hora (Paraguay)",
    "url": "https://www.ultimahora.com/dea-detras-negocios-conjuntos-pcc-y-mafia-italiana-paraguay-n3001739",
-   "anio_fuente": "2026",
+   "anio_fuente": 2026,
    "ambito": "regional",
    "alta": "2026-12-02"
   },
@@ -1088,7 +1088,7 @@
    "declive": false,
    "fuente": "InSight Crime",
    "url": "https://insightcrime.org/news/brazil-biggest-port-winning-fight-against-traffickers/",
-   "anio_fuente": "2026",
+   "anio_fuente": 2026,
    "ambito": "mundial",
    "puntos": [
     [
@@ -1139,7 +1139,7 @@
    "declive": false,
    "fuente": "Demerara Waves",
    "url": "https://demerarawaves.com/2025/10/09/probe-into-the-netherlands-bound-cocaine-at-cji-airport-widens/",
-   "anio_fuente": "2025",
+   "anio_fuente": 2025,
    "ambito": "regional",
    "puntos": [
     [
