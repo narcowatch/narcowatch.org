@@ -592,21 +592,17 @@
    "Venezuela"
   ],
   "estado": {
-   "es": "Indicios",
-   "en": "Signs"
+   "es": "Documentada, sin fuente reciente",
+   "en": "Documented, no recent source"
   },
-  "desc_es": "Cambio (nov. 2026), citando a The New York Times, informa que la FANB atacó el 30 oct, con apoyo de inteligencia de EE.UU., un centro de distribución de cocaína del ELN en Apure, cerca de Colombia. No describe el tránsito desde Arauca.",
-  "desc_en": "Cambio (Nov. 2026), citing The New York Times, reports that the FANB struck an ELN cocaine distribution centre in Apure, near Colombia, on 30 Oct with US intelligence support. It does not describe transit from Arauca.",
+  "desc_es": "Eje por los llanos orientales hacia Apure, punto de partida de narcovuelos",
+  "desc_en": "Axis across the eastern plains into Apure, a departure point for drug flights",
   "declive": false,
-  "fuente": "Cambio Colombia",
-  "url": "https://cambiocolombia.com/pais/articulo/2026/11/bombardeo-contra-el-eln-en-venezuela-habria-tenido-apoyo-de-drones-e-inteligencia-de-estados-unidos-segun-the-new-york-times",
-  "anio_fuente": 2026,
+  "fuente": "InSight Crime",
+  "url": "https://insightcrime.org/investigations/venezuela-eln-love-hate-relationship-drug-trafficking/",
+  "anio_fuente": null,
   "ambito": "regional",
-  "alta": "2026-12-02",
-  "panel_act": [
-   "a-20261208-4"
-  ],
-  "actualizada": "2026-12-11"
+  "alta": "2026-12-02"
  },
  {
   "id": "R22",
@@ -653,21 +649,17 @@
    "Panamá"
   ],
   "estado": {
-   "es": "Documentada",
-   "en": "Documented"
+   "es": "Documentada, sin fuente reciente",
+   "en": "Documented, no recent source"
   },
-  "desc_es": "La Prensa (dic. 2026), sobre la Operación Oro: la Fiscalía sostiene que una red ligada al Clan del Golfo ocultaba cocaína colombiana entre trozas en camiones madereros que salían de Darién. No describe el cruce desde Chocó.",
-  "desc_en": "La Prensa (Dec. 2026), on Operation Oro: prosecutors allege that a network linked to the Clan del Golfo hid Colombian cocaine among logs in timber trucks leaving Darién. It does not describe the crossing from Chocó.",
+  "desc_es": "Rutas terrestres por el Darién controladas por el Clan del Golfo, separadas de las rutas migratorias",
+  "desc_en": "Land routes through the Darién controlled by the Gulf Clan, kept apart from migration routes",
   "declive": false,
-  "fuente": "La Prensa (Panamá)",
-  "url": "https://www.prensa.com/judiciales/operacion-oro-names-y-cocaina-en-una-trama-ligada-al-clan-del-golfo/",
-  "anio_fuente": 2026,
+  "fuente": "InSight Crime",
+  "url": "https://insightcrime.org/news/colombia-agc-squeezes-profits-control-key-migration-choke-point/",
+  "anio_fuente": null,
   "ambito": "regional",
-  "alta": "2026-12-02",
-  "panel_act": [
-   "a-20261210-4"
-  ],
-  "actualizada": "2026-12-11"
+  "alta": "2026-12-02"
  },
  {
   "id": "R24",
