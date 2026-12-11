@@ -20,7 +20,8 @@
     none: 'Ninguna vía encendida.',
     year: 'Año (efecto globo)', allYears: 'Todos', play: 'Recorrer los años', stop: 'Detener',
     yearHint: 'Con un año elegido, las burbujas y las pistas muestran solo ese año y reemplazan al periodo de arriba; se resaltan las rutas cuya fuente es de ese año y las demás quedan atenuadas. Las diferencias reflejan también cuánto se documentó cada año.',
-    twoFingers: 'Use dos dedos para mover el mapa', yearOf: (y) => `Año ${y}`
+    twoFingers: 'Use dos dedos para mover el mapa', yearOf: (y) => `Año ${y}`,
+    showing: (n) => n === 1 ? 'Se muestra 1 ruta' : `Se muestran ${n} rutas`, clear: 'Quitar filtro', noneF: 'Ninguna ruta cumple el filtro.'
   } : {
     view: 'View', views: { guy: 'Guyana', car: 'Caribbean and Central America', sud: 'South America and Brazil', ame: 'Americas', world: 'World' },
     byMode: 'Routes by type', other: 'Other layers', decl: 'Declining routes', world: 'Global routes', inc: 'Seizures', pis: 'Clandestine airstrips',
@@ -35,7 +36,8 @@
     none: 'No route type switched on.',
     year: 'Year (balloon effect)', allYears: 'All', play: 'Step through the years', stop: 'Stop',
     yearHint: 'With a year selected, bubbles and airstrips show that year only and replace the period above; routes whose source is from that year are highlighted and the rest are dimmed. Differences also reflect how much was documented each year.',
-    twoFingers: 'Use two fingers to move the map', yearOf: (y) => `Year ${y}`
+    twoFingers: 'Use two fingers to move the map', yearOf: (y) => `Year ${y}`,
+    showing: (n) => n === 1 ? 'Showing 1 route' : `Showing ${n} routes`, clear: 'Clear filter', noneF: 'No route matches the filter.'
   };
   // códigos numéricos ISO 3166 de la geografía → ISO3 de los países con perfil
   const NUM = { '533': 'ABW', '660': 'AIA', '028': 'ATG', '044': 'BHS', '084': 'BLZ', '076': 'BRA', '052': 'BRB', '170': 'COL', '188': 'CRI', '192': 'CUB', '531': 'CUW', '136': 'CYM', '212': 'DMA', '214': 'DOM', '218': 'ECU', '308': 'GRD', '320': 'GTM', '328': 'GUY', '340': 'HND', '332': 'HTI', '388': 'JAM', '659': 'KNA', '662': 'LCA', '500': 'MSR', '558': 'NIC', '591': 'PAN', '630': 'PRI', '222': 'SLV', '740': 'SUR', '534': 'SXM', '796': 'TCA', '780': 'TTO', '670': 'VCT', '862': 'VEN', '092': 'VGB', '850': 'VIR' };
@@ -48,7 +50,10 @@
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const h = (tag, attrs, html) => { const e = document.createElement(tag); for (const k in attrs || {}) e.setAttribute(k, attrs[k]); if (html != null) e.innerHTML = html; return e; };
 
-  const state = { air: true, sea: true, river: true, land: true, decl: true, world: false, inc: true, pis: true, sel: null, view: 'guy', year: 'all' };
+  const state = { air: true, sea: true, river: true, land: true, decl: true, world: false, inc: true, pis: true, sel: null, view: 'guy', year: 'all', rf: null };
+  // filtro del contador de rutas (?rutas=grupo&via=vía): muestra solo esas rutas, incluidas las mundiales y en declive
+  const RF = { all: () => true, act: (r) => r.g === 'act', up: (r) => r.up, doc: (r) => r.g === 'doc', off: (r) => r.g === 'off', new: (r) => Number(r.y) >= D.refY - 1, old: (r) => !(Number(r.y) >= D.refY - 1) };
+  const parseRF = (q) => { const p = new URLSearchParams(q); const k = p.get('rutas'), m = p.get('via'); return k && RF[k] && (!m || D.modes[m]) ? { k, m: m || null } : null; };
   const period = () => document.body.dataset.period || 'all';
   const YEARS = Object.keys(D.incY || {}).sort();
   const incNow = () => state.year === 'all' ? (D.inc[period()] || []) : (D.incY[state.year] || []);
@@ -66,7 +71,7 @@ ${YEARS.length ? `<fieldset><legend>${esc(T.year)}</legend><div class="imap-row 
   const stage = h('div', { class: 'imap-map' });
   stage.innerHTML = `<svg role="img" aria-label="${esc(T.label)}" tabindex="0"><g class="vp"><g class="g-land"></g><g class="g-rt"></g><g class="g-bub"></g><g class="g-pis"></g><g class="g-lbl"></g></g></svg>
 <div class="imap-zoom"><button type="button" data-z="in" aria-label="${esc(T.zin)}">+</button><button type="button" data-z="out" aria-label="${esc(T.zout)}">−</button></div>
-<p class="imap-year" hidden></p><p class="imap-touch" hidden>${esc(T.twoFingers)}</p>
+<p class="imap-year" hidden></p><div class="imap-filter" hidden aria-live="polite"><span></span> <button type="button">×&nbsp;${esc(T.clear)}</button></div><p class="imap-touch" hidden>${esc(T.twoFingers)}</p>
 <p class="imap-load">${esc(T.loading)}</p>
 <div class="imap-panel" hidden aria-live="polite"><button type="button" class="imap-x" aria-label="${esc(T.close)}">×</button><div class="imap-pb"></div></div>`;
   box.append(ctl, stage);
@@ -89,7 +94,7 @@ ${YEARS.length ? `<fieldset><legend>${esc(T.year)}</legend><div class="imap-row 
     dd: r.pts ? r.pts.map((s) => line(s.map(P))).join(' ') : curve(r.a, r.b, r.m),
     ends: r.pts ? r.pts.map((s) => P(s[s.length - 1])) : [P(r.b)]
   }));
-  const visible = (r) => state[r.m] && (state.world || !r.w) && (state.decl || !r.decl);
+  const visible = (r) => state.rf ? RF[state.rf.k](r) && (!state.rf.m || r.m === state.rf.m) : state[r.m] && (state.world || !r.w) && (state.decl || !r.decl);
 
   // ---------- detalle ----------
   const panel = stage.querySelector('.imap-panel'), pb = stage.querySelector('.imap-pb');
@@ -147,6 +152,8 @@ ${YEARS.length ? `<fieldset><legend>${esc(T.year)}</legend><div class="imap-row 
     const ids = new Set(vis.map((r) => r.id));
     rowsTbl.forEach((tr) => { tr.hidden = !ids.has(tr.dataset.rid); });
     if (countEl) countEl.textContent = `(${vis.length})`;
+    const fb = stage.querySelector('.imap-filter'); fb.hidden = !state.rf;
+    if (state.rf) fb.querySelector('span').textContent = vis.length ? `${T.showing(vis.length)}: ${[state.rf.m ? D.modes[state.rf.m] : '', D.rfl[state.rf.k]].filter(Boolean).join(' · ')}` : T.noneF;
     const yb = stage.querySelector('.imap-year'); yb.hidden = state.year === 'all'; yb.textContent = state.year === 'all' ? '' : T.yearOf(state.year);
   }
 
@@ -172,6 +179,7 @@ ${YEARS.length ? `<fieldset><legend>${esc(T.year)}</legend><div class="imap-row 
     else if (e.key === 'Escape' && !panel.hidden) hide();
   });
   ctl.querySelectorAll('.imap-chip').forEach((b) => b.addEventListener('click', () => {
+    if (state.rf) { state.rf = null; syncURL(); }
     const l = b.dataset.l; state[l] = !state[l]; b.setAttribute('aria-pressed', String(state[l]));
     if (l === 'world' && state.world) goto('world', true);
     draw();
@@ -192,6 +200,31 @@ ${YEARS.length ? `<fieldset><legend>${esc(T.year)}</legend><div class="imap-row 
   }, { passive: false });
   svgEl.addEventListener('touchend', (e) => { if (e.touches.length < 2) g0 = null; });
 
+  // ---------- filtro del contador ----------
+  function fitRoutes(rs) {
+    const pts = []; rs.forEach((r) => { (r.pts ? r.pts.flat() : [r.a, r.b]).forEach((c) => pts.push(P(c))); });
+    if (!pts.length) return;
+    const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
+    const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+    const s = Math.max(0.9, Math.min(12, 0.85 * Math.min(W / Math.max(x1 - x0, 1), H / Math.max(y1 - y0, 1))));
+    tr(750).call(zoom.transform, d3.zoomIdentity.translate(W / 2, H / 2).scale(s).translate(-(x0 + x1) / 2, -(y0 + y1) / 2));
+    ctl.querySelectorAll('[data-v]').forEach((b) => b.setAttribute('aria-pressed', 'false'));
+  }
+  function syncURL() {
+    try { const q = new URLSearchParams(location.search); q.delete('rutas'); q.delete('via'); if (state.rf) { q.set('rutas', state.rf.k); if (state.rf.m) q.set('via', state.rf.m); } const qs = q.toString(); history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash); } catch (e) { /* sin historial */ }
+  }
+  function setRF(rf, scroll) {
+    state.rf = rf; state.sel = null; panel.hidden = true; syncURL(); draw();
+    if (rf) fitRoutes(routes.filter(visible)); else goto(state.view || 'guy', true);
+    if (scroll) { const sec = document.getElementById('mapa') || box; sec.scrollIntoView({ behavior: reduce() ? 'auto' : 'smooth', block: 'start' }); }
+  }
+  stage.querySelector('.imap-filter button').addEventListener('click', () => setRF(null, false));
+  document.querySelectorAll('a[data-rf]').forEach((a) => a.addEventListener('click', (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    const rf = parseRF(a.dataset.rf); if (!rf) return;
+    e.preventDefault(); setRF(rf, true);
+  }));
+
   // ---------- año ----------
   let playT = 0; const playBtn = ctl.querySelector('.imap-play');
   const setYear = (y) => { state.year = y; ctl.querySelectorAll('[data-y]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.y === y))); draw(); };
@@ -207,6 +240,7 @@ ${YEARS.length ? `<fieldset><legend>${esc(T.year)}</legend><div class="imap-row 
 
   draw();
   goto('guy', false);
+  const rf0 = parseRF(location.search); if (rf0) { state.rf = rf0; draw(); fitRoutes(routes.filter(visible)); }
   fetch(D.geo).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((w) => {
     const feats = topojson.feature(w, w.objects.countries).features;
     vp.select('.g-land').selectAll('path').data(feats).join('path').attr('d', path)

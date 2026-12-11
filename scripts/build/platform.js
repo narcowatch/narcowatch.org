@@ -11,7 +11,7 @@
 
   // enlaces antiguos del sitio de una sola página: /en/#operaciones → /en/operations/
   const OLD = window.NW_OLD_HASH;
-  if (OLD && location.hash && OLD[location.hash.slice(1)] && /^\/(es|en)\/?$/.test(location.pathname.slice(B.length))) { location.replace(B + '/' + L + OLD[location.hash.slice(1)]); return; }
+  if (OLD && location.hash && OLD[location.hash.slice(1)] && OLD[location.hash.slice(1)] !== '/' && /^\/(es|en)\/?$/.test(location.pathname.slice(B.length))) { location.replace(B + '/' + L + OLD[location.hash.slice(1)]); return; }
 
   // ---------- periodo ----------
   const params = new URLSearchParams(location.search);
