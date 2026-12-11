@@ -53,6 +53,8 @@ const loc = (o, k, L) => o[`${k}_${L}`] ?? o[`${k}_es`] ?? o[k] ?? '';
 const cName = (L, p) => { const c = CNAME[p]; return c ? (L === 'es' ? c.nombre_es : c.nombre_en) : p; };
 const cByIso = (L, i) => { const c = CBY[i]; return c ? (L === 'es' ? c.nombre_es : c.nombre_en) : i; };
 const u = (L, p) => `${BASE}/${L}${p}`;
+// versión por contenido de los archivos propios en /static/: cada cambio obliga al navegador a bajar la copia nueva
+const SV = Object.fromEntries(['platform.css', 'platform.js', 'map.js'].map((f) => [f, require('crypto').createHash('sha1').update(fs.readFileSync(path.join(__dirname, f))).digest('hex').slice(0, 10)]));
 const priceOf = (dest) => (PRECIOS.precios.find((x) => x.region === dest) || {}).usd_kg || PRECIOS.promedio.usd_kg;
 const write = (rel, content) => { const f = path.join(OUT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, content); };
 const kgTxt = (L, r) => r.cantidad == null ? `<span class="nd">${S[L].not_published}</span>` : `<span class="num">${nf(L, r.cantidad)}&nbsp;${esc(r.unidad || 'kg')}</span>`;
@@ -88,7 +90,7 @@ ${BETA || o.noindex ? '<meta name="robots" content="noindex, nofollow">' : ''}
 <meta property="og:image" content="${SITE}/assets/og-${L}.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${BASE}/static/platform.css">
+<link rel="stylesheet" href="${BASE}/static/platform.css?v=${SV['platform.css']}">
 ${o.jsonld ? `<script type="application/ld+json">${JSON.stringify(o.jsonld).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
 <body data-lang="${L}" data-base="${BASE}" data-period="all">
@@ -116,7 +118,7 @@ ${o.body}
   <p class="links"><a href="${u(L, '/privacy/')}">${esc(T.privacy)}</a> <span>${esc(T.contact)}: contacto@narcowatch.org</span> <a href="${u(L, '/data/')}">CC BY 4.0</a></p>
 </div></footer>
 <script>${o.path === '/' ? `window.NW_OLD_HASH=${JSON.stringify(OLD_HASH)};` : ''}window.NW_STR=${JSON.stringify({ types: S[L].types, none: S[L].search_none, results: null, copied: S[L].i_copied, all: S[L].all, active: S[L].active, none_records: S[L].none_records, page_of: null, prev: S[L].prev, next: S[L].next, not_published: S[L].not_published })};</script>
-<script src="${BASE}/static/platform.js" defer></script>
+<script src="${BASE}/static/platform.js?v=${SV['platform.js']}" defer></script>
 ${o.scripts || ''}
 </body>
 </html>`;
@@ -370,7 +372,7 @@ function pageHome(L) {
 <section class="sec" aria-labelledby="h-rep"><h2 id="h-rep">${esc(T.reports_h)}</h2><ul class="plain">${rep}</ul></section>
 <section class="sec cta" aria-labelledby="h-data"><h2 id="h-data">${esc(T.data_h)}</h2><p>${esc(T.data_cta)}</p><p><a class="btn" href="${u(L, '/data/')}">${esc(T.go_data)}</a></p></section>
 </div>`;
-  return layout(L, { path: '/', section: '/', body, scripts: `<script src="${BASE}/static/d3.min.js" defer></script><script src="${BASE}/static/topojson-client.min.js" defer></script><script src="${BASE}/static/map.js" defer></script>`, jsonld: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'NarcoWatch', url: SITE + '/', inLanguage: L } });
+  return layout(L, { path: '/', section: '/', body, scripts: `<script src="${BASE}/static/d3.min.js" defer></script><script src="${BASE}/static/topojson-client.min.js" defer></script><script src="${BASE}/static/map.js?v=${SV['map.js']}" defer></script>`, jsonld: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'NarcoWatch', url: SITE + '/', inLanguage: L } });
 }
 
 function filterForm(L, kinds, count) {
