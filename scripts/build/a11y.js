@@ -60,7 +60,7 @@ function audit() {
   if (!document.querySelector('main')) add('1.3.1 regiones', null, 'sin <main>');
   if (document.querySelectorAll('main').length > 1) add('1.3.1 regiones', null, 'más de un <main>');
   const skip = document.querySelector('a[href^="#"]');
-  if (!skip || !/salta|skip/i.test(skip.textContent)) add('2.4.1 saltar bloques', null, 'el primer enlace no es "saltar al contenido"');
+  if (!skip || !/salta|skip|ir para|naar de inhoud|aller au contenu/i.test(skip.textContent)) add('2.4.1 saltar bloques', null, 'el primer enlace no es "saltar al contenido"');
   else if (!document.getElementById(skip.getAttribute('href').slice(1))) add('2.4.1 saltar bloques', skip, 'destino inexistente');
   const navs = [...document.querySelectorAll('nav')];
   if (navs.length > 1) navs.forEach((n) => { if (!n.getAttribute('aria-label') && !n.getAttribute('aria-labelledby')) add('1.3.1 regiones', n, 'varios <nav> sin nombre'); });
@@ -150,7 +150,7 @@ async function focusCheck(pg) {
 async function main() {
   const srv = await serve();
   const port = srv.address().port;
-  const L = ['es', 'en'];
+  const L = ['es', 'en', 'pt', 'nl', 'fr'];
   const paths = ['/', '/latest/', '/incidents/', '/countries/', '/countries/guyana/', '/modes/', '/operations/', '/analysis/', '/reports/', '/data/', '/methodology/', '/about/'];
   const inc = JSON.parse(fs.readFileSync(path.join(ROOT, 'db', 'incidents.json'), 'utf8'))[0].id;
   const reps = JSON.parse(fs.readFileSync(path.join(ROOT, 'db', 'reports.json'), 'utf8'));

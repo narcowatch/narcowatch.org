@@ -39,6 +39,55 @@
     twoFingers: 'Use two fingers to move the map', yearOf: (y) => `Year ${y}`,
     showing: (n) => n === 1 ? 'Showing 1 route' : `Showing ${n} routes`, clear: 'Clear filter', noneF: 'No route matches the filter.'
   };
+  // portugués, neerlandés y francés: traducción del observatorio sobre la base inglesa
+  const XT = {
+    pt: {
+      view: 'Vista', views: { guy: 'Guiana', car: 'Caribe e América Central', sud: 'América do Sul e Brasil', ame: 'Américas', world: 'Mundo' },
+      byMode: 'Rotas por via', other: 'Outras camadas', decl: 'Rotas em declínio', world: 'Rotas mundiais', inc: 'Apreensões', pis: 'Pistas clandestinas',
+      hint: 'Combine as vias livremente. Aproxime com a roda do mouse ou com + e −; arraste para mover. No celular, mova e aproxime o mapa com dois dedos. Toque em uma rota, bolha, pista ou país para ver o detalhe.',
+      worldHint: 'As rotas mundiais mostram saídas gerais para outros continentes.',
+      zin: 'Aproximar', zout: 'Afastar', close: 'Fechar detalhe', loading: 'Carregando o mapa…', fail: 'Não foi possível carregar o mapa interativo. Mostra-se o mapa fixo.',
+      status: 'Estado', source: 'Fonte', profile: 'Ver o perfil do país', cases: (n) => n === 1 ? 'caso registrado' : 'casos registrados',
+      noKg: 'Sem apreensões com peso no período escolhido.', routesHere: (n) => n === 1 ? '1 rota passa por aqui.' : `${n} rotas passam por aqui.`,
+      strips: 'pistas', noNarco: 'sem vínculo confirmado com o narcotráfico', label: 'Mapa interativo das rotas do tráfico de cocaína',
+      regions: [['Europa', 8, 50], ['África Ocidental', -5, 13], ['Estados Unidos', -98, 38], ['México', -102, 23.5], ['Peru', -75, -9.5], ['Bolívia', -64.5, -16.5], ['Paraguai', -58.4, -23.4], ['Ásia', 100, 35], ['Austrália', 134, -25]],
+      none: 'Nenhuma via ativada.', year: 'Ano (efeito balão)', allYears: 'Todos', play: 'Percorrer os anos', stop: 'Parar',
+      yearHint: 'Com um ano escolhido, as bolhas e as pistas mostram só esse ano e substituem o período acima; as rotas cuja fonte é desse ano ficam destacadas e as demais, atenuadas. As diferenças refletem também quanto foi documentado em cada ano.',
+      twoFingers: 'Use dois dedos para mover o mapa', yearOf: (y) => `Ano ${y}`,
+      showing: (n) => n === 1 ? 'Mostrando 1 rota' : `Mostrando ${n} rotas`, clear: 'Remover filtro', noneF: 'Nenhuma rota corresponde ao filtro.'
+    },
+    nl: {
+      view: 'Weergave', views: { guy: 'Guyana', car: 'Caribisch gebied en Midden-Amerika', sud: 'Zuid-Amerika en Brazilië', ame: 'Amerika', world: 'Wereld' },
+      byMode: 'Routes per vervoerswijze', other: 'Andere lagen', decl: 'Dalende routes', world: 'Wereldwijde routes', inc: 'Inbeslagnames', pis: 'Clandestiene landingsbanen',
+      hint: 'Combineer vervoerswijzen naar keuze. Zoom met het scrollwiel of met + en −; sleep om te verplaatsen. Op een telefoon verplaatst en zoomt u met twee vingers. Tik op een route, bel, landingsbaan of land voor details.',
+      worldHint: 'Wereldwijde routes tonen algemene uitgangen naar andere continenten.',
+      zin: 'Inzoomen', zout: 'Uitzoomen', close: 'Details sluiten', loading: 'Kaart laden…', fail: 'De interactieve kaart kon niet worden geladen. De vaste kaart wordt getoond.',
+      status: 'Status', source: 'Bron', profile: 'Landenprofiel bekijken', cases: (n) => n === 1 ? 'geregistreerde zaak' : 'geregistreerde zaken',
+      noKg: 'Geen inbeslagnames met gewicht in de gekozen periode.', routesHere: (n) => n === 1 ? 'Hier loopt 1 route.' : `Hier lopen ${n} routes.`,
+      strips: 'landingsbanen', noNarco: 'geen bevestigde band met drugshandel', label: 'Interactieve kaart van cocaïnesmokkelroutes',
+      regions: [['Europa', 8, 50], ['West-Afrika', -5, 13], ['Verenigde Staten', -98, 38], ['Mexico', -102, 23.5], ['Peru', -75, -9.5], ['Bolivia', -64.5, -16.5], ['Paraguay', -58.4, -23.4], ['Azië', 100, 35], ['Australië', 134, -25]],
+      none: 'Geen vervoerswijze ingeschakeld.', year: 'Jaar (ballonneffect)', allYears: 'Alle', play: 'Door de jaren lopen', stop: 'Stoppen',
+      yearHint: 'Met een gekozen jaar tonen bellen en landingsbanen alleen dat jaar en vervangen ze de periode hierboven; routes met een bron uit dat jaar worden gemarkeerd en de rest wordt gedimd. De verschillen weerspiegelen ook hoeveel er elk jaar werd gedocumenteerd.',
+      twoFingers: 'Gebruik twee vingers om de kaart te verplaatsen', yearOf: (y) => `Jaar ${y}`,
+      showing: (n) => n === 1 ? '1 route getoond' : `${n} routes getoond`, clear: 'Filter wissen', noneF: 'Geen route voldoet aan het filter.'
+    },
+    fr: {
+      view: 'Vue', views: { guy: 'Guyana', car: 'Caraïbes et Amérique centrale', sud: 'Amérique du Sud et Brésil', ame: 'Amériques', world: 'Monde' },
+      byMode: 'Routes par mode', other: 'Autres couches', decl: 'Routes en déclin', world: 'Routes mondiales', inc: 'Saisies', pis: 'Pistes clandestines',
+      hint: 'Combinez les modes librement. Zoomez avec la molette ou avec + et − ; faites glisser pour vous déplacer. Sur un téléphone, déplacez et zoomez la carte avec deux doigts. Touchez une route, une bulle, une piste ou un pays pour voir le détail.',
+      worldHint: 'Les routes mondiales montrent les sorties générales vers les autres continents.',
+      zin: 'Zoomer', zout: 'Dézoomer', close: 'Fermer le détail', loading: 'Chargement de la carte…', fail: 'La carte interactive n’a pas pu être chargée. La carte fixe est affichée.',
+      status: 'Statut', source: 'Source', profile: 'Voir la fiche du pays', cases: (n) => n === 1 ? 'cas enregistré' : 'cas enregistrés',
+      noKg: 'Aucune saisie avec poids sur la période choisie.', routesHere: (n) => n === 1 ? '1 route passe par ici.' : `${n} routes passent par ici.`,
+      strips: 'pistes', noNarco: 'sans lien confirmé avec le narcotrafic', label: 'Carte interactive des routes du trafic de cocaïne',
+      regions: [['Europe', 8, 50], ['Afrique de l’Ouest', -5, 13], ['États-Unis', -98, 38], ['Mexique', -102, 23.5], ['Pérou', -75, -9.5], ['Bolivie', -64.5, -16.5], ['Paraguay', -58.4, -23.4], ['Asie', 100, 35], ['Australie', 134, -25]],
+      none: 'Aucun mode activé.', year: 'Année (effet ballon)', allYears: 'Toutes', play: 'Parcourir les années', stop: 'Arrêter',
+      yearHint: 'Avec une année choisie, les bulles et les pistes ne montrent que cette année et remplacent la période ci-dessus ; les routes dont la source date de cette année sont mises en évidence et les autres atténuées. Les écarts reflètent aussi le volume documenté chaque année.',
+      twoFingers: 'Utilisez deux doigts pour déplacer la carte', yearOf: (y) => `Année ${y}`,
+      showing: (n) => n === 1 ? '1 route affichée' : `${n} routes affichées`, clear: 'Retirer le filtre', noneF: 'Aucune route ne correspond au filtre.'
+    }
+  };
+  if (XT[D.lang]) Object.assign(T, XT[D.lang]);
   // códigos numéricos ISO 3166 de la geografía → ISO3 de los países con perfil
   const NUM = { '533': 'ABW', '660': 'AIA', '028': 'ATG', '044': 'BHS', '084': 'BLZ', '076': 'BRA', '052': 'BRB', '170': 'COL', '188': 'CRI', '192': 'CUB', '531': 'CUW', '136': 'CYM', '212': 'DMA', '214': 'DOM', '218': 'ECU', '308': 'GRD', '320': 'GTM', '328': 'GUY', '340': 'HND', '332': 'HTI', '388': 'JAM', '659': 'KNA', '662': 'LCA', '500': 'MSR', '558': 'NIC', '591': 'PAN', '630': 'PRI', '222': 'SLV', '740': 'SUR', '534': 'SXM', '796': 'TCA', '780': 'TTO', '670': 'VCT', '862': 'VEN', '092': 'VGB', '850': 'VIR' };
   const BIG = new Set(['VEN', 'COL', 'BRA', 'GUY', 'SUR', 'GUF', 'ECU', 'PAN', 'CRI', 'NIC', 'HND', 'GTM', 'BLZ', 'SLV', 'CUB', 'DOM', 'HTI', 'JAM']);

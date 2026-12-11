@@ -69,7 +69,7 @@
       const pages = Math.max(1, Math.ceil(vis.length / size)); if (page > pages) page = pages;
       rows.forEach((r) => { r.hidden = true; });
       vis.slice((page - 1) * size, page * size).forEach((r) => { r.hidden = false; });
-      count.textContent = (L === 'es' ? `${vis.length} de ${rows.length} registros` : `${vis.length} of ${rows.length} records`);
+      count.textContent = ({ es: `${vis.length} de ${rows.length} registros`, pt: `${vis.length} de ${rows.length} registros`, nl: `${vis.length} van ${rows.length} records`, fr: `${vis.length} sur ${rows.length} enregistrements` })[L] || `${vis.length} of ${rows.length} records`;
       active.replaceChildren();
       const labels = Object.fromEntries(fields.map((f) => [f.name, f.closest('label')?.firstChild?.textContent?.trim() || f.name]));
       if (Object.keys(s).length) {
@@ -84,7 +84,7 @@
       pager.replaceChildren();
       if (pages > 1) {
         const mk = (t, p, dis) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.disabled = dis; b.addEventListener('click', () => { page = p; apply(false); table.scrollIntoView({ block: 'start' }); }); return b; };
-        pager.append(mk('← ' + (STR.prev || ''), page - 1, page === 1), Object.assign(document.createElement('span'), { textContent: L === 'es' ? `Página ${page} de ${pages}` : `Page ${page} of ${pages}` }), mk((STR.next || '') + ' →', page + 1, page === pages));
+        pager.append(mk('← ' + (STR.prev || ''), page - 1, page === 1), Object.assign(document.createElement('span'), { textContent: ({ es: `Página ${page} de ${pages}`, pt: `Página ${page} de ${pages}`, nl: `Pagina ${page} van ${pages}`, fr: `Page ${page} sur ${pages}` })[L] || `Page ${page} of ${pages}` }), mk((STR.next || '') + ' →', page + 1, page === pages));
       }
       if (push) { const u = new URLSearchParams(s); history.replaceState(null, '', location.pathname + (u.toString() ? '?' + u : '') + location.hash); }
       window.__nwVisible = vis;
@@ -102,7 +102,7 @@
       const ids = new Set((window.__nwVisible || rows).map((r) => r.id || r.querySelector('td')?.textContent.trim()));
       const sel = all.filter((r) => ids.has(r.id));
       const cols = Object.keys(all[0] || {});
-      const sep = L === 'es' ? ';' : ',';
+      const sep = ['es', 'pt', 'nl', 'fr'].includes(L) ? ';' : ',';
       const cell = (v) => { if (v == null) return ''; let s = String(v); if (/^[=+\-@]/.test(s) && isNaN(+s)) s = "'" + s; return (s.includes(sep) || /["\n\r]/.test(s)) ? '"' + s.replace(/"/g, '""') + '"' : s; };
       const csv = '﻿' + [cols.join(sep), ...sel.map((r) => cols.map((c) => cell(r[c])).join(sep))].join('\r\n') + '\r\n';
       const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' })); a.download = `narcowatch-${dl.dataset.dl}-${new Date().toISOString().slice(0, 10)}.csv`; document.body.appendChild(a); a.click(); a.remove();

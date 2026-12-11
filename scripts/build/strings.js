@@ -1,7 +1,7 @@
 // Textos de la plataforma en español e inglés.
 module.exports = {
   es: {
-    lang_name: 'Español', other: 'en', other_name: 'English',
+    lang_name: 'Español', lang_label: 'Idioma', other: 'en', other_name: 'English',
     site_desc: 'Plataforma independiente de información y análisis de fuentes abiertas sobre narcotráfico transnacional en Centroamérica, el Caribe y las Guayanas.',
     nav: { '/': 'Inicio', '/latest/': 'Actualidad', '/incidents/': 'Casos', '/countries/': 'Países', '/modes/': 'Modalidades', '/operations/': 'Operaciones', '/analysis/': 'Análisis', '/reports/': 'Informes', '/agreements/': 'Acuerdos', '/data/': 'Datos abiertos', '/methodology/': 'Metodología', '/about/': 'Acerca de' },
     menu: 'Menú', skip: 'Saltar al contenido', beta: 'Versión beta de la nueva plataforma. No reemplaza al sitio actual y no se indexa en buscadores.',
@@ -64,7 +64,7 @@ module.exports = {
     read_more: 'Ver ficha', view_all: 'Ver todo', kg: 'kg', t: 't',
   },
   en: {
-    lang_name: 'English', other: 'es', other_name: 'Español',
+    lang_name: 'English', lang_label: 'Language', other: 'es', other_name: 'Español',
     site_desc: 'Independent open-source information and analysis platform on transnational drug trafficking in Central America, the Caribbean and the Guianas.',
     nav: { '/': 'Overview', '/latest/': 'Latest', '/incidents/': 'Incidents', '/countries/': 'Countries', '/modes/': 'Trafficking modes', '/operations/': 'Operations', '/analysis/': 'Analysis', '/reports/': 'Reports', '/agreements/': 'Agreements', '/data/': 'Open data', '/methodology/': 'Methodology', '/about/': 'About' },
     menu: 'Menu', skip: 'Skip to content', beta: 'Beta version of the new platform. It does not replace the current site and is not indexed by search engines.',
