@@ -5,7 +5,7 @@ module.exports = {
   site_desc: 'Plateforme indépendante d’information et d’analyse en sources ouvertes sur le narcotrafic transnational en Amérique centrale, dans les Caraïbes et les Guyanes.',
   nav: { '/': 'Accueil', '/latest/': 'Actualité', '/incidents/': 'Cas', '/countries/': 'Pays', '/modes/': 'Modes de trafic', '/operations/': 'Opérations', '/analysis/': 'Analyse', '/reports/': 'Rapports', '/agreements/': 'Accords', '/data/': 'Données ouvertes', '/methodology/': 'Méthodologie', '/about/': 'À propos' },
   lang_label: 'Langue',
-  tr_note: 'Traduction de l’observatoire ; le texte de référence est l’espagnol. Les enregistrements (cas, opérations, routes et rapports) s’affichent encore en anglais.',
+  tr_note: 'Traduction de l’observatoire ; le texte de référence est l’espagnol. Les fiches (cas, opérations, routes et rapports) sont aussi traduites ; un texte récent pas encore traduit s’affiche en anglais.',
   menu: 'Menu', skip: 'Aller au contenu',
   beta: 'Version bêta de la nouvelle plateforme. Elle ne remplace pas le site actuel et n’est pas indexée par les moteurs de recherche.',
   search_ph: 'Rechercher des cas, pays, institutions, opérations, sources…', search_label: 'Rechercher dans NarcoWatch',

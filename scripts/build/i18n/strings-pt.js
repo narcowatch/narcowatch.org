@@ -5,7 +5,7 @@ module.exports = {
   site_desc: 'Plataforma independente de informação e análise de fontes abertas sobre o narcotráfico transnacional na América Central, no Caribe e nas Guianas.',
   nav: { '/': 'Início', '/latest/': 'Atualidade', '/incidents/': 'Casos', '/countries/': 'Países', '/modes/': 'Modalidades', '/operations/': 'Operações', '/analysis/': 'Análise', '/reports/': 'Relatórios', '/agreements/': 'Acordos', '/data/': 'Dados abertos', '/methodology/': 'Metodologia', '/about/': 'Sobre' },
   lang_label: 'Idioma',
-  tr_note: 'Tradução do observatório; o texto de referência é o espanhol. Os registros (casos, operações, rotas e relatórios) ainda aparecem em inglês.',
+  tr_note: 'Tradução do observatório; o texto de referência é o espanhol. Os registros (casos, operações, rotas e relatórios) também estão traduzidos; quando um texto novo ainda não foi traduzido, aparece em inglês.',
   menu: 'Menu', skip: 'Ir para o conteúdo',
   beta: 'Versão beta da nova plataforma. Não substitui o site atual e não é indexada pelos buscadores.',
   search_ph: 'Buscar casos, países, instituições, operações, fontes…', search_label: 'Buscar no NarcoWatch',

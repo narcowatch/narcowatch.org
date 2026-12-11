@@ -56,4 +56,9 @@ T = {
   "Usamos somente fontes abertas: InSight Crime, UNODC, os Departamentos de Estado e do Tesouro dos EUA, DEA, JIATF-Sul, a CANU da Guiana, forças armadas e polícias nacionais e meios regionais. Cada dado tem um link para sua fonte.",
   "We gebruiken alleen open bronnen: InSight Crime, UNODC, de Amerikaanse ministeries van Buitenlandse Zaken en Financiën, DEA, JIATF-South, CANU van Guyana, nationale strijdkrachten en politie, en regionale media. Elk gegeven verwijst naar zijn bron.",
   "Nous n’utilisons que des sources ouvertes : InSight Crime, l’ONUDC, les départements d’État et du Trésor des États-Unis, la DEA, la JIATF-Sud, la CANU du Guyana, les forces armées et polices nationales et les médias régionaux. Chaque donnée renvoie à sa source."),
+    "Profile sources": ("Fontes do perfil", "Bronnen van het profiel", "Sources de la fiche"),
+    "Text written from these open sources. Reviewed: {0}. If you find an error, write to contacto@narcowatch.org.": (
+        "Texto redigido a partir destas fontes abertas. Revisado em: {0}. Se encontrar um erro, escreva para contacto@narcowatch.org.",
+        "Tekst geschreven op basis van deze open bronnen. Nagekeken: {0}. Vindt u een fout, schrijf dan naar contacto@narcowatch.org.",
+        "Texte rédigé à partir de ces sources ouvertes. Revu le : {0}. Si vous trouvez une erreur, écrivez à contacto@narcowatch.org."),
 }

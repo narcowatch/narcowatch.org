@@ -40,7 +40,27 @@ const txv = tx; // valores de referencia (países, regiones, destinos…): tambi
 const deepMerge = (a, b) => { if (b == null) return a; if (typeof a !== 'object' || typeof b !== 'object' || Array.isArray(a)) return b; const o = { ...a }; for (const k of Object.keys(b)) o[k] = deepMerge(a[k], b[k]); return o; };
 for (const l of XL) { const f = path.join(__dirname, 'i18n', `strings-${l}.js`); S[l] = deepMerge(S.en, fs.existsSync(f) ? require(f) : {}); }
 
-const db = (n) => JSON.parse(fs.readFileSync(path.join(ROOT, 'db', n + '.json'), 'utf8'));
+// Registros en pt/nl/fr: memoria de traducción con el texto español como clave (data/traducciones/{l}.json).
+// Si el español cambia, la traducción deja de coincidir y se muestra el inglés hasta que se retraduzca.
+const TM = Object.fromEntries(XL.map((l) => { const f = path.join(ROOT, 'data', 'traducciones', `${l}.json`); return [l, fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {}]; }));
+const TM_MISS = new Set();
+const needsTr = (es, en) => typeof es === 'string' && es !== en && /[A-Za-zÁ-ú]{3}/.test(es) && !/^(https?:|S-[0-9a-f]+$)/.test(es);
+function trData(l, es, en) {
+  if (typeof en === 'string') { if (needsTr(es, en)) { if (TM[l][es] != null) return TM[l][es]; TM_MISS.add(es); } return en; }
+  if (Array.isArray(en)) return Array.isArray(es) && es.length === en.length ? en.map((x, i) => trData(l, es[i], x)) : en;
+  if (en && typeof en === 'object') return Object.fromEntries(Object.entries(en).map(([k, v]) => [k, trData(l, es && typeof es === 'object' ? es[k] : undefined, v)]));
+  return en;
+}
+function injectTr(o) {
+  if (Array.isArray(o)) o.forEach(injectTr);
+  else if (o && typeof o === 'object') for (const k of Object.keys(o)) {
+    const m = k.match(/^(.*)_es$/);
+    if (m && `${m[1]}_en` in o) { for (const l of XL) if (!(`${m[1]}_${l}` in o)) o[`${m[1]}_${l}`] = trData(l, o[k], o[`${m[1]}_en`]); }
+    else if (o[k] && typeof o[k] === 'object') injectTr(o[k]);
+  }
+  return o;
+}
+const db = (n) => injectTr(JSON.parse(fs.readFileSync(path.join(ROOT, 'db', n + '.json'), 'utf8')));
 const LIVE = (r) => r.estado_editorial === 'publicado' || r.estado_editorial === 'corregido';
 const INC_ALL = db('incidents'), OPS_ALL = db('operations'), CORR = db('corrections'), AGR = db('agreements');
 const INC = INC_ALL.filter(LIVE), OPS = OPS_ALL.filter(LIVE), STATS = db('statistics'), REPS = db('reports'), CTRY = db('countries'), ORGS = db('organizations'), SRCS = db('sources'), REVS = db('revisions'), VER = db('verification');
@@ -773,7 +793,9 @@ function writeData() {
   const v = 'v1';
   const coverage = [INC.map((r) => r.fecha_evento).sort()[0], INC.map((r) => r.fecha_evento).sort().slice(-1)[0]];
   const meta = { nombre: 'NarcoWatch', version: VERSION, generado: new Date().toISOString(), cobertura: coverage, licencia: 'CC-BY-4.0', licencia_url: 'https://creativecommons.org/licenses/by/4.0/', cita: 'NarcoWatch (narcowatch.org)' };
-  const sets = { incidents: INC.filter((r) => r.estado_editorial === 'publicado' || r.estado_editorial === 'corregido'), operations: OPS, statistics: STATS, reports: REPS, countries: CTRY, organizations: ORGS, sources: SRCS, verification: VER, revisions: REVS, corrections: CORR, agreements: AGR, routes: RUTAS };
+  // Los datos abiertos conservan su esquema es/en: se quitan las traducciones pt/nl/fr inyectadas para las páginas.
+  const noTr = (x) => Array.isArray(x) ? x.map(noTr) : x && typeof x === 'object' ? Object.fromEntries(Object.entries(x).filter(([k]) => !/_(pt|nl|fr)$/.test(k)).map(([k, v]) => [k, noTr(v)])) : x;
+  const sets = Object.fromEntries(Object.entries({ incidents: INC.filter((r) => r.estado_editorial === 'publicado' || r.estado_editorial === 'corregido'), operations: OPS, statistics: STATS, reports: REPS, countries: CTRY, organizations: ORGS, sources: SRCS, verification: VER, revisions: REVS, corrections: CORR, agreements: AGR, routes: RUTAS }).map(([k, r]) => [k, noTr(r)]));
   const csvCell = (x) => { if (x == null) return ''; let s = Array.isArray(x) ? x.join('; ') : typeof x === 'object' ? JSON.stringify(x) : String(x); if (/^[=+\-@]/.test(s) && isNaN(+s)) s = "'" + s; return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
   for (const [k, rows] of Object.entries(sets)) {
     write(`data/${v}/${k}.json`, JSON.stringify({ meta: { ...meta, conjunto: k, registros: rows.length }, data: rows }, null, 1));
@@ -980,6 +1002,7 @@ function main() {
   write('404.html', page404());
   if (!BETA) launchFiles(done);
   console.log(`Páginas: ${pages} · salida: ${path.relative(ROOT, OUT)}/ · base: ${BASE || '/'}`);
+  if (TM_MISS.size) console.log(`Textos de registros sin traducir (pt/nl/fr): ${TM_MISS.size} · python3 -I scripts/i18n_records.py pending`);
   if (I18N_MISS.size) { console.log(`Textos sin traducir (pt/nl/fr): ${I18N_MISS.size}`); if (process.env.NW_I18N_DUMP) fs.writeFileSync(process.env.NW_I18N_DUMP, JSON.stringify([...I18N_MISS].sort(), null, 1)); }
 }
 main();

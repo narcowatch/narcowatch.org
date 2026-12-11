@@ -5,7 +5,7 @@ module.exports = {
   site_desc: 'Onafhankelijk platform voor informatie en analyse uit open bronnen over transnationale drugshandel in Midden-Amerika, het Caribisch gebied en de Guyana\'s.',
   nav: { '/': 'Home', '/latest/': 'Actueel', '/incidents/': 'Zaken', '/countries/': 'Landen', '/modes/': 'Vervoerswijzen', '/operations/': 'Operaties', '/analysis/': 'Analyse', '/reports/': 'Rapporten', '/agreements/': 'Overeenkomsten', '/data/': 'Open data', '/methodology/': 'Methodologie', '/about/': 'Over ons' },
   lang_label: 'Taal',
-  tr_note: 'Vertaling door het observatorium; de referentietekst is het Spaans. De records (zaken, operaties, routes en rapporten) worden voorlopig in het Engels getoond.',
+  tr_note: 'Vertaling door het observatorium; de referentietekst is het Spaans. Ook de records (zaken, operaties, routes en rapporten) zijn vertaald; een nieuwe tekst die nog niet vertaald is, verschijnt in het Engels.',
   menu: 'Menu', skip: 'Naar de inhoud',
   beta: 'Bètaversie van het nieuwe platform. Het vervangt de huidige site niet en wordt niet door zoekmachines geïndexeerd.',
   search_ph: 'Zoek zaken, landen, instanties, operaties, bronnen…', search_label: 'Zoeken in NarcoWatch',
