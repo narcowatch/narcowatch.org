@@ -328,19 +328,7 @@ function pageHome(L) {
     modes: Object.fromEntries(MODES.map((m) => [slugMode(m), T.modes[m]])) };
   const routeRows = ROUTES_ALL.map((r) => `<tr data-rid="${r.id}"><td>${modePill(L, MODES.find((m) => slugMode(m) === r.m))}</td><td>${esc(r.o)} → ${esc(r.d)}${r.w ? ` <span class="dim">(${esc(L === 'es' ? 'mundial' : 'global')})</span>` : ''}</td><td><span class="badge t-${slugTrend(RUTAS.find((x) => x.id === r.id).estado.es)}">${esc(r.est)}</span></td><td>${extLink(r.u, r.f)}${r.y ? ` <span class="dim">(${esc(r.y)})</span>` : ''}</td></tr>`).join('');
   // contador de rutas: por vía, por estado de actividad y por antigüedad de la fuente
-  const refY = Number(String(REF).slice(0, 4));
-  const rGrp = (r) => (['Activa', 'En aumento'].includes(r.estado.es) ? 'act' : ['En declive', 'Documentada, sin fuente reciente'].includes(r.estado.es) ? 'off' : 'doc');
-  const rYear = (r) => Number(r.anio_fuente) || null;
-  const rCols = [
-    ['act', L === 'es' ? 'Con actividad' : 'Active', (r) => rGrp(r) === 'act'],
-    ['up', L === 'es' ? 'de ellas, en aumento' : 'of which rising', (r) => r.estado.es === 'En aumento'],
-    ['doc', L === 'es' ? 'Documentadas o con indicios' : 'Documented or signs', (r) => rGrp(r) === 'doc'],
-    ['off', L === 'es' ? 'En declive o sin fuente reciente' : 'Declining or no recent source', (r) => rGrp(r) === 'off'],
-    ['new', L === 'es' ? `Fuente ${refY - 1}–${refY}` : `Source ${refY - 1}–${refY}`, (r) => rYear(r) >= refY - 1],
-    ['old', L === 'es' ? `Fuente anterior o sin año` : 'Older or undated source', (r) => !(rYear(r) >= refY - 1)],
-  ];
-  const rCell = (rs, f) => rs.filter(f).length;
-  const rKpi = (lbl, n, cls) => `<div class="rc-k${cls ? ' ' + cls : ''}"><b>${n}</b><span>${lbl}</span></div>`;
+  const { refY, rCols, rCell, rKpi } = routeCounterParts(L);
   const routeStats = `<div class="rcount" id="rutas-contador">
     <h3>${esc(L === 'es' ? 'Contador de rutas' : 'Route counter')}</h3>
     <div class="rc-kpis">${rKpi(L === 'es' ? 'rutas en el mapa' : 'routes on the map', RUTAS.length, 'rc-total')}${MODES.filter((m) => RUTAS.some((r) => r.modalidad === m)).map((m) => rKpi(`${modePill(L, m)}`, RUTAS.filter((r) => r.modalidad === m).length)).join('')}</div>
@@ -538,18 +526,38 @@ ${sec(T.c_research, research.length ? `<ul>${research.map((d) => `<li><span clas
   return layout(L, { path: `/countries/${c.slug}/`, section: '/countries/', title: name, desc: auto, body, jsonld: { '@context': 'https://schema.org', '@type': 'Country', name } });
 }
 
+// Contador de rutas: grupos por actividad y antigüedad de la fuente (portada y página de vías).
+function routeCounterParts(L) {
+  const refY = Number(String(REF).slice(0, 4));
+  const rGrp = (r) => (['Activa', 'En aumento'].includes(r.estado.es) ? 'act' : ['En declive', 'Documentada, sin fuente reciente'].includes(r.estado.es) ? 'off' : 'doc');
+  const rYear = (r) => Number(r.anio_fuente) || null;
+  const rCols = [
+    ['act', L === 'es' ? 'Con actividad' : 'Active', (r) => rGrp(r) === 'act'],
+    ['up', L === 'es' ? 'de ellas, en aumento' : 'of which rising', (r) => r.estado.es === 'En aumento'],
+    ['doc', L === 'es' ? 'Documentadas o con indicios' : 'Documented or signs', (r) => rGrp(r) === 'doc'],
+    ['off', L === 'es' ? 'En declive o sin fuente reciente' : 'Declining or no recent source', (r) => rGrp(r) === 'off'],
+    ['new', L === 'es' ? `Fuente ${refY - 1}–${refY}` : `Source ${refY - 1}–${refY}`, (r) => rYear(r) >= refY - 1],
+    ['old', L === 'es' ? `Fuente anterior o sin año` : 'Older or undated source', (r) => !(rYear(r) >= refY - 1)],
+  ];
+  const rCell = (rs, f) => rs.filter(f).length;
+  const rKpi = (lbl, n, cls) => `<div class="rc-k${cls ? ' ' + cls : ''}"><b>${n}</b><span>${lbl}</span></div>`;
+  return { refY, rCols, rCell, rKpi };
+}
 function pageModes(L) {
   const T = S[L];
   const counted = INC.filter((r) => r.cuenta_en_estadisticas);
   const rows = MODES.map((m) => { const x = counted.filter((r) => r.modalidad === m); return { m, n: x.length, kg: x.filter((r) => r.cantidad != null).reduce((s, r) => s + r.cantidad, 0) }; });
   const tot = rows.reduce((s, r) => s + r.kg, 0);
   const chart = barChart(L, { id: 'modos-peso', title: T.m_share, units: L === 'es' ? 'kg y % del total' : 'kg and % of total', period: L === 'es' ? 'Todo el registro' : 'Full record', universe: L === 'es' ? 'Casos individuales con peso publicado; las operaciones enlazadas a un caso no se suman dos veces.' : 'Individual incidents with a published weight; operations linked to an incident are not counted twice.', source: `${esc(CH[L].nw)} · <a href="${BASE}/data/v1/incidents.csv">incidents.csv</a>`, rows: rows.map((r) => ({ label: T.modes[r.m], v: r.kg, txt: `${nf(L, r.kg)} kg (${tot ? Math.round(r.kg / tot * 100) : 0}%)`, cls: 'm-' + slugMode(r.m) })), c1: T.col.mode, c2: 'kg', ml: 90 });
+  const { rCols, rCell, rKpi } = routeCounterParts(L);
   const per = MODES.map((m) => {
-    const rs = RUTAS.filter((r) => r.modalidad === m);
+    const grp = (r) => (rCols[0][2](r) ? 0 : rCols[2][2](r) ? 1 : 2);
+    const rs = RUTAS.filter((r) => r.modalidad === m).sort((a, b) => grp(a) - grp(b) || (Number(b.anio_fuente) || 0) - (Number(a.anio_fuente) || 0));
+    const counter = rs.length ? `<div class="rcount rc-mode"><div class="rc-kpis">${rKpi(esc(L === 'es' ? (rs.length === 1 ? 'ruta' : 'rutas') : (rs.length === 1 ? 'route' : 'routes')), rs.length, 'rc-total')}${rCols.map(([k, lbl, f]) => rKpi(esc(lbl), rCell(rs, f), 'rc-' + k)).join('')}</div><p class="note">${esc(L === 'es' ? 'Ordenadas de más a menos activas y, dentro de cada grupo, de la fuente más reciente a la más antigua.' : 'Sorted from most to least active and, within each group, from the most recent source to the oldest.')} <a href="${u(L, '/#rutas-contador')}">${esc(L === 'es' ? 'Qué significa cada grupo' : 'What each group means')}</a></p></div>` : '';
     const inc = counted.filter((r) => r.modalidad === m).sort((a, b) => (toDate(b.fecha_evento) || 0) - (toDate(a.fecha_evento) || 0));
     return `<section class="sec" id="${slugMode(m)}"><h2>${modePill(L, m)} ${esc(T.modes[m])}</h2>
 <p>${rows.find((r) => r.m === m).n} ${esc(T.types.incident.toLowerCase())} · ${nf(L, rows.find((r) => r.m === m).kg)} kg</p>
-<h3>${esc(T.m_routes)}</h3><ul>${rs.map((r) => `<li>${esc(loc(r, 'o', L))} → ${esc(loc(r, 'd', L))} <span class="badge t-${slugTrend(r.estado.es)}">${esc(T.trend[r.estado.es] || r.estado[L])}</span> <span class="dim">${esc(loc(r, 'desc', L))}.</span> ${extLink(r.url, r.fuente)}${r.anio_fuente ? ` <span class="dim">(${esc(r.anio_fuente)})</span>` : ''}</li>`).join('')}</ul>
+<h3>${esc(T.m_routes)}</h3>${counter}<ul>${rs.map((r) => `<li>${esc(loc(r, 'o', L))} → ${esc(loc(r, 'd', L))} <span class="badge t-${slugTrend(r.estado.es)}">${esc(T.trend[r.estado.es] || r.estado[L])}</span> <span class="dim">${esc(loc(r, 'desc', L))}.</span> ${extLink(r.url, r.fuente)}${r.anio_fuente ? ` <span class="dim">(${esc(r.anio_fuente)})</span>` : ''}</li>`).join('')}</ul>
 <h3>${esc(T.m_cases)}</h3><ul>${inc.slice(0, 6).map((r) => `<li><a href="${u(L, `/incidents/${r.id}/`)}">${esc(loc(r, 'titulo', L))}</a> <span class="dim">${esc(fmtDate(L, r.fecha_evento))}</span></li>`).join('')}</ul></section>`;
   }).join('');
   const body = `<h1 class="h1">${esc(T.modes_h)}</h1><p class="lead">${esc(T.modes_intro)}</p>${chart}${per}${stripsSection(L)}`;
