@@ -975,7 +975,7 @@ function main() {
   // raíz: elige idioma; las anclas del sitio anterior (/#operaciones…) van a su página nueva
   write('index.html', `<!doctype html><html lang="es"><head><meta charset="utf-8">${BETA ? '<meta name="robots" content="noindex">' : ''}<meta name="viewport" content="width=device-width,initial-scale=1"><title>NarcoWatch — Observatorio del narcotráfico en Centroamérica, el Caribe y las Guayanas</title>
 <link rel="canonical" href="${SITE}/es/">${LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE}/${l}/">`).join('')}<link rel="alternate" hreflang="x-default" href="${SITE}/es/">
-<script>(function(){var H=${JSON.stringify(OLD_HASH)};var A=${JSON.stringify(LANGS)};var h=location.hash.slice(1);var l=null;try{l=localStorage.getItem('nw-lang')}catch(e){}if(A.indexOf(l)<0){var n=(navigator.language||'es').toLowerCase().slice(0,2);l=A.indexOf(n)>=0?n:'en'}if(h&&H[h])l='es';location.replace('${BASE}/'+l+(h&&H[h]?H[h]:'/'))})();</script></head>
+<script>(function(){var H=${JSON.stringify(OLD_HASH)};var A=${JSON.stringify(LANGS)};var C=null;var h=location.hash.slice(1);var l=null,s=null;try{l=localStorage.getItem('nw-lang-pick');s=localStorage.getItem('nw-lang')}catch(e){}if(A.indexOf(l)<0)l=C;if(A.indexOf(l)<0)l=s;if(A.indexOf(l)<0){var n=(navigator.language||'es').toLowerCase().slice(0,2);l=A.indexOf(n)>=0?n:'en'}if(h&&H[h])l='es';location.replace('${BASE}/'+l+(h&&H[h]?H[h]:'/'))})();</script></head>
 <body><p><a href="${BASE}/es/">Español</a> · <a href="${BASE}/en/">English</a> · <a href="${BASE}/pt/">Português</a> · <a href="${BASE}/nl/">Nederlands</a> · <a href="${BASE}/fr/">Français</a></p></body></html>`);
   write('404.html', page404());
   if (!BETA) launchFiles(done);

@@ -8,6 +8,8 @@
   const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
   const norm = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
   try { localStorage.setItem('nw-lang', L); } catch (e) {}
+  // elección expresa en el selector: manda sobre el país y el navegador en la página raíz
+  document.addEventListener('click', (e) => { const a = e.target.closest && e.target.closest('.lang-m a[lang]'); if (a) { try { localStorage.setItem('nw-lang-pick', a.getAttribute('lang')); } catch (err) {} } });
 
   // enlaces antiguos del sitio de una sola página: /en/#operaciones → /en/operations/
   const OLD = window.NW_OLD_HASH;

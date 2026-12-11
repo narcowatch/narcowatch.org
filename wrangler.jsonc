@@ -1,8 +1,12 @@
 {
   "name": "narcowatch-org",
   "compatibility_date": "2025-06-01",
+  // El Worker solo atiende la página raíz para elegir el idioma por país; lo demás se sirve directo desde ./site.
+  "main": "worker/index.js",
   "assets": {
     "directory": "./site",
-    "not_found_handling": "404-page"
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/", "/index.html"]
   }
 }
