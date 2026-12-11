@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.07",
-  "generado": "2026-12-07T12:28:19.512Z",
+  "version": "2026.12.11",
+  "generado": "2026-12-11T13:14:11.840Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -13,14 +13,14 @@
  },
  "datos": {
   "GUY": {
-   "casos": 3,
-   "kg": 6952,
+   "casos": 4,
+   "kg": 6956.6,
    "casos_sin_peso": 0
   },
   "PAN": {
-   "casos": 5,
+   "casos": 6,
    "kg": 13500,
-   "casos_sin_peso": 4
+   "casos_sin_peso": 5
   },
   "CRI": {
    "casos": 4,
@@ -38,8 +38,8 @@
    "casos_sin_peso": 1
   },
   "DOM": {
-   "casos": 3,
-   "kg": 3708,
+   "casos": 4,
+   "kg": 3935,
    "casos_sin_peso": 1
   },
   "JAM": {
@@ -55,6 +55,31 @@
   "HND": {
    "casos": 4,
    "kg": 643,
+   "casos_sin_peso": 0
+  },
+  "MTQ": {
+   "casos": 2,
+   "kg": 7021,
+   "casos_sin_peso": 1
+  },
+  "CYM": {
+   "casos": 1,
+   "kg": 0,
+   "casos_sin_peso": 1
+  },
+  "GTM": {
+   "casos": 1,
+   "kg": 0,
+   "casos_sin_peso": 1
+  },
+  "VEN": {
+   "casos": 3,
+   "kg": 5226.9400000000005,
+   "casos_sin_peso": 0
+  },
+  "NIC": {
+   "casos": 1,
+   "kg": 573,
    "casos_sin_peso": 0
   },
   "ECU": {

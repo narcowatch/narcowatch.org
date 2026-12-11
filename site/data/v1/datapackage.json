@@ -1,7 +1,7 @@
 {
  "nombre": "NarcoWatch",
- "version": "2026.12.07",
- "generado": "2026-12-07T12:28:19.512Z",
+ "version": "2026.12.11",
+ "generado": "2026-12-11T13:14:11.840Z",
  "cobertura": [
   "2024-03",
   "2026-12"
@@ -15,14 +15,14 @@
    "path": "incidents.csv",
    "format": "csv",
    "encoding": "utf-8",
-   "registros": 27
+   "registros": 38
   },
   {
    "name": "operations",
    "path": "operations.csv",
    "format": "csv",
    "encoding": "utf-8",
-   "registros": 22
+   "registros": 30
   },
   {
    "name": "statistics",
@@ -36,7 +36,7 @@
    "path": "reports.csv",
    "format": "csv",
    "encoding": "utf-8",
-   "registros": 20
+   "registros": 21
   },
   {
    "name": "countries",
@@ -57,21 +57,21 @@
    "path": "sources.csv",
    "format": "csv",
    "encoding": "utf-8",
-   "registros": 293
+   "registros": 311
   },
   {
    "name": "verification",
    "path": "verification.csv",
    "format": "csv",
    "encoding": "utf-8",
-   "registros": 27
+   "registros": 38
   },
   {
    "name": "revisions",
    "path": "revisions.csv",
    "format": "csv",
    "encoding": "utf-8",
-   "registros": 57
+   "registros": 76
   },
   {
    "name": "corrections",

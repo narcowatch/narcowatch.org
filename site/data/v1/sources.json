@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.07",
-  "generado": "2026-12-07T12:28:19.512Z",
+  "version": "2026.12.11",
+  "generado": "2026-12-11T13:14:11.840Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "sources",
-  "registros": 293
+  "registros": 311
  },
  "data": [
   {
@@ -139,6 +139,14 @@
    "nombre": "Hondudiario",
    "url": "https://www.hondudiario.com/2026/12/02/policia-decomisa-67-kilos-de-presunta-cocaina-valorados-en-mas-de-18-millones-de-lempiras/",
    "dominio": "hondudiario.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-10276f54bc",
+   "nombre": "Infobae, 7 dic 2026",
+   "url": "https://infobae.com/america/america-latina/2026/12/07/ecuador-desarticulo-una-red-narco-que-contaminaba-cargamentos-de-la-empresa-familiar-de-daniel-noboa-y-tenia-nexos-con-la-mafia-italiana",
+   "dominio": "infobae.com",
    "tipo": "prensa",
    "consultado": "2026-11"
   },
@@ -303,6 +311,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-221f98148e",
+   "nombre": "Jamaica Observer (6 dic 2026)",
+   "url": "https://jamaicaobserver.com/2026/12/06/two-jamaican-men-charged-cayman-islands-drug-bust",
+   "dominio": "jamaicaobserver.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-229993568c",
    "nombre": "Al Jazeera: Dominican Republic says it seized 1,000kg of cocaine from boat US bombed (Sep 2025)",
    "url": "https://www.aljazeera.com/news/2025/9/22/dominican-republic-says-it-seized-1000kg-of-cocaine-from-boat-us-bombed",
@@ -332,6 +348,14 @@
    "url": "https://jurisprudenciaylegislacion.fgr.gob.sv/ley-reguladora-de-las-actividades-relativas-a-las-drogas-con-sus-reformas-incorporadas/",
    "dominio": "jurisprudenciaylegislacion.fgr.gob.sv",
    "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-24151916b1",
+   "nombre": "Martinique La 1ère (France Télévisions)",
+   "url": "https://la1ere.franceinfo.fr/martinique/quatre-mules-dont-des-mineurs-interceptees-a-l-aeroport-de-martinique-en-moins-d-une-semaine-plus-de-11-kg-de-drogue-saisis-1761992.html",
+   "dominio": "la1ere.franceinfo.fr",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -372,6 +396,14 @@
    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2021700031/2021700031.pdf",
    "dominio": "tile.loc.gov",
    "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-2775495618",
+   "nombre": "Confidencial, 7 dic 2026",
+   "url": "https://confidencial.digital/noticias/policia-nacional-incauta-573-kilos-de-cocaina-y-arresta-a-tres-personas/",
+   "dominio": "confidencial.digital",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -503,6 +535,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-3b7c5ae012",
+   "nombre": "franceinfo / AFP, 10 dic 2026 (basado en resúmenes de prensa)",
+   "url": "https://www.franceinfo.fr/societe/drogue/saisie-record-de-sept-tonnes-de-cocaine-aux-antilles-debut-decembre_8324967.html",
+   "dominio": "franceinfo.fr",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-3d6c0399f6",
    "nombre": "Infodefensa",
    "url": "https://www.infodefensa.com/texto-diario/mostrar/3127074/ffaa-honduras-inhabilitan-once-pistas-aterrizaje-ilegales",
@@ -548,6 +588,14 @@
    "url": "https://insightcrime.org/news/the-jalisco-cartels-quiet-expansion-in-guatemala/",
    "dominio": "insightcrime.org",
    "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-43a09073de",
+   "nombre": "El Heraldo (Colombia), 8 dic 2026",
+   "url": "https://www.elheraldo.co/mundo/2026/12/08/costa-rica-incauta-14-toneladas-de-droga-con-apoyo-de-colombia-y-ee-uu/",
+   "dominio": "elheraldo.co",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -603,6 +651,14 @@
    "nombre": "PBS NewsHour / AP: U.S. warship docks in Trinidad and Tobago, ramping up pressure on Venezuela (Oct 2025)",
    "url": "https://www.pbs.org/newshour/world/u-s-warship-docks-in-trinidad-and-tobago-ramping-up-pressure-on-venezuela",
    "dominio": "pbs.org",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-48130b98be",
+   "nombre": "TuNota (Honduras)",
+   "url": "https://www.tunota.com/honduras-hoy/toneladas-incautadas-honduras-economia-estructuras-2026-12-03",
+   "dominio": "tunota.com",
    "tipo": "prensa",
    "consultado": "2026-11"
   },
@@ -687,6 +743,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-4f7ef3f2ee",
+   "nombre": "El Nacional, 5 dic 2026 (con base en el Ministerio de Interior)",
+   "url": "https://www.elnacional.com/2026/12/incautan-12-toneladas-de-cocaina-durante-un-operativo-en-falcon/",
+   "dominio": "elnacional.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-500615981a",
    "nombre": "InSight Crime: Clandestine Airstrips, Drug Flights Becoming More Frequent Across Venezuela",
    "url": "https://insightcrime.org/news/airstrips-drug-flights-venezuela/",
@@ -747,6 +811,14 @@
    "nombre": "Cannigma: Cannabis laws in Nicaragua (Ley 285)",
    "url": "https://cannigma.com/regulation/cannabis-laws-in-nicaragua/",
    "dominio": "cannigma.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-55ad3498b5",
+   "nombre": "El Universal (México)",
+   "url": "https://www.eluniversal.com.mx/mundo/detienen-a-dos-mexicanos-con-654-paquetes-de-droga-en-panama-investigan-organizacion-criminal-internacional/",
+   "dominio": "eluniversal.com.mx",
    "tipo": "prensa",
    "consultado": "2026-11"
   },
@@ -1103,6 +1175,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-75bebef8e8",
+   "nombre": "Primicias",
+   "url": "https://www.primicias.ec/sucesos/incautacion-toneladas-droga-ecuador-estados-unidos-altamar-3diciembre-138582/",
+   "dominio": "primicias.ec",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-75c1315adc",
    "nombre": "U.S. Embassy in Guyana: The United States and Guyana Deepen Law Enforcement and Security Cooperation (Mar 2024)",
    "url": "https://gy.usembassy.gov/the-united-states-and-guyana-deepen-law-enforcement-and-security-cooperation-through-increased-funding-and-capacity-building/",
@@ -1375,6 +1455,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-93517c0da1",
+   "nombre": "Prensa Mercosur (con base en Comando Sur/JIATF-Sur)",
+   "url": "https://prensamercosur.org/2026/12/03/estados-unidos-armada-rd-intercepta-en-alta-mar-una-lancha-con-227-kilos-de-cocaina-y-arresta-a-3-hombres-tras-ser-alertada-por-ee-uu/",
+   "dominio": "prensamercosur.org",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-936a054d61",
    "nombre": "CiberCuba",
    "url": "https://en.cibercuba.com/noticias/2026-07-23-u1-e208574-s27061-nid335906-coalicion-internacional-intercepta-casi-tres",
@@ -1580,6 +1668,14 @@
    "url": "https://cla.org.jm/sites/default/files/documents/The%20Dangerous%20Drugs%20(Amendment)%20Act,%202015.pdf",
    "dominio": "cla.org.jm",
    "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-a63d7240b9",
+   "nombre": "El País (Cali); Diario del Sur",
+   "url": "https://www.elpais.com.co/judicial/incautan-mas-de-cuatro-toneladas-de-cocaina-en-operacion-internacional-entre-colombia-y-espana-esto-es-lo-que-se-sabe-0509.html",
+   "dominio": "elpais.com.co",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -1815,6 +1911,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-baf994b74e",
+   "nombre": "El Día",
+   "url": "https://eldia.com.do/caso-rompeolas-red-movia-cocaina-hacia-puerto-rico-con-activos-superiores-a-rd3112-millones/",
+   "dominio": "eldia.com.do",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-bb75ffcb04",
    "nombre": "Fox 5 NY / AP: 12-hour boat chase in the Caribbean leads to seizure of 1.5 tons of cocaine (Jul 2025)",
    "url": "https://www.fox5ny.com/news/dominican-republic-cocaine-boat-chase",
@@ -1860,6 +1964,14 @@
    "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/07/pf-atua-em-tentativa-de-introducao-de-cocaina-em-aeronave-no-aeroporto-internacional-de-guarulhos",
    "dominio": "gov.br",
    "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-c2489c5c81",
+   "nombre": "La Verdad de Monagas, 9 dic 2026 (con base en el Ministerio de Interior)",
+   "url": "https://laverdaddemonagas.com/2026/12/09/incautan-4-toneladas-de-droga/",
+   "dominio": "laverdaddemonagas.com",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -2079,6 +2191,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-db09749238",
+   "nombre": "USNI News, 7 dic 2026",
+   "url": "https://news.usni.org/2026/12/07/u-s-forces-kill-2-instrike-on-alleged-drug-boat-in-caribbean",
+   "dominio": "news.usni.org",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-dbad927224",
    "nombre": "Diario VEA",
    "url": "https://diariovea.com.ve/incautan-mas-de-99-kilos-de-presunta-cocaina-y-armamento-de-guerra/",
@@ -2215,6 +2335,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-e93c18cfb9",
+   "nombre": "La República (Costa Rica)",
+   "url": "https://www.larepublica.net/record-costa-rica-decomisa-mas-de-78-toneladas-de-droga-con-ayuda-de-estados-unidos/",
+   "dominio": "larepublica.net",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-eaf2435ad7",
    "nombre": "Le Nouvelliste: Des résidences des narcotrafiquants saisies par la CONALD",
    "url": "https://lenouvelliste.com/article/63885/des-residences-des-narcotrafiquants-saisies-par-la-conald",
@@ -2247,11 +2375,27 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-edb1d9dbb9",
+   "nombre": "La Hora (Guatemala)",
+   "url": "https://lahora.gt/nacionales/kgutierrez/2026/12/05/incautan-618-paquetes-de-cocaina-y-capturan-a-tres-en-aguas-del-pacifico/",
+   "dominio": "lahora.gt",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-ee2c918f17",
    "nombre": "U.S. Treasury (OFAC): Treasury Targets Network Trafficking Cocaine to the United States and Europe (5 Jun 2025)",
    "url": "https://home.treasury.gov/news/press-releases/sb0156",
    "dominio": "home.treasury.gov",
    "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-eee18ecba9",
+   "nombre": "INews Guyana, 8 dic 2026",
+   "url": "https://inewsguyana.com/4-6kg-of-cocaine-found-during-canu-operation-in-berbice/",
+   "dominio": "inewsguyana.com",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {

@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.07",
-  "generado": "2026-12-07T12:28:19.512Z",
+  "version": "2026.12.11",
+  "generado": "2026-12-11T13:14:11.840Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "operations",
-  "registros": 22
+  "registros": 30
  },
  "data": [
   {
@@ -687,6 +687,90 @@
    "verificacion": "basado_en_resumen"
   },
   {
+   "id": "NW-OP-CRI-2026-0003",
+   "legacy_id": "R-a-20261208-3",
+   "nombre_es": "Balance anual de decomisos de droga de Costa Rica (2026)",
+   "nombre_en": "Costa Rica annual drug seizure balance (2026)",
+   "fecha": "2026-11",
+   "fecha_publicacion": "2026-12-11",
+   "paises": [
+    "Costa Rica",
+    "EE.UU."
+   ],
+   "iso3": [
+    "CRI",
+    "USA"
+   ],
+   "instituciones": [],
+   "agencias_es": [
+    "Servicio Nacional de Guardacostas",
+    "Embajada de EE.UU."
+   ],
+   "agencias_en": [
+    "National Coast Guard Service",
+    "US Embassy"
+   ],
+   "zona_es": "Costa Rica (nacional), sobre todo aguas del Pacífico",
+   "zona_en": "Costa Rica (nationwide), mainly Pacific waters",
+   "modalidad": "Sin precisar",
+   "resultados_es": "Según la Embajada de EE.UU., más de 78 t de droga decomisadas en 2026, récord frente a 74 t en 2025; incluye todas las drogas y no desglosa cocaína. Guardacostas hizo 5 decomisos en 50 días con lanchas donadas. Fecha exacta de la nota no verificada.",
+   "resultados_en": "According to the US Embassy, more than 78 t of drugs seized in 2026, a record compared with 74 t in 2025; covers all drugs and does not break out cocaine. The Coast Guard made 5 seizures in 50 days with donated boats. Exact date of the report not verified.",
+   "cantidad": null,
+   "unidad": null,
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-e93c18cfb9"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "fuente_unica"
+  },
+  {
+   "id": "NW-OP-DOM-2026-0003",
+   "legacy_id": "R-a-20261207-3",
+   "nombre_es": "Operación Rompeolas (Ministerio Público y DNCD)",
+   "nombre_en": "Operation Rompeolas (Public Prosecutor's Office and DNCD)",
+   "fecha": "2026-11-19",
+   "fecha_publicacion": "2026-12-11",
+   "paises": [
+    "República Dominicana",
+    "Colombia",
+    "Puerto Rico"
+   ],
+   "iso3": [
+    "DOM",
+    "COL",
+    "PRI"
+   ],
+   "instituciones": [
+    "dncd"
+   ],
+   "agencias_es": [
+    "Ministerio Público",
+    "Dirección Nacional de Control de Drogas (DNCD)"
+   ],
+   "agencias_en": [
+    "Public Prosecutor's Office",
+    "National Directorate of Drug Control (DNCD)"
+   ],
+   "zona_es": "La Altagracia (Bayahibe, Boca de Chavón, Higüey, Miches), El Seibo, Duarte, Distrito Nacional y Santo Domingo Este",
+   "zona_en": "La Altagracia (Bayahibe, Boca de Chavón, Higüey, Miches), El Seibo, Duarte, Distrito Nacional and Santo Domingo Este",
+   "modalidad": "Marítimo",
+   "resultados_es": "65 allanamientos y 21 arrestos (22 imputados); otro vinculado, capturado en Cali. Según la acusación, la red recibía cocaína de Colombia en lanchas rápidas y la enviaba a Puerto Rico; el MP estima más de 7.000 kg movidos en 2022-2024. Sin decomiso informado.",
+   "resultados_en": "65 raids and 21 arrests (22 charged); another associate captured in Cali. According to the indictment, the network received cocaine from Colombia on speedboats and sent it to Puerto Rico; prosecutors estimate more than 7,000 kg moved in 2022-2024. No seizure reported.",
+   "cantidad": null,
+   "unidad": null,
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-baf994b74e"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "fuente_unica"
+  },
+  {
    "id": "NW-OP-HND-2026-0002",
    "legacy_id": "O02",
    "nombre_es": "Decomiso en Tela",
@@ -858,6 +942,48 @@
    "verificacion": "fuente_unica"
   },
   {
+   "id": "NW-OP-COL-2026-0004",
+   "legacy_id": "R-a-20261208-1",
+   "nombre_es": "Operación judicial Colombia–España en los puertos de Cartagena y Valencia",
+   "nombre_en": "Colombia–Spain judicial operation at the ports of Cartagena and Valencia",
+   "fecha": "2026-12",
+   "fecha_publicacion": "2026-12-11",
+   "paises": [
+    "Colombia",
+    "España"
+   ],
+   "iso3": [
+    "COL",
+    "ESP"
+   ],
+   "instituciones": [
+    "policia-col"
+   ],
+   "agencias_es": [
+    "Policía Nacional de Colombia",
+    "autoridades de España"
+   ],
+   "agencias_en": [
+    "Colombian National Police",
+    "Spanish authorities"
+   ],
+   "zona_es": "Puerto de Cartagena (Colombia) y puerto de Valencia (España)",
+   "zona_en": "Port of Cartagena (Colombia) and port of Valencia (Spain)",
+   "modalidad": "Marítimo",
+   "resultados_es": "4.110 kg de cocaína incautados con destino a Europa: 885 kg en Cartagena y 3.225 kg en Valencia; un ciudadano español capturado. Informado el 5 dic 2026. Basado solo en resúmenes de prensa colombiana; sin comunicado oficial a la vista.",
+   "resultados_en": "4,110 kg of cocaine bound for Europe seized: 885 kg in Cartagena and 3,225 kg in Valencia; one Spanish national captured. Reported on 5 Dec 2026. Based only on Colombian press summaries; no official statement seen.",
+   "cantidad": 4110,
+   "unidad": "kg",
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-a63d7240b9"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "basado_en_resumen"
+  },
+  {
    "id": "NW-OP-PRI-2026-0001",
    "legacy_id": "R-a-20261203-2",
    "nombre_es": "Balance de la Guardia Costera en Puerto Rico (año fiscal 2026)",
@@ -931,6 +1057,224 @@
    "sustancia": "cocaína",
    "fuentes": [
     "S-9e8fadc21e"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "fuente_unica"
+  },
+  {
+   "id": "NW-OP-HND-2026-0003",
+   "legacy_id": "R-a-20261206-5",
+   "nombre_es": "Balance de decomisos de cocaína de la Policía Nacional de Honduras (2026)",
+   "nombre_en": "Honduran National Police cocaine seizure balance (2026)",
+   "fecha": "2026-12-03",
+   "fecha_publicacion": "2026-12-11",
+   "paises": [
+    "Honduras"
+   ],
+   "iso3": [
+    "HND"
+   ],
+   "instituciones": [],
+   "agencias_es": [
+    "Policía Nacional de Honduras"
+   ],
+   "agencias_en": [
+    "Honduran National Police"
+   ],
+   "zona_es": "Honduras (nacional)",
+   "zona_en": "Honduras (nationwide)",
+   "modalidad": "Sin precisar",
+   "resultados_es": "La Policía acumula más de 4,7 t de cocaína decomisadas en 2026, cerca de 200% más que en 2025; las Fuerzas Armadas reportan aparte más de 2.800 kg. Otras notas dan totales nacionales distintos según la fecha de corte. Basado en resúmenes de prensa.",
+   "resultados_en": "The Police have seized more than 4.7 t of cocaine in 2026, about 200% more than in 2025; the Armed Forces separately report more than 2,800 kg. Other reports give different national totals depending on the cut-off date. Based on press summaries.",
+   "cantidad": 4700,
+   "unidad": "kg",
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-48130b98be"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "basado_en_resumen"
+  },
+  {
+   "id": "NW-OP-ECU-2026-0002",
+   "legacy_id": "R-a-20261207-2",
+   "nombre_es": "Interdicción a 360 millas de Manta (Ecuador y Guardia Costera de EE.UU.)",
+   "nombre_en": "Interdiction 360 miles off Manta (Ecuador and US Coast Guard)",
+   "fecha": "2026-12-03",
+   "fecha_publicacion": "2026-12-11",
+   "paises": [
+    "Ecuador",
+    "EE.UU."
+   ],
+   "iso3": [
+    "ECU",
+    "USA"
+   ],
+   "instituciones": [
+    "armada-ecu"
+   ],
+   "agencias_es": [
+    "Armada del Ecuador",
+    "Bloque de Seguridad",
+    "Guardia Costera de EE.UU."
+   ],
+   "agencias_en": [
+    "Ecuadorian Navy",
+    "Security Bloc",
+    "US Coast Guard"
+   ],
+   "zona_es": "Pacífico, aguas internacionales a unas 360 millas de Manta (Manabí)",
+   "zona_en": "Pacific, international waters about 360 miles off Manta (Manabí)",
+   "modalidad": "Marítimo",
+   "resultados_es": "Unos 2.098 kg de droga en 83 bultos y tres ecuatorianos aprehendidos; la Guardia Costera de EE.UU. entrega detenidos y carga a la Armada para su traslado a Manta. Las notas hablan de droga sin precisar el tipo. Basado en resúmenes de prensa.",
+   "resultados_en": "About 2,098 kg of drugs in 83 bundles and three Ecuadorians apprehended; the US Coast Guard hands over the detainees and cargo to the Navy for transfer to Manta. Reports refer to drugs without specifying the type. Based on press summaries.",
+   "cantidad": null,
+   "unidad": null,
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-75bebef8e8"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "basado_en_resumen"
+  },
+  {
+   "id": "NW-OP-CRI-2026-0004",
+   "legacy_id": "R-a-20261209-1",
+   "nombre_es": "Interceptación de lanchas frente a Sierpe (Osa) con apoyo de EE.UU. y Colombia",
+   "nombre_en": "Interception of speedboats off Sierpe (Osa) with US and Colombian support",
+   "fecha": "2026-12-06",
+   "fecha_publicacion": "2026-12-11",
+   "paises": [
+    "Costa Rica",
+    "EE.UU.",
+    "Colombia"
+   ],
+   "iso3": [
+    "CRI",
+    "USA",
+    "COL"
+   ],
+   "instituciones": [],
+   "agencias_es": [
+    "Ministerio de Seguridad Pública",
+    "Servicio Nacional de Guardacostas",
+    "Policía de Control de Drogas"
+   ],
+   "agencias_en": [
+    "Ministry of Public Security",
+    "National Coast Guard Service",
+    "Drug Control Police"
+   ],
+   "zona_es": "Pacífico Sur de Costa Rica, a unas nueve millas de Sierpe (Osa, Puntarenas)",
+   "zona_en": "Southern Pacific of Costa Rica, about nine miles off Sierpe (Osa, Puntarenas)",
+   "modalidad": "Marítimo",
+   "resultados_es": "Desde el 6 dic, guardacostas interceptan lanchas rápidas (tres en total según las notas) con unas 14 t de marihuana y unos 500 kg de cocaína; 11 detenidos. El MSP lo califica como el mayor decomiso en una sola operación. Basado en resúmenes de prensa.",
+   "resultados_en": "Since 6 Dec, the coast guard has intercepted speedboats (three in total according to reports) with about 14 t of cannabis and about 500 kg of cocaine; 11 detained. The Ministry of Public Security calls it the largest seizure in a single operation. Based on press summaries.",
+   "cantidad": 500,
+   "unidad": "kg",
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-43a09073de"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "basado_en_resumen"
+  },
+  {
+   "id": "NW-OP-OTR-2026-0001",
+   "legacy_id": "R-a-20261210-3",
+   "nombre_es": "Ataque de la Fuerza de Tarea Conjunta Hemisferio Occidental a una lancha en el Caribe",
+   "nombre_en": "Joint Task Force Western Hemisphere strike on a boat in the Caribbean",
+   "fecha": "2026-12-06",
+   "fecha_publicacion": "2026-12-11",
+   "paises": [
+    "Otro"
+   ],
+   "iso3": [
+    "OTR"
+   ],
+   "instituciones": [
+    "southcom"
+   ],
+   "agencias_es": [
+    "Comando Sur de EE.UU.",
+    "Fuerza de Tarea Conjunta Hemisferio Occidental"
+   ],
+   "agencias_en": [
+    "US Southern Command",
+    "Joint Task Force Western Hemisphere"
+   ],
+   "zona_es": "Mar Caribe (ubicación exacta no divulgada)",
+   "zona_en": "Caribbean Sea (exact location not disclosed)",
+   "modalidad": "Marítimo",
+   "resultados_es": "Ataque a una presunta lancha de narcotráfico, el primero de diciembre: 2 muertos. Sin droga incautada informada. Según USNI News, los ataques suman 246 muertos desde septiembre de 2025. Basado en resúmenes de prensa.",
+   "resultados_en": "Strike on an alleged drug-trafficking boat, the first in December: 2 killed. No drug seizure reported. According to USNI News, the strikes have killed 246 people since September 2025. Based on press summaries.",
+   "cantidad": null,
+   "unidad": null,
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-db09749238"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "basado_en_resumen"
+  },
+  {
+   "id": "NW-OP-ECU-2026-0003",
+   "legacy_id": "R-a-20261209-4",
+   "nombre_es": "Operación Gran Fénix-Apocalipsis (Policía Nacional del Ecuador)",
+   "nombre_en": "Operation Gran Fénix-Apocalipsis (Ecuadorian National Police)",
+   "fecha": "2026-12-07",
+   "fecha_publicacion": "2026-12-11",
+   "paises": [
+    "Ecuador",
+    "Colombia",
+    "Países Bajos",
+    "España",
+    "Portugal",
+    "Italia",
+    "Turquía"
+   ],
+   "iso3": [
+    "ECU",
+    "COL",
+    "NLD",
+    "ESP",
+    "OTR",
+    "OTR",
+    "OTR"
+   ],
+   "instituciones": [],
+   "agencias_es": [
+    "Policía Nacional del Ecuador",
+    "Fiscalía General del Estado",
+    "Europol",
+    "Policía de Francia"
+   ],
+   "agencias_en": [
+    "Ecuadorian National Police",
+    "Attorney General's Office",
+    "Europol",
+    "French Police"
+   ],
+   "zona_es": "Siete provincias de Ecuador; contenedores de banano hacia puertos de Europa",
+   "zona_en": "Seven provinces of Ecuador; banana containers bound for European ports",
+   "modalidad": "Marítimo",
+   "resultados_es": "32 allanamientos y 16 aprehendidos contra una red que contaminaba contenedores de banano (gancho ciego) hacia Europa. La Policía atribuye a la investigación de ~10 meses 7,5 t de cocaína: 3,8 t en Ecuador y 3,7 t en el exterior; puede incluir decomisos ya informados.",
+   "resultados_en": "32 raids and 16 people apprehended against a network that contaminated banana containers (rip-on/rip-off) bound for Europe. Police attribute 7.5 t of cocaine to the ~10-month investigation: 3.8 t in Ecuador and 3.7 t abroad; may include previously reported seizures.",
+   "cantidad": 7500,
+   "unidad": "kg",
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-10276f54bc"
    ],
    "incidente_relacionado": null,
    "cuenta_en_estadisticas": true,

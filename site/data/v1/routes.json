@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.07",
-  "generado": "2026-12-07T12:28:19.512Z",
+  "version": "2026.12.11",
+  "generado": "2026-12-11T13:14:11.840Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -607,17 +607,21 @@
     "Venezuela"
    ],
    "estado": {
-    "es": "Documentada, sin fuente reciente",
-    "en": "Documented, no recent source"
+    "es": "Indicios",
+    "en": "Signs"
    },
-   "desc_es": "Eje por los llanos orientales hacia Apure, punto de partida de narcovuelos",
-   "desc_en": "Axis across the eastern plains into Apure, a departure point for drug flights",
+   "desc_es": "Cambio (nov. 2026), citando a The New York Times, informa que la FANB atacó el 30 oct, con apoyo de inteligencia de EE.UU., un centro de distribución de cocaína del ELN en Apure, cerca de Colombia. No describe el tránsito desde Arauca.",
+   "desc_en": "Cambio (Nov. 2026), citing The New York Times, reports that the FANB struck an ELN cocaine distribution centre in Apure, near Colombia, on 30 Oct with US intelligence support. It does not describe transit from Arauca.",
    "declive": false,
-   "fuente": "InSight Crime",
-   "url": "https://insightcrime.org/investigations/venezuela-eln-love-hate-relationship-drug-trafficking/",
-   "anio_fuente": null,
+   "fuente": "Cambio Colombia",
+   "url": "https://cambiocolombia.com/pais/articulo/2026/11/bombardeo-contra-el-eln-en-venezuela-habria-tenido-apoyo-de-drones-e-inteligencia-de-estados-unidos-segun-the-new-york-times",
+   "anio_fuente": 2026,
    "ambito": "regional",
-   "alta": "2026-12-02"
+   "alta": "2026-12-02",
+   "panel_act": [
+    "a-20261208-4"
+   ],
+   "actualizada": "2026-12-11"
   },
   {
    "id": "R22",
@@ -664,17 +668,21 @@
     "Panamá"
    ],
    "estado": {
-    "es": "Documentada, sin fuente reciente",
-    "en": "Documented, no recent source"
+    "es": "Documentada",
+    "en": "Documented"
    },
-   "desc_es": "Rutas terrestres por el Darién controladas por el Clan del Golfo, separadas de las rutas migratorias",
-   "desc_en": "Land routes through the Darién controlled by the Gulf Clan, kept apart from migration routes",
+   "desc_es": "La Prensa (dic. 2026), sobre la Operación Oro: la Fiscalía sostiene que una red ligada al Clan del Golfo ocultaba cocaína colombiana entre trozas en camiones madereros que salían de Darién. No describe el cruce desde Chocó.",
+   "desc_en": "La Prensa (Dec. 2026), on Operation Oro: prosecutors allege that a network linked to the Clan del Golfo hid Colombian cocaine among logs in timber trucks leaving Darién. It does not describe the crossing from Chocó.",
    "declive": false,
-   "fuente": "InSight Crime",
-   "url": "https://insightcrime.org/news/colombia-agc-squeezes-profits-control-key-migration-choke-point/",
-   "anio_fuente": null,
+   "fuente": "La Prensa (Panamá)",
+   "url": "https://www.prensa.com/judiciales/operacion-oro-names-y-cocaina-en-una-trama-ligada-al-clan-del-golfo/",
+   "anio_fuente": 2026,
    "ambito": "regional",
-   "alta": "2026-12-02"
+   "alta": "2026-12-02",
+   "panel_act": [
+    "a-20261210-4"
+   ],
+   "actualizada": "2026-12-11"
   },
   {
    "id": "R24",
@@ -812,17 +820,21 @@
     "Brasil"
    ],
    "estado": {
-    "es": "Documentada, sin fuente reciente",
-    "en": "Documented, no recent source"
+    "es": "Documentada",
+    "en": "Documented"
    },
-   "desc_es": "Tramo por el Amazonas hasta el puerto de Barcarena",
-   "desc_en": "Stretch along the Amazon to the port of Barcarena",
+   "desc_es": "GI-TOC (sep. 2026) señala a Manaos como centro de distribución y a Vila do Conde (Barcarena) como puerto históricamente usado, y afirma que el mayor control allí desplazó envíos a puertos menos vigilados como Santana. Basado en resúmenes.",
+   "desc_en": "GI-TOC (Sep. 2026) identifies Manaus as a distribution hub and Vila do Conde (Barcarena) as a historically used port, and states that tighter controls there displaced shipments to less monitored ports such as Santana. Based on summaries.",
    "declive": false,
-   "fuente": "Diálogo Américas",
-   "url": "https://dialogo-americas.com/articles/amazon-brazilian-criminal-groups-and-farc-dissidents-join-forces-for-cocaine-trafficking/",
-   "anio_fuente": null,
+   "fuente": "GI-TOC",
+   "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Gabriel-Funari-Brazilian-Amazon-New-trafficking-corridors-and-expanding-criminal-control-GI-TOC-September-2026-1.pdf",
+   "anio_fuente": 2026,
    "ambito": "regional",
-   "alta": "2026-12-02"
+   "alta": "2026-12-02",
+   "panel_act": [
+    "a-20261206-7"
+   ],
+   "actualizada": "2026-12-11"
   },
   {
    "id": "R29",
@@ -1009,15 +1021,15 @@
     "Ecuador"
    ],
    "estado": {
-    "es": "Documentada",
-    "en": "Documented"
+    "es": "Activa",
+    "en": "Active"
    },
-   "desc_es": "Una red con base en Guayaquil enviaba cocaína a puertos de Bélgica, Alemania, Países Bajos y España",
-   "desc_en": "A Guayaquil-based network shipped cocaine to ports in Belgium, Germany, the Netherlands and Spain",
+   "desc_es": "Euronews (nov. 2026): operación coordinada por Europol con unos 50 detenidos en varios países europeos contra una red que, desde al menos 2019, ocultaba cocaína de Ecuador en envíos de fruta; 750 kg interceptados en Amberes en ago. 2026.",
+   "desc_en": "Euronews (Nov. 2026): a Europol-coordinated operation with about 50 arrests in several European countries against a network that, since at least 2019, hid Ecuadorian cocaine in fruit shipments; 750 kg intercepted in Antwerp in Aug. 2026.",
    "declive": false,
-   "fuente": "Europol",
-   "url": "https://europol.europa.eu/media-press/newsroom/news/large-cocaine-bust-in-ecuador-36-arrested-after-73-tonnes-of-drugs-seized",
-   "anio_fuente": null,
+   "fuente": "Euronews",
+   "url": "https://es.euronews.com/2026/11/17/operacion-policial-paises-europeos-desmantela-red-traficaba-cocaina-ecuador",
+   "anio_fuente": 2026,
    "ambito": "mundial",
    "puntos": [
     [
@@ -1055,7 +1067,11 @@
      ]
     ]
    ],
-   "alta": "2026-12-02"
+   "alta": "2026-12-02",
+   "panel_act": [
+    "a-20261206-6"
+   ],
+   "actualizada": "2026-12-11"
   },
   {
    "id": "R36",
