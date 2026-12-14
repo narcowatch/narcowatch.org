@@ -80,6 +80,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-0903755d05",
+  "nombre": "El Aragueño (FANB, La Tortuga)",
+  "url": "https://elaragueno.com.ve/fanb-incauta-3-895-kilos-de-presunta-cocaina-cerca-de-la-tortuga-con-apoyo-de-usa-y-francia/",
+  "dominio": "elaragueno.com.ve",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-0b3e4d9824",
   "nombre": "Stars and Stripes",
   "url": "https://www.stripes.com/branches/coast_guard/2026-12-04/coast-guard-cutter-mohawk-seizures-cocaine-23661628.html",
@@ -608,6 +616,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-46d2fd7b65",
+  "nombre": "Kaieteur News (CANU, contenedores desde Guyana)",
+  "url": "https://kaieteurnewsonline.com/2026/02/13/cocaine-found-in-containers-shipped-from-guyana-intercepted-in-belgium-colombia/",
+  "dominio": "kaieteurnewsonline.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-473351468f",
   "nombre": "Global Organized Crime Index: Nicaragua profile (2025)",
   "url": "https://ocindex.net/assets/downloads/2025/english/ocindex_profile_nicaragua_2025.pdf",
@@ -1099,6 +1115,14 @@
   "id": "S-6ea953a894",
   "nombre": "InSight Crime: Bluefields: Nicaragua's Cocaine Hub",
   "url": "https://insightcrime.org/investigations/bluefields-nicaraguas-cocaine-hub/",
+  "dominio": "insightcrime.org",
+  "tipo": "analisis",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-6edb3d96fb",
+  "nombre": "InSight Crime (Guyana y los ataques de EE.UU.)",
+  "url": "https://insightcrime.org/es/noticias/medio-ataques-estadounidenses-guyana-podria-ser-atractiva-narcos/",
   "dominio": "insightcrime.org",
   "tipo": "analisis",
   "consultado": "2026-11"
@@ -1732,6 +1756,14 @@
   "nombre": "Prensa Latina",
   "url": "https://www.prensa-latina.cu/?p=1016722",
   "dominio": "prensa-latina.cu",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-acf5a9d1f2",
+  "nombre": "Stars and Stripes (ataque en el Pacífico oriental)",
+  "url": "https://www.stripes.com/theaters/americas/2026-12-11/us-strike-suspected-drug-boat-kills-2-23730177.html",
+  "dominio": "stripes.com",
   "tipo": "prensa",
   "consultado": "2026-11"
  },

@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.11",
-  "generado": "2026-12-11T19:07:45.453Z",
+  "version": "2026.12.14",
+  "generado": "2026-12-14T12:27:22.073Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "reports",
-  "registros": 21
+  "registros": 22
  },
  "data": [
   {
@@ -106,6 +106,38 @@
     "S-52b2ebc1af",
     "S-2f166a5d78",
     "S-dbad927224"
+   ],
+   "estado_editorial": "publicado"
+  },
+  {
+   "id": "NW-REP-GUY-2026-W51",
+   "tipo": "semanal",
+   "tema": "guyana",
+   "fecha": "2026-12-14",
+   "titulo_es": "Semana de pocas novedades en Guyana: sin incautaciones nuevas de CANU tras el decomiso del Corentyne del 6 de diciembre, mientras Venezuela y las Antillas concentran los grandes decomisos marítimos",
+   "titulo_en": "A quiet week in Guyana: no new CANU seizures after the 6 December Corentyne find, while Venezuela and the Antilles account for the large maritime seizures",
+   "resumen_es": "Entre el 7 y el 14 de diciembre de 2026 no se encontraron en fuentes abiertas nuevas incautaciones de cocaína, pistas destruidas ni vuelos ilegales en Guyana, ni balances nuevos de CANU o anuncios de cooperación con la DEA, JIATF-Sur o la Guardia Costera de EE.UU. El último hecho verificable sigue siendo el de la CANU en el Corentyne (unos 4,6 kg, 6 dic). En la región, los grandes decomisos marítimos de la semana se registraron frente a Venezuela (La Tortuga) y en el Caribe. Sobre el efecto globo no hubo hechos nuevos, solo análisis previos.",
+   "resumen_en": "Between 7 and 14 December 2026, no new cocaine seizures, destroyed airstrips or illegal flights in Guyana were found in open sources, nor new CANU tallies or announcements of cooperation with the DEA, JIATF-South or the US Coast Guard. The latest verifiable event remains CANU's find in the Corentyne (about 4.6 kg, 6 Dec). In the region, the week's large maritime seizures took place off Venezuela (La Tortuga) and in the Caribbean. On the balloon effect there were no new facts, only earlier analysis.",
+   "puntos_es": [
+    "Terrestre (Berbice): la CANU recuperó unos 4,6 kg de cocaína en dos registros en el Corentyne el 6 de diciembre, ya registrados en el observatorio; no hubo nuevas incautaciones informadas en la semana.",
+    "Aéreo: sin reportes verificables de vuelos no registrados ni de pistas ilegales en la Región 1 (Barima-Waini), la Región 9 (Rupununi) o el Esequibo.",
+    "Marítimo (Venezuela): la FANB informó el 8 de diciembre la interceptación de un pesquero a seis millas de la isla La Tortuga con 3.895 kg de presunta cocaína y 10 detenidos, con apoyo de EE.UU. y Francia; cifra oficial venezolana. Como inferencia del observatorio, la presión sobre la costa central venezolana no permite por sí sola afirmar un desplazamiento hacia Guyana.",
+    "Marítimo (EE.UU.): continuaron los ataques letales de EE.UU. contra presuntas narcolanchas (Caribe el 6 dic y Pacífico oriental el 10-11 dic), sin droga incautada informada. No se informó ninguno frente a Guyana o Surinam.",
+    "Efecto globo hacia Brasil y Surinam: no se encontraron hechos nuevos en Roraima, Amapá, Pacaraima o el cruce Bonfim–Lethem, ni incautaciones nuevas en Surinam. InSight Crime había recogido antes que, según la CANU, los vuelos no registrados sobre Guyana aumentaron tras el inicio de los ataques de EE.UU.; es un indicio previo, no una novedad de esta semana."
+   ],
+   "puntos_en": [
+    "Land (Berbice): CANU recovered about 4.6 kg of cocaine in two searches in the Corentyne on 6 December, already recorded by the observatory; no new seizures were reported during the week.",
+    "Air: no verifiable reports of unregistered flights or illegal airstrips in Region 1 (Barima-Waini), Region 9 (Rupununi) or the Essequibo.",
+    "Maritime (Venezuela): the FANB reported on 8 December the interception of a fishing boat six miles off La Tortuga island with 3,895 kg of suspected cocaine and 10 detainees, with support from the United States and France; official Venezuelan figure. As an inference by the observatory, pressure on Venezuela's central coast does not by itself support claiming a shift towards Guyana.",
+    "Maritime (United States): US lethal strikes against suspected drug boats continued (Caribbean on 6 Dec and eastern Pacific on 10-11 Dec), with no drugs seized reported. None was reported off Guyana or Suriname.",
+    "Balloon effect towards Brazil and Suriname: no new facts were found in Roraima, Amapá, Pacaraima or the Bonfim–Lethem crossing, nor new seizures in Suriname. InSight Crime had earlier reported that, according to CANU, unregistered flights over Guyana increased after the US strikes began; this is an earlier indication, not news from this week."
+   ],
+   "fuentes": [
+    "S-46d2fd7b65",
+    "S-0903755d05",
+    "S-acf5a9d1f2",
+    "S-db09749238",
+    "S-6edb3d96fb"
    ],
    "estado_editorial": "publicado"
   },
@@ -976,9 +1008,9 @@
    "id": "NW-REP-MES-2026-12",
    "tipo": "mensual",
    "tema": "region",
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-14",
    "desde": "2026-12-01",
-   "hasta": "2026-12-11",
+   "hasta": "2026-12-14",
    "parcial": true,
    "titulo_es": "Informe mensual: diciembre de 2026 (parcial)",
    "titulo_en": "Monthly report: December 2026 (partial)",
