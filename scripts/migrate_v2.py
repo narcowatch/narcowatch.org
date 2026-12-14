@@ -374,6 +374,43 @@ def auto_reports(incidents, operations):
     return out
 
 
+def weekly_bulletins(incidents, operations):
+    """Boletín semanal regional (sale los lunes): cifras de los registros incorporados de lunes a domingo
+    de la semana anterior, más el análisis aprobado en el panel (data/boletines.json)."""
+    live = [r for r in incidents if r['estado_editorial'] != 'archivado']
+    lops = [o for o in operations if o['estado_editorial'] != 'archivado']
+    rutas = load(os.path.join(DATA, 'rutas.json'), []) or []
+    out = []
+    for b in load(os.path.join(DATA, 'boletines.json'), []) or []:
+        d = datetime.date.fromisoformat(b['fecha'])
+        desde, hasta = (d - datetime.timedelta(days=7)).isoformat(), (d - datetime.timedelta(days=1)).isoformat()
+        p_desde, p_hasta = (d - datetime.timedelta(days=14)).isoformat(), (d - datetime.timedelta(days=8)).isoformat()
+        week = lambda x, a, z: a <= x <= z and x != INITIAL_LOAD
+        inc = [r for r in live if week(r['fecha_publicacion'], desde, hasta)]
+        ops = [o for o in lops if week(o['fecha_publicacion'], desde, hasta)]
+        prev = _kpis([r for r in live if week(r['fecha_publicacion'], p_desde, p_hasta)], [o for o in lops if week(o['fecha_publicacion'], p_desde, p_hasta)])
+        k = _kpis(inc, ops)
+        kg_pais = {}
+        for r in inc:
+            if r['cuenta_en_estadisticas'] and r['cantidad'] is not None:
+                kg_pais[r['iso3']] = kg_pais.get(r['iso3'], 0) + r['cantidad']
+        for kk in (k, prev):
+            kk['paises'] = [i for i in kk['paises'] if i != 'OTR']
+        k['kg_por_pais'] = {i: round(v, 2) for i, v in sorted(kg_pais.items(), key=lambda x: -x[1])}
+        k['kg_por_via'] = {m: sum(r['cantidad'] or 0 for r in inc if r['cuenta_en_estadisticas'] and r['modalidad'] == m) for m in ('Aéreo', 'Marítimo', 'Fluvial', 'Terrestre')}
+        k['kg_por_via'] = {m: round(v, 2) for m, v in k['kg_por_via'].items()}
+        rts = [x['id'] for x in rutas if week(str(x.get('alta') or ''), desde, hasta) or week(str(x.get('actualizada') or ''), desde, hasta)]
+        iy, iw, _ = datetime.date.fromisoformat(desde).isocalendar()  # semana cubierta (lunes a domingo)
+        rep = {'id': f"NW-REP-SEM-{iy}-W{iw:02d}", 'tipo': 'boletin', 'tema': 'region', 'fecha': b['fecha'], 'desde': desde, 'hasta': hasta,
+               'titulo_es': b['titulo_es'], 'titulo_en': b['titulo_en'], 'resumen_es': b['resumen_es'], 'resumen_en': b['resumen_en'],
+               'kpis': k, 'kpis_semana_anterior': prev, 'incidentes': [r['id'] for r in inc], 'operaciones': [o['id'] for o in ops], 'rutas': rts,
+               'alertas': b.get('alertas', []), 'fuentes': [source(f['u'], f['n']) for f in b.get('fuentes', [])], 'estado_editorial': 'publicado'}
+        for kk in ('analisis', 'guyana', 'globo', 'conclusiones', 'vigilar'):
+            rep[kk + '_es'], rep[kk + '_en'] = b.get(kk + '_es', []), b.get(kk + '_en', [])
+        out.append(rep)
+    return out
+
+
 def special_reports():
     out = []
     for r in load(os.path.join(DATA, 'informes_especiales.json'), []) or []:
@@ -541,7 +578,7 @@ def main():
                         'resumen_es': r['resumen_es'], 'resumen_en': r['resumen_en'], 'puntos_es': r['puntos_es'], 'puntos_en': r['puntos_en'],
                         'fuentes': [source(f['u'], f['n']) for f in r['fuentes']], 'estado_editorial': 'publicado'})
 
-    reports += auto_reports(incidents, operations) + special_reports()
+    reports += auto_reports(incidents, operations) + special_reports() + weekly_bulletins(incidents, operations)
 
     # países con estadísticas calculadas
     countries = []

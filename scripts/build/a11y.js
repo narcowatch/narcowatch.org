@@ -93,7 +93,8 @@ function audit() {
   const textEls = new Set();
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, { acceptNode: (t) => t.textContent.trim() ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT });
   while (walker.nextNode()) { const p = walker.currentNode.parentElement; if (p && !p.closest('svg')) textEls.add(p); }
-  const svgText = [...document.querySelectorAll('svg text')];
+  // la infografía del boletín pinta sus propios fondos (rect); su contraste se revisó a mano: data-contrast="revisado"
+  const svgText = [...document.querySelectorAll('svg:not([data-contrast="revisado"]) text')];
   [...textEls, ...svgText].forEach((el) => {
     if (!visible(el) || el.closest('.sr,.sr-only') ) return;
     const cs = getComputedStyle(el);
@@ -154,7 +155,7 @@ async function main() {
   const paths = ['/', '/latest/', '/incidents/', '/countries/', '/countries/guyana/', '/modes/', '/operations/', '/analysis/', '/reports/', '/data/', '/methodology/', '/about/'];
   const inc = JSON.parse(fs.readFileSync(path.join(ROOT, 'db', 'incidents.json'), 'utf8'))[0].id;
   const reps = JSON.parse(fs.readFileSync(path.join(ROOT, 'db', 'reports.json'), 'utf8'));
-  paths.push(`/incidents/${inc}/`, ...['semanal', 'mensual', 'diario', 'especial'].map((t) => reps.find((r) => r.tipo === t)).filter(Boolean).map((r) => `/reports/${r.id}/`));
+  paths.push(`/incidents/${inc}/`, ...['boletin', 'semanal', 'mensual', 'diario', 'especial'].map((t) => reps.find((r) => r.tipo === t)).filter(Boolean).map((r) => `/reports/${r.id}/`));
   const browser = await chromium.launch();
   const found = {};
   for (const vp of [{ width: 1280, height: 900 }, { width: 320, height: 720 }]) {

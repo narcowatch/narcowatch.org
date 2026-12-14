@@ -17,7 +17,7 @@ por "Basado solo en resúmenes de prensa"), sin cambiar los hechos ni las cifras
 
 EXPORT_DIR es la carpeta donde ArtifactData guardó las colecciones con
 out_dir: EXPORT_DIR/data/registro/{casos,pistas,operaciones,informes_guyana,
-correcciones,informes_especiales,rutas}/<id>.json
+correcciones,informes_especiales,rutas,boletines}/<id>.json
 Cada archivo contiene solo los campos del documento; el nombre es su id.
 
 Estados editoriales: solo se sincronizan los registros publicados. Los que
@@ -58,7 +58,28 @@ NEEDS = {
     'especial': ['titulo_en', 'resumen_en', 'hechos_en'],
     'ruta': ['o_en', 'd_en', 'desc_en'],
     'ruta_act': ['desc_en'],
+    'boletin': ['titulo_en', 'resumen_en', 'analisis_en', 'guyana_en', 'globo_en', 'alertas_en', 'conclusiones_en', 'vigilar_en'],
 }
+# Boletín semanal: campos del panel que son listas (una línea por elemento) y su nombre en la traducción.
+BOL_LISTAS = [('analisis', 'analisis_en'), ('guyana', 'guyana_en'), ('efecto_globo', 'globo_en'), ('alertas', 'alertas_en'),
+              ('conclusiones', 'conclusiones_en'), ('vigilar', 'vigilar_en')]
+NIVELES = {'baja', 'media', 'alta'}
+
+
+def alerta(line):
+    """Una alerta del panel: "nivel|texto" (nivel baja, media o alta); sin nivel válido queda en "media"."""
+    n, _, t = line.partition('|')
+    return (n.strip().lower(), t.strip()) if t and n.strip().lower() in NIVELES else ('media', line.strip())
+
+
+def fuentes_txt(txt):
+    out = []
+    for line in str(txt or '').split('\n'):
+        if '|' in line:
+            n, u = line.split('|', 1)
+            if safe_url(u.strip()):
+                out.append({'n': n.strip(), 'u': u.strip()})
+    return out
 NO_PUBLICADO = {'borrador', 'en_revision', 'archivado'}
 CAMPOS_TEXTO = {'titulo', 'resumen'}  # correcciones cuyo valor también se traduce
 CAMPOS = {'titulo', 'fecha_evento', 'pais', 'modalidad', 'cantidad', 'destino', 'resumen', 'verificacion', 'fuente', 'otro'}
@@ -150,6 +171,15 @@ def pending(export_dir):
         if fecha not in have_in:
             items.append({'id': fecha, 'tipo': 'informe', 'es': {'titulo': d.get('titulo', ''), 'resumen': d.get('resumen', ''), 'puntos': [p.strip() for p in str(d.get('puntos', '')).split('\n') if p.strip()]},
                           'necesita': NEEDS['informe'], 'nota': 'puntos_en debe ser una lista con el mismo número de elementos que puntos'})
+    have_bo = {b['fecha'] for b in load_opt('boletines')}
+    for doc_id, d in read_export(export_dir, 'boletines'):
+        fecha = str(d.get('fecha') or doc_id)
+        if fecha not in have_bo:
+            es = {'titulo': d.get('titulo', ''), 'resumen': d.get('resumen', '')}
+            for k, _ in BOL_LISTAS:
+                es[k] = [alerta(x)[1] for x in lines(d.get(k))] if k == 'alertas' else lines(d.get(k))
+            items.append({'id': 'B-' + fecha, 'tipo': 'boletin', 'es': es, 'necesita': NEEDS['boletin'],
+                          'nota': 'cada campo *_en es una lista con el mismo número de elementos que su original (analisis, guyana, efecto_globo → globo_en, alertas: solo el texto, conclusiones, vigilar)'})
     rutas = load('rutas'); done = {x.get('panel_id') for x in rutas} | {u for x in rutas for u in x.get('panel_act', [])}
     for doc_id, d in read_export(export_dir, 'rutas'):
         if doc_id in done:
@@ -380,11 +410,38 @@ def merge(export_dir, tr_path):
                     'hechos_es': hechos, 'hechos_en': h_en, 'analisis_es': analisis, 'analisis_en': a_en, 'fuentes': fuentes})
         added['especiales'] += 1
 
+    bol = load_opt('boletines'); have_bo = {b['fecha'] for b in bol}
+    added['boletines'] = 0
+    for doc_id, d in read_export(export_dir, 'boletines'):
+        fecha = str(d.get('fecha') or doc_id)
+        if fecha in have_bo:
+            continue
+        if not re.match(r'^\d{4}-\d{2}-\d{2}$', fecha):
+            fail(f'boletín {doc_id}: fecha no válida {fecha!r}')
+        t = need('B-' + fecha, 'boletin')
+        row = {'fecha': fecha, 'titulo_es': str(d.get('titulo', '')), 'titulo_en': str(t['titulo_en']),
+               'resumen_es': str(d.get('resumen', '')), 'resumen_en': str(t['resumen_en'])}
+        for k, k_en in BOL_LISTAS:
+            es_l = lines(d.get(k)); en_l = [str(x).strip() for x in (t.get(k_en) or []) if str(x).strip()]
+            if len(es_l) != len(en_l):
+                fail(f'boletín {fecha}: {k_en} tiene {len(en_l)} elementos y {k} {len(es_l)}')
+            if k == 'alertas':
+                row['alertas'] = [{'nivel': alerta(a)[0], 'texto_es': alerta(a)[1], 'texto_en': b} for a, b in zip(es_l, en_l)]
+            else:
+                kk = 'globo' if k == 'efecto_globo' else k
+                row[kk + '_es'], row[kk + '_en'] = es_l, en_l
+        row['fuentes'] = fuentes_txt(d.get('fuentes'))
+        if not row['titulo_es'] or not row['analisis_es']:
+            fail(f'boletín {fecha}: falta título o análisis')
+        bol.append(row); added['boletines'] += 1
+
     if not any(added.values()):
         print(json.dumps({'agregados': added, 'cambios': False}))
         return
     save('eventos', ev); save('pistas_reportes', pi); save('operaciones', op); save('informes', inf)
     save('correcciones', co); save('informes_especiales', esp); save('rutas', rutas)
+    if added['boletines']:
+        save('boletines', sorted(bol, key=lambda b: b['fecha']))
     save('meta', {'actualizado': datetime.date.today().isoformat()})
     validate()
     print(json.dumps({'agregados': added, 'cambios': True}))

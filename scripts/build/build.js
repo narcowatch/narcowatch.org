@@ -130,7 +130,7 @@ ${BETA || o.noindex ? '<meta name="robots" content="noindex, nofollow">' : ''}
 ${LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${esc(`${SITE}/${l}${o.path}`)}">`).join('\n')}
 <link rel="alternate" hreflang="x-default" href="${esc(`${SITE}/es${o.path}`)}">
 <meta property="og:site_name" content="NarcoWatch"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(o.desc || T.site_desc)}">
-<meta property="og:image" content="${SITE}/assets/og-${L === 'es' ? 'es' : 'en'}.png"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="${o.og || `${SITE}/assets/og-${L === 'es' ? 'es' : 'en'}.png`}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${BASE}/static/platform.css?v=${SV['platform.css']}">
@@ -675,7 +675,7 @@ ${statsSection(L)}`;
   return layout(L, { path: '/analysis/', section: '/analysis/', title: T.an_h, body });
 }
 
-const REP_ORDER = ['especial', 'mensual', 'semanal', 'diario'];
+const REP_ORDER = ['boletin', 'especial', 'mensual', 'semanal', 'diario'];
 const repPlace = (L, r) => r.tema === 'guyana' ? cName(L, 'Guyana') : r.pais ? cName(L, r.pais) : (tx(L, 'Región', 'Region'));
 const pdfName = (r, L) => `${r.id}-${L}.pdf`;
 const hasPdf = (r, L) => fs.existsSync(path.join(ROOT, 'db', 'pdf', pdfName(r, L)));
@@ -699,6 +699,142 @@ const repOpList = (L, ids) => {
   if (!rows.length) return `<p class="nd">${esc(S[L].rep_no_ops)}</p>`;
   return `<ul class="plain">${rows.map((o) => `<li><a class="mono" href="${u(L, `/operations/#${o.id}`)}">${esc(o.id)}</a> ${esc(loc(o, 'nombre', L))} <span class="dim">${esc(fmtDate(L, o.fecha))} · ${esc(o.paises.map((p) => cName(L, p)).join(', '))}${o.cantidad != null ? ` · ${nf(L, o.cantidad)} kg` : ''}</span></li>`).join('')}</ul>`;
 };
+// ---------- boletín semanal (lunes): infografía 1080×1350 + análisis ----------
+const NIVEL = { alta: ['#B94343', () => ['Alta', 'High']], media: ['#8A5A12', () => ['Media', 'Medium']], baja: ['#2E7D4F', () => ['Baja', 'Low']] };
+const nivelTxt = (L, n) => { const [es, en] = (NIVEL[n] || NIVEL.media)[1](); return tx(L, es, en); };
+const MODE_COL = { 'Aéreo': '#B7791F', 'Marítimo': '#168B8A', 'Fluvial': '#2F5FB3', 'Terrestre': '#6B5BA8' };
+// corta un texto en líneas de hasta n caracteres (ancho medio aproximado de IBM Plex Sans)
+function wrapTxt(s, n, max = 99) {
+  const out = []; let cur = '';
+  for (const w of String(s || '').split(/\s+/).filter(Boolean)) {
+    if (cur && (cur + ' ' + w).length > n) { out.push(cur); cur = w; } else cur = cur ? cur + ' ' + w : w;
+  }
+  if (cur) out.push(cur);
+  if (out.length > max) { const k = out.slice(0, max); k[max - 1] = k[max - 1].replace(/[\s,.;:]*\S*$/, '') + '…'; return k; }
+  return out;
+}
+const bolWeek = (r) => Number(r.id.match(/W(\d+)$/)[1]);
+const bolRange = (L, r) => `${fmtDate(L, r.desde)} – ${fmtDate(L, r.hasta)}`;
+function bolDelta(L, a, b, unit = '') {
+  const d = Math.round(a - b);
+  return `${d === 0 ? '=' : (d > 0 ? '+' : '−') + nf(L, Math.abs(d)) + unit} ${tx(L, 'vs. semana anterior', 'vs. previous week')}`;
+}
+function bulletinSvg(L, r) {
+  const W = 1080, H = 1350, M = 60, k = r.kpis, pv = r.kpis_semana_anterior;
+  const T = (x, y, s, o = {}) => `<text x="${x}" y="${y}" font-size="${o.size || 18}"${o.w ? ` font-weight="${o.w}"` : ''} fill="${o.fill || '#101D2C'}"${o.anchor ? ` text-anchor="${o.anchor}"` : ''}${o.ls ? ` letter-spacing="${o.ls}"` : ''}>${esc(s)}</text>`;
+  const lines = (x, y, arr, size, lh, o = {}) => arr.map((l, i) => T(x, y + i * lh, l, { size, ...o })).join('');
+  let s = `<rect width="${W}" height="${H}" fill="#F5F7FA"/>`;
+  // cabecera con el ícono del sitio
+  s += `<rect width="${W}" height="150" fill="#101D2C"/>`;
+  s += `<g transform="translate(${M},40) scale(2.7)"><rect width="26" height="26" rx="6" fill="#13212b" stroke="#2c4152" stroke-width=".5"/><circle cx="13" cy="13" r="9" fill="none" stroke="#f4f5f2" stroke-width="1.6"/><path d="M4 13h18M13 4c3 3 3 15 0 18M13 4c-3 3-3 15 0 18" fill="none" stroke="#f4f5f2" stroke-width="1" opacity=".55"/><circle cx="17" cy="9.5" r="2.2" fill="#f08a4b"/></g>`;
+  s += T(M + 88, 82, 'NarcoWatch', { size: 36, w: 700, fill: '#FFFFFF' });
+  s += T(M + 88, 112, tx(L, 'Observatorio del narcotráfico · Centroamérica, Caribe y Guayanas', 'Drug trafficking observatory · Central America, Caribbean and Guianas'), { size: 15, fill: '#B8C4D0' });
+  s += T(W - M, 62, tx(L, 'BOLETÍN SEMANAL', 'WEEKLY BULLETIN'), { size: 18, w: 700, fill: '#f08a4b', anchor: 'end', ls: 2 });
+  s += T(W - M, 96, `${tx(L, 'Semana', 'Week')} ${bolWeek(r)}`, { size: 24, w: 700, fill: '#FFFFFF', anchor: 'end' });
+  s += T(W - M, 124, bolRange(L, r), { size: 17, fill: '#FFFFFF', anchor: 'end' });
+  // título
+  let tl = wrapTxt(loc(r, 'titulo', L), 46), tsz = 38, tlh = 46;
+  if (tl.length > 2) { tl = wrapTxt(loc(r, 'titulo', L), 56, 3); tsz = 31; tlh = 38; }
+  s += lines(M, 212, tl, tsz, tlh, { w: 700 });
+  const ty = 212 + tl.length * tlh;
+  // indicadores (el resumen va en la página 2)
+  const ky = ty + 8, kw = (W - 2 * M - 3 * 16) / 4;
+  const cards = [[tx(L, 'Casos', 'Incidents'), nf(L, k.casos), bolDelta(L, k.casos, pv.casos)], [tx(L, 'Kilos de cocaína', 'Kilograms of cocaine'), nf(L, k.kg), bolDelta(L, k.kg, pv.kg, ' kg')], [tx(L, 'Operaciones', 'Operations'), nf(L, k.operaciones), bolDelta(L, k.operaciones, pv.operaciones)], [tx(L, 'Países y territorios', 'Countries and territories'), nf(L, k.paises.length), bolDelta(L, k.paises.length, pv.paises.length)]];
+  cards.forEach(([n, v, d], i) => {
+    const x = M + i * (kw + 16);
+    s += `<rect x="${x}" y="${ky}" width="${kw}" height="128" rx="10" fill="#FFFFFF" stroke="#D9DFE6"/><rect x="${x}" y="${ky}" width="6" height="128" rx="3" fill="#168B8A"/>`;
+    s += T(x + 22, ky + 34, n, { size: 16, fill: '#4F5D6B' }) + T(x + 22, ky + 84, v, { size: 44, w: 700 }) + T(x + 22, ky + 112, d, { size: Math.min(14, Math.floor(400 / d.length)), fill: '#4F5D6B' });
+  });
+  // alertas tempranas (abajo; su alto define el del mapa)
+  const al = (r.alertas || []).slice(0, 3).map((a) => [a, wrapTxt(loc(a, 'texto', L), 94, 4)]);
+  const boxH = 74 + (al.length ? al.reduce((t, [, ls]) => t + ls.length * 23 + 22, 0) : 40), ay = H - 92 - 28 - boxH;
+  // mapa de la semana
+  const my = ky + 156, mw = 600, mh = ay - 28 - my;
+  const box = [[-92.5, 2], [-55, 24]], inBox = (lon, lat) => lon >= box[0][0] && lon <= box[1][0] && lat >= box[0][1] && lat <= box[1][1];
+  const frame = { type: 'Feature', geometry: { type: 'MultiPoint', coordinates: box } };
+  const proj = d3.geoMercator().fitExtent([[M, my], [M + mw, my + mh]], frame).clipExtent([[M, my], [M + mw, my + mh]]);
+  const gp = d3.geoPath(proj).digits(1);
+  s += `<rect x="${M}" y="${my}" width="${mw}" height="${mh}" rx="10" fill="#EAF0F5" stroke="#D9DFE6"/>`;
+  s += `<g fill="#D5DDE6" stroke="#FFFFFF" stroke-width=".6">${GEO.features.map((f) => gp(f)).filter(Boolean).map((d) => `<path d="${d}"/>`).join('')}</g>`;
+  const rts = (r.rutas || []).map((id) => RUTAS.find((x) => x.id === id)).filter((x) => x && inBox(x.o_lon, x.o_lat) && inBox(x.d_lon, x.d_lat));
+  s += rts.map((x) => {
+    const a = proj([x.o_lon, x.o_lat]), b = proj([x.d_lon, x.d_lat]);
+    const mx = (a[0] + b[0]) / 2, mY = (a[1] + b[1]) / 2, dx = b[0] - a[0], dy = b[1] - a[1], q = x.modalidad === 'Aéreo' ? 0.22 : 0.12;
+    return `<path d="M${a[0].toFixed(1)},${a[1].toFixed(1)} Q${(mx - dy * q).toFixed(1)},${(mY + dx * q).toFixed(1)} ${b[0].toFixed(1)},${b[1].toFixed(1)}" fill="none" stroke="${MODE_COL[x.modalidad] || '#4F5D6B'}" stroke-width="3" stroke-dasharray="8 5" clip-path="url(#bol-clip)"/>`;
+  }).join('');
+  const kgp = k.kg_por_pais || {}, maxKg = Math.max(1, ...Object.values(kgp));
+  const rs = d3.scaleSqrt().domain([0, maxKg]).range([0, 40]);
+  const sinPeso = k.paises.filter((i) => !(i in kgp) && CBY[i]?.centroide && r.incidentes.some((id) => INC_ALL.find((x) => x.id === id)?.iso3 === i));
+  s += sinPeso.map((i) => { const [cx, cy] = proj(CBY[i].centroide); return `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="7" fill="#FFFFFF" stroke="#101D2C" stroke-width="2"/>`; }).join('');
+  s += Object.entries(kgp).filter(([i]) => CBY[i]?.centroide).map(([i, kg]) => { const [cx, cy] = proj(CBY[i].centroide); return `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${Math.max(7, rs(kg)).toFixed(1)}" fill="#B94343" fill-opacity=".72" stroke="#FFFFFF" stroke-width="1.5"/>`; }).join('');
+  s += Object.entries(kgp).filter(([i]) => CBY[i]?.centroide).slice(0, 5).map(([i, kg]) => { const [cx, cy] = proj(CBY[i].centroide); const rr = Math.max(7, rs(kg)); return `<text x="${cx.toFixed(1)}" y="${(cy + rr + 17).toFixed(1)}" font-size="14" font-weight="700" text-anchor="middle" fill="#101D2C" stroke="#EAF0F5" stroke-width="4" paint-order="stroke">${esc(`${cByIso(L, i)} ${nf(L, kg)} kg`)}</text>`; }).join('');
+  s += `<circle cx="${M + 22}" cy="${my + mh - 46}" r="8" fill="#B94343" fill-opacity=".72"/>` + T(M + 38, my + mh - 41, tx(L, 'Kilos incautados en la semana', 'Kilograms seized in the week'), { size: 14 });
+  s += `<circle cx="${M + 22}" cy="${my + mh - 22}" r="6" fill="#FFFFFF" stroke="#101D2C" stroke-width="2"/>` + T(M + 38, my + mh - 17, tx(L, 'Caso sin peso publicado', 'Incident without published weight'), { size: 14 });
+  if (rts.length) s += `<path d="M${M + mw - 250} ${my + mh - 22}h30" stroke="#168B8A" stroke-width="3" stroke-dasharray="8 5"/>` + T(M + mw - 212, my + mh - 17, tx(L, 'Ruta actualizada', 'Updated route'), { size: 14 });
+  // columna derecha: kilos por vía y países
+  const cx0 = M + mw + 30, cw = W - M - cx0;
+  s += T(cx0, my + 18, tx(L, 'Kilos por vía', 'Kilograms by mode'), { size: 20, w: 700 });
+  const modes = ['Marítimo', 'Terrestre', 'Aéreo', 'Fluvial'], mv = Math.max(1, ...modes.map((m) => k.kg_por_via[m] || 0));
+  modes.forEach((m, i) => {
+    const y = my + 44 + i * 40, v = k.kg_por_via[m] || 0;
+    s += T(cx0, y + 15, S[L].modes[m], { size: 15 }) + `<rect x="${cx0 + 100}" y="${y}" width="${Math.max(2, (cw - 190) * v / mv).toFixed(1)}" height="20" rx="3" fill="${MODE_COL[m]}"/>` + T(W - M, y + 15, `${nf(L, v)} kg`, { size: 15, w: 700, anchor: 'end' });
+  });
+  const py = my + 230, top = Object.entries(kgp).slice(0, Math.max(1, Math.min(6, Math.floor((my + mh - py - 26) / 30))));
+  s += T(cx0, py, tx(L, 'Países con más kilos', 'Countries with most kilograms'), { size: 20, w: 700 });
+  top.forEach(([i, kg], j) => {
+    const y = py + 26 + j * 30;
+    s += T(cx0, y + 13, cByIso(L, i), { size: 15 }) + `<rect x="${cx0 + 176}" y="${y}" width="${Math.max(2, (cw - 250) * kg / maxKg).toFixed(1)}" height="16" rx="3" fill="#233549"/>` + T(W - M, y + 13, nf(L, kg), { size: 15, w: 700, anchor: 'end' });
+  });
+  if (!top.length) s += T(cx0, py + 36, tx(L, 'Sin pesos publicados esta semana.', 'No published weights this week.'), { size: 15, fill: '#4F5D6B' });
+  // alertas tempranas
+  s += `<rect x="${M}" y="${ay}" width="${W - 2 * M}" height="${boxH}" rx="10" fill="#FFFFFF" stroke="#D9DFE6"/>`;
+  s += T(M + 24, ay + 40, tx(L, 'Alertas tempranas', 'Early warnings'), { size: 22, w: 700 });
+  s += T(W - M - 24, ay + 40, tx(L, 'Escenarios a vigilar, no predicciones', 'Scenarios to watch, not predictions'), { size: 14, fill: '#4F5D6B', anchor: 'end' });
+  let yy = ay + 78;
+  if (!al.length) s += T(M + 24, yy + 10, tx(L, 'Sin alertas nuevas esta semana.', 'No new warnings this week.'), { size: 17, fill: '#4F5D6B' });
+  al.forEach(([a, ls]) => {
+    const [col] = NIVEL[a.nivel] || NIVEL.media, nt = nivelTxt(L, a.nivel).toUpperCase();
+    const chipW = 118;
+    s += `<rect x="${M + 24}" y="${yy - 17}" width="${chipW}" height="26" rx="13" fill="${col}"/>` + T(M + 24 + chipW / 2, yy + 1, nt, { size: 13, w: 700, fill: '#FFFFFF', anchor: 'middle', ls: 1 });
+    s += lines(M + 40 + chipW, yy + 1, ls, 16, 23);
+    yy += ls.length * 23 + 22;
+  });
+  // pie
+  s += `<rect y="${H - 92}" width="${W}" height="92" fill="#101D2C"/>`;
+  s += T(M, H - 52, tx(L, 'Hechos documentados en fuentes abiertas: no es el total real del tráfico.', 'Facts documented in open sources: not the real total of trafficking.'), { size: 16, fill: '#FFFFFF' });
+  s += T(M, H - 26, `narcowatch.org · ${r.id} · CC BY 4.0`, { size: 15, fill: '#B8C4D0' });
+  s += T(W - M, H - 38, tx(L, 'Análisis y fuentes en la página 2', 'Analysis and sources on page 2'), { size: 15, fill: '#f08a4b', anchor: 'end' });
+  const title = `${S[L].rep_types.boletin} · ${tx(L, 'Semana', 'Week')} ${bolWeek(r)} · ${loc(r, 'titulo', L)}`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" class="bol-svg" data-contrast="revisado" role="img" aria-labelledby="bol-t" aria-describedby="bol-alt" font-family="'IBM Plex Sans', Arial, sans-serif"><title id="bol-t">${esc(title)}</title><defs><clipPath id="bol-clip"><rect x="${M}" y="${my}" width="${mw}" height="${mh}" rx="10"/></clipPath></defs>${s}</svg>`;
+}
+// equivalente en texto de la infografía (accesibilidad)
+function bulletinAlt(L, r) {
+  const k = r.kpis, pv = r.kpis_semana_anterior;
+  const row = (n, a, b) => `<tr><th scope="row">${esc(n)}</th><td class="num">${nf(L, a)}</td><td class="num">${nf(L, b)}</td></tr>`;
+  const kgp = Object.entries(k.kg_por_pais || {});
+  return `<div id="bol-alt" class="bol-alt"><h2 class="sr">${esc(tx(L, 'Datos de la infografía', 'Infographic data'))}</h2><details class="alt noprint"><summary>${esc(tx(L, 'Ver los datos de la infografía', 'View the infographic data'))}</summary>
+<div class="tbl"><table><thead><tr><th scope="col">${esc(tx(L, 'Indicador', 'Indicator'))}</th><th scope="col" class="num">${esc(tx(L, 'Esta semana', 'This week'))}</th><th scope="col" class="num">${esc(tx(L, 'Semana anterior', 'Previous week'))}</th></tr></thead><tbody>
+${row(tx(L, 'Casos', 'Incidents'), k.casos, pv.casos)}${row(tx(L, 'Kilos de cocaína', 'Kilograms of cocaine'), k.kg, pv.kg)}${row(tx(L, 'Operaciones', 'Operations'), k.operaciones, pv.operaciones)}${row(tx(L, 'Países y territorios', 'Countries and territories'), k.paises.length, pv.paises.length)}
+${['Marítimo', 'Terrestre', 'Aéreo', 'Fluvial'].map((m) => `<tr><th scope="row">${esc(tx(L, 'Kilos por vía', 'Kilograms by mode'))}: ${esc(S[L].modes[m])}</th><td class="num">${nf(L, k.kg_por_via[m] || 0)}</td><td></td></tr>`).join('')}
+${kgp.map(([i, kg]) => `<tr><th scope="row">${esc(cByIso(L, i))}</th><td class="num">${nf(L, kg)} kg</td><td></td></tr>`).join('')}</tbody></table></div>
+${(r.alertas || []).length ? `<ul>${r.alertas.map((a) => `<li><b>${esc(nivelTxt(L, a.nivel))}:</b> ${esc(loc(a, 'texto', L))}</li>`).join('')}</ul>` : ''}</details></div>`;
+}
+function bulletinMain(L, r) {
+  const T = S[L];
+  const paras = (key) => (r[`${key}_${L}`] || r[`${key}_en`] || []).map((p) => `<p>${esc(p)}</p>`).join('');
+  const sec = (key, h, cls = '') => (r[`${key}_es`] || []).length ? `<section${cls ? ` class="${cls}"` : ''}><h2>${esc(h)}</h2>${paras(key)}</section>` : '';
+  const png = `${r.id}-${L}.png`, hasPng = fs.existsSync(path.join(ROOT, 'db', 'pdf', png));
+  const fig = `<figure class="bol-fig" id="infografia">${bulletinSvg(L, r)}<figcaption class="dim">${esc(tx(L, 'Página 1: infografía de la semana. Cifras de los registros incorporados al observatorio entre el lunes y el domingo.', 'Page 1: infographic of the week. Figures from the records added to the observatory from Monday to Sunday.'))}${hasPng ? ` <a href="${BASE}/data/v1/reports/${png}" download>${esc(tx(L, 'Descargar la infografía (PNG)', 'Download the infographic (PNG)'))}</a>` : ''}</figcaption></figure>${bulletinAlt(L, r)}`;
+  const vig = (r[`vigilar_${L}`] || r.vigilar_en || []);
+  const alerts = (r.alertas || []).length ? `<section><h2>${esc(tx(L, 'Alertas tempranas', 'Early warnings'))}</h2><p class="dim">${esc(tx(L, 'Escenarios plausibles a partir de los hechos registrados; no son predicciones.', 'Plausible scenarios based on the recorded facts; they are not predictions.'))}</p><ul class="bol-alerts">${r.alertas.map((a) => `<li><span class="lvl lvl-${esc(a.nivel)}">${esc(nivelTxt(L, a.nivel))}</span> ${esc(loc(a, 'texto', L))}</li>`).join('')}</ul></section>` : '';
+  return `${fig}<div class="bol-p2"><p class="label-an">${esc(T.analysis_label)}</p>
+${sec('analisis', tx(L, 'Análisis de la semana', 'Analysis of the week'))}${sec('guyana', tx(L, 'Guyana y las Guayanas', 'Guyana and the Guianas'))}${sec('globo', tx(L, 'Efecto globo', 'Balloon effect'))}${alerts}${sec('conclusiones', tx(L, 'Conclusiones', 'Conclusions'))}
+${vig.length ? `<section><h2>${esc(tx(L, 'Qué vigilar', 'What to watch'))}</h2><ul>${vig.map((v) => `<li>${esc(v)}</li>`).join('')}</ul></section>` : ''}
+<p class="label-fact">${esc(T.fact_label)}</p><section><h2>${esc(tx(L, 'Casos incorporados en la semana', 'Incidents added during the week'))}</h2>${repIncList(L, r.incidentes)}</section><section><h2>${esc(tx(L, 'Operaciones incorporadas en la semana', 'Operations added during the week'))}</h2>${repOpList(L, r.operaciones)}</section>
+${(r.rutas || []).length ? `<section><h2>${esc(tx(L, 'Rutas nuevas o actualizadas', 'New or updated routes'))}</h2><ul class="plain">${r.rutas.map((id) => RUTAS.find((x) => x.id === id)).filter(Boolean).map((x) => `<li><span class="mono">${esc(x.id)}</span> ${esc(loc(x, 'o', L))} → ${esc(loc(x, 'd', L))} ${modePill(L, x.modalidad)}</li>`).join('')}</ul><p><a href="${u(L, '/modes/')}">${esc(tx(L, 'Ver todas las rutas', 'See all routes'))}</a></p></section>` : ''}
+<p class="dim">${esc(tx(L, 'Las cifras cuentan los registros incorporados en la semana (por fecha de publicación en el observatorio), no los hechos ocurridos en ella. Hechos documentados en fuentes abiertas: no es el total real del tráfico.', 'Figures count the records added during the week (by publication date in the observatory), not the events that happened in it. Facts documented in open sources: not the real total of trafficking.'))}</p></div>`;
+}
+
 function pageReport(L, r) {
   const T = S[L];
   const url = `${SITE}/${L}/reports/${r.id}/`;
@@ -720,20 +856,23 @@ ${k.casos_sin_peso ? `<p class="dim">${esc(T.rep_no_weight(k.casos_sin_peso))}</
 <section><h2>${esc(T.rep_inc_month)}</h2>${repIncList(L, r.incidentes)}</section>
 <section><h2>${esc(T.rep_ops_month)}</h2>${repOpList(L, r.operaciones)}</section>
 <p class="dim">${esc(T.rep_month_note)}${r.parcial ? ' ' + esc(T.rep_partial) : ''}</p>`;
+  } else if (r.tipo === 'boletin') {
+    main = bulletinMain(L, r);
   } else if (r.tipo === 'especial') {
     main = `<section><p class="label-fact">${esc(T.fact_label)}</p>${(r[`hechos_${L}`] || []).map((p) => `<p>${esc(p)}</p>`).join('')}</section>
 ${(r[`analisis_${L}`] || []).length ? `<section><p class="label-an">${esc(T.analysis_label)}</p>${r[`analisis_${L}`].map((p) => `<p>${esc(p)}</p>`).join('')}</section>` : ''}`;
   }
   const srcs = (r.fuentes || []).length ? `<h2>${esc(T.rep_sources)}</h2><ul class="srcs">${r.fuentes.map((s) => SRC[s] ? `<li>${srcBadge(L, SRC[s].tipo)} ${extLink(SRC[s].url, SRC[s].nombre || SRC[s].dominio)}</li>` : '').join('')}</ul>` : '';
   const cite = T.cite_tpl({ year: r.fecha.slice(0, 4), title: loc(r, 'titulo', L), id: r.id, pub: fmtDate(L, r.fecha), url, today: fmtDate(L, TODAY) });
-  const PL = XL.includes(L) ? 'en' : L;
+  const PL = XL.includes(L) && r.tipo !== 'boletin' ? 'en' : L;
   const pdf = hasPdf(r, PL) ? `<a class="btn" href="${BASE}/data/v1/reports/${pdfName(r, PL)}" download${PL !== L ? ' hreflang="en"' : ''}>${esc(T.rep_pdf)}${PL !== L ? ' (EN)' : ''}</a> ` : '';
   const body = `<nav class="crumbs" aria-label="breadcrumb"><a href="${u(L, '/reports/')}">${esc(T.nav['/reports/'])}</a> / <span class="mono">${esc(r.id)}</span></nav>
-<article class="record report"><p class="mono id">${meta}</p><h1 class="h1">${esc(loc(r, 'titulo', L))}</h1>
+<article class="record report rep-${esc(r.tipo)}"><p class="mono id">${meta}</p><h1 class="h1">${esc(loc(r, 'titulo', L))}</h1>
 <p class="summary">${esc(loc(r, 'resumen', L))}</p>${main}${srcs}
 ${r.automatico ? `<p class="dim">${esc(T.rep_auto)}</p>` : ''}
 <section class="cite noprint"><h2>${esc(T.i_cite)}</h2><p id="cite-text">${esc(cite)}</p><p>${pdf}<button type="button" class="btn-sec" data-copy="#cite-text">${esc(T.i_copy)}</button> <button type="button" class="btn-sec" onclick="window.print()">${esc(T.rep_print)}</button></p></section></article>`;
-  return layout(L, { path: `/reports/${r.id}/`, section: '/reports/', title: loc(r, 'titulo', L), body });
+  const ogPng = r.tipo === 'boletin' && fs.existsSync(path.join(ROOT, 'db', 'pdf', `${r.id}-${L}.png`)) ? `${SITE}/data/v1/reports/${r.id}-${L}.png` : null;
+  return layout(L, { path: `/reports/${r.id}/`, section: '/reports/', title: loc(r, 'titulo', L), body, og: ogPng });
 }
 
 
@@ -971,7 +1110,7 @@ function main() {
   fs.copyFileSync(path.join(ROOT, 'assets', 'vendor', 'minisearch-7.1.0.js'), path.join(OUT, 'static', 'minisearch.js'));
   const info = writeData();
   const pdfDir = path.join(ROOT, 'db', 'pdf');
-  if (fs.existsSync(pdfDir)) { fs.mkdirSync(path.join(OUT, 'data', 'v1', 'reports'), { recursive: true }); for (const f of fs.readdirSync(pdfDir)) if (f.endsWith('.pdf')) fs.copyFileSync(path.join(pdfDir, f), path.join(OUT, 'data', 'v1', 'reports', f)); }
+  if (fs.existsSync(pdfDir)) { fs.mkdirSync(path.join(OUT, 'data', 'v1', 'reports'), { recursive: true }); for (const f of fs.readdirSync(pdfDir)) if (f.endsWith('.pdf') || f.endsWith('.png')) fs.copyFileSync(path.join(pdfDir, f), path.join(OUT, 'data', 'v1', 'reports', f)); }
   let pages = 0;
   const done = [];
   const put = (rel, html) => { write(rel, html); pages++; done.push(rel); };
