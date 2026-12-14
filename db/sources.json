@@ -424,6 +424,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-2957d0aaf1",
+  "nombre": "Awe24",
+  "url": "https://www.awe24.com/301972",
+  "dominio": "awe24.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-2990fde35a",
   "nombre": "Por Esto: Petro reconoce apoyo contundente de Maduro contra el narcotráfico en la frontera (Aug 2025)",
   "url": "https://www.poresto.com/internacional/2025/8/9/petro-reconoce-apoyo-contundente-de-maduro-contra-el-narcotrafico-en-la-frontera.amp",
@@ -1504,6 +1512,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-99b06ab4bd",
+  "nombre": "Ministerio Público de Panamá; Infobae, 11 dic 2026 (basado en resúmenes de prensa)",
+  "url": "https://ministeriopublico.gob.pa/notas-de-prensa/fiscalia-de-drogas-de-panama-oeste-incauta-755-kilogramos-de-presunta-cocaina-en-un-puerto/",
+  "dominio": "ministeriopublico.gob.pa",
+  "tipo": "oficial",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-9acb108f67",
   "nombre": "U.S. Department of Justice: Juan Orlando Hernández, former president of Honduras, sentenced to 45 years in prison (Jun 2024)",
   "url": "https://www.justice.gov/archives/opa/pr/juan-orlando-hernandez-former-president-honduras-sentenced-45-years-prison-conspiring",
@@ -2436,6 +2452,22 @@
   "nombre": "The Haitian Times: For 36th year, US renews Haiti's designation as major drug transit route (Sep 2025)",
   "url": "https://haitiantimes.com/2025/09/26/haiti-trump-drug-transit-designation/",
   "dominio": "haitiantimes.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-f5cb070cf7",
+  "nombre": "La Prensa (Panamá), con EFE",
+  "url": "https://www.prensa.com/mundo/tres-costarricenses-y-un-panameno-detenidos-cuando-transportaban-13-toneladas-de-cocaina/",
+  "dominio": "prensa.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-f5e025231a",
+  "nombre": "La Hora",
+  "url": "https://lahora.gt/nacionales/jveliz/2026/12/10/ee-uu-resalta-operativo-de-guatemala-que-permitio-incautar-550-paquetes-de-cocaina-now/",
+  "dominio": "lahora.gt",
   "tipo": "prensa",
   "consultado": "2026-11"
  },

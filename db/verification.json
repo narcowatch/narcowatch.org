@@ -173,6 +173,15 @@
   "metodo": "revisión editorial de la fuente enlazada"
  },
  {
+  "registro": "NW-GTM-2026-0002",
+  "estado": "basado_en_resumen",
+  "fuentes": [
+   "S-f5e025231a"
+  ],
+  "fecha": "2026-12-14",
+  "metodo": "revisión editorial de la fuente enlazada"
+ },
+ {
   "registro": "NW-CRI-2026-0001",
   "estado": "basado_en_resumen",
   "fuentes": [
@@ -315,6 +324,24 @@
    "S-3b7c5ae012"
   ],
   "fecha": "2026-12-11",
+  "metodo": "revisión editorial de la fuente enlazada"
+ },
+ {
+  "registro": "NW-CRI-2026-0004",
+  "estado": "fuente_unica",
+  "fuentes": [
+   "S-f5cb070cf7"
+  ],
+  "fecha": "2026-12-14",
+  "metodo": "revisión editorial de la fuente enlazada"
+ },
+ {
+  "registro": "NW-PAN-2026-0005",
+  "estado": "fuente_unica",
+  "fuentes": [
+   "S-99b06ab4bd"
+  ],
+  "fecha": "2026-12-14",
   "metodo": "revisión editorial de la fuente enlazada"
  },
  {

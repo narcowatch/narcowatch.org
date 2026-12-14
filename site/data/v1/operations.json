@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.12.14",
-  "generado": "2026-12-14T12:27:22.073Z",
+  "generado": "2026-12-14T15:19:17.912Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "operations",
-  "registros": 30
+  "registros": 31
  },
  "data": [
   {
@@ -891,6 +891,55 @@
    "sustancia": "cocaína",
    "fuentes": [
     "S-07b2ef1666"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "basado_en_resumen"
+  },
+  {
+   "id": "NW-OP-COL-2026-0005",
+   "legacy_id": "R-a-20261212-3",
+   "nombre_es": "Interdicción del Zr.Ms. Friesland en el Caribe",
+   "nombre_en": "Interdiction by HNLMS Friesland in the Caribbean",
+   "fecha": "2026-11-28",
+   "fecha_publicacion": "2026-12-14",
+   "paises": [
+    "Países Bajos",
+    "EE.UU.",
+    "Colombia"
+   ],
+   "iso3": [
+    "NLD",
+    "USA",
+    "COL"
+   ],
+   "instituciones": [
+    "armada-col",
+    "marina-nl"
+   ],
+   "agencias_es": [
+    "Armada de los Países Bajos (Zr.Ms. Friesland)",
+    "Guardia Costera del Caribe Neerlandés",
+    "Guardia Costera de EE.UU.",
+    "Armada de Colombia"
+   ],
+   "agencias_en": [
+    "Royal Netherlands Navy (HNLMS Friesland)",
+    "Dutch Caribbean Coast Guard",
+    "US Coast Guard",
+    "Colombian Navy"
+   ],
+   "zona_es": "Mar Caribe",
+   "zona_en": "Caribbean Sea",
+   "modalidad": "Marítimo",
+   "resultados_es": "En la noche del 27 al 28 nov, una embarcación interceptada con más de 1.500 kg de cocaína; carga y dos tripulantes detenidos quedan bajo custodia de la Guardia Costera de EE.UU. Segunda interdicción del Friesland desde septiembre. Difundido el 11 dic; basado en resúmenes de prensa.",
+   "resultados_en": "On the night of 27 to 28 Nov, a vessel intercepted with more than 1,500 kg of cocaine; the cargo and two detained crew members are placed in the custody of the US Coast Guard. Friesland's second interdiction since September. Released on 11 Dec; based on press summaries.",
+   "cantidad": 1500,
+   "unidad": "kg",
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-2957d0aaf1"
    ],
    "incidente_relacionado": null,
    "cuenta_en_estadisticas": true,

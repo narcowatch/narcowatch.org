@@ -532,5 +532,47 @@
   "fuente": "franceinfo / AFP, 10 dic 2026 (basado en resúmenes de prensa)",
   "url": "https://www.franceinfo.fr/societe/drogue/saisie-record-de-sept-tonnes-de-cocaine-aux-antilles-debut-decembre_8324967.html",
   "agregado": "2026-12-11"
+ },
+ {
+  "id": "R-a-20261212-1",
+  "fecha": "2026-12",
+  "pais": "Costa Rica",
+  "pais_en": "Costa Rica",
+  "modalidad": "Marítimo",
+  "destino": "Sin informar",
+  "kg": 1300,
+  "desc_es": "El Servicio Nacional de Guardacostas intercepta el 11 dic una lancha a la entrada del golfo Dulce (Pacífico sur) con 1.328 paquetes de cocaína (1,3 t según EFE); 4 detenidos; inteligencia de la Armada de Colombia y apoyo de EE.UU.",
+  "desc_en": "The National Coast Guard Service intercepts a boat at the entrance to Golfo Dulce (southern Pacific) on 11 Dec carrying 1,328 packages of cocaine (1.3 t according to EFE); 4 arrested; intelligence from the Colombian Navy and US support.",
+  "fuente": "La Prensa (Panamá), con EFE",
+  "url": "https://www.prensa.com/mundo/tres-costarricenses-y-un-panameno-detenidos-cuando-transportaban-13-toneladas-de-cocaina/",
+  "agregado": "2026-12-14"
+ },
+ {
+  "id": "R-a-20261212-2",
+  "fecha": "2026-11",
+  "pais": "Guatemala",
+  "pais_en": "Guatemala",
+  "modalidad": "Marítimo",
+  "destino": "Sin informar",
+  "kg": null,
+  "desc_es": "JIATF-Sur destaca el 10 dic un operativo de Guatemala del 15 nov en el que se incautaron 550 paquetes de cocaína y se capturó a tres tripulantes. Peso no informado. Basado solo en resúmenes de prensa.",
+  "desc_en": "JIATF-South highlights on 10 Dec a Guatemalan operation on 15 Nov in which 550 packages of cocaine were seized and three crew members were captured. Weight not reported. Based only on press summaries.",
+  "fuente": "La Hora",
+  "url": "https://lahora.gt/nacionales/jveliz/2026/12/10/ee-uu-resalta-operativo-de-guatemala-que-permitio-incautar-550-paquetes-de-cocaina-now/",
+  "agregado": "2026-12-14"
+ },
+ {
+  "id": "R-a-20261213-1",
+  "fecha": "2026-12",
+  "pais": "Panamá",
+  "pais_en": "Panama",
+  "modalidad": "Marítimo",
+  "destino": "Sin informar",
+  "kg": 755,
+  "desc_es": "Fiscalía de Drogas de Panamá Oeste y la Dirección Nacional Antidrogas hallan 755 kg de presunta cocaína en 18 maletines dentro de un contenedor en un puerto del Pacífico; procedía de Australia en transbordo hacia Egipto. Sin detenidos informados.",
+  "desc_en": "The Panamá Oeste Drug Prosecutor's Office and the National Anti-Drug Directorate find 755 kg of suspected cocaine in 18 bags inside a container at a Pacific port; it came from Australia in transshipment to Egypt. No arrests reported.",
+  "fuente": "Ministerio Público de Panamá; Infobae, 11 dic 2026 (basado en resúmenes de prensa)",
+  "url": "https://ministeriopublico.gob.pa/notas-de-prensa/fiscalia-de-drogas-de-panama-oeste-incauta-755-kilogramos-de-presunta-cocaina-en-un-puerto/",
+  "agregado": "2026-12-14"
  }
 ]
