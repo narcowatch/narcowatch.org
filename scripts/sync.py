@@ -23,7 +23,9 @@ Cada archivo contiene solo los campos del documento; el nombre es su id.
 Estados editoriales: solo se sincronizan los registros publicados. Los que
 están en borrador o en revisión (estado_editorial) se quedan en el panel.
 Las rutas (nuevas, o con ruta_existente = R.. para actualizar fuente, año,
-estado y descripción de una existente) se guardan en data/rutas.json.
+estado y descripción de una existente) se guardan en data/rutas.json. Una
+actualización complementa la ruta: la descripción nueva se agrega a la
+anterior y la fuente anterior se conserva en fuentes_previas.
 Las correcciones se guardan en data/correcciones.json y las aplica
 scripts/migrate_v2.py; los informes especiales en data/informes_especiales.json.
 """
@@ -290,10 +292,16 @@ def merge(export_dir, tr_path):
             if act not in by_rid:
                 fail(f'{key}: la ruta {act} no existe')
             t = need(key, 'ruta_act'); r = by_rid[act]
+            # Una actualización complementa la ruta: la fuente anterior pasa a fuentes_previas
+            # y la descripción nueva se agrega a la anterior (no se borra contenido publicado).
+            if r.get('url') and r['url'] != url and all(p.get('url') != r['url'] for p in r.get('fuentes_previas', [])):
+                r.setdefault('fuentes_previas', []).insert(0, {'fuente': r.get('fuente', ''), 'url': r['url'], 'anio_fuente': r.get('anio_fuente')})
             r.update({'fuente': str(d.get('fuente', '')), 'url': url, 'anio_fuente': anio(d.get('anio_fuente')),
                       'estado': {'es': estado, 'en': ESTADOS_RUTA[estado]}, 'declive': estado == 'En declive'})
             if d.get('descripcion'):
-                r['desc_es'], r['desc_en'] = str(t.get('desc_es') or d['descripcion']), str(t['desc_en'])
+                for k, nuevo in (('desc_es', str(t.get('desc_es') or d['descripcion'])), ('desc_en', str(t['desc_en']))):
+                    viejo = str(r.get(k) or '').strip()
+                    r[k] = nuevo if not viejo or nuevo in viejo else viejo.rstrip(' .') + '. ' + nuevo
             r.setdefault('panel_act', []).append(doc_id); r['actualizada'] = datetime.date.today().isoformat()
         else:
             if modo not in MODOS - {'Sin precisar'}:

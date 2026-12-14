@@ -198,11 +198,11 @@
    "es": "Activa",
    "en": "Active"
   },
-  "desc_es": "Según el director de la CANU (noviembre de 2025), la droga incinerada incluía grandes cargamentos de cocaína interceptados en ruta hacia Europa, África Occidental y el Caribe",
-  "desc_en": "According to the CANU director (November 2025), the drugs burned included large cocaine shipments intercepted en route to Europe, West Africa and the Caribbean",
+  "desc_es": "Según el director de la CANU (noviembre de 2025), la droga incinerada incluía grandes cargamentos de cocaína interceptados en ruta hacia Europa, África Occidental y el Caribe. Según la CANU (feb. 2026), autoridades de Bélgica y Colombia hallaron cocaína en dos contenedores salidos de Guyana, declarados como arroz y químicos; la CANU cree que se contaminaron en el transbordo. Basado en resúmenes de prensa.",
+  "desc_en": "According to the CANU director (November 2025), the drugs burned included large cocaine shipments intercepted en route to Europe, West Africa and the Caribbean. According to CANU (Feb. 2026), authorities in Belgium and Colombia found cocaine in two containers shipped from Guyana, declared as rice and chemicals; CANU believes they were contaminated during transshipment. Based on press summaries.",
   "declive": false,
-  "fuente": "Kaieteur News",
-  "url": "https://kaieteurnewsonline.com/2025/11/09/canu-torches-over-1b-in-cocaine-and-ganja/",
+  "fuente": "Kaieteur News, 13 feb 2026",
+  "url": "https://kaieteurnewsonline.com/2026/02/13/cocaine-found-in-containers-shipped-from-guyana-intercepted-in-belgium-colombia/",
   "puntos": [
    [
     [
@@ -249,8 +249,18 @@
     ]
    ]
   ],
-  "anio_fuente": 2025,
-  "actualizada": "2026-12-03"
+  "anio_fuente": 2026,
+  "actualizada": "2026-12-14",
+  "fuentes_previas": [
+   {
+    "fuente": "Kaieteur News",
+    "url": "https://kaieteurnewsonline.com/2025/11/09/canu-torches-over-1b-in-cocaine-and-ganja/",
+    "anio_fuente": 2025
+   }
+  ],
+  "panel_act": [
+   "a-20261214-1"
+  ]
  },
  {
   "id": "R09",

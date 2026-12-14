@@ -364,7 +364,7 @@ function pageHome(L) {
   const tableRows = (p) => { const by = {}; INC.filter((r) => r.cuenta_en_estadisticas && r.cantidad != null && inPeriod(r.fecha_evento, p)).forEach((r) => { by[r.iso3] = (by[r.iso3] || 0) + r.cantidad; }); return Object.entries(by).sort((a, b) => b[1] - a[1]).map(([i, kg]) => `<tr data-p="${p}"${p === 'all' ? '' : ' hidden'}><td><a href="${u(L, `/countries/${CBY[i].slug}/`)}">${esc(cByIso(L, i))}</a></td><td class="num">${nf(L, kg)} kg</td></tr>`).join(''); };
   // datos del mapa interactivo (static/map.js); sin JavaScript queda el mapa fijo
   const ROUTES_ALL = RUTAS.map((r) => ({ id: r.id, m: slugMode(r.modalidad), o: loc(r, 'o', L), d: loc(r, 'd', L), est: T.trend[r.estado.es] || r.estado[L === 'es' ? 'es' : 'en'], decl: !!r.declive, w: r.ambito === 'mundial', g: ['Activa', 'En aumento'].includes(r.estado.es) ? 'act' : ['En declive', 'Documentada, sin fuente reciente'].includes(r.estado.es) ? 'off' : 'doc', up: r.estado.es === 'En aumento',
-    desc: loc(r, 'desc', L), f: r.fuente, u: r.url, y: Number(r.anio_fuente) || '', a: [r.o_lon, r.o_lat], b: [r.d_lon, r.d_lat], pts: r.puntos || null, ps: r.paises }));
+    desc: loc(r, 'desc', L), f: r.fuente, u: r.url, y: Number(r.anio_fuente) || '', pv: (r.fuentes_previas || []).map((p) => ({ f: p.fuente, u: p.url, y: Number(p.anio_fuente) || '' })), a: [r.o_lon, r.o_lat], b: [r.d_lon, r.d_lat], pts: r.puntos || null, ps: r.paises }));
   const incBy = (p) => { const by = {}; INC.filter((r) => r.cuenta_en_estadisticas && r.cantidad != null && inPeriod(r.fecha_evento, p)).forEach((r) => { const b = by[r.iso3] || (by[r.iso3] = { kg: 0, n: 0, m: {} }); b.kg += r.cantidad; b.n++; b.m[r.modalidad] = (b.m[r.modalidad] || 0) + r.cantidad; });
     return Object.entries(by).filter(([i]) => CBY[i]?.centroide).map(([i, v]) => ({ iso3: i, kg: v.kg, n: v.n, m: Object.entries(v.m).map(([k, kg]) => [T.modes[k] || k, kg]) })); };
   const RC = routeCounterParts(L);
@@ -375,7 +375,7 @@ function pageHome(L) {
     pistas: STATS.filter((s) => s.tipo === 'pistas_reporte' && s.lat != null).map((s) => ({ n: cByIso(L, s.iso3), z: loc(s, 'zona', L), v: s.valor, a: loc(s, 'accion', L), per: loc(s, 'periodo', L), y: s.fecha, narco: s.narco !== false, c: [s.lon, s.lat] })),
     paises: CTRY.filter((c) => c.centroide).map((c) => ({ iso3: c.iso3, n: txv(L, c.nombre_es, c.nombre_en), ne: c.nombre_es, slug: c.slug, c: c.centroide })),
     modes: Object.fromEntries(MODES.map((m) => [slugMode(m), T.modes[m]])) };
-  const routeRows = ROUTES_ALL.map((r) => `<tr data-rid="${r.id}"><td>${modePill(L, MODES.find((m) => slugMode(m) === r.m))}</td><td>${esc(r.o)} → ${esc(r.d)}${r.w ? ` <span class="dim">(${esc(tx(L, 'mundial', 'global'))})</span>` : ''}</td><td><span class="badge t-${slugTrend(RUTAS.find((x) => x.id === r.id).estado.es)}">${esc(r.est)}</span></td><td>${extLink(r.u, r.f)}${r.y ? ` <span class="dim">(${esc(r.y)})</span>` : ''}</td></tr>`).join('');
+  const routeRows = ROUTES_ALL.map((r) => `<tr data-rid="${r.id}"><td>${modePill(L, MODES.find((m) => slugMode(m) === r.m))}</td><td>${esc(r.o)} → ${esc(r.d)}${r.w ? ` <span class="dim">(${esc(tx(L, 'mundial', 'global'))})</span>` : ''}</td><td><span class="badge t-${slugTrend(RUTAS.find((x) => x.id === r.id).estado.es)}">${esc(r.est)}</span></td><td>${[{ f: r.f, u: r.u, y: r.y }, ...r.pv].map((p) => `${extLink(p.u, p.f)}${p.y ? ` <span class="dim">(${esc(p.y)})</span>` : ''}`).join('; ')}</td></tr>`).join('');
   // contador de rutas: por vía, por estado de actividad y por antigüedad de la fuente
   const { refY, rCols, rCell, rKpi, rHref, rNum } = routeCounterParts(L);
   const routeStats = `<div class="rcount" id="rutas-contador">
@@ -610,7 +610,7 @@ function pageModes(L) {
     const inc = counted.filter((r) => r.modalidad === m).sort((a, b) => (toDate(b.fecha_evento) || 0) - (toDate(a.fecha_evento) || 0));
     return `<section class="sec" id="${slugMode(m)}"><h2>${modePill(L, m)} ${esc(T.modes[m])}</h2>
 <p>${rows.find((r) => r.m === m).n} ${esc(T.types.incident.toLowerCase())} · ${nf(L, rows.find((r) => r.m === m).kg)} kg</p>
-<h3>${esc(T.m_routes)}</h3>${counter}<ul>${rs.map((r) => `<li>${esc(loc(r, 'o', L))} → ${esc(loc(r, 'd', L))} <span class="badge t-${slugTrend(r.estado.es)}">${esc(T.trend[r.estado.es] || r.estado[L === 'es' ? 'es' : 'en'])}</span> <span class="dim">${esc(loc(r, 'desc', L))}.</span> ${extLink(r.url, r.fuente)}${r.anio_fuente ? ` <span class="dim">(${esc(r.anio_fuente)})</span>` : ''}</li>`).join('')}</ul>
+<h3>${esc(T.m_routes)}</h3>${counter}<ul>${rs.map((r) => `<li>${esc(loc(r, 'o', L))} → ${esc(loc(r, 'd', L))} <span class="badge t-${slugTrend(r.estado.es)}">${esc(T.trend[r.estado.es] || r.estado[L === 'es' ? 'es' : 'en'])}</span> <span class="dim">${esc(loc(r, 'desc', L))}.</span> ${[r, ...(r.fuentes_previas || [])].map((p) => `${extLink(p.url, p.fuente)}${p.anio_fuente ? ` <span class="dim">(${esc(p.anio_fuente)})</span>` : ''}`).join('; ')}</li>`).join('')}</ul>
 <h3>${esc(T.m_cases)}</h3><ul>${inc.slice(0, 6).map((r) => `<li><a href="${u(L, `/incidents/${r.id}/`)}">${esc(loc(r, 'titulo', L))}</a> <span class="dim">${esc(fmtDate(L, r.fecha_evento))}</span></li>`).join('')}</ul></section>`;
   }).join('');
   const body = `<h1 class="h1">${esc(T.modes_h)}</h1><p class="lead">${esc(T.modes_intro)}</p>${chart}${per}${stripsSection(L)}`;

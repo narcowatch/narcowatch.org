@@ -151,7 +151,7 @@ ${YEARS.length ? `<fieldset><legend>${esc(T.year)}</legend><div class="imap-row 
   const hide = () => { panel.hidden = true; state.sel = null; draw(); };
   stage.querySelector('.imap-x').addEventListener('click', hide);
   const pill = (m) => `<span class="pill m-${m}">${esc(D.modes[m])}</span>`;
-  const routeHTML = (r) => `${pill(r.m)}<h3>${esc(r.o)} → ${esc(r.d)}</h3><p>${esc(r.desc)}.</p><p class="dim">${esc(T.status)}: ${esc(r.est)} · <span class="mono">${esc(r.id)}</span></p><p class="dim">${esc(T.source)}: <a href="${esc(r.u)}" rel="noopener" target="_blank">${esc(r.f)}</a>${r.y ? ` (${esc(r.y)})` : ''}</p>`;
+  const routeHTML = (r) => `${pill(r.m)}<h3>${esc(r.o)} → ${esc(r.d)}</h3><p>${esc(r.desc)}.</p><p class="dim">${esc(T.status)}: ${esc(r.est)} · <span class="mono">${esc(r.id)}</span></p><p class="dim">${esc(T.source)}: ${[r, ...(r.pv || [])].map((p) => `<a href="${esc(p.u)}" rel="noopener" target="_blank">${esc(p.f)}</a>${p.y ? ` (${esc(p.y)})` : ''}`).join('; ')}</p>`;
   const countryHTML = (iso) => {
     const p = PAIS[iso]; const i = incNow().find((x) => x.iso3 === iso);
     const n = routes.filter((r) => r.ps.includes(p.ne)).length;
