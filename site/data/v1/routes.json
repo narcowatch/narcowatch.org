@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.12.14",
-  "generado": "2026-12-14T15:28:19.050Z",
+  "generado": "2026-12-14T15:36:32.667Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -617,17 +617,28 @@
     "Venezuela"
    ],
    "estado": {
-    "es": "Documentada, sin fuente reciente",
-    "en": "Documented, no recent source"
+    "es": "Indicios",
+    "en": "Signs"
    },
-   "desc_es": "Eje por los llanos orientales hacia Apure, punto de partida de narcovuelos",
-   "desc_en": "Axis across the eastern plains into Apure, a departure point for drug flights",
+   "desc_es": "Eje por los llanos orientales hacia Apure, punto de partida de narcovuelos. Cambio (nov. 2026), citando a The New York Times, informa que la FANB atacó el 30 oct, con apoyo de inteligencia de EE.UU., un centro de distribución de cocaína del ELN en Apure, cerca de Colombia. No describe el tránsito desde Arauca.",
+   "desc_en": "Axis across the eastern plains into Apure, a departure point for drug flights. Cambio (Nov. 2026), citing The New York Times, reports that the FANB struck an ELN cocaine distribution centre in Apure, near Colombia, on 30 Oct with US intelligence support. It does not describe transit from Arauca.",
    "declive": false,
-   "fuente": "InSight Crime",
-   "url": "https://insightcrime.org/investigations/venezuela-eln-love-hate-relationship-drug-trafficking/",
-   "anio_fuente": null,
+   "fuente": "Cambio Colombia",
+   "url": "https://cambiocolombia.com/pais/articulo/2026/11/bombardeo-contra-el-eln-en-venezuela-habria-tenido-apoyo-de-drones-e-inteligencia-de-estados-unidos-segun-the-new-york-times",
+   "anio_fuente": 2026,
    "ambito": "regional",
-   "alta": "2026-12-02"
+   "alta": "2026-12-02",
+   "fuentes_previas": [
+    {
+     "fuente": "InSight Crime",
+     "url": "https://insightcrime.org/investigations/venezuela-eln-love-hate-relationship-drug-trafficking/",
+     "anio_fuente": null
+    }
+   ],
+   "panel_act": [
+    "a-20261208-4"
+   ],
+   "actualizada": "2026-12-14"
   },
   {
    "id": "R22",
@@ -674,17 +685,28 @@
     "Panamá"
    ],
    "estado": {
-    "es": "Documentada, sin fuente reciente",
-    "en": "Documented, no recent source"
+    "es": "Documentada",
+    "en": "Documented"
    },
-   "desc_es": "Rutas terrestres por el Darién controladas por el Clan del Golfo, separadas de las rutas migratorias",
-   "desc_en": "Land routes through the Darién controlled by the Gulf Clan, kept apart from migration routes",
+   "desc_es": "Rutas terrestres por el Darién controladas por el Clan del Golfo, separadas de las rutas migratorias. La Prensa (dic. 2026), sobre la Operación Oro: la Fiscalía sostiene que una red ligada al Clan del Golfo ocultaba cocaína colombiana entre trozas en camiones madereros que salían de Darién. No describe el cruce desde Chocó.",
+   "desc_en": "Land routes through the Darién controlled by the Gulf Clan, kept apart from migration routes. La Prensa (Dec. 2026), on Operation Oro: prosecutors maintain that a network linked to the Gulf Clan hid Colombian cocaine among logs in timber trucks leaving Darién. It does not describe the crossing from Chocó.",
    "declive": false,
-   "fuente": "InSight Crime",
-   "url": "https://insightcrime.org/news/colombia-agc-squeezes-profits-control-key-migration-choke-point/",
-   "anio_fuente": null,
+   "fuente": "La Prensa (Panamá)",
+   "url": "https://www.prensa.com/judiciales/operacion-oro-names-y-cocaina-en-una-trama-ligada-al-clan-del-golfo/",
+   "anio_fuente": 2026,
    "ambito": "regional",
-   "alta": "2026-12-02"
+   "alta": "2026-12-02",
+   "fuentes_previas": [
+    {
+     "fuente": "InSight Crime",
+     "url": "https://insightcrime.org/news/colombia-agc-squeezes-profits-control-key-migration-choke-point/",
+     "anio_fuente": null
+    }
+   ],
+   "panel_act": [
+    "a-20261210-4"
+   ],
+   "actualizada": "2026-12-14"
   },
   {
    "id": "R24",
