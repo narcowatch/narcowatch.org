@@ -362,3 +362,12 @@ a.rc-n:hover { text-decoration-thickness: 2px; }
   .rep-boletin h2 { break-after: avoid; }
   .bol-fig svg { width: auto; height: 245mm; max-width: 100%; box-shadow: none; border-radius: 0; }
 }
+
+/* dónde denunciar */
+.den-safe { background: #FDF3F3; border: 1px solid #E8C4C4; border-left: 5px solid var(--critical); border-radius: var(--r); padding: var(--s4) var(--s5); margin-block: var(--s5); }
+.den-safe h2 { margin-top: 0; } .den-safe ul { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; }
+.den-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: var(--s3); }
+.den-card { background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: var(--r); padding: var(--s4); display: grid; gap: 6px; align-content: start; }
+.den-card h3 { margin: 0; font-size: 1.05rem; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; } .den-inst { margin: 0; color: var(--secondary); font-size: .9rem; }
+.den-card dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 4px 0; } .den-card dt { color: var(--muted); font-size: .85rem; } .den-card dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+.den-src { margin: 0; font-size: .8rem; color: var(--muted); }

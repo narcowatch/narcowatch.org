@@ -1,0 +1,432 @@
+{
+ "revisado": "2026-12-15",
+ "canales": [
+  {
+   "iso": [
+    "GUY"
+   ],
+   "pais": null,
+   "inst": {
+    "es": "Unidad Antinarcóticos de Aduanas (CANU)",
+    "en": "Customs Anti-Narcotics Unit (CANU)",
+    "pt": "Unidade Antinarcóticos da Alfândega (CANU)",
+    "nl": "Antidrugseenheid van de Douane (CANU)",
+    "fr": "Unité antinarcotiques des douanes (CANU)"
+   },
+   "canales": [
+    [
+     "email",
+     "info@canu.gov.gy"
+    ]
+   ],
+   "anon": "no_ind",
+   "nota": {
+    "es": "El teléfono que difunde la prensa no figura en una página oficial; se agregará cuando se confirme.",
+    "en": "The phone number reported by the press does not appear on an official page; it will be added once confirmed.",
+    "pt": "O telefone divulgado pela imprensa não consta de uma página oficial; será incluído quando for confirmado.",
+    "nl": "Het telefoonnummer dat de pers noemt, staat niet op een officiële pagina; het wordt toegevoegd zodra het is bevestigd.",
+    "fr": "Le numéro diffusé par la presse ne figure pas sur une page officielle ; il sera ajouté une fois confirmé."
+   },
+   "fuente": {
+    "n": {
+     "es": "Portal del Gobierno de Guyana",
+     "en": "Government of Guyana portal",
+     "pt": "Portal do Governo da Guiana",
+     "nl": "Portaal van de regering van Guyana",
+     "fr": "Portail du gouvernement du Guyana"
+    },
+    "u": "https://portal.gov.gy/agencies/customs-anti-narcotics-unit-(canu)"
+   }
+  },
+  {
+   "iso": [
+    "PAN"
+   ],
+   "pais": null,
+   "inst": {
+    "es": "Ministerio Público · Fiscalías de Drogas",
+    "en": "Public Prosecutor's Office · Drug Prosecutors",
+    "pt": "Ministério Público · Promotorias de Drogas",
+    "nl": "Openbaar Ministerie · Drugsparketten",
+    "fr": "Ministère public · Parquets antidrogue"
+   },
+   "canales": [
+    [
+     "tel24",
+     "505-3270 · 505-3271 · 505-3272"
+    ]
+   ],
+   "anon": "si",
+   "nota": null,
+   "fuente": {
+    "n": {
+     "es": "Ministerio Público de Panamá",
+     "en": "Public Prosecutor's Office of Panama",
+     "pt": "Ministério Público do Panamá",
+     "nl": "Openbaar Ministerie van Panama",
+     "fr": "Ministère public du Panama"
+    },
+    "u": "https://ministeriopublico.gob.pa/denuncias/denuncia-del-delito-de-droga/"
+   }
+  },
+  {
+   "iso": [
+    "CRI"
+   ],
+   "pais": null,
+   "inst": {
+    "es": "Organismo de Investigación Judicial (OIJ)",
+    "en": "Judicial Investigation Agency (OIJ)",
+    "pt": "Organismo de Investigação Judicial (OIJ)",
+    "nl": "Gerechtelijke Opsporingsdienst (OIJ)",
+    "fr": "Organisme d’enquête judiciaire (OIJ)"
+   },
+   "canales": [
+    [
+     "free",
+     "800-8000-645 (800-8000-OIJ)"
+    ],
+    [
+     "emerg",
+     "9-1-1"
+    ]
+   ],
+   "anon": "conf",
+   "nota": null,
+   "fuente": {
+    "n": {
+     "es": "OIJ, guía oficial",
+     "en": "OIJ, official guide",
+     "pt": "OIJ, guia oficial",
+     "nl": "OIJ, officiële gids",
+     "fr": "OIJ, guide officiel"
+    },
+    "u": "https://sitiooij.poder-judicial.go.cr/phocadownload/CajaHerramientasCorrupcion/GuiaAntiCorrupcion2018.pdf"
+   }
+  },
+  {
+   "iso": [
+    "GTM"
+   ],
+   "pais": null,
+   "inst": {
+    "es": "Policía Nacional Civil · Línea antinarcótica",
+    "en": "National Civil Police · Anti-narcotics line",
+    "pt": "Polícia Nacional Civil · Linha antinarcóticos",
+    "nl": "Nationale Civiele Politie · Antidrugslijn",
+    "fr": "Police nationale civile · Ligne antidrogue"
+   },
+   "canales": [
+    [
+     "tel",
+     "1577"
+    ]
+   ],
+   "anon": "si",
+   "nota": null,
+   "fuente": {
+    "n": {
+     "es": "Agencia Guatemalteca de Noticias (Gobierno)",
+     "en": "Guatemalan News Agency (Government)",
+     "pt": "Agência Guatemalteca de Notícias (Governo)",
+     "nl": "Guatemalteeks persbureau (regering)",
+     "fr": "Agence guatémaltèque d’information (gouvernement)"
+    },
+    "u": "https://agn.gt/mingob-destaca-fortalecimiento-de-la-linea-antinarcotica-1577/"
+   }
+  },
+  {
+   "iso": [
+    "COL"
+   ],
+   "pais": null,
+   "inst": {
+    "es": "Policía Nacional · Dirección de Antinarcóticos",
+    "en": "National Police · Anti-Narcotics Directorate",
+    "pt": "Polícia Nacional · Direção Antinarcóticos",
+    "nl": "Nationale Politie · Directoraat Drugsbestrijding",
+    "fr": "Police nationale · Direction antinarcotiques"
+   },
+   "canales": [
+    [
+     "drugline",
+     "167"
+    ],
+    [
+     "emerg",
+     "123"
+    ]
+   ],
+   "anon": "reserva",
+   "nota": {
+    "es": "Para expendios, rutas y laboratorios.",
+    "en": "For drug outlets, routes and laboratories.",
+    "pt": "Para pontos de venda, rotas e laboratórios.",
+    "nl": "Voor verkooppunten, routes en laboratoria.",
+    "fr": "Pour les points de vente, routes et laboratoires."
+   },
+   "fuente": {
+    "n": {
+     "es": "Alcaldía de Bogotá",
+     "en": "Bogotá City Hall",
+     "pt": "Prefeitura de Bogotá",
+     "nl": "Gemeente Bogotá",
+     "fr": "Mairie de Bogotá"
+    },
+    "u": "https://bogota.gov.co/mi-ciudad/seguridad/si-conoces-un-lugar-en-el-que-se-expende-drogas-llama-la-linea-167"
+   }
+  },
+  {
+   "iso": [
+    "TTO"
+   ],
+   "pais": null,
+   "inst": {
+    "es": "Servicio de Policía (TTPS) · Crime Stoppers",
+    "en": "Police Service (TTPS) · Crime Stoppers",
+    "pt": "Serviço de Polícia (TTPS) · Crime Stoppers",
+    "nl": "Politiedienst (TTPS) · Crime Stoppers",
+    "fr": "Service de police (TTPS) · Crime Stoppers"
+   },
+   "canales": [
+    [
+     "cs",
+     "800-TIPS (800-8477)"
+    ],
+    [
+     "police",
+     "555"
+    ]
+   ],
+   "anon": "cs",
+   "nota": null,
+   "fuente": {
+    "n": {
+     "es": "Servicio de Policía de Trinidad y Tobago",
+     "en": "Trinidad and Tobago Police Service",
+     "pt": "Serviço de Polícia de Trinidad e Tobago",
+     "nl": "Politiedienst van Trinidad en Tobago",
+     "fr": "Service de police de Trinité-et-Tobago"
+    },
+    "u": "https://ttps.gov.tt/Branches/Branches-F-M/Interpol-Bureau"
+   }
+  },
+  {
+   "iso": [
+    "JAM"
+   ],
+   "pais": null,
+   "inst": {
+    "es": "Crime Stop (con la Fuerza de Policía de Jamaica)",
+    "en": "Crime Stop (with the Jamaica Constabulary Force)",
+    "pt": "Crime Stop (com a Força Policial da Jamaica)",
+    "nl": "Crime Stop (met de politie van Jamaica)",
+    "fr": "Crime Stop (avec la police de la Jamaïque)"
+   },
+   "canales": [
+    [
+     "free",
+     "311"
+    ],
+    [
+     "online",
+     "crimestop.org"
+    ]
+   ],
+   "anon": "si",
+   "nota": null,
+   "fuente": {
+    "n": {
+     "es": "Servicio de Información de Jamaica (Gobierno)",
+     "en": "Jamaica Information Service (Government)",
+     "pt": "Serviço de Informação da Jamaica (Governo)",
+     "nl": "Informatiedienst van Jamaica (regering)",
+     "fr": "Service d’information de la Jamaïque (gouvernement)"
+    },
+    "u": "https://jis.gov.jm/jamaica-hosts-regional-crime-stop-call-centre/"
+   }
+  },
+  {
+   "iso": [
+    "BHS"
+   ],
+   "pais": null,
+   "inst": {
+    "es": "Real Fuerza de Policía de Bahamas",
+    "en": "Royal Bahamas Police Force",
+    "pt": "Real Força Policial das Bahamas",
+    "nl": "Koninklijke politie van de Bahama’s",
+    "fr": "Police royale des Bahamas"
+   },
+   "canales": [
+    [
+     "cs",
+     "328-TIPS (8477)"
+    ],
+    [
+     "whatsapp",
+     "+1 242 376 8268"
+    ]
+   ],
+   "anon": "cs",
+   "nota": null,
+   "fuente": {
+    "n": {
+     "es": "Real Fuerza de Policía de Bahamas",
+     "en": "Royal Bahamas Police Force",
+     "pt": "Real Força Policial das Bahamas",
+     "nl": "Koninklijke politie van de Bahama’s",
+     "fr": "Police royale des Bahamas"
+    },
+    "u": "https://www.royalbahamaspolice.org/missingpersons/"
+   }
+  },
+  {
+   "iso": [
+    "BRA"
+   ],
+   "pais": null,
+   "inst": {
+    "es": "Policía Federal · Comunica PF",
+    "en": "Federal Police · Comunica PF",
+    "pt": "Polícia Federal · Comunica PF",
+    "nl": "Federale Politie · Comunica PF",
+    "fr": "Police fédérale · Comunica PF"
+   },
+   "canales": [
+    [
+     "online",
+     "Comunica PF (gov.br/pf)"
+    ],
+    [
+     "emerg",
+     "190"
+    ]
+   ],
+   "anon": "form",
+   "nota": {
+    "es": "Tráfico internacional e interestatal de drogas.",
+    "en": "International and interstate drug trafficking.",
+    "pt": "Tráfico internacional e interestadual de drogas.",
+    "nl": "Internationale en interstatelijke drugshandel.",
+    "fr": "Trafic de drogue international et entre États."
+   },
+   "fuente": {
+    "n": {
+     "es": "Policía Federal de Brasil",
+     "en": "Brazilian Federal Police",
+     "pt": "Polícia Federal do Brasil",
+     "nl": "Federale Politie van Brazilië",
+     "fr": "Police fédérale du Brésil"
+    },
+    "u": "https://www.gov.br/pf/pt-br/canais_atendimento/comunicacao-de-crimes"
+   }
+  },
+  {
+   "iso": [
+    "MTQ",
+    "GLP",
+    "GUF"
+   ],
+   "pais": {
+    "es": "Martinica, Guadalupe y Guayana Francesa",
+    "en": "Martinique, Guadeloupe and French Guiana",
+    "pt": "Martinica, Guadalupe e Guiana Francesa",
+    "nl": "Martinique, Guadeloupe en Frans-Guyana",
+    "fr": "Martinique, Guadeloupe et Guyane"
+   },
+   "inst": {
+    "es": "Policía y Gendarmería de Francia · Ma Sécurité",
+    "en": "French Police and Gendarmerie · Ma Sécurité",
+    "pt": "Polícia e Gendarmaria da França · Ma Sécurité",
+    "nl": "Franse politie en gendarmerie · Ma Sécurité",
+    "fr": "Police et gendarmerie nationales · Ma Sécurité"
+   },
+   "canales": [
+    [
+     "online24",
+     "masecurite.interieur.gouv.fr"
+    ],
+    [
+     "emerg",
+     "17 · 112"
+    ]
+   ],
+   "anon": "si",
+   "nota": {
+    "es": "Plataforma nacional de Francia; vale para los territorios del Caribe y la Guayana.",
+    "en": "France's national platform; it covers the Caribbean territories and French Guiana.",
+    "pt": "Plataforma nacional da França; vale para os territórios do Caribe e a Guiana.",
+    "nl": "Nationaal platform van Frankrijk; geldt ook voor de Caribische gebieden en Frans-Guyana.",
+    "fr": "Plateforme nationale ; elle couvre les territoires des Antilles et la Guyane."
+   },
+   "fuente": {
+    "n": {
+     "es": "Gobierno de Francia",
+     "en": "Government of France",
+     "pt": "Governo da França",
+     "nl": "Regering van Frankrijk",
+     "fr": "Gouvernement français"
+    },
+    "u": "https://www.info.gouv.fr/actualite/narcotrafic-vos-questions-nos-reponses"
+   }
+  },
+  {
+   "iso": [
+    "BES"
+   ],
+   "pais": {
+    "es": "Bonaire, San Eustaquio y Saba",
+    "en": "Bonaire, Sint Eustatius and Saba",
+    "pt": "Bonaire, Santo Eustáquio e Saba",
+    "nl": "Bonaire, Sint Eustatius en Saba",
+    "fr": "Bonaire, Saint-Eustache et Saba"
+   },
+   "inst": {
+    "es": "Policía del Caribe Neerlandés (KPCN)",
+    "en": "Caribbean Netherlands Police (KPCN)",
+    "pt": "Polícia do Caribe Neerlandês (KPCN)",
+    "nl": "Korps Politie Caribisch Nederland (KPCN)",
+    "fr": "Police des Pays-Bas caribéens (KPCN)"
+   },
+   "canales": [
+    [
+     "tipline",
+     "9310"
+    ],
+    [
+     "emerg",
+     "911"
+    ]
+   ],
+   "anon": "no_ind",
+   "nota": null,
+   "fuente": {
+    "n": {
+     "es": "Policía del Caribe Neerlandés",
+     "en": "Caribbean Netherlands Police",
+     "pt": "Polícia do Caribe Neerlandês",
+     "nl": "Korps Politie Caribisch Nederland",
+     "fr": "Police des Pays-Bas caribéens"
+    },
+    "u": "https://www.politiecn.com/en/community-officers"
+   }
+  }
+ ],
+ "pendientes": [
+  "VEN",
+  "SUR",
+  "DOM",
+  "HND",
+  "ECU",
+  "BLZ",
+  "NIC",
+  "SLV",
+  "HTI",
+  "CUB",
+  "ABW",
+  "CUW",
+  "BRB",
+  "PRI"
+ ]
+}

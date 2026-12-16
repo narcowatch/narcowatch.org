@@ -3,7 +3,7 @@
 module.exports = {
   lang_name: 'Português',
   site_desc: 'Plataforma independente de informação e análise de fontes abertas sobre o narcotráfico transnacional na América Central, no Caribe e nas Guianas.',
-  nav: { '/': 'Início', '/latest/': 'Atualidade', '/incidents/': 'Casos', '/countries/': 'Países', '/modes/': 'Modalidades', '/operations/': 'Operações', '/analysis/': 'Análise', '/reports/': 'Relatórios', '/agreements/': 'Acordos', '/data/': 'Dados abertos', '/methodology/': 'Metodologia', '/about/': 'Sobre' },
+  nav: { '/': 'Início', '/latest/': 'Atualidade', '/incidents/': 'Casos', '/countries/': 'Países', '/modes/': 'Modalidades', '/operations/': 'Operações', '/analysis/': 'Análise', '/reports/': 'Relatórios', '/agreements/': 'Acordos', '/report/': 'Onde denunciar', '/data/': 'Dados abertos', '/methodology/': 'Metodologia', '/about/': 'Sobre' },
   lang_label: 'Idioma',
   tr_note: 'Tradução do observatório; o texto de referência é o espanhol. Os registros (casos, operações, rotas e relatórios) também estão traduzidos; quando um texto novo ainda não foi traduzido, aparece em inglês.',
   menu: 'Menu', skip: 'Ir para o conteúdo',

@@ -3,7 +3,7 @@ module.exports = {
   es: {
     lang_name: 'Español', lang_label: 'Idioma', other: 'en', other_name: 'English',
     site_desc: 'Plataforma independiente de información y análisis de fuentes abiertas sobre narcotráfico transnacional en Centroamérica, el Caribe y las Guayanas.',
-    nav: { '/': 'Inicio', '/latest/': 'Actualidad', '/incidents/': 'Casos', '/countries/': 'Países', '/modes/': 'Modalidades', '/operations/': 'Operaciones', '/analysis/': 'Análisis', '/reports/': 'Informes', '/agreements/': 'Acuerdos', '/data/': 'Datos abiertos', '/methodology/': 'Metodología', '/about/': 'Acerca de' },
+    nav: { '/': 'Inicio', '/latest/': 'Actualidad', '/incidents/': 'Casos', '/countries/': 'Países', '/modes/': 'Modalidades', '/operations/': 'Operaciones', '/analysis/': 'Análisis', '/reports/': 'Informes', '/agreements/': 'Acuerdos', '/report/': 'Dónde denunciar', '/data/': 'Datos abiertos', '/methodology/': 'Metodología', '/about/': 'Acerca de' },
     menu: 'Menú', skip: 'Saltar al contenido', beta: 'Versión beta de la nueva plataforma. No reemplaza al sitio actual y no se indexa en buscadores.',
     search_ph: 'Buscar casos, países, instituciones, operaciones, fuentes…', search_label: 'Buscar en NarcoWatch', search_none: 'Sin resultados. Prueba con otra palabra o revisa la ortografía.', search_hint: '↑↓ para moverte, Enter para abrir, Esc para cerrar',
     types: { incident: 'Casos', operation: 'Operaciones', country: 'Países', organization: 'Instituciones', source: 'Fuentes', report: 'Informes', page: 'Páginas', statistic: 'Estadísticas' },
@@ -66,7 +66,7 @@ module.exports = {
   en: {
     lang_name: 'English', lang_label: 'Language', other: 'es', other_name: 'Español',
     site_desc: 'Independent open-source information and analysis platform on transnational drug trafficking in Central America, the Caribbean and the Guianas.',
-    nav: { '/': 'Overview', '/latest/': 'Latest', '/incidents/': 'Incidents', '/countries/': 'Countries', '/modes/': 'Trafficking modes', '/operations/': 'Operations', '/analysis/': 'Analysis', '/reports/': 'Reports', '/agreements/': 'Agreements', '/data/': 'Open data', '/methodology/': 'Methodology', '/about/': 'About' },
+    nav: { '/': 'Overview', '/latest/': 'Latest', '/incidents/': 'Incidents', '/countries/': 'Countries', '/modes/': 'Trafficking modes', '/operations/': 'Operations', '/analysis/': 'Analysis', '/reports/': 'Reports', '/agreements/': 'Agreements', '/report/': 'Where to report', '/data/': 'Open data', '/methodology/': 'Methodology', '/about/': 'About' },
     menu: 'Menu', skip: 'Skip to content', beta: 'Beta version of the new platform. It does not replace the current site and is not indexed by search engines.',
     search_ph: 'Search incidents, countries, agencies, operations, sources…', search_label: 'Search NarcoWatch', search_none: 'No results. Try another word or check the spelling.', search_hint: '↑↓ to move, Enter to open, Esc to close',
     types: { incident: 'Incidents', operation: 'Operations', country: 'Countries', organization: 'Agencies', source: 'Sources', report: 'Reports', page: 'Pages', statistic: 'Statistics' },

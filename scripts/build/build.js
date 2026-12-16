@@ -1007,6 +1007,43 @@ function pageMethodology(L) {
   return layout(L, { path: '/methodology/', section: '/methodology/', title: T.meth_h, body });
 }
 
+// ---------- dónde denunciar: canales oficiales por país (data/canales_denuncia.json) ----------
+const CANALES = (() => { const f = path.join(ROOT, 'data', 'canales_denuncia.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null; })();
+function pageReportCrime(L) {
+  const C = CANALES;
+  const lab = {
+    email: tx(L, 'Correo', 'Email'), tel: tx(L, 'Teléfono', 'Phone'), tel24: tx(L, 'Teléfono (24 h)', 'Phone (24 h)'), free: tx(L, 'Línea gratuita', 'Toll-free line'),
+    drugline: tx(L, 'Línea antidrogas', 'Anti-drug line'), emerg: tx(L, 'Emergencias', 'Emergencies'), cs: 'Crime Stoppers', police: tx(L, 'Policía', 'Police'),
+    online: tx(L, 'En línea', 'Online'), online24: tx(L, 'En línea (24 h)', 'Online (24 h)'), whatsapp: 'WhatsApp', tipline: tx(L, 'Línea de avisos', 'Tip line'),
+  };
+  const anon = {
+    si: tx(L, 'Sí', 'Yes'), conf: tx(L, 'Sí, confidencial', 'Yes, confidential'), reserva: tx(L, 'Con reserva de identidad', 'Identity kept confidential'),
+    cs: tx(L, 'Sí (Crime Stoppers)', 'Yes (Crime Stoppers)'), form: tx(L, 'Según el formulario', 'Depends on the form'), no_ind: tx(L, 'No indicado', 'Not stated'),
+  };
+  const link = (k, v) => {
+    if (k === 'email') return `<a href="mailto:${esc(v)}">${esc(v)}</a>`;
+    if (k === 'online' || k === 'online24') { const host = v.match(/[a-z0-9.-]+\.[a-z]{2,}(\/[a-z/]+)?/i); return host ? `<a href="https://${esc(host[0])}" rel="noopener">${esc(v)}</a>` : esc(v); }
+    if (/^[0-9+\s()-]+$/.test(v.split('·')[0]) && !v.includes('·')) return `<a href="tel:${esc(v.replace(/[^0-9+]/g, ''))}">${esc(v)}</a>`;
+    return esc(v);
+  };
+  const cards = C.canales.map((c) => `<article class="den-card"><h3>${c.iso.map((i) => flag(i, 'flag', 20)).join('')} ${esc(c.pais ? (c.pais[L] || c.pais.en) : cByIso(L, c.iso[0]))}</h3><p class="den-inst">${esc(c.inst[L] || c.inst.en)}</p>
+<dl>${c.canales.map(([k, v]) => `<dt>${esc(lab[k] || k)}</dt><dd>${link(k, v)}</dd>`).join('')}<dt>${esc(tx(L, 'Anónimo', 'Anonymous'))}</dt><dd>${esc(anon[c.anon] || c.anon)}</dd></dl>
+${c.nota ? `<p class="dim">${esc(c.nota[L] || c.nota.en)}</p>` : ''}<p class="den-src">${esc(tx(L, 'Fuente oficial', 'Official source'))}: ${extLink(c.fuente.u, c.fuente.n[L] || c.fuente.n.en)}</p></article>`).join('');
+  const pend = C.pendientes.map((i) => cByIso(L, i)).sort((a, b) => a.localeCompare(b, L)).join(', ');
+  const body = `<h1 class="h1">${esc(tx(L, 'Dónde denunciar', 'Where to report'))}</h1>
+<p class="lead">${esc(tx(L, 'Canales oficiales de cada país para informar sobre tráfico de drogas. NarcoWatch no recibe denuncias ni las reenvía: solo reúne los canales que publican las propias autoridades.', 'Official channels in each country for reporting drug trafficking. NarcoWatch does not receive or forward reports: it only lists the channels published by the authorities themselves.'))}</p>
+<section class="den-safe" aria-labelledby="h-safe"><h2 id="h-safe">${esc(tx(L, 'Antes de denunciar', 'Before you report'))}</h2><ul>
+<li>${esc(tx(L, 'Si hay peligro inmediato, llama al número de emergencias del país.', 'If there is immediate danger, call the country’s emergency number.'))}</li>
+<li>${esc(tx(L, 'No investigues por tu cuenta: no sigas a personas, no tomes fotos de cerca y no confrontes a nadie.', 'Do not investigate on your own: do not follow people, take close-up photos or confront anyone.'))}</li>
+<li>${esc(tx(L, 'Usa preferentemente los canales que aceptan denuncias anónimas y no compartas tu denuncia en redes sociales.', 'Prefer channels that accept anonymous reports, and do not share your report on social media.'))}</li>
+<li>${esc(tx(L, 'Si sospechas que hay funcionarios involucrados, considera el canal de otra institución (la fiscalía en lugar de la policía, o al revés).', 'If you suspect officials are involved, consider another institution’s channel (the prosecutor’s office instead of the police, or the other way round).'))}</li></ul></section>
+<section class="sec" aria-labelledby="h-can"><h2 id="h-can">${esc(tx(L, 'Canales por país', 'Channels by country'))}</h2><p class="dim">${esc(tx(L, `Cada canal enlaza a la página oficial donde se publica. Última revisión: ${fmtDate(L, C.revisado)}. Si un dato cambió, escríbenos a contacto@narcowatch.org.`, TP('Each channel links to the official page where it is published. Last reviewed: {0}. If something has changed, write to contacto@narcowatch.org.', [fmtDate(L, C.revisado)])))}</p>
+<div class="den-grid">${cards}</div></section>
+<section class="sec" aria-labelledby="h-us"><h2 id="h-us">${esc(tx(L, 'Tráfico hacia Estados Unidos', 'Trafficking to the United States'))}</h2><p>${esc(tx(L, 'La DEA recibe información sobre tráfico de drogas, también de forma anónima, en su formulario en línea:', 'The DEA accepts information on drug trafficking, including anonymously, through its online form:'))} ${extLink('https://www.dea.gov/submit-tip', 'dea.gov/submit-tip')}. ${esc(tx(L, 'Para un peligro inmediato, la propia DEA recomienda acudir a la policía local.', 'For immediate danger, the DEA itself advises contacting the local police.'))}</p></section>
+<section class="sec" aria-labelledby="h-pend"><h2 id="h-pend">${esc(tx(L, 'Países pendientes', 'Pending countries'))}</h2><p>${esc(tx(L, 'Para estos países todavía no encontramos un canal publicado por la autoridad, o solo aparece en la prensa. Los agregaremos cuando lo confirmemos en una fuente oficial:', 'For these countries we have not yet found a channel published by the authorities, or it only appears in the press. We will add them once confirmed in an official source:'))} ${esc(pend)}.</p></section>`;
+  return layout(L, { path: '/report/', section: '/report/', title: tx(L, 'Dónde denunciar', 'Where to report'), desc: tx(L, 'Canales oficiales para denunciar el tráfico de drogas en Centroamérica, el Caribe y las Guayanas.', 'Official channels for reporting drug trafficking in Central America, the Caribbean and the Guianas.'), body });
+}
+
 function pageAbout(L) {
   const T = S[L];
   const body = `<h1 class="h1">${esc(T.about_h)}</h1><div class="article">
@@ -1129,6 +1166,7 @@ function main() {
     put(`${L}/agreements/index.html`, pageAgreements(L));
     put(`${L}/data/index.html`, pageData(L, info));
     put(`${L}/methodology/index.html`, pageMethodology(L));
+    if (CANALES) put(`${L}/report/index.html`, pageReportCrime(L));
     put(`${L}/about/index.html`, pageAbout(L));
     put(`${L}/privacy/index.html`, pagePrivacy(L));
     write(`static/search-${L}.json`, JSON.stringify(searchIndex(L)));
