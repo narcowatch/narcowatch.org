@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.14",
-  "generado": "2026-12-14T16:37:14.440Z",
+  "version": "2026.12.16",
+  "generado": "2026-12-16T12:28:20.464Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "reports",
-  "registros": 24
+  "registros": 25
  },
  "data": [
   {
@@ -479,6 +479,42 @@
    "operaciones": [
     "NW-OP-COL-2026-0005"
    ],
+   "fuentes": [],
+   "estado_editorial": "publicado",
+   "automatico": true
+  },
+  {
+   "id": "NW-REP-DIA-2026-12-16",
+   "tipo": "diario",
+   "tema": "region",
+   "fecha": "2026-12-16",
+   "desde": "2026-12-16",
+   "hasta": "2026-12-16",
+   "titulo_es": "Boletín diario del 16 de diciembre de 2026",
+   "titulo_en": "Daily bulletin, December 16, 2026",
+   "resumen_es": "Registros incorporados al observatorio este día: 2 casos (9.670 kg de cocaína).",
+   "resumen_en": "Records added to the observatory on this day: 2 cases (9,670 kg of cocaine).",
+   "kpis": {
+    "casos": 2,
+    "kg": 9670.33,
+    "casos_sin_peso": 0,
+    "operaciones": 0,
+    "paises": [
+     "COL",
+     "SUR"
+    ],
+    "por_via": {
+     "Aéreo": 0,
+     "Marítimo": 2,
+     "Fluvial": 0,
+     "Terrestre": 0
+    }
+   },
+   "incidentes": [
+    "NW-SUR-2026-0001",
+    "NW-COL-2026-0001"
+   ],
+   "operaciones": [],
    "fuentes": [],
    "estado_editorial": "publicado",
    "automatico": true
@@ -1055,17 +1091,17 @@
    "id": "NW-REP-MES-2026-12",
    "tipo": "mensual",
    "tema": "region",
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-16",
    "desde": "2026-12-01",
-   "hasta": "2026-12-14",
+   "hasta": "2026-12-16",
    "parcial": true,
    "titulo_es": "Informe mensual: diciembre de 2026 (parcial)",
    "titulo_en": "Monthly report: December 2026 (partial)",
-   "resumen_es": "El observatorio documenta 16 casos con fecha en diciembre de 2026 (16.274 kg de cocaína con peso publicado) y 9 operaciones: 5 casos más que en noviembre. El mes aún no termina. Son hechos documentados en fuentes abiertas, no el total real del tráfico.",
-   "resumen_en": "The observatory documents 16 cases dated December 2026 (16,274 kg of cocaine with published weight) and 9 operations: 5 cases more than in November. The month is not over yet. These are events documented in open sources, not the real total of trafficking.",
+   "resumen_es": "El observatorio documenta 18 casos con fecha en diciembre de 2026 (25.944 kg de cocaína con peso publicado) y 9 operaciones: 7 casos más que en noviembre. El mes aún no termina. Son hechos documentados en fuentes abiertas, no el total real del tráfico.",
+   "resumen_en": "The observatory documents 18 cases dated December 2026 (25,944 kg of cocaine with published weight) and 9 operations: 7 cases more than in November. The month is not over yet. These are events documented in open sources, not the real total of trafficking.",
    "kpis": {
-    "casos": 16,
-    "kg": 16273.990000000002,
+    "casos": 18,
+    "kg": 25944.32,
     "casos_sin_peso": 3,
     "operaciones": 9,
     "paises": [
@@ -1084,13 +1120,14 @@
      "OTR",
      "PAN",
      "PRI",
+     "SUR",
      "USA",
      "VEN",
      "VIR"
     ],
     "por_via": {
      "Aéreo": 2,
-     "Marítimo": 7,
+     "Marítimo": 9,
      "Fluvial": 0,
      "Terrestre": 7
     }
@@ -1135,6 +1172,8 @@
     "NW-MTQ-2026-0002",
     "NW-CRI-2026-0004",
     "NW-PAN-2026-0005",
+    "NW-SUR-2026-0001",
+    "NW-COL-2026-0001",
     "NW-ECU-2026-0001",
     "NW-PRI-2026-0001",
     "NW-DOM-2026-0003"

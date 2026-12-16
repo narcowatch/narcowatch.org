@@ -301,6 +301,20 @@
   "nota_en": "Record added to the observatory."
  },
  {
+  "registro": "NW-SUR-2026-0001",
+  "fecha": "2026-12-16",
+  "tipo": "creacion",
+  "nota_es": "Registro incorporado al observatorio.",
+  "nota_en": "Record added to the observatory."
+ },
+ {
+  "registro": "NW-COL-2026-0001",
+  "fecha": "2026-12-16",
+  "tipo": "creacion",
+  "nota_es": "Registro incorporado al observatorio.",
+  "nota_en": "Record added to the observatory."
+ },
+ {
   "registro": "NW-ECU-2026-0001",
   "fecha": "2026-12-06",
   "tipo": "creacion",

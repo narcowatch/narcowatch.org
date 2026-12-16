@@ -345,6 +345,24 @@
   "metodo": "revisión editorial de la fuente enlazada"
  },
  {
+  "registro": "NW-SUR-2026-0001",
+  "estado": "basado_en_resumen",
+  "fuentes": [
+   "S-8348c290b9"
+  ],
+  "fecha": "2026-12-16",
+  "metodo": "revisión editorial de la fuente enlazada"
+ },
+ {
+  "registro": "NW-COL-2026-0001",
+  "estado": "basado_en_resumen",
+  "fuentes": [
+   "S-feb092adc3"
+  ],
+  "fecha": "2026-12-16",
+  "metodo": "revisión editorial de la fuente enlazada"
+ },
+ {
   "registro": "NW-ECU-2026-0001",
   "estado": "basado_en_resumen",
   "fuentes": [

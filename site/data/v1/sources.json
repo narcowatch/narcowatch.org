@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.14",
-  "generado": "2026-12-14T16:37:14.440Z",
+  "version": "2026.12.16",
+  "generado": "2026-12-16T12:28:20.464Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "sources",
-  "registros": 319
+  "registros": 321
  },
  "data": [
   {
@@ -1335,6 +1335,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-8348c290b9",
+   "nombre": "Waterkant / Starnieuws-Suriname Herald (OM Suriname), 15 dic 2026",
+   "url": "https://www.waterkant.net/suriname/2026/12/15/6-268-kilo-cocaine-in-drugsduikboot-vaartuig-inmiddels-gezonken/",
+   "dominio": "waterkant.net",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-84a913cfae",
    "nombre": "iNews Guyana: Law amended to include offences for possession of synthetic drugs (2021)",
    "url": "https://inewsguyana.com/law-amended-to-include-offences-for-possession-of-synthetic-drugs",
@@ -2547,6 +2555,14 @@
    "nombre": "Newsroom Panama: There are Major Structures that Dominate the Criminal Landscape in Panama (May 2026)",
    "url": "https://newsroompanama.com/2026/05/24/there-are-major-structures-that-dominate-the-criminal-landscape-in-panama/",
    "dominio": "newsroompanama.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-feb092adc3",
+   "nombre": "El Heraldo (Colombia), 15 dic 2026",
+   "url": "https://www.elheraldo.co/colombia/2026/12/15/armada-incauto-3402-kilogramos-de-clorhidrato-de-cocaina-en-aguas-del-pacifico/",
+   "dominio": "elheraldo.co",
    "tipo": "prensa",
    "consultado": "2026-11"
   },

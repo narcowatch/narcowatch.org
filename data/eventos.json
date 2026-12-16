@@ -574,5 +574,33 @@
   "fuente": "Ministerio Público de Panamá; Infobae, 11 dic 2026 (basado en resúmenes de prensa)",
   "url": "https://ministeriopublico.gob.pa/notas-de-prensa/fiscalia-de-drogas-de-panama-oeste-incauta-755-kilogramos-de-presunta-cocaina-en-un-puerto/",
   "agregado": "2026-12-14"
+ },
+ {
+  "id": "R-a-20261216-1",
+  "fecha": "2026-12",
+  "pais": "Surinam",
+  "pais_en": "Suriname",
+  "modalidad": "Marítimo",
+  "destino": "Sin informar",
+  "kg": 6268.33,
+  "desc_es": "Autoridades interceptan el 13 dic un semisumergible a unos 33 km de la costa con 6.268,33 kg de presunta cocaína (pesaje del OM), probablemente el mayor decomiso del país; 3 tripulantes ecuatorianos detenidos. Basado en resúmenes de prensa.",
+  "desc_en": "Authorities intercept on 13 Dec a semi-submersible about 33 km off the coast carrying 6,268.33 kg of suspected cocaine (weighed by the Public Prosecutor's Office), probably the largest seizure in the country's history; 3 Ecuadorian crew members detained. Based on press summaries.",
+  "fuente": "Waterkant / Starnieuws-Suriname Herald (OM Suriname), 15 dic 2026",
+  "url": "https://www.waterkant.net/suriname/2026/12/15/6-268-kilo-cocaine-in-drugsduikboot-vaartuig-inmiddels-gezonken/",
+  "agregado": "2026-12-16"
+ },
+ {
+  "id": "R-a-20261216-2",
+  "fecha": "2026-12",
+  "pais": "Colombia",
+  "pais_en": "Colombia",
+  "modalidad": "Marítimo",
+  "destino": "Sin informar",
+  "kg": 3402,
+  "desc_es": "La Armada de Colombia intercepta en el Pacífico un semisumergible con unos 3.402 kg de cocaína que, según el anuncio oficial, iba rumbo a Costa Rica; 3 detenidos (2 colombianos y 1 ecuatoriano). Basado en resúmenes de prensa.",
+  "desc_en": "The Colombian Navy intercepts in the Pacific a semi-submersible carrying about 3,402 kg of cocaine which, according to the official announcement, was bound for Costa Rica; 3 detained (2 Colombians and 1 Ecuadorian). Based on press summaries.",
+  "fuente": "El Heraldo (Colombia), 15 dic 2026",
+  "url": "https://www.elheraldo.co/colombia/2026/12/15/armada-incauto-3402-kilogramos-de-clorhidrato-de-cocaina-en-aguas-del-pacifico/",
+  "agregado": "2026-12-16"
  }
 ]

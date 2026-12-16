@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.14",
-  "generado": "2026-12-14T16:37:14.440Z",
+  "version": "2026.12.16",
+  "generado": "2026-12-16T12:28:20.464Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "revisions",
-  "registros": 80
+  "registros": 82
  },
  "data": [
   {
@@ -311,6 +311,20 @@
   {
    "registro": "NW-PAN-2026-0005",
    "fecha": "2026-12-14",
+   "tipo": "creacion",
+   "nota_es": "Registro incorporado al observatorio.",
+   "nota_en": "Record added to the observatory."
+  },
+  {
+   "registro": "NW-SUR-2026-0001",
+   "fecha": "2026-12-16",
+   "tipo": "creacion",
+   "nota_es": "Registro incorporado al observatorio.",
+   "nota_en": "Record added to the observatory."
+  },
+  {
+   "registro": "NW-COL-2026-0001",
+   "fecha": "2026-12-16",
    "tipo": "creacion",
    "nota_es": "Registro incorporado al observatorio.",
    "nota_en": "Record added to the observatory."

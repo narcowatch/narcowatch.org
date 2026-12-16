@@ -1392,6 +1392,80 @@
   "cuenta_en_estadisticas": true
  },
  {
+  "id": "NW-SUR-2026-0001",
+  "legacy_id": "R-a-20261216-1",
+  "titulo_es": "6.268 kg de cocaína por vía marítima en Surinam",
+  "titulo_en": "6,268 kg of cocaine via maritime route in Suriname",
+  "fecha_evento": "2026-12",
+  "fecha_publicacion": "2026-12-16",
+  "fecha_actualizacion": "2026-12-16",
+  "pais": "Surinam",
+  "iso3": "SUR",
+  "region": "Guayanas",
+  "modalidad": "Marítimo",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": 6268.33,
+  "unidad": "kg",
+  "destino": "Sin informar",
+  "resumen_es": "Autoridades interceptan el 13 dic un semisumergible a unos 33 km de la costa con 6.268,33 kg de presunta cocaína (pesaje del OM), probablemente el mayor decomiso del país; 3 tripulantes ecuatorianos detenidos. Basado en resúmenes de prensa.",
+  "resumen_en": "Authorities intercept on 13 Dec a semi-submersible about 33 km off the coast carrying 6,268.33 kg of suspected cocaine (weighed by the Public Prosecutor's Office), probably the largest seizure in the country's history; 3 Ecuadorian crew members detained. Based on press summaries.",
+  "instituciones": [],
+  "fuentes": [
+   "S-8348c290b9"
+  ],
+  "verificacion": "basado_en_resumen",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "Basado solo en resúmenes de prensa; no se pudo consultar la nota completa.",
+   "La fuente no informa el destino de la droga."
+  ],
+  "limitaciones_en": [
+   "Based only on press summaries; the full article could not be consulted.",
+   "The source does not report the drug's destination."
+  ],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
+ },
+ {
+  "id": "NW-COL-2026-0001",
+  "legacy_id": "R-a-20261216-2",
+  "titulo_es": "3.402 kg de cocaína por vía marítima en Colombia",
+  "titulo_en": "3,402 kg of cocaine via maritime route in Colombia",
+  "fecha_evento": "2026-12",
+  "fecha_publicacion": "2026-12-16",
+  "fecha_actualizacion": "2026-12-16",
+  "pais": "Colombia",
+  "iso3": "COL",
+  "region": "Sudamérica",
+  "modalidad": "Marítimo",
+  "categoria": "incautacion",
+  "sustancia": "cocaína",
+  "cantidad": 3402,
+  "unidad": "kg",
+  "destino": "Sin informar",
+  "resumen_es": "La Armada de Colombia intercepta en el Pacífico un semisumergible con unos 3.402 kg de cocaína que, según el anuncio oficial, iba rumbo a Costa Rica; 3 detenidos (2 colombianos y 1 ecuatoriano). Basado en resúmenes de prensa.",
+  "resumen_en": "The Colombian Navy intercepts in the Pacific a semi-submersible carrying about 3,402 kg of cocaine which, according to the official announcement, was bound for Costa Rica; 3 detained (2 Colombians and 1 Ecuadorian). Based on press summaries.",
+  "instituciones": [
+   "armada-col"
+  ],
+  "fuentes": [
+   "S-feb092adc3"
+  ],
+  "verificacion": "basado_en_resumen",
+  "estado_editorial": "publicado",
+  "limitaciones_es": [
+   "Basado solo en resúmenes de prensa; no se pudo consultar la nota completa.",
+   "La fuente no informa el destino de la droga."
+  ],
+  "limitaciones_en": [
+   "Based only on press summaries; the full article could not be consulted.",
+   "The source does not report the drug's destination."
+  ],
+  "operaciones_relacionadas": [],
+  "cuenta_en_estadisticas": true
+ },
+ {
   "id": "NW-ECU-2026-0001",
   "legacy_id": "R-csumx16cmljhbc29kkp1",
   "titulo_es": "1.078 kg de cocaína por vía marítima en Ecuador",
