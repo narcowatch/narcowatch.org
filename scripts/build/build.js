@@ -554,6 +554,7 @@ function pageCountry(L, c) {
   const annualChart = annual.length ? barChart(L, { id: `anual-${c.slug}`, title: T.c_annual, units: tx(L, 'toneladas', 'tonnes'), period: `${annual[0].anio}–${annual[annual.length - 1].anio}`, universe: tx(L, 'Total nacional oficial de cocaína incautada, todas las vías.', 'Official national total of cocaine seized, all routes.'), source: [...new Set(annual.map((s) => extLink(SRC[s.fuentes[0]]?.url, SRC[s.fuentes[0]]?.nombre)))].join(', '), notes: esc(T.c_annual_note + (annual.some((s) => s.nota_es) ? ' ' + annual.filter((s) => s.nota_es).map((s) => `${s.anio}: ${s.nota_es}`).join(' ') : '')), rows: annual.map((s) => ({ label: String(s.anio), v: s.valor, txt: `${nf(L, s.valor, 1)} t` })), c1: tx(L, 'Año', 'Year'), c2: 't', ml: 60 }) : '';
   const body = `<nav class="crumbs" aria-label="breadcrumb"><a href="${u(L, '/countries/')}">${esc(T.nav['/countries/'])}</a> / ${esc(name)}</nav>
 <header class="ctry-head"${ccol(c.iso3)}>${flag(c.iso3, 'flag-lg', 72).replace(' loading="lazy"', '')}<div><h1 class="h1">${esc(name)}</h1><p class="dim">${esc(txv(L, c.region, c.region_en))}${c.soberano ? ` · ${esc(terrOf(L, c.soberano))}` : ''}</p></div></header>
+${ANS.filter((a) => a.iso3 === c.iso3).map((a) => `<p class="an-link"><a href="${u(L, `/analysis/countries/${a.slug}/`)}">${esc(tx(L, 'Análisis a fondo', 'In-depth analysis'))}: ${esc(a[`titulo_${L}`] || a.titulo_en || a.titulo_es)} →</a></p>`).join('')}
 <div class="two country-top"><div>
 ${sec(T.c_summary, `<p class="label-fact">${esc(T.fact_label)}</p><p>${esc(auto)}</p>${prof.resumen ? `<p>${esc(prof.resumen)}</p>` : ''}`)}
 ${sec(T.c_stats, `<dl class="facts"><div><dt>${esc(T.k_cases)}</dt><dd class="num">${inc.length}</dd></div><div><dt>${esc(T.k_kg)}</dt><dd class="num">${kg ? nf(L, kg) + ' kg' : `<span class="nd">${esc(T.not_published)}</span>`}</dd></div><div><dt>${esc(T.k_ops)}</dt><dd class="num">${ops.length}</dd></div><div><dt>${esc(T.c_strips)}</dt><dd>${strips.length ? strips.map((s) => `${s.valor == null ? '—' : nf(L, s.valor)} (${esc(loc(s, 'periodo', L))}, ${esc(s.fecha)})`).join('<br>') : `<span class="nd">${esc(T.none_records)}</span>`}</dd></div></dl>${annualChart}`)}
@@ -665,14 +666,79 @@ function pageAnalysis(L) {
   const chart = barChart(L, { id: 'valor-destino', title: T.an_value_h, units: 'US$', period: tx(L, 'Todo el registro', 'Full record'), universe: tx(L, 'Casos individuales con peso publicado.', 'Individual incidents with a published weight.'), source: PRECIOS.precios.map((p) => `${esc(txv(L, p.region, p.region_en))}: ${extLink(p.url, p.fuente)}`).join('; '), notes: `${esc(T.value_note)} Total: <b>${esc(usdShort(L, total))}</b>. ${tx(L, 'Precios', 'Prices')} (US$/kg): ${PRECIOS.precios.map((p) => `${esc(txv(L, p.region, p.region_en))} ${nf(L, p.usd_kg)}`).join('; ')}; ${tx(L, 'promedio', 'average')} ${nf(L, PRECIOS.promedio.usd_kg)}. ${esc(loc(PRECIOS.promedio, 'razon', L))}`, rows: valRows, c1: tx(L, 'Destino', 'Destination'), c2: 'US$', ml: 230 });
   const tl = DECS.slice().sort((a, b) => a.orden - b.orden).map((d) => `<li><span class="mono">${esc(d.fecha)}</span> <b>${esc(loc(d, 'actor', L))}</b>: ${esc(loc(d, 'hecho', L))} ${extLink(d.url, d.fuente)}</li>`).join('');
   const body = `<h1 class="h1">${esc(T.an_h)}</h1><p class="lead">${esc(T.an_intro)}</p>
-<nav class="toc" aria-label="${tx(L, 'En esta página', 'On this page')}"><a href="#globo">${esc(T.an_balloon_h)}</a> · <a href="#valor">${esc(T.an_value_h)}</a> · <a href="#estadisticas">${tx(L, 'Estadísticas', 'Statistics')}</a></nav>
+<nav class="toc" aria-label="${tx(L, 'En esta página', 'On this page')}"><a href="#globo">${esc(T.an_balloon_h)}</a> · <a href="#valor">${esc(T.an_value_h)}</a>${ANP ? ` · <a href="#paises">${esc(tx(L, 'Análisis por país', 'Country analyses'))}</a>` : ''} · <a href="#estadisticas">${tx(L, 'Estadísticas', 'Statistics')}</a></nav>
 <article class="sec article" id="globo"><h2>${esc(T.an_balloon_h)}</h2>
 <p class="label-fact">${esc(T.fact_label)}</p><ol class="hist">${tl}</ol>
 <p class="label-an">${esc(T.analysis_label)}</p><p>${esc(tx(L, 'La presión sobre la salida marítima del norte de Venezuela desde septiembre de 2025 coincide en el tiempo con más vuelos hacia pistas del interior de Guyana y de Roraima (Brasil), con la desarticulación de una red aérea entre Brasil, Venezuela, Guyana y Surinam, y con un corredor señalado por Amapá vía Surinam.', 'Pressure on the maritime exit from northern Venezuela since September 2025 coincides with more flights to interior airstrips in Guyana and Roraima (Brazil), the dismantling of an air network linking Brazil, Venezuela, Guyana and Suriname, and a corridor reported through Amapá via Suriname.'))}</p>
 <p class="label-hyp">${esc(T.hypothesis_label)}</p><p>${esc(tx(L, 'Las redes desplazan parte del tráfico hacia el este y el sur (efecto globo). Con los pocos casos públicos disponibles no es posible medir cuánto volumen se desplazó; la hipótesis se contrastará con nuevos registros en Roraima, Bonfim–Lethem y Amapá.', 'Networks are shifting part of the traffic east and south (balloon effect). With the few public cases available it is not possible to measure how much volume moved; the hypothesis will be tested against new records in Roraima, Bonfim–Lethem and Amapá.'))}</p></article>
 <article class="sec article" id="valor">${chart}</article>
+${analysisCountriesSection(L)}
 ${statsSection(L)}`;
   return layout(L, { path: '/analysis/', section: '/analysis/', title: T.an_h, body });
+}
+
+// ---------- fase 2: análisis por país e indicadores comparables (data/analisis_pais.json) ----------
+const ANP = (() => { const f = path.join(ROOT, 'data', 'analisis_pais.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null; })();
+const AN_LIVE = (a) => a.estado_editorial === 'publicado' || (process.env.NW_PREVIEW === '1' && a.estado_editorial === 'en_revision');
+const ANS = ANP ? ANP.analisis.filter(AN_LIVE) : [];
+const OBS = CTRY.filter((c) => c.centroide).sort((a, b) => a.nombre_es.localeCompare(b.nombre_es, 'es'));
+// Indicadores calculados igual para todos los países a partir de los registros del sitio.
+function indicators(L, iso) {
+  const c = CBY[iso];
+  const inc = INC.filter((r) => r.iso3 === iso);
+  const kg = inc.filter((r) => r.cantidad != null && r.cuenta_en_estadisticas).reduce((s, r) => s + r.cantidad, 0);
+  const ops = OPS.filter((o) => o.iso3.includes(iso)).length;
+  const strip = STATS.filter((s) => s.tipo === 'pistas_reporte' && s.iso3 === iso).sort((a, b) => b.fecha.localeCompare(a.fecha))[0];
+  const routes = RUTAS.filter((r) => r.paises.includes(c.nombre_es));
+  const act = routes.filter((r) => ['Activa', 'En aumento'].includes(r.estado.es)).length;
+  const st = c.soberano || iso;
+  const rat = (k) => { const a = AGR.find((x) => x.clave === k); const d = a && a.ratificaciones && a.ratificaciones[st]; return d ? d.slice(0, 4) + (c.soberano ? '*' : '') : null; };
+  const s1 = AGR.filter((a) => a.tipo !== 'programa' && a.partes.includes('USA') && a.partes.includes(iso) && a.materias.includes('interdiccion_maritima')).sort((a, b) => (a.firma || '').localeCompare(b.firma || ''))[0];
+  const chan = CANALES ? (CANALES.canales.some((x) => x.iso.includes(iso)) ? 'si' : 'pend') : 'pend';
+  return { c, cases: inc.length, kg, ops, strip, routes: routes.length, act, v88: rat('onu-1988'), pal: rat('onu-palermo-2000'), sea: s1 ? (s1.firma || '').slice(0, 4) + (s1.vigor && s1.vigor.slice(0, 4) !== (s1.firma || '').slice(0, 4) ? ` (${tx(L, 'vigor', 'in force')} ${s1.vigor.slice(0, 4)})` : '') : null, chan, rev: (PERF[iso] || {}).revisado || null };
+}
+const PERF = (() => { const f = path.join(ROOT, 'data', 'perfiles.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {}; })();
+function indicatorTable(L, isos, hi) {
+  const nd = `<span class="nd">—</span>`;
+  const hd = [tx(L, 'País o territorio', 'Country or territory'), tx(L, 'Casos', 'Incidents'), tx(L, 'Kg en casos', 'Kg in incidents'), tx(L, 'Operaciones', 'Operations'), tx(L, 'Pistas (último reporte)', 'Airstrips (latest report)'), tx(L, 'Rutas (activas)', 'Routes (active)'), tx(L, 'Convenciones ONU: Viena 1988 / Palermo 2000', 'UN conventions: Vienna 1988 / Palermo 2000'), tx(L, 'Acuerdo marítimo con EE.UU.', 'Maritime agreement with the US'), tx(L, 'Canales de denuncia', 'Reporting channels')];
+  const rows = isos.map((i) => { const x = indicators(L, i); return `<tr${i === hi ? ' class="an-hi"' : ''}><th scope="row"><a href="${u(L, `/countries/${x.c.slug}/`)}">${flag(i)}${esc(cByIso(L, i))}</a></th><td class="num">${x.cases}</td><td class="num">${x.kg ? nf(L, x.kg) : nd}</td><td class="num">${x.ops}</td><td class="num">${x.strip && x.strip.valor != null ? `${nf(L, x.strip.valor)} <span class="dim">(${esc(x.strip.fecha)})</span>` : nd}</td><td class="num">${x.routes}${x.routes ? ` (${x.act})` : ''}</td><td class="nowrap">${x.v88 || nd} / ${x.pal || nd}</td><td>${x.sea || nd}</td><td>${x.chan === 'si' ? `<a href="${u(L, '/report/')}">${tx(L, 'Verificados', 'Verified')}</a>` : `<span class="dim">${tx(L, 'Pendiente', 'Pending')}</span>`}</td></tr>`; }).join('');
+  return `<div class="tbl an-ind"><table><caption class="sr">${tx(L, 'Indicadores comparables por país', 'Comparable indicators by country')}</caption><thead><tr>${hd.map((h, k) => `<th scope="col"${k && k < 6 ? ' class="num"' : ''}>${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div>
+<p class="dim an-note">${esc(tx(L, 'Casos, kilos, operaciones, pistas y rutas salen de los registros publicados en este sitio, que dependen de lo que se informa en fuentes abiertas: miden la actividad de las autoridades y la cobertura de prensa, no el volumen real del tráfico. Las fechas de las convenciones son las de ratificación o adhesión en el registro de la ONU; * indica que el territorio queda cubierto por la adhesión de su Estado. El acuerdo marítimo es el más antiguo registrado en la página Acuerdos. «—» significa sin dato verificado, no cero.', 'Incidents, kilos, operations, airstrips and routes come from the records published on this site, which depend on what open sources report: they measure enforcement activity and press coverage, not the real volume of trafficking. Convention dates are ratification or accession dates in the UN register; * means the territory is covered by its State\'s accession. The maritime agreement is the earliest one recorded on the Agreements page. "—" means no verified data, not zero.'))}</p>`;
+}
+const AN_T = { h: ['Hecho documentado', 'Documented fact'], a: ['Análisis', 'Analysis'], i: ['Inferencia del observatorio', 'Observatory inference'] };
+function anText(L, a, s) {
+  const x = indicators(L, a.iso3);
+  return s.replace('{casos}', x.cases).replace('{kg}', nf(L, x.kg)).replace('{ops}', x.ops).replace('{rutas}', x.routes);
+}
+function pageCountryAnalysis(L, a) {
+  const T = S[L];
+  const g = (o, k) => o[`${k}_${L}`] || o[`${k}_en`] || o[`${k}_es`];
+  const name = cByIso(L, a.iso3);
+  const cite = (f) => f && f.length ? ` <span class="an-cites">${f.map((n) => `<a href="#f${n}" aria-label="${esc(tx(L, 'Fuente', 'Source'))} ${n}">[${n}]</a>`).join('')}</span>` : '';
+  const secs = a.secciones.map((s) => `<section class="sec an-sec" id="${esc(s.k)}"><h2>${esc(g(s, 'titulo'))}</h2>${s.bloques.map((b) => `<div class="an-b an-${b.t}"><p class="an-lab">${esc(tx(L, AN_T[b.t][0], AN_T[b.t][1]))}</p><p>${esc(anText(L, a, g(b, 'p')))}${cite(b.f)}</p></div>`).join('')}</section>`).join('');
+  const list = (k, h, id) => `<section class="sec an-sec" id="${id}"><h2>${esc(h)}</h2><ul>${(g(a, k) || []).map((p) => `<li>${esc(p)}</li>`).join('')}</ul></section>`;
+  const toc = [...a.secciones.map((s) => [s.k, g(s, 'titulo')]), ['indicadores', tx(L, 'Indicadores comparables', 'Comparable indicators')], ['vacios', tx(L, 'Vacíos de información', 'Information gaps')], ['conclusiones', tx(L, 'Conclusiones', 'Conclusions')], ['vigilar', tx(L, 'Qué vigilar', 'What to watch')], ['fuentes', tx(L, 'Fuentes', 'Sources')]];
+  const body = `<nav class="crumbs" aria-label="breadcrumb"><a href="${u(L, '/analysis/')}">${esc(T.nav['/analysis/'])}</a> / <a href="${u(L, '/analysis/#paises')}">${esc(tx(L, 'Análisis por país', 'Country analyses'))}</a> / ${esc(name)}</nav>
+<article class="record report an-country"><p class="mono id">${esc(a.id)} · ${esc(tx(L, 'Análisis de país', 'Country analysis'))} · ${esc(fmtDate(L, a.fecha))}</p>
+${a.estado_editorial !== 'publicado' ? `<p class="an-draft">${esc(tx(L, 'Borrador en revisión: no publicado', 'Draft under review: not published'))}</p>` : ''}
+<h1 class="h1">${esc(g(a, 'titulo'))}</h1><p class="summary">${esc(g(a, 'resumen'))}</p>
+<nav class="toc" aria-label="${esc(tx(L, 'En esta página', 'On this page'))}">${toc.map(([k, t]) => `<a href="#${k}">${esc(t)}</a>`).join(' · ')}</nav>
+${secs}
+<section class="sec an-sec" id="indicadores"><h2>${esc(tx(L, 'Indicadores comparables', 'Comparable indicators'))}</h2><p>${esc(tx(L, `${name} frente a sus vecinos y a los países con los que comparte rutas. Los mismos indicadores se calculan para los 40 países y territorios en la página de análisis.`, TP('{0} compared with its neighbours and the countries it shares routes with. The same indicators are computed for all 40 countries and territories on the analysis page.', [name])))}</p>${indicatorTable(L, [a.iso3, ...a.comparar], a.iso3)}</section>
+${list('vacios', tx(L, 'Vacíos de información', 'Information gaps'), 'vacios')}${list('conclusiones', tx(L, 'Conclusiones', 'Conclusions'), 'conclusiones')}${list('vigilar', tx(L, 'Qué vigilar', 'What to watch'), 'vigilar')}
+<section class="sec" id="fuentes"><h2>${esc(tx(L, 'Fuentes', 'Sources'))}</h2><ol class="srcs an-src">${a.fuentes.map((f, k) => `<li id="f${k + 1}">${extLink(f.u, f.n)}</li>`).join('')}</ol>
+<p class="dim">${esc(tx(L, 'También se usan los registros del observatorio (casos, operaciones, rutas y acuerdos), cada uno con su fuente en su página.', 'The observatory\'s own records (incidents, operations, routes and agreements) are also used, each with its source on its page.'))}</p></section>
+<p><a class="btn-sec" href="${u(L, `/countries/${CBY[a.iso3].slug}/`)}">${esc(tx(L, `Ficha de ${name}`, TP('{0} profile', [name])))} →</a></p></article>`;
+  return layout(L, { path: `/analysis/countries/${a.slug}/`, section: '/analysis/', title: g(a, 'titulo'), desc: g(a, 'resumen'), body });
+}
+function analysisCountriesSection(L) {
+  if (!ANP) return '';
+  const M = ANP.marco[L] || ANP.marco.en || ANP.marco.es;
+  const li = ANS.map((a) => { const g = (k) => a[`${k}_${L}`] || a[`${k}_en`] || a[`${k}_es`]; return `<li>${flag(a.iso3)}<a href="${u(L, `/analysis/countries/${a.slug}/`)}">${esc(g('titulo'))}</a> <span class="dim">${esc(fmtDate(L, a.fecha))}</span></li>`; }).join('');
+  return `<article class="sec article" id="paises"><h2>${esc(tx(L, 'Análisis por país', 'Country analyses'))}</h2><p>${esc(M.intro)}</p>
+${li ? `<ul class="plain big">${li}</ul>` : `<p class="nd">${esc(tx(L, 'Todavía no hay análisis publicados.', 'No analyses published yet.'))}</p>`}
+<details class="an-method"><summary>${esc(tx(L, 'Estructura común de cada análisis', 'Common structure of each analysis'))}</summary><ol>${M.estructura.map((s) => `<li>${esc(s)}</li>`).join('')}</ol><p>${esc(M.ritmo)}</p></details>
+<h3 id="indicadores">${esc(tx(L, 'Indicadores comparables', 'Comparable indicators'))}</h3>${indicatorTable(L, OBS.map((c) => c.iso3))}</article>`;
 }
 
 const REP_ORDER = ['boletin', 'especial', 'mensual', 'semanal', 'diario'];
@@ -1161,6 +1227,7 @@ function main() {
     put(`${L}/modes/index.html`, pageModes(L));
     put(`${L}/operations/index.html`, pageOperations(L));
     put(`${L}/analysis/index.html`, pageAnalysis(L));
+    ANS.forEach((a) => put(`${L}/analysis/countries/${a.slug}/index.html`, pageCountryAnalysis(L, a)));
     put(`${L}/reports/index.html`, pageReports(L));
     REPS.forEach((r) => put(`${L}/reports/${r.id}/index.html`, pageReport(L, r)));
     put(`${L}/agreements/index.html`, pageAgreements(L));
