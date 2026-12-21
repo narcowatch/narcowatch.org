@@ -16,6 +16,70 @@
         "Conclusiones y qué vigilar"
       ],
       "ritmo": "Se prevé un análisis de país al mes, empezando por Guyana y siguiendo con Surinam, la Guayana Francesa y el norte de Brasil. Cada análisis se revisa al menos una vez al año o cuando cambie un indicador."
+    },
+    "en": {
+      "intro": "Each country analysis follows the same structure and uses the same indicators, so that countries can be compared. Anything that could not be verified in an open source is marked as \"no verified data\" and is never estimated.",
+      "estructura": [
+        "What the data measure and what they do not",
+        "Trafficking overview: routes, modes and destinations",
+        "State capacity",
+        "Legal framework and money laundering",
+        "International cooperation",
+        "Political context",
+        "Balloon effect",
+        "Comparable indicators",
+        "Information gaps",
+        "Conclusions and what to watch"
+      ],
+      "ritmo": "The plan is one country analysis per month, starting with Guyana and continuing with Suriname, French Guiana and northern Brazil. Each analysis is reviewed at least once a year or whenever an indicator changes."
+    },
+    "pt": {
+      "intro": "Cada análise de país segue a mesma estrutura e usa os mesmos indicadores, para que os países possam ser comparados. O que não pôde ser verificado em uma fonte aberta é marcado como «sem dado verificado» e nunca é estimado.",
+      "estructura": [
+        "O que os dados medem e o que não medem",
+        "Panorama do tráfico: rotas, vias e destinos",
+        "Capacidades do Estado",
+        "Marco legal e lavagem de dinheiro",
+        "Cooperação internacional",
+        "Contexto político",
+        "Efeito balão",
+        "Indicadores comparáveis",
+        "Lacunas de informação",
+        "Conclusões e o que acompanhar"
+      ],
+      "ritmo": "Está prevista uma análise de país por mês, começando pela Guiana e seguindo com o Suriname, a Guiana Francesa e o norte do Brasil. Cada análise é revisada pelo menos uma vez por ano ou quando um indicador mudar."
+    },
+    "nl": {
+      "intro": "Elke landenanalyse volgt dezelfde opbouw en gebruikt dezelfde indicatoren, zodat landen met elkaar vergeleken kunnen worden. Wat niet in een open bron kon worden geverifieerd, wordt aangeduid als „geen geverifieerde gegevens” en wordt nooit geschat.",
+      "estructura": [
+        "Wat de gegevens wel en niet meten",
+        "Overzicht van de handel: routes, vervoerswijzen en bestemmingen",
+        "Capaciteit van de staat",
+        "Wettelijk kader en witwassen",
+        "Internationale samenwerking",
+        "Politieke context",
+        "Ballonneffect",
+        "Vergelijkbare indicatoren",
+        "Informatieleemten",
+        "Conclusies en wat te volgen"
+      ],
+      "ritmo": "Het plan is één landenanalyse per maand, te beginnen met Guyana en vervolgens Suriname, Frans-Guyana en het noorden van Brazilië. Elke analyse wordt minstens eenmaal per jaar herzien, of wanneer een indicator verandert."
+    },
+    "fr": {
+      "intro": "Chaque analyse de pays suit la même structure et utilise les mêmes indicateurs, afin que les pays puissent être comparés. Ce qui n’a pas pu être vérifié dans une source ouverte est signalé comme « sans donnée vérifiée » et n’est jamais estimé.",
+      "estructura": [
+        "Ce que les données mesurent et ce qu’elles ne mesurent pas",
+        "Panorama du trafic : routes, modes et destinations",
+        "Capacités de l’État",
+        "Cadre juridique et blanchiment",
+        "Coopération internationale",
+        "Contexte politique",
+        "Effet ballon",
+        "Indicateurs comparables",
+        "Lacunes d’information",
+        "Conclusions et points à suivre"
+      ],
+      "ritmo": "Il est prévu une analyse de pays par mois, en commençant par le Guyana, puis le Suriname, la Guyane française et le nord du Brésil. Chaque analyse est révisée au moins une fois par an ou lorsqu’un indicateur change."
     }
   },
   "analisis": [
@@ -35,7 +99,11 @@
             {
               "t": "h",
               "p_es": "El observatorio registra en Guyana {casos} casos individuales con un total de {kg} kg de cocaína, {ops} operación conjunta y {rutas} rutas que tocan el país, cada uno con su fuente en su ficha. Dos casos concentran casi todo el peso: el semisumergible interceptado frente a la costa en marzo de 2024 (2.370 kg) y la cocaína enterrada junto a una pista ilegal en Matthews Ridge en agosto de 2024 (4.400 kg).",
-              "f": []
+              "f": [],
+              "p_en": "The observatory records {casos} individual incidents in Guyana totalling {kg} kg of cocaine, {ops} joint operation and {rutas} routes that touch the country, each with its source on its own page. Two incidents account for almost all of the weight: the semi-submersible intercepted off the coast in March 2024 (2,370 kg) and the cocaine buried next to an illegal airstrip at Matthews Ridge in August 2024 (4,400 kg).",
+              "p_pt": "O observatório registra na Guiana {casos} casos individuais, com um total de {kg} kg de cocaína, {ops} operação conjunta e {rutas} rotas que passam pelo país, cada um com sua fonte na respectiva página. Dois casos concentram quase todo o peso: o semissubmersível interceptado na costa em março de 2024 (2.370 kg) e a cocaína enterrada junto a uma pista ilegal em Matthews Ridge em agosto de 2024 (4.400 kg).",
+              "p_nl": "Het observatorium registreert in Guyana {casos} afzonderlijke zaken met in totaal {kg} kg cocaïne, {ops} gezamenlijke operatie en {rutas} routes die het land raken, elk met de bron op de eigen pagina. Twee zaken zijn goed voor bijna al het gewicht: de semi-onderzeeër die in maart 2024 voor de kust werd onderschept (2.370 kg) en de cocaïne die in augustus 2024 naast een illegale landingsbaan bij Matthews Ridge was begraven (4.400 kg).",
+              "p_fr": "L’observatoire recense au Guyana {casos} affaires individuelles pour un total de {kg} kg de cocaïne, {ops} opération conjointe et {rutas} routes qui touchent le pays, chacune avec sa source sur sa propre page. Deux affaires concentrent presque tout le poids : le semi-submersible intercepté au large des côtes en mars 2024 (2 370 kg) et la cocaïne enterrée près d’une piste illégale à Matthews Ridge en août 2024 (4 400 kg)."
             },
             {
               "t": "h",
@@ -44,16 +112,28 @@
                 1,
                 2,
                 3
-              ]
+              ],
+              "p_en": "According to tallies from the Customs Anti-Narcotics Unit (CANU) reported by the Guyanese press, 371.24 kg of narcotics were seized between January and March 2026 (113.01 kg of them cocaine), 519.49 kg by June and 673 kg by August. The June and August tallies do not separate cocaine from cannabis.",
+              "p_pt": "Segundo os balanços da Unidade Antinarcóticos da Alfândega (CANU) divulgados pela imprensa guianense, foram apreendidos 371,24 kg de narcóticos entre janeiro e março de 2026 (dos quais 113,01 kg de cocaína), 519,49 kg até junho e 673 kg até agosto. Os balanços de junho e agosto não separam a cocaína da maconha.",
+              "p_nl": "Volgens overzichten van de Antinarcotica-eenheid van de Douane (CANU), verspreid door de Guyaanse pers, werd tussen januari en maart 2026 371,24 kg verdovende middelen in beslag genomen (waarvan 113,01 kg cocaïne), 519,49 kg tot en met juni en 673 kg tot en met augustus. De overzichten van juni en augustus maken geen onderscheid tussen cocaïne en cannabis.",
+              "p_fr": "Selon les bilans de l’Unité antinarcotiques des douanes (CANU) diffusés par la presse guyanienne, 371,24 kg de stupéfiants ont été saisis entre janvier et mars 2026 (dont 113,01 kg de cocaïne), 519,49 kg jusqu’en juin et 673 kg jusqu’en août. Les bilans de juin et d’août ne distinguent pas la cocaïne du cannabis."
             },
             {
               "t": "a",
               "p_es": "Las incautaciones miden sobre todo la actividad de las autoridades, no el volumen que pasa. En Guyana un solo hallazgo puede multiplicar por diez el total de un año, y los cargamentos que salen del país suelen descubrirse al llegar a Europa o al Caribe, donde cuentan como incautaciones de otro país (véanse los casos de Bélgica y Colombia citados más abajo). Por eso las cifras de este análisis no deben leerse como una tendencia del tráfico, sino como indicios de qué rutas se usan.",
               "f": [
                 9
-              ]
+              ],
+              "p_en": "Seizures mainly measure what the authorities do, not how much passes through. In Guyana a single find can multiply a year's total tenfold, and shipments leaving the country are often discovered on arrival in Europe or the Caribbean, where they count as another country's seizures (see the Belgian and Colombian cases cited below). The figures in this analysis should therefore not be read as a trafficking trend, but as signs of which routes are in use.",
+              "p_pt": "As apreensões medem sobretudo a atividade das autoridades, não o volume que passa. Na Guiana uma única descoberta pode multiplicar por dez o total de um ano, e as cargas que saem do país costumam ser descobertas ao chegar à Europa ou ao Caribe, onde contam como apreensões de outro país (veja os casos da Bélgica e da Colômbia citados mais abaixo). Por isso os números desta análise não devem ser lidos como uma tendência do tráfico, mas como indícios das rotas utilizadas.",
+              "p_nl": "Inbeslagnames meten vooral wat de autoriteiten doen, niet hoeveel er doorheen gaat. In Guyana kan één vondst het jaartotaal vertienvoudigen, en ladingen die het land verlaten worden vaak pas bij aankomst in Europa of het Caribisch gebied ontdekt, waar ze als inbeslagnames van een ander land gelden (zie de Belgische en Colombiaanse zaken hieronder). De cijfers in deze analyse moeten dus niet worden gelezen als een trend in de handel, maar als aanwijzingen voor welke routes worden gebruikt.",
+              "p_fr": "Les saisies mesurent surtout l’activité des autorités, pas le volume qui transite. Au Guyana, une seule découverte peut multiplier par dix le total d’une année, et les cargaisons qui quittent le pays sont souvent découvertes à leur arrivée en Europe ou dans les Caraïbes, où elles comptent comme saisies d’un autre pays (voir les cas belge et colombien cités plus bas). Les chiffres de cette analyse ne doivent donc pas être lus comme une tendance du trafic, mais comme des indices des routes utilisées."
             }
-          ]
+          ],
+          "titulo_en": "What the data measure and what they do not",
+          "titulo_pt": "O que os dados medem e o que não medem",
+          "titulo_nl": "Wat de gegevens wel en niet meten",
+          "titulo_fr": "Ce que les données mesurent et ce qu’elles ne mesurent pas"
         },
         {
           "k": "panorama",
@@ -64,7 +144,11 @@
               "p_es": "Según la investigación de InSight Crime publicada en 2025, la principal vía de entrada es Venezuela, por el estado Delta Amacuro, los ríos y la costa, y en el interior, sobre todo en la Región 1 (Barima-Waini) y el Esequibo, aterrizan avionetas en pistas clandestinas en la selva. La misma investigación no encontró casos probados de colusión de funcionarios guyaneses en el Esequibo y señala la corrupción en Venezuela como el principal motor del tráfico en esa zona.",
               "f": [
                 4
-              ]
+              ],
+              "p_en": "According to the InSight Crime investigation published in 2025, the main entry route is from Venezuela, through Delta Amacuro state, the rivers and the coast; in the interior, especially in Region 1 (Barima-Waini) and the Essequibo, light aircraft land on clandestine airstrips in the forest. The same investigation found no proven cases of collusion by Guyanese officials in the Essequibo and points to corruption in Venezuela as the main driver of trafficking in that area.",
+              "p_pt": "Segundo a investigação do InSight Crime publicada em 2025, a principal via de entrada é a Venezuela, pelo estado de Delta Amacuro, pelos rios e pela costa; no interior, sobretudo na Região 1 (Barima-Waini) e no Essequibo, pequenos aviões pousam em pistas clandestinas na floresta. A mesma investigação não encontrou casos comprovados de conluio de funcionários guianenses no Essequibo e aponta a corrupção na Venezuela como o principal motor do tráfico nessa área.",
+              "p_nl": "Volgens het in 2025 gepubliceerde onderzoek van InSight Crime is Venezuela de belangrijkste toegangsroute, via de deelstaat Delta Amacuro, de rivieren en de kust; in het binnenland, vooral in Regio 1 (Barima-Waini) en de Essequibo, landen kleine vliegtuigen op clandestiene landingsbanen in het oerwoud. Hetzelfde onderzoek vond geen bewezen gevallen van samenspanning door Guyaanse functionarissen in de Essequibo en wijst corruptie in Venezuela aan als de belangrijkste drijfveer van de handel in dat gebied.",
+              "p_fr": "Selon l’enquête d’InSight Crime publiée en 2025, la principale voie d’entrée est le Venezuela, par l’État de Delta Amacuro, les fleuves et la côte ; dans l’intérieur, surtout dans la Région 1 (Barima-Waini) et l’Essequibo, de petits avions atterrissent sur des pistes clandestines en forêt. La même enquête n’a trouvé aucun cas avéré de collusion de fonctionnaires guyaniens dans l’Essequibo et désigne la corruption au Venezuela comme le principal moteur du trafic dans cette zone."
             },
             {
               "t": "h",
@@ -72,23 +156,39 @@
               "f": [
                 8,
                 9
-              ]
+              ],
+              "p_en": "By sea, according to InSight Crime, drugs are hidden in containers bound for Europe, sometimes using the \"blind hook\" method (loading them into other people's containers without the exporter's knowledge); in 2020 Belgian authorities found 11.5 tonnes of cocaine in a shipment of scrap metal sent from Guyana. According to CANU, as quoted by Kaieteur News in February 2026, Belgium and Colombia found cocaine in two containers that had left Guyana declared as rice and chemicals; CANU believes they were contaminated during transshipment.",
+              "p_pt": "Por mar, segundo o InSight Crime, a droga é escondida em contêineres com destino à Europa, às vezes pelo método do «gancho cego» (é colocada em contêineres alheios sem o conhecimento do exportador); em 2020 autoridades belgas encontraram 11,5 toneladas de cocaína em uma carga de sucata enviada da Guiana. Segundo a CANU, citada pelo Kaieteur News em fevereiro de 2026, a Bélgica e a Colômbia encontraram cocaína em dois contêineres que saíram da Guiana declarados como arroz e produtos químicos; a CANU acredita que foram contaminados durante o transbordo.",
+              "p_nl": "Over zee wordt de drugs volgens InSight Crime verstopt in containers met bestemming Europa, soms met de „rip-on/rip-off”-methode (in containers van anderen zonder medeweten van de exporteur); in 2020 vonden Belgische autoriteiten 11,5 ton cocaïne in een lading schroot uit Guyana. Volgens de CANU, geciteerd door Kaieteur News in februari 2026, vonden België en Colombia cocaïne in twee containers die Guyana hadden verlaten, aangegeven als rijst en chemicaliën; de CANU denkt dat ze tijdens de overslag zijn besmet.",
+              "p_fr": "Par mer, selon InSight Crime, la drogue est cachée dans des conteneurs à destination de l’Europe, parfois selon la méthode du « crochet aveugle » (introduite dans les conteneurs d’autrui à l’insu de l’exportateur) ; en 2020, les autorités belges ont trouvé 11,5 tonnes de cocaïne dans une cargaison de ferraille envoyée du Guyana. Selon la CANU, citée par Kaieteur News en février 2026, la Belgique et la Colombie ont trouvé de la cocaïne dans deux conteneurs partis du Guyana, déclarés comme du riz et des produits chimiques ; la CANU pense qu’ils ont été contaminés lors du transbordement."
             },
             {
               "t": "h",
               "p_es": "Por aire comercial, según Demerara Waves, en septiembre de 2025 la CANU interceptó unos 66,8 kg de cocaína en el aeropuerto Cheddi Jagan, a punto de cargarse en un vuelo hacia Ámsterdam, y detuvo a un empleado de una empresa de servicios en tierra. En la frontera con Brasil (Lethem–Bonfim) solo hay hallazgos menores documentados en los registros del observatorio.",
               "f": [
                 10
-              ]
+              ],
+              "p_en": "By commercial air, according to Demerara Waves, in September 2025 CANU intercepted about 66.8 kg of cocaine at Cheddi Jagan airport as it was about to be loaded onto a flight to Amsterdam, and arrested an employee of a ground-handling company. On the border with Brazil (Lethem–Bonfim), the observatory's records document only minor finds.",
+              "p_pt": "Por via aérea comercial, segundo o Demerara Waves, em setembro de 2025 a CANU interceptou cerca de 66,8 kg de cocaína no aeroporto Cheddi Jagan, prestes a ser embarcada em um voo para Amsterdã, e prendeu um funcionário de uma empresa de serviços em terra. Na fronteira com o Brasil (Lethem–Bonfim), os registros do observatório documentam apenas achados menores.",
+              "p_nl": "Via commerciële luchtvaart onderschepte de CANU volgens Demerara Waves in september 2025 ongeveer 66,8 kg cocaïne op de luchthaven Cheddi Jagan, die op het punt stond in een vlucht naar Amsterdam te worden geladen, en werd een medewerker van een grondafhandelingsbedrijf aangehouden. Aan de grens met Brazilië (Lethem–Bonfim) documenteren de registers van het observatorium alleen kleine vondsten.",
+              "p_fr": "Par avion commercial, selon Demerara Waves, en septembre 2025 la CANU a intercepté environ 66,8 kg de cocaïne à l’aéroport Cheddi Jagan, sur le point d’être chargés dans un vol vers Amsterdam, et a arrêté un employé d’une société d’assistance au sol. À la frontière avec le Brésil (Lethem–Bonfim), les registres de l’observatoire ne documentent que des découvertes mineures."
             },
             {
               "t": "h",
               "p_es": "El director de la CANU dijo a InSight Crime que, desde 2020, la cocaína que sale de Guyana se dirige más hacia África Occidental y Europa, mientras que antes iba sobre todo al Caribe, Canadá y EE.UU.",
               "f": [
                 8
-              ]
+              ],
+              "p_en": "The head of CANU told InSight Crime that since 2020 cocaine leaving Guyana has gone mostly to West Africa and Europe, whereas before it went mainly to the Caribbean, Canada and the United States.",
+              "p_pt": "O diretor da CANU disse ao InSight Crime que, desde 2020, a cocaína que sai da Guiana segue sobretudo para a África Ocidental e a Europa, enquanto antes ia principalmente para o Caribe, o Canadá e os EUA.",
+              "p_nl": "Het hoofd van de CANU vertelde InSight Crime dat cocaïne die Guyana verlaat sinds 2020 vooral naar West-Afrika en Europa gaat, terwijl ze daarvoor vooral naar het Caribisch gebied, Canada en de VS ging.",
+              "p_fr": "Le directeur de la CANU a déclaré à InSight Crime que, depuis 2020, la cocaïne qui quitte le Guyana part surtout vers l’Afrique de l’Ouest et l’Europe, alors qu’auparavant elle allait principalement vers les Caraïbes, le Canada et les États-Unis."
             }
-          ]
+          ],
+          "titulo_en": "Trafficking overview: routes, modes and destinations",
+          "titulo_pt": "Panorama do tráfico: rotas, vias e destinos",
+          "titulo_nl": "Overzicht van de handel: routes, vervoerswijzen en bestemmingen",
+          "titulo_fr": "Panorama du trafic : routes, modes et destinations"
         },
         {
           "k": "sanciones",
@@ -99,7 +199,11 @@
               "p_es": "El 5 de junio de 2025 la Oficina de Control de Activos Extranjeros (OFAC) del Departamento del Tesoro de EE.UU. sancionó a seis personas, cuatro guyanesas y dos colombianas, con base en la Orden Ejecutiva 14059, que permite sancionar a quienes participan en el tráfico internacional de drogas. Según el comunicado del Tesoro, la red movía cargamentos de toneladas de cocaína desde Colombia y Venezuela en avionetas hacia pistas ilegales de Guyana, y por mar en lanchas y semisumergibles, con destino a África, el Caribe, Europa y EE.UU.",
               "f": [
                 5
-              ]
+              ],
+              "p_en": "On 5 June 2025 the US Treasury Department's Office of Foreign Assets Control (OFAC) sanctioned six people, four Guyanese and two Colombian nationals, under Executive Order 14059, which allows sanctions on those involved in international drug trafficking. According to the Treasury's press release, the network moved multi-tonne loads of cocaine from Colombia and Venezuela by light aircraft to illegal airstrips in Guyana, and by sea in boats and semi-submersibles, bound for Africa, the Caribbean, Europe and the United States.",
+              "p_pt": "Em 5 de junho de 2025 o Escritório de Controle de Ativos Estrangeiros (OFAC) do Departamento do Tesouro dos EUA sancionou seis pessoas, quatro guianenses e duas colombianas, com base na Ordem Executiva 14059, que permite sancionar quem participa do tráfico internacional de drogas. Segundo o comunicado do Tesouro, a rede transportava cargas de toneladas de cocaína da Colômbia e da Venezuela em pequenos aviões até pistas ilegais da Guiana, e por mar em lanchas e semissubmersíveis, com destino à África, ao Caribe, à Europa e aos EUA.",
+              "p_nl": "Op 5 juni 2025 sanctioneerde het Office of Foreign Assets Control (OFAC) van het Amerikaanse ministerie van Financiën zes personen, vier Guyanezen en twee Colombianen, op grond van Executive Order 14059, die sancties mogelijk maakt tegen wie betrokken is bij internationale drugshandel. Volgens het persbericht van het ministerie vervoerde het netwerk ladingen van tonnen cocaïne uit Colombia en Venezuela met kleine vliegtuigen naar illegale landingsbanen in Guyana, en over zee met speedboten en semi-onderzeeërs, met bestemming Afrika, het Caribisch gebied, Europa en de VS.",
+              "p_fr": "Le 5 juin 2025, l’Office of Foreign Assets Control (OFAC) du département du Trésor des États-Unis a sanctionné six personnes, quatre Guyaniens et deux Colombiens, en vertu du décret présidentiel 14059, qui permet de sanctionner les personnes impliquées dans le trafic international de drogue. Selon le communiqué du Trésor, le réseau transportait des cargaisons de plusieurs tonnes de cocaïne depuis la Colombie et le Venezuela par petits avions vers des pistes illégales du Guyana, et par mer en vedettes et semi-submersibles, à destination de l’Afrique, des Caraïbes, de l’Europe et des États-Unis."
             },
             {
               "t": "h",
@@ -107,7 +211,11 @@
               "f": [
                 5,
                 6
-              ]
+              ],
+              "p_en": "According to the Treasury, the two Colombians managed clandestine airstrips used to fly cocaine from Colombia to Guyana. The four Guyanese include a senior superintendent of police and former commander of Region 1 (Barima-Waini), whom the Treasury accuses of ensuring the safe passage of drugs through that region. The Treasury also described underground bunkers at remote airstrips in Barima-Waini.",
+              "p_pt": "Segundo o Tesouro, os dois colombianos administravam pistas clandestinas usadas para levar cocaína em aeronaves da Colômbia para a Guiana. Entre os quatro guianenses está um superintendente sênior da Polícia, ex-comandante da Região 1 (Barima-Waini), a quem o Tesouro acusa de garantir a passagem segura da droga por essa região. O Tesouro também descreveu bunkers subterrâneos em pistas remotas de Barima-Waini.",
+              "p_nl": "Volgens het ministerie beheerden de twee Colombianen clandestiene landingsbanen die werden gebruikt om cocaïne per vliegtuig van Colombia naar Guyana te brengen. Onder de vier Guyanezen is een hoofdinspecteur van politie, oud-commandant van Regio 1 (Barima-Waini), die het ministerie ervan beschuldigt de veilige doorgang van drugs door die regio te hebben gegarandeerd. Het ministerie beschreef ook ondergrondse bunkers bij afgelegen landingsbanen in Barima-Waini.",
+              "p_fr": "Selon le Trésor, les deux Colombiens géraient des pistes clandestines utilisées pour acheminer de la cocaïne par avion de la Colombie vers le Guyana. Parmi les quatre Guyaniens figure un surintendant principal de la police, ancien commandant de la Région 1 (Barima-Waini), que le Trésor accuse d’avoir garanti le passage sûr de la drogue dans cette région. Le Trésor a également décrit des bunkers souterrains sur des pistes isolées de Barima-Waini."
             },
             {
               "t": "h",
@@ -115,16 +223,28 @@
               "f": [
                 5,
                 7
-              ]
+              ],
+              "p_en": "The effect of the sanction is that all property and interests in property of those sanctioned that are in the United States or held by US persons are blocked, and US persons are prohibited from dealing with them. According to Kaieteur News, in late June 2025 the State Department also announced a visa restriction policy for family members and close associates of people sanctioned for drug trafficking.",
+              "p_pt": "O efeito da sanção é o bloqueio de todos os bens e interesses dos sancionados que estejam nos EUA ou em poder de pessoas norte-americanas, e a proibição de que pessoas norte-americanas façam transações com eles. Segundo o Kaieteur News, no fim de junho de 2025 o Departamento de Estado anunciou também uma política de restrição de vistos para familiares e sócios próximos de pessoas sancionadas por narcotráfico.",
+              "p_nl": "Het gevolg van de sanctie is dat alle bezittingen en belangen van de gesanctioneerden in de VS of in handen van Amerikaanse personen worden bevroren, en dat Amerikaanse personen geen transacties met hen mogen doen. Volgens Kaieteur News kondigde het Amerikaanse ministerie van Buitenlandse Zaken eind juni 2025 bovendien een beleid van visumbeperkingen aan voor familieleden en naaste partners van personen die wegens drugshandel zijn gesanctioneerd.",
+              "p_fr": "La sanction entraîne le gel de tous les biens et intérêts des personnes sanctionnées situés aux États-Unis ou détenus par des personnes américaines, et l’interdiction pour les personnes américaines d’effectuer des transactions avec elles. Selon Kaieteur News, fin juin 2025, le département d’État a en outre annoncé une politique de restriction de visas pour les proches et associés de personnes sanctionnées pour trafic de drogue."
             },
             {
               "t": "a",
               "p_es": "Las sanciones no son una condena judicial: son una medida administrativa de EE.UU. basada en su propia información. Este análisis no publica los nombres de las personas sancionadas, que figuran en el comunicado oficial del Tesoro. Su relevancia para el análisis es que un organismo oficial de EE.UU. describe con detalle una red aérea que operaba en Guyana y la implicación de un mando policial.",
               "f": [
                 5
-              ]
+              ],
+              "p_en": "Sanctions are not a court conviction: they are a US administrative measure based on its own information. This analysis does not publish the names of those sanctioned, which appear in the Treasury's official press release. Their relevance here is that a US government body describes in detail an air network operating in Guyana and the involvement of a senior police officer.",
+              "p_pt": "As sanções não são uma condenação judicial: são uma medida administrativa dos EUA baseada em suas próprias informações. Esta análise não publica os nomes das pessoas sancionadas, que constam do comunicado oficial do Tesouro. Sua relevância aqui é que um órgão oficial dos EUA descreve em detalhe uma rede aérea que operava na Guiana e o envolvimento de um comandante policial.",
+              "p_nl": "Sancties zijn geen rechterlijke veroordeling: het is een Amerikaanse bestuurlijke maatregel op basis van eigen informatie. Deze analyse publiceert de namen van de gesanctioneerden niet; die staan in het officiële persbericht van het ministerie. Hun belang hier is dat een officiële Amerikaanse instantie in detail een luchtnetwerk beschrijft dat in Guyana actief was, en de betrokkenheid van een politiecommandant.",
+              "p_fr": "Les sanctions ne sont pas une condamnation judiciaire : il s’agit d’une mesure administrative américaine fondée sur ses propres informations. Cette analyse ne publie pas les noms des personnes sanctionnées, qui figurent dans le communiqué officiel du Trésor. Leur intérêt ici est qu’un organisme officiel américain décrit en détail un réseau aérien opérant au Guyana et l’implication d’un haut gradé de la police."
             }
-          ]
+          ],
+          "titulo_en": "The US sanctions of June 2025",
+          "titulo_pt": "As sanções dos EUA de junho de 2025",
+          "titulo_nl": "De Amerikaanse sancties van juni 2025",
+          "titulo_fr": "Les sanctions américaines de juin 2025"
         },
         {
           "k": "capacidades",
@@ -136,7 +256,11 @@
               "f": [
                 11,
                 12
-              ]
+              ],
+              "p_en": "According to CANU, counter-narcotics work is shared between CANU itself (set up in 1995 and given the same powers as the police in 1999), the police, the Guyana Defence Force (GDF) and its Coast Guard, the Revenue Authority and the Financial Intelligence Unit. According to Guyana Times, the National Drug Strategy 2022-2026 guides work on interdiction, prevention, treatment and money laundering; it expires this year and the observatory found no published successor plan.",
+              "p_pt": "Segundo a CANU, o combate às drogas é dividido entre a própria CANU (criada em 1995, com os mesmos poderes da Polícia desde 1999), a Polícia, a Força de Defesa (GDF) e sua Guarda Costeira, a Autoridade Tributária e a Unidade de Inteligência Financeira. Segundo o Guyana Times, a Estratégia Nacional de Drogas 2022-2026 orienta o trabalho em interdição, prevenção, tratamento e lavagem de dinheiro; sua vigência termina neste ano e o observatório não encontrou um plano sucessor publicado.",
+              "p_nl": "Volgens de CANU is de drugsbestrijding verdeeld over de CANU zelf (opgericht in 1995, sinds 1999 met dezelfde bevoegdheden als de politie), de politie, de Guyana Defence Force (GDF) en haar kustwacht, de belastingdienst en de financiële inlichtingeneenheid. Volgens Guyana Times stuurt de Nationale Drugsstrategie 2022-2026 het werk op het gebied van onderschepping, preventie, behandeling en witwassen; zij loopt dit jaar af en het observatorium vond geen gepubliceerd vervolgplan.",
+              "p_fr": "Selon la CANU, la lutte antidrogue est répartie entre la CANU elle-même (créée en 1995, dotée des mêmes pouvoirs que la police depuis 1999), la police, la Force de défense du Guyana (GDF) et sa garde côtière, l’administration fiscale et la cellule de renseignement financier. Selon Guyana Times, la Stratégie nationale antidrogue 2022-2026 oriente le travail en matière d’interdiction, de prévention, de traitement et de blanchiment ; elle expire cette année et l’observatoire n’a trouvé aucun plan de suite publié."
             },
             {
               "t": "h",
@@ -145,14 +269,22 @@
                 4,
                 13,
                 14
-              ]
+              ],
+              "p_en": "According to InSight Crime, the GDF has few personnel to cover some 160,000 km² of the Essequibo. In April 2024 the Coast Guard commissioned a 115-foot Metal Shark offshore patrol vessel. According to Demerara Waves, in October 2025 France offered air and maritime radar systems and President Irfaan Ali said Guyana was ready to acquire them; the observatory found no confirmation of delivery.",
+              "p_pt": "Segundo o InSight Crime, a GDF tem pouco pessoal para cobrir cerca de 160.000 km² do Essequibo. Em abril de 2024 a Guarda Costeira incorporou um navio-patrulha oceânico Metal Shark de 115 pés. Segundo o Demerara Waves, em outubro de 2025 a França ofereceu sistemas de radar aéreo e marítimo e o presidente Irfaan Ali disse que a Guiana estava disposta a adquiri-los; o observatório não encontrou confirmação da entrega.",
+              "p_nl": "Volgens InSight Crime heeft de GDF weinig personeel om zo’n 160.000 km² van de Essequibo te bestrijken. In april 2024 nam de kustwacht een 115 voet lang Metal Shark-patrouilleschip in gebruik. Volgens Demerara Waves bood Frankrijk in oktober 2025 lucht- en zeeradarsystemen aan en zei president Irfaan Ali dat Guyana bereid was ze aan te schaffen; het observatorium vond geen bevestiging van de levering.",
+              "p_fr": "Selon InSight Crime, la GDF dispose de peu de personnel pour couvrir quelque 160 000 km² de l’Essequibo. En avril 2024, la garde côtière a mis en service un patrouilleur hauturier Metal Shark de 115 pieds. Selon Demerara Waves, en octobre 2025 la France a proposé des systèmes radar aériens et maritimes et le président Irfaan Ali a déclaré que le Guyana était prêt à les acquérir ; l’observatoire n’a trouvé aucune confirmation de leur livraison."
             },
             {
               "t": "h",
               "p_es": "Según Demerara Waves, el Informe sobre la Estrategia Internacional de Control de Narcóticos (INCSR) de 2025 del Departamento de Estado de EE.UU. afirma que la lucha de Guyana contra el narcotráfico y el lavado de dinero, «profundamente arraigados», se ve obstaculizada por la corrupción que involucra a policías, soldados y funcionarios de aduanas. Según el mismo medio, el informe describe a la Policía, mal pagada y con pocos recursos, como el eslabón débil contra el lavado de dinero, y señala que la mayoría de los investigadores de la Unidad contra el Crimen Organizado Especial (SOCU) son antiguos patrulleros con poca formación en delitos financieros.",
               "f": [
                 15
-              ]
+              ],
+              "p_en": "According to Demerara Waves, the US State Department's 2025 International Narcotics Control Strategy Report (INCSR) states that Guyana's fight against \"deeply entrenched\" drug trafficking and money laundering is hampered by corruption involving police, soldiers and customs officers. According to the same outlet, the report describes the underpaid and under-resourced police as the weak link against money laundering, and notes that most investigators of the Special Organised Crime Unit (SOCU) are former patrol officers with little training in financial crime.",
+              "p_pt": "Segundo o Demerara Waves, o Relatório sobre a Estratégia Internacional de Controle de Narcóticos (INCSR) de 2025 do Departamento de Estado dos EUA afirma que a luta da Guiana contra o narcotráfico e a lavagem de dinheiro, «profundamente enraizados», é prejudicada pela corrupção envolvendo policiais, soldados e funcionários da alfândega. Segundo o mesmo veículo, o relatório descreve a Polícia, mal paga e com poucos recursos, como o elo fraco contra a lavagem de dinheiro, e observa que a maioria dos investigadores da Unidade Especial contra o Crime Organizado (SOCU) são ex-patrulheiros com pouca formação em crimes financeiros.",
+              "p_nl": "Volgens Demerara Waves stelt het International Narcotics Control Strategy Report (INCSR) 2025 van het Amerikaanse ministerie van Buitenlandse Zaken dat de strijd van Guyana tegen „diepgewortelde” drugshandel en witwassen wordt belemmerd door corruptie waarbij politieagenten, militairen en douanebeambten betrokken zijn. Volgens hetzelfde medium beschrijft het rapport de onderbetaalde politie met weinig middelen als de zwakke schakel tegen witwassen, en merkt het op dat de meeste rechercheurs van de Special Organised Crime Unit (SOCU) voormalige surveillanceagenten zijn met weinig opleiding in financiële criminaliteit.",
+              "p_fr": "Selon Demerara Waves, le rapport 2025 sur la stratégie internationale de contrôle des stupéfiants (INCSR) du département d’État américain affirme que la lutte du Guyana contre le trafic de drogue et le blanchiment, « profondément enracinés », est entravée par une corruption impliquant des policiers, des militaires et des douaniers. Selon le même média, le rapport décrit la police, mal payée et sous-équipée, comme le maillon faible contre le blanchiment, et note que la plupart des enquêteurs de l’Unité spéciale contre le crime organisé (SOCU) sont d’anciens agents de patrouille peu formés à la criminalité financière."
             },
             {
               "t": "h",
@@ -160,7 +292,11 @@
               "f": [
                 16,
                 17
-              ]
+              ],
+              "p_en": "According to Kaieteur News, the same report considers the main enforcement agencies weak and attributes the compromising of some officers to low salaries. According to News Room Guyana, the report also acknowledges Guyana's cooperation with the United States and the record seizures of 2024.",
+              "p_pt": "Segundo o Kaieteur News, o mesmo relatório considera fracas as principais agências de repressão e atribui aos baixos salários o comprometimento de alguns agentes. Segundo o News Room Guyana, o relatório também reconhece a cooperação da Guiana com os EUA e as apreensões históricas de 2024.",
+              "p_nl": "Volgens Kaieteur News acht hetzelfde rapport de belangrijkste handhavingsdiensten zwak en schrijft het toe aan de lage salarissen dat sommige agenten gecompromitteerd zijn. Volgens News Room Guyana erkent het rapport ook de samenwerking van Guyana met de VS en de recordinbeslagnames van 2024.",
+              "p_fr": "Selon Kaieteur News, le même rapport juge faibles les principales agences de répression et attribue aux bas salaires le fait que certains agents soient compromis. Selon News Room Guyana, le rapport reconnaît aussi la coopération du Guyana avec les États-Unis et les saisies record de 2024."
             },
             {
               "t": "h",
@@ -169,14 +305,22 @@
                 18,
                 19,
                 20
-              ]
+              ],
+              "p_en": "The Government of Guyana replied that an IMF mission reached very different conclusions on money laundering. According to Demerara Waves, Attorney General Anil Nandlall said that many of the report's claims about financial crimes by officials were not backed by evidence and contradicted CFATF assessments. According to Guyana Times, Vice-President Bharrat Jagdeo considered the report broadly a fair reflection of counter-narcotics efforts, but said parts were based on 2019 assessments.",
+              "p_pt": "O Governo da Guiana respondeu que uma missão do FMI chegou a conclusões muito diferentes sobre a lavagem de dinheiro. Segundo o Demerara Waves, o procurador-geral Anil Nandlall disse que muitas afirmações do relatório sobre crimes financeiros de funcionários não tinham respaldo em provas e contradiziam as avaliações do GAFIC. Segundo o Guyana Times, o vice-presidente Bharrat Jagdeo considerou o relatório, em geral, um reflexo fiel dos esforços antidrogas, mas disse que partes se baseiam em avaliações de 2019.",
+              "p_nl": "De regering van Guyana antwoordde dat een missie van het IMF tot heel andere conclusies over witwassen kwam. Volgens Demerara Waves zei procureur-generaal Anil Nandlall dat veel beweringen in het rapport over financiële misdrijven van functionarissen niet met bewijs waren onderbouwd en in strijd waren met de evaluaties van de CFATF. Volgens Guyana Times vond vicepresident Bharrat Jagdeo het rapport in het algemeen een getrouwe weergave van de inspanningen tegen drugs, maar zei hij dat delen op evaluaties uit 2019 berusten.",
+              "p_fr": "Le gouvernement du Guyana a répondu qu’une mission du FMI était parvenue à des conclusions très différentes sur le blanchiment. Selon Demerara Waves, le procureur général Anil Nandlall a déclaré que de nombreuses affirmations du rapport sur des délits financiers de fonctionnaires n’étaient pas étayées par des preuves et contredisaient les évaluations du GAFIC. Selon Guyana Times, le vice-président Bharrat Jagdeo a jugé le rapport globalement fidèle aux efforts antidrogue, mais a dit que certaines parties reposaient sur des évaluations de 2019."
             },
             {
               "t": "h",
               "p_es": "Según Kaieteur News, en septiembre de 2025 la Policía advirtió al público que no sobornara a los agentes y el Gobierno ordenó que los agentes en los puertos de entrada usen cámaras corporales.",
               "f": [
                 21
-              ]
+              ],
+              "p_en": "According to Kaieteur News, in September 2025 the police warned the public not to bribe officers and the government ordered officers at ports of entry to wear body cameras.",
+              "p_pt": "Segundo o Kaieteur News, em setembro de 2025 a Polícia advertiu o público para não subornar os agentes e o Governo determinou que os agentes nos postos de entrada usem câmeras corporais.",
+              "p_nl": "Volgens Kaieteur News waarschuwde de politie in september 2025 het publiek om agenten niet om te kopen en besloot de regering dat agenten bij grensposten bodycams moeten dragen.",
+              "p_fr": "Selon Kaieteur News, en septembre 2025 la police a mis en garde le public contre la corruption des agents et le gouvernement a ordonné que les agents aux points d’entrée portent des caméras corporelles."
             },
             {
               "t": "a",
@@ -186,9 +330,17 @@
                 15,
                 18,
                 21
-              ]
+              ],
+              "p_en": "The constraints pointed out by outside sources (corruption, low pay, few air and radar assets, a long forest border) and the government's response are not entirely incompatible: the US report itself acknowledges progress, and the government has taken steps against bribery. What is missing to judge which weighs more is verifiable public data, such as corruption convictions or SOCU results. The large 2024 seizure was made with DEA support, which suggests that detection capacity depends heavily on information from foreign partners.",
+              "p_pt": "As limitações apontadas pelas fontes externas (corrupção, salários baixos, poucos meios aéreos e de radar, uma fronteira de floresta extensa) e a resposta do Governo não são de todo incompatíveis: o próprio relatório dos EUA reconhece avanços, e o Governo tomou medidas contra o suborno. O que falta para avaliar qual pesa mais são dados públicos verificáveis, como condenações por corrupção ou resultados da SOCU. A grande apreensão de 2024 foi feita com apoio da DEA, o que sugere que a capacidade de detecção depende muito de informações de parceiros estrangeiros.",
+              "p_nl": "De beperkingen die externe bronnen noemen (corruptie, lage lonen, weinig lucht- en radarmiddelen, een lange oerwoudgrens) en het antwoord van de regering zijn niet geheel onverenigbaar: het Amerikaanse rapport zelf erkent vooruitgang, en de regering heeft maatregelen tegen omkoping genomen. Om te beoordelen wat zwaarder weegt, ontbreken controleerbare openbare gegevens, zoals veroordelingen wegens corruptie of resultaten van de SOCU. De grote vangst van 2024 werd gedaan met steun van de DEA, wat erop wijst dat het detectievermogen sterk afhangt van informatie van buitenlandse partners.",
+              "p_fr": "Les limites signalées par les sources extérieures (corruption, bas salaires, peu de moyens aériens et radar, une longue frontière forestière) et la réponse du gouvernement ne sont pas entièrement incompatibles : le rapport américain lui-même reconnaît des progrès, et le gouvernement a pris des mesures contre la corruption des agents. Ce qui manque pour juger ce qui pèse le plus, ce sont des données publiques vérifiables, comme des condamnations pour corruption ou les résultats de la SOCU. La grande saisie de 2024 a été réalisée avec l’appui de la DEA, ce qui suggère que la capacité de détection dépend fortement des informations des partenaires étrangers."
             }
-          ]
+          ],
+          "titulo_en": "State capacity and reported constraints",
+          "titulo_pt": "Capacidades do Estado e limitações apontadas",
+          "titulo_nl": "Capaciteit van de staat en genoemde beperkingen",
+          "titulo_fr": "Capacités de l’État et limites signalées"
         },
         {
           "k": "marco",
@@ -199,16 +351,28 @@
               "p_es": "La ley principal es la de Control de Estupefacientes y Sustancias Psicotrópicas de 1988 (capítulo 10:10 de las Leyes de Guyana), reformada por última vez en 2021. Según el registro de tratados de la ONU (página Acuerdos de este sitio), Guyana ratificó la Convención de Viena de 1988 en 1993 y la Convención de Palermo en 2004.",
               "f": [
                 22
-              ]
+              ],
+              "p_en": "The main law is the Narcotic Drugs and Psychotropic Substances (Control) Act of 1988 (Chapter 10:10 of the Laws of Guyana), last amended in 2021. According to the UN treaty register (Agreements page of this site), Guyana ratified the 1988 Vienna Convention in 1993 and the Palermo Convention in 2004.",
+              "p_pt": "A lei principal é a de Controle de Entorpecentes e Substâncias Psicotrópicas de 1988 (capítulo 10:10 das Leis da Guiana), reformada pela última vez em 2021. Segundo o registro de tratados da ONU (página Acordos deste site), a Guiana ratificou a Convenção de Viena de 1988 em 1993 e a Convenção de Palermo em 2004.",
+              "p_nl": "De belangrijkste wet is de Narcotic Drugs and Psychotropic Substances (Control) Act van 1988 (hoofdstuk 10:10 van de wetten van Guyana), voor het laatst gewijzigd in 2021. Volgens het verdragenregister van de VN (pagina Verdragen van deze site) ratificeerde Guyana het Verdrag van Wenen van 1988 in 1993 en het Verdrag van Palermo in 2004.",
+              "p_fr": "La loi principale est la loi de 1988 sur le contrôle des stupéfiants et des substances psychotropes (chapitre 10:10 des lois du Guyana), modifiée pour la dernière fois en 2021. Selon le registre des traités de l’ONU (page Accords de ce site), le Guyana a ratifié la Convention de Vienne de 1988 en 1993 et la Convention de Palerme en 2004."
             },
             {
               "t": "h",
               "p_es": "El Grupo de Acción Financiera del Caribe (GAFIC) adoptó en junio de 2024 la evaluación mutua de cuarta ronda de Guyana, publicada también por el GAFI. Según la cobertura de prensa de su adopción, reconoce avances en el cumplimiento técnico desde 2010 y recomienda acciones prioritarias; Guyana debía informar sus avances en noviembre de 2025. El observatorio no ha revisado todavía las calificaciones detalladas del informe.",
               "f": [
                 23
-              ]
+              ],
+              "p_en": "The Caribbean Financial Action Task Force (CFATF) adopted Guyana's fourth-round mutual evaluation in June 2024, also published by the FATF. According to press coverage of its adoption, it recognises progress in technical compliance since 2010 and recommends priority actions; Guyana was due to report on its progress in November 2025. The observatory has not yet reviewed the report's detailed ratings.",
+              "p_pt": "O Grupo de Ação Financeira do Caribe (GAFIC) adotou em junho de 2024 a avaliação mútua de quarta rodada da Guiana, publicada também pelo GAFI. Segundo a cobertura da imprensa sobre sua adoção, ela reconhece avanços no cumprimento técnico desde 2010 e recomenda ações prioritárias; a Guiana deveria informar seus avanços em novembro de 2025. O observatório ainda não revisou as classificações detalhadas do relatório.",
+              "p_nl": "De Caribbean Financial Action Task Force (CFATF) nam in juni 2024 de wederzijdse evaluatie van de vierde ronde van Guyana aan, die ook door de FATF is gepubliceerd. Volgens persberichten over de aanname erkent zij vooruitgang in de technische naleving sinds 2010 en beveelt zij prioritaire maatregelen aan; Guyana moest in november 2025 over de voortgang rapporteren. Het observatorium heeft de gedetailleerde beoordelingen van het rapport nog niet bekeken.",
+              "p_fr": "Le Groupe d’action financière des Caraïbes (GAFIC) a adopté en juin 2024 l’évaluation mutuelle du quatrième cycle du Guyana, publiée aussi par le GAFI. Selon la couverture de presse de son adoption, elle reconnaît des progrès dans la conformité technique depuis 2010 et recommande des actions prioritaires ; le Guyana devait rendre compte de ses progrès en novembre 2025. L’observatoire n’a pas encore examiné les notations détaillées du rapport."
             }
-          ]
+          ],
+          "titulo_en": "Legal framework and money laundering",
+          "titulo_pt": "Marco legal e lavagem de dinheiro",
+          "titulo_nl": "Wettelijk kader en witwassen",
+          "titulo_fr": "Cadre juridique et blanchiment"
         },
         {
           "k": "cooperacion",
@@ -221,7 +385,11 @@
                 24,
                 28,
                 25
-              ]
+              ],
+              "p_en": "According to the State Department, the US agreement to suppress illicit traffic by sea and air (shiprider), signed in 2001, entered into force in 2020. According to the US Embassy, in March 2024 support from the Bureau of International Narcotics and Law Enforcement Affairs (INL) was expanded, together with a DEA programme and FBI support at ports of entry. According to Caribbean National Weekly, both governments later signed a statement of intent to expand military cooperation, and President Ali said the shiprider agreement allows US forces to pursue, intercept and board drug-trafficking vessels in Guyanese waters.",
+              "p_pt": "Segundo o Departamento de Estado, o acordo com os EUA para suprimir o tráfico por mar e ar (shiprider), assinado em 2001, entrou em vigor em 2020. Segundo a embaixada dos EUA, em março de 2024 foi ampliado o apoio do Escritório de Assuntos Internacionais de Narcóticos (INL), com um programa da DEA e apoio do FBI nos postos de entrada. Segundo o Caribbean National Weekly, os dois governos assinaram depois uma declaração de intenção para ampliar a cooperação militar, e o presidente Ali disse que o acordo shiprider permite às forças dos EUA perseguir, interceptar e abordar embarcações com droga em águas guianenses.",
+              "p_nl": "Volgens het Amerikaanse ministerie van Buitenlandse Zaken trad de overeenkomst met de VS ter bestrijding van smokkel over zee en door de lucht (shiprider), ondertekend in 2001, in 2020 in werking. Volgens de Amerikaanse ambassade werd in maart 2024 de steun van het Bureau of International Narcotics and Law Enforcement Affairs (INL) uitgebreid, met een DEA-programma en steun van de FBI bij grensposten. Volgens Caribbean National Weekly ondertekenden beide regeringen later een intentieverklaring om de militaire samenwerking uit te breiden, en zei president Ali dat de shiprider-overeenkomst Amerikaanse strijdkrachten toestaat drugsschepen in Guyaanse wateren te achtervolgen, te onderscheppen en te enteren.",
+              "p_fr": "Selon le département d’État, l’accord avec les États-Unis visant à réprimer le trafic illicite par mer et par air (shiprider), signé en 2001, est entré en vigueur en 2020. Selon l’ambassade des États-Unis, en mars 2024 le soutien du Bureau des affaires internationales de stupéfiants et d’application de la loi (INL) a été élargi, avec un programme de la DEA et un appui du FBI aux points d’entrée. Selon Caribbean National Weekly, les deux gouvernements ont ensuite signé une déclaration d’intention pour élargir la coopération militaire, et le président Ali a déclaré que l’accord shiprider permet aux forces américaines de poursuivre, d’intercepter et d’arraisonner des navires transportant de la drogue dans les eaux guyaniennes."
             },
             {
               "t": "a",
@@ -230,9 +398,17 @@
                 24,
                 25,
                 28
-              ]
+              ],
+              "p_en": "On the basis of the facts above, cooperation with the United States is currently the main multiplier of Guyana's capacity. The flip side is dependence on outside priorities: what is detected and published also reflects where partners focus their attention.",
+              "p_pt": "Com base nos fatos acima, a cooperação com os EUA é hoje o principal multiplicador da capacidade guianense. A contrapartida é uma dependência de prioridades externas: o que se detecta e se publica reflete também onde os parceiros concentram a atenção.",
+              "p_nl": "Op basis van bovenstaande feiten is de samenwerking met de VS momenteel de belangrijkste versterker van de Guyaanse capaciteit. De keerzijde is afhankelijkheid van buitenlandse prioriteiten: wat wordt ontdekt en gepubliceerd, weerspiegelt ook waar partners hun aandacht op richten.",
+              "p_fr": "Sur la base des faits ci-dessus, la coopération avec les États-Unis est aujourd’hui le principal multiplicateur des capacités guyaniennes. La contrepartie est une dépendance envers des priorités extérieures : ce qui est détecté et publié reflète aussi l’endroit où les partenaires portent leur attention."
             }
-          ]
+          ],
+          "titulo_en": "International cooperation",
+          "titulo_pt": "Cooperação internacional",
+          "titulo_nl": "Internationale samenwerking",
+          "titulo_fr": "Coopération internationale"
         },
         {
           "k": "politica",
@@ -243,7 +419,11 @@
               "p_es": "Venezuela reclama el Esequibo, alrededor de dos tercios del territorio guyanés. Según JURIST, la Corte Internacional de Justicia celebró en mayo de 2026 las audiencias de fondo sobre la validez del laudo arbitral de 1899; Venezuela participó, aunque rechaza la competencia de la Corte. A la fecha de este análisis el observatorio no encontró una sentencia publicada.",
               "f": [
                 26
-              ]
+              ],
+              "p_en": "Venezuela claims the Essequibo, about two thirds of Guyana's territory. According to JURIST, the International Court of Justice held hearings on the merits in May 2026 on the validity of the 1899 arbitral award; Venezuela took part, although it rejects the Court's jurisdiction. As of this analysis, the observatory found no published judgment.",
+              "p_pt": "A Venezuela reivindica o Essequibo, cerca de dois terços do território guianense. Segundo o JURIST, a Corte Internacional de Justiça realizou em maio de 2026 as audiências de mérito sobre a validade do laudo arbitral de 1899; a Venezuela participou, embora rejeite a competência da Corte. Até a data desta análise o observatório não encontrou uma sentença publicada.",
+              "p_nl": "Venezuela maakt aanspraak op de Essequibo, ongeveer twee derde van het Guyaanse grondgebied. Volgens JURIST hield het Internationaal Gerechtshof in mei 2026 de inhoudelijke zittingen over de geldigheid van de arbitrale uitspraak van 1899; Venezuela nam deel, hoewel het de bevoegdheid van het Hof verwerpt. Op de datum van deze analyse vond het observatorium geen gepubliceerd vonnis.",
+              "p_fr": "Le Venezuela revendique l’Essequibo, environ les deux tiers du territoire guyanien. Selon JURIST, la Cour internationale de justice a tenu en mai 2026 les audiences sur le fond concernant la validité de la sentence arbitrale de 1899 ; le Venezuela y a participé, bien qu’il rejette la compétence de la Cour. À la date de cette analyse, l’observatoire n’a trouvé aucun arrêt publié."
             },
             {
               "t": "a",
@@ -251,9 +431,17 @@
               "f": [
                 4,
                 5
-              ]
+              ],
+              "p_en": "The dispute matters for drug trafficking because the claimed area is also where the clandestine airstrips described by InSight Crime and the US Treasury are located, and because it complicates cooperation between the two countries along the border. The observatory takes no position on the merits of the dispute.",
+              "p_pt": "A disputa importa para o narcotráfico porque a área reivindicada é também a das pistas clandestinas descritas pelo InSight Crime e pelo Tesouro dos EUA, e porque complica a cooperação entre os dois países na fronteira. O observatório não toma posição sobre o mérito da disputa.",
+              "p_nl": "Het geschil is van belang voor de drugshandel omdat het betwiste gebied ook het gebied is van de clandestiene landingsbanen die InSight Crime en het Amerikaanse ministerie van Financiën beschrijven, en omdat het de samenwerking tussen beide landen aan de grens bemoeilijkt. Het observatorium neemt geen standpunt in over de inhoud van het geschil.",
+              "p_fr": "Le différend compte pour le trafic de drogue parce que la zone revendiquée est aussi celle des pistes clandestines décrites par InSight Crime et le Trésor américain, et parce qu’il complique la coopération entre les deux pays à la frontière. L’observatoire ne prend pas position sur le fond du différend."
             }
-          ]
+          ],
+          "titulo_en": "Political context",
+          "titulo_pt": "Contexto político",
+          "titulo_nl": "Politieke context",
+          "titulo_fr": "Contexte politique"
         },
         {
           "k": "globo",
@@ -264,7 +452,11 @@
               "p_es": "Según InSight Crime, el director de la CANU dijo que los vuelos no registrados que cruzan Guyana aumentaron después de que empezaron los ataques militares de EE.UU. contra lanchas en el Caribe, en septiembre de 2025. El mismo medio advierte que los nuevos puertos y el crecimiento económico del país lo hacen más atractivo para los traficantes, mientras funcionarios guyaneses rechazan la comparación con Ecuador o Costa Rica.",
               "f": [
                 27
-              ]
+              ],
+              "p_en": "According to InSight Crime, the head of CANU said that unregistered flights crossing Guyana increased after US military strikes on boats in the Caribbean began in September 2025. The same outlet warns that the country's new ports and economic growth make it more attractive to traffickers, while Guyanese officials reject comparisons with Ecuador or Costa Rica.",
+              "p_pt": "Segundo o InSight Crime, o diretor da CANU disse que os voos não registrados que cruzam a Guiana aumentaram depois que começaram os ataques militares dos EUA contra lanchas no Caribe, em setembro de 2025. O mesmo veículo adverte que os novos portos e o crescimento econômico tornam o país mais atraente para os traficantes, enquanto funcionários guianenses rejeitam a comparação com o Equador ou a Costa Rica.",
+              "p_nl": "Volgens InSight Crime zei het hoofd van de CANU dat het aantal ongeregistreerde vluchten boven Guyana toenam nadat de Amerikaanse militaire aanvallen op boten in het Caribisch gebied in september 2025 begonnen. Hetzelfde medium waarschuwt dat de nieuwe havens en de economische groei het land aantrekkelijker maken voor smokkelaars, terwijl Guyaanse functionarissen de vergelijking met Ecuador of Costa Rica afwijzen.",
+              "p_fr": "Selon InSight Crime, le directeur de la CANU a déclaré que les vols non enregistrés traversant le Guyana ont augmenté après le début des frappes militaires américaines contre des embarcations dans les Caraïbes, en septembre 2025. Le même média avertit que les nouveaux ports et la croissance économique rendent le pays plus attractif pour les trafiquants, tandis que des responsables guyaniens rejettent la comparaison avec l’Équateur ou le Costa Rica."
             },
             {
               "t": "i",
@@ -273,9 +465,17 @@
                 4,
                 8,
                 27
-              ]
+              ],
+              "p_en": "As an inference by the observatory, based on the above and on the documented routes: if pressure on the maritime exit from northern Venezuela continues, it is plausible that more shipments will look to the air corridor into the interior of Guyana and northern Brazil, and to container exports from Georgetown. With current public data it is not possible to measure how much volume has shifted.",
+              "p_pt": "Como inferência do observatório, a partir do exposto e das rotas documentadas: se a pressão sobre a saída marítima do norte da Venezuela se mantiver, é plausível que mais cargas busquem o corredor aéreo para o interior da Guiana e o norte do Brasil, e a saída por contêineres a partir de Georgetown. Com os dados públicos atuais não é possível medir quanto volume se deslocou.",
+              "p_nl": "Als gevolgtrekking van het observatorium, op basis van het bovenstaande en de gedocumenteerde routes: als de druk op de zeeroute vanuit het noorden van Venezuela aanhoudt, is het aannemelijk dat meer ladingen de luchtcorridor naar het binnenland van Guyana en het noorden van Brazilië zoeken, en de uitvoer per container vanuit Georgetown. Met de huidige openbare gegevens is niet te meten hoeveel volume is verschoven.",
+              "p_fr": "Comme inférence de l’observatoire, à partir de ce qui précède et des routes documentées : si la pression sur la sortie maritime du nord du Venezuela se maintient, il est plausible que davantage de cargaisons empruntent le corridor aérien vers l’intérieur du Guyana et le nord du Brésil, et la sortie par conteneurs depuis Georgetown. Avec les données publiques actuelles, il n’est pas possible de mesurer quel volume s’est déplacé."
             }
-          ]
+          ],
+          "titulo_en": "Balloon effect",
+          "titulo_pt": "Efeito balão",
+          "titulo_nl": "Ballonneffect",
+          "titulo_fr": "Effet ballon"
         }
       ],
       "vacios_es": [
@@ -285,33 +485,53 @@
             1,
             2,
             3
-          ]
+          ],
+          "p_en": "There are no public official annual series of cocaine seized by Guyana; CANU tallies reported by the press mix drugs.",
+          "p_pt": "Não há séries oficiais anuais e públicas de cocaína apreendida pela Guiana; os balanços da CANU divulgados pela imprensa misturam drogas.",
+          "p_nl": "Er zijn geen openbare officiële jaarreeksen van door Guyana in beslag genomen cocaïne; de door de pers verspreide overzichten van de CANU mengen drugs.",
+          "p_fr": "Il n’existe pas de séries officielles annuelles et publiques de cocaïne saisie par le Guyana ; les bilans de la CANU diffusés par la presse mélangent les drogues."
         },
         {
           "p_es": "El observatorio no consultó directamente el texto del INCSR 2025 (lo cita a través de la prensa) y no encontró el del INCSR 2026; tampoco ha revisado las calificaciones detalladas de la evaluación del GAFIC.",
           "f": [
             15,
             23
-          ]
+          ],
+          "p_en": "The observatory did not consult the text of the 2025 INCSR directly (it cites it through the press) and did not find the 2026 INCSR; nor has it reviewed the detailed ratings of the CFATF evaluation.",
+          "p_pt": "O observatório não consultou diretamente o texto do INCSR 2025 (cita-o pela imprensa) e não encontrou o do INCSR 2026; também não revisou as classificações detalhadas da avaliação do GAFIC.",
+          "p_nl": "Het observatorium heeft de tekst van het INCSR 2025 niet rechtstreeks geraadpleegd (het citeert het via de pers) en vond het INCSR 2026 niet; ook heeft het de gedetailleerde beoordelingen van de CFATF-evaluatie niet bekeken.",
+          "p_fr": "L’observatoire n’a pas consulté directement le texte de l’INCSR 2025 (il le cite par la presse) et n’a pas trouvé celui de l’INCSR 2026 ; il n’a pas non plus examiné les notations détaillées de l’évaluation du GAFIC."
         },
         {
           "p_es": "No hay datos públicos sobre detecciones de radar, vuelos no registrados ni pistas inhabilitadas en Guyana, más allá de declaraciones de la CANU.",
           "f": [
             27
-          ]
+          ],
+          "p_en": "There are no public data on radar detections, unregistered flights or disabled airstrips in Guyana beyond statements by CANU.",
+          "p_pt": "Não há dados públicos sobre detecções de radar, voos não registrados ou pistas inutilizadas na Guiana, além de declarações da CANU.",
+          "p_nl": "Er zijn geen openbare gegevens over radardetecties, ongeregistreerde vluchten of onbruikbaar gemaakte landingsbanen in Guyana, buiten verklaringen van de CANU.",
+          "p_fr": "Il n’existe pas de données publiques sur les détections radar, les vols non enregistrés ou les pistes neutralisées au Guyana, au-delà de déclarations de la CANU."
         },
         {
           "p_es": "No hay datos públicos sobre condenas por corrupción vinculada al narcotráfico ni sobre resultados de la SOCU que permitan contrastar el informe de EE.UU. con la respuesta del Gobierno.",
           "f": [
             15,
             19
-          ]
+          ],
+          "p_en": "There are no public data on corruption convictions linked to drug trafficking or on SOCU results that would allow the US report to be weighed against the government's response.",
+          "p_pt": "Não há dados públicos sobre condenações por corrupção ligada ao narcotráfico nem sobre resultados da SOCU que permitam contrastar o relatório dos EUA com a resposta do Governo.",
+          "p_nl": "Er zijn geen openbare gegevens over veroordelingen wegens corruptie in verband met drugshandel of over resultaten van de SOCU waarmee het Amerikaanse rapport tegen het antwoord van de regering kan worden afgewogen.",
+          "p_fr": "Il n’existe pas de données publiques sur les condamnations pour corruption liée au trafic de drogue ni sur les résultats de la SOCU qui permettraient de confronter le rapport américain à la réponse du gouvernement."
         },
         {
           "p_es": "Se desconoce si la Estrategia Nacional de Drogas tendrá un plan sucesor para 2027.",
           "f": [
             12
-          ]
+          ],
+          "p_en": "It is unknown whether the National Drug Strategy will have a successor plan for 2027.",
+          "p_pt": "Não se sabe se a Estratégia Nacional de Drogas terá um plano sucessor para 2027.",
+          "p_nl": "Het is onbekend of de Nationale Drugsstrategie een vervolgplan voor 2027 krijgt.",
+          "p_fr": "On ignore si la Stratégie nationale antidrogue aura un plan de suite pour 2027."
         }
       ],
       "conclusiones_es": [
@@ -322,7 +542,11 @@
             2,
             3,
             9
-          ]
+          ],
+          "p_en": "Guyana is a transit country with occasional very large seizures and a small day-to-day flow in public figures; for the observatory, the gap suggests that most trafficking goes undetected in the country.",
+          "p_pt": "A Guiana é um país de trânsito com apreensões ocasionais muito grandes e um fluxo cotidiano pequeno nos números públicos; para o observatório, a diferença sugere que a maior parte do tráfico não é detectada no país.",
+          "p_nl": "Guyana is een doorvoerland met af en toe zeer grote inbeslagnames en een kleine dagelijkse stroom in de openbare cijfers; voor het observatorium wijst het verschil erop dat het grootste deel van de handel in het land onopgemerkt blijft.",
+          "p_fr": "Le Guyana est un pays de transit avec des saisies occasionnelles très importantes et un flux quotidien faible dans les chiffres publics ; pour l’observatoire, cet écart suggère que l’essentiel du trafic n’est pas détecté dans le pays."
         },
         {
           "p_es": "Las rutas documentadas por InSight Crime, el Tesoro de EE.UU. y la CANU combinan la entrada desde Colombia y Venezuela por aire, ríos y costa con la salida en contenedores y vuelos comerciales hacia Europa y África Occidental.",
@@ -331,7 +555,11 @@
             5,
             8,
             10
-          ]
+          ],
+          "p_en": "The routes documented by InSight Crime, the US Treasury and CANU combine entry from Colombia and Venezuela by air, river and coast with exit in containers and on commercial flights to Europe and West Africa.",
+          "p_pt": "As rotas documentadas pelo InSight Crime, pelo Tesouro dos EUA e pela CANU combinam a entrada a partir da Colômbia e da Venezuela por ar, rios e costa com a saída em contêineres e voos comerciais para a Europa e a África Ocidental.",
+          "p_nl": "De routes die InSight Crime, het Amerikaanse ministerie van Financiën en de CANU documenteren, combineren de aanvoer uit Colombia en Venezuela door de lucht, over rivieren en langs de kust met de afvoer in containers en op lijnvluchten naar Europa en West-Afrika.",
+          "p_fr": "Les routes documentées par InSight Crime, le Trésor américain et la CANU combinent l’entrée depuis la Colombie et le Venezuela par air, fleuves et côte avec la sortie en conteneurs et sur des vols commerciaux vers l’Europe et l’Afrique de l’Ouest."
         },
         {
           "p_es": "El informe de EE.UU. de 2025 y las sanciones del Tesoro apuntan a corrupción dentro de las fuerzas de seguridad; el Gobierno rechaza parte de esas conclusiones y ha tomado medidas contra el soborno. Faltan datos públicos para valorar el alcance real del problema.",
@@ -341,7 +569,11 @@
             18,
             19,
             21
-          ]
+          ],
+          "p_en": "The 2025 US report and the Treasury sanctions point to corruption within the security forces; the government rejects part of those conclusions and has taken steps against bribery. Public data are lacking to assess the real extent of the problem.",
+          "p_pt": "O relatório dos EUA de 2025 e as sanções do Tesouro apontam para corrupção dentro das forças de segurança; o Governo rejeita parte dessas conclusões e tomou medidas contra o suborno. Faltam dados públicos para avaliar o alcance real do problema.",
+          "p_nl": "Het Amerikaanse rapport van 2025 en de sancties van het ministerie van Financiën wijzen op corruptie binnen de veiligheidsdiensten; de regering verwerpt een deel van die conclusies en heeft maatregelen tegen omkoping genomen. Er ontbreken openbare gegevens om de werkelijke omvang van het probleem te beoordelen.",
+          "p_fr": "Le rapport américain de 2025 et les sanctions du Trésor pointent une corruption au sein des forces de sécurité ; le gouvernement rejette une partie de ces conclusions et a pris des mesures contre la corruption des agents. Les données publiques manquent pour évaluer l’ampleur réelle du problème."
         },
         {
           "p_es": "La capacidad del Estado crece sobre todo por la cooperación con EE.UU.",
@@ -349,29 +581,53 @@
             24,
             25,
             28
-          ]
+          ],
+          "p_en": "State capacity is growing mainly through cooperation with the United States.",
+          "p_pt": "A capacidade do Estado cresce sobretudo pela cooperação com os EUA.",
+          "p_nl": "De capaciteit van de staat groeit vooral door de samenwerking met de VS.",
+          "p_fr": "Les capacités de l’État progressent surtout grâce à la coopération avec les États-Unis."
         }
       ],
       "vigilar_es": [
         {
           "p_es": "Nuevos hallazgos de pistas o avionetas en la Región 1 y en el Esequibo.",
-          "f": []
+          "f": [],
+          "p_en": "New finds of airstrips or light aircraft in Region 1 and the Essequibo.",
+          "p_pt": "Novos achados de pistas ou pequenos aviões na Região 1 e no Essequibo.",
+          "p_nl": "Nieuwe vondsten van landingsbanen of kleine vliegtuigen in Regio 1 en de Essequibo.",
+          "p_fr": "Nouvelles découvertes de pistes ou de petits avions dans la Région 1 et l’Essequibo."
         },
         {
           "p_es": "Incautaciones en Europa o África Occidental de contenedores salidos de Georgetown.",
-          "f": []
+          "f": [],
+          "p_en": "Seizures in Europe or West Africa of containers shipped from Georgetown.",
+          "p_pt": "Apreensões na Europa ou na África Ocidental de contêineres saídos de Georgetown.",
+          "p_nl": "Inbeslagnames in Europa of West-Afrika van containers uit Georgetown.",
+          "p_fr": "Saisies en Europe ou en Afrique de l’Ouest de conteneurs partis de Georgetown."
         },
         {
           "p_es": "Procesos judiciales en Guyana derivados de las sanciones de 2025 y nuevas designaciones del Tesoro de EE.UU.",
-          "f": []
+          "f": [],
+          "p_en": "Court proceedings in Guyana arising from the 2025 sanctions, and new Treasury designations.",
+          "p_pt": "Processos judiciais na Guiana decorrentes das sanções de 2025 e novas designações do Tesouro dos EUA.",
+          "p_nl": "Rechtszaken in Guyana naar aanleiding van de sancties van 2025 en nieuwe aanwijzingen door het Amerikaanse ministerie van Financiën.",
+          "p_fr": "Procédures judiciaires au Guyana découlant des sanctions de 2025 et nouvelles désignations du Trésor américain."
         },
         {
           "p_es": "La publicación de un plan nacional de drogas para después de 2026, el INCSR 2026 y el seguimiento del GAFIC.",
-          "f": []
+          "f": [],
+          "p_en": "Publication of a national drug plan for after 2026, the 2026 INCSR and CFATF follow-up.",
+          "p_pt": "A publicação de um plano nacional de drogas para depois de 2026, o INCSR 2026 e o acompanhamento do GAFIC.",
+          "p_nl": "De publicatie van een nationaal drugsplan voor na 2026, het INCSR 2026 en de opvolging door de CFATF.",
+          "p_fr": "La publication d’un plan national antidrogue pour l’après-2026, l’INCSR 2026 et le suivi du GAFIC."
         },
         {
           "p_es": "La sentencia de la Corte Internacional de Justicia sobre el Esequibo y sus efectos en la frontera.",
-          "f": []
+          "f": [],
+          "p_en": "The International Court of Justice ruling on the Essequibo and its effects on the border.",
+          "p_pt": "A sentença da Corte Internacional de Justiça sobre o Essequibo e seus efeitos na fronteira.",
+          "p_nl": "De uitspraak van het Internationaal Gerechtshof over de Essequibo en de gevolgen ervan aan de grens.",
+          "p_fr": "L’arrêt de la Cour internationale de justice sur l’Essequibo et ses effets à la frontière."
         }
       ],
       "comparar": [
@@ -403,17 +659,17 @@
           "tipo": "investigacion"
         },
         {
-          "n": "Departamento del Tesoro de EE.UU. (OFAC): Treasury Targets Network Trafficking Cocaine to the United States and Europe (5 jun. 2025)",
+          "n": "U.S. Department of the Treasury (OFAC): Treasury Targets Network Trafficking Cocaine to the United States and Europe (5 Jun 2025)",
           "u": "https://home.treasury.gov/news/press-releases/sb0156",
           "tipo": "oficial_eeuu"
         },
         {
-          "n": "Stabroek News: Ex Region One police commander among six sanctioned by US over drugs (6 jun. 2025)",
+          "n": "Stabroek News: Ex Region One police commander among six sanctioned by US over drugs (6 Jun 2025)",
           "u": "https://www.stabroeknews.com/2025/06/06/news/guyana/ex-region-one-police-commander-among-six-sanctioned-by-us-over-drugs/",
           "tipo": "prensa"
         },
         {
-          "n": "Kaieteur News: U.S. announces visa restrictions on families, associates of sanctioned drug traffickers (28 jun. 2025)",
+          "n": "Kaieteur News: U.S. announces visa restrictions on families, associates of sanctioned drug traffickers (28 Jun 2025)",
           "u": "https://kaieteurnewsonline.com/2025/06/28/u-s-announces-visa-restrictions-on-families-associates-of-sanctioned-drug-traffickers/",
           "tipo": "prensa"
         },
@@ -423,12 +679,12 @@
           "tipo": "investigacion"
         },
         {
-          "n": "Kaieteur News: Cocaine found in containers shipped from Guyana intercepted in Belgium, Colombia (13 feb. 2026)",
+          "n": "Kaieteur News: Cocaine found in containers shipped from Guyana intercepted in Belgium, Colombia (13 Feb 2026)",
           "u": "https://kaieteurnewsonline.com/2026/02/13/cocaine-found-in-containers-shipped-from-guyana-intercepted-in-belgium-colombia/",
           "tipo": "prensa"
         },
         {
-          "n": "Demerara Waves: Probe into the Netherlands-bound cocaine at CJI airport widens (9 oct. 2025)",
+          "n": "Demerara Waves: Probe into the Netherlands-bound cocaine at CJI airport widens (9 Oct 2025)",
           "u": "https://demerarawaves.com/2025/10/09/probe-into-the-netherlands-bound-cocaine-at-cji-airport-widens/",
           "tipo": "prensa"
         },
@@ -438,7 +694,7 @@
           "tipo": "oficial_guyana"
         },
         {
-          "n": "Guyana Times: Guyana launches national Early Warning System (Estrategia Nacional de Drogas 2022-2026)",
+          "n": "Guyana Times: Guyana launches national Early Warning System to combat new, emerging drug threats",
           "u": "https://guyanatimesgy.com/guyana-launches-national-early-warning-system-to-combat-new-emerging-drug-threats",
           "tipo": "prensa"
         },
@@ -448,57 +704,57 @@
           "tipo": "prensa"
         },
         {
-          "n": "Demerara Waves: Guyana ready to acquire French ingredients as France offers radar systems (3 oct. 2025)",
+          "n": "Demerara Waves: Guyana ready to acquire French ingredients as France offers radar systems (3 Oct 2025)",
           "u": "https://demerarawaves.com/2025/10/03/guyana-ready-to-acquire-french-ingredients-as-france-offers-radar-systems-to-gather-intel-on-venezuela/",
           "tipo": "prensa"
         },
         {
-          "n": "Demerara Waves: US says corruption in law enforcement agencies snarls drug, money laundering probes (22 abr. 2025), sobre el INCSR 2025",
+          "n": "Demerara Waves: US says corruption in law enforcement agencies snarls drug, money laundering probes (22 Apr 2025)",
           "u": "https://demerarawaves.com/2025/04/22/us-says-corruption-in-law-enforcement-agencies-snarl-drug-money-laundering-probes/",
           "tipo": "prensa"
         },
         {
-          "n": "Kaieteur News: Govt disappointed with US report on money laundering fight (23 abr. 2025)",
+          "n": "Kaieteur News: Govt disappointed with US report on money laundering fight (23 Apr 2025)",
           "u": "https://kaieteurnewsonline.com/2025/04/23/govt-disappointed-with-us-report-on-money-laundering-fight/",
           "tipo": "prensa"
         },
         {
-          "n": "News Room Guyana: Historic drug seizures signal strengthened US-Guyana security partnership – State Dept report (23 abr. 2025)",
+          "n": "News Room Guyana: Historic drug seizures signal strengthened US-Guyana security partnership – State Dept report (23 Apr 2025)",
           "u": "https://newsroom.gy/2025/04/23/historic-drug-seizures-signal-strengthened-us-guyana-security-partnership-state-dept-report",
           "tipo": "prensa"
         },
         {
-          "n": "Gobierno de Guyana (DPI): Response to 2025 International Narcotics Control Strategy Report (INCSR)",
+          "n": "Government of Guyana (DPI): Response to 2025 International Narcotics Control Strategy Report (INCSR)",
           "u": "https://dpi.gov.gy/response-to-2025-international-narcotics-control-strategy-report-incsr",
           "tipo": "oficial_guyana"
         },
         {
-          "n": "Demerara Waves: Attorney General slams US report on drugs, money laundering, corruption in Guyana (22 abr. 2025)",
+          "n": "Demerara Waves: Attorney General slams US report on drugs, money laundering, corruption in Guyana (22 Apr 2025)",
           "u": "https://demerarawaves.com/2025/04/22/attorney-general-slams-us-report-on-drugs-money-laundering-corruption-in-guyana/",
           "tipo": "prensa"
         },
         {
-          "n": "Guyana Times: US report is genuine reflection of Guyana's efforts to counter narcotics operations – Jagdeo (abr. 2025)",
+          "n": "Guyana Times: US report is genuine reflection of Guyana's efforts to counter narcotics operations – Jagdeo (Apr 2025)",
           "u": "https://guyanatimesgy.com/us-report-is-genuine-reflection-of-guyanas-efforts-to-counter-narcotics-operations-jagdeo",
           "tipo": "prensa"
         },
         {
-          "n": "Kaieteur News: 'Stop bribing cops': Police warn public (30 sep. 2025)",
+          "n": "Kaieteur News: 'Stop bribing cops': Police warn public (30 Sep 2025)",
           "u": "https://kaieteurnewsonline.com/2025/09/30/stop-bribing-cops-police-warn-public/",
           "tipo": "prensa"
         },
         {
-          "n": "Ministerio de Asuntos Jurídicos de Guyana: Laws of Guyana, Vol. 4 (cap. 10:10)",
+          "n": "Ministry of Legal Affairs of Guyana: Laws of Guyana, Vol. 4 (Cap. 10:10)",
           "u": "https://mola.gov.gy//laws/Volume%204%20Cap.%2010.08%20-%2012.211696971083.pdf",
           "tipo": "oficial_guyana"
         },
         {
-          "n": "GAFI/GAFIC: Guyana's measures to combat money laundering and terrorist financing (evaluación mutua 2024)",
+          "n": "FATF/CFATF: Guyana's measures to combat money laundering and terrorist financing (Mutual Evaluation Report, 2024)",
           "u": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/MER-Guyana-2024.html",
           "tipo": "organismo"
         },
         {
-          "n": "Departamento de Estado de EE.UU.: Guyana (20-918), Agreement Concerning Cooperation to Suppress Illicit Traffic by Sea and Air",
+          "n": "U.S. Department of State: Guyana (20-918), Agreement Concerning Cooperation to Suppress Illicit Traffic by Sea and Air",
           "u": "https://www.state.gov/guyana-20-918",
           "tipo": "oficial_eeuu"
         },
@@ -508,21 +764,29 @@
           "tipo": "prensa"
         },
         {
-          "n": "JURIST: ICJ opens oral hearings as Guyana asks court to affirm century-old boundary with Venezuela (mayo 2026)",
+          "n": "JURIST: ICJ opens oral hearings as Guyana asks court to affirm century-old boundary with Venezuela (May 2026)",
           "u": "https://www.jurist.org/news/2026/05/icj-opens-oral-hearings-as-guyana-asks-court-to-affirm-century-old-boundary-with-venezuela/",
           "tipo": "prensa"
         },
         {
-          "n": "InSight Crime: A raíz de los ataques estadounidenses, Guyana podría ser atractiva para los narcos",
+          "n": "InSight Crime (ES): «… Guyana podría ser atractiva para narcos»",
           "u": "https://insightcrime.org/es/noticias/medio-ataques-estadounidenses-guyana-podria-ser-atractiva-narcos/",
           "tipo": "investigacion"
         },
         {
-          "n": "Embajada de EE.UU. en Guyana: The United States and Guyana Deepen Law Enforcement and Security Cooperation (mar. 2024)",
+          "n": "U.S. Embassy in Guyana: The United States and Guyana Deepen Law Enforcement and Security Cooperation (Mar 2024)",
           "u": "https://gy.usembassy.gov/the-united-states-and-guyana-deepen-law-enforcement-and-security-cooperation-through-increased-funding-and-capacity-building/",
           "tipo": "oficial_eeuu"
         }
-      ]
+      ],
+      "titulo_en": "Guyana: a transit country caught between pressure on Venezuela, a disputed border and an oil boom",
+      "resumen_en": "According to the US State Department's annual reports, Guyana has been a transit point for cocaine from Colombia and Venezuela for more than fifteen years. The large seizures of 2024, the US Treasury's June 2025 sanctions against a network that used clandestine airstrips, and the shift in destination towards Europe and West Africa described by Guyana's anti-narcotics unit point to trafficking on a larger scale than everyday seizures suggest. The 2025 US report names corruption and a lack of resources as constraints; the Government of Guyana rejects part of those conclusions. Every statement in this analysis says who makes it.",
+      "titulo_pt": "Guiana: um país de trânsito entre a pressão sobre a Venezuela, a fronteira em disputa e o boom do petróleo",
+      "resumen_pt": "Segundo os relatórios anuais do Departamento de Estado dos EUA, a Guiana é há mais de quinze anos um ponto de trânsito da cocaína procedente da Colômbia e da Venezuela. As grandes apreensões de 2024, as sanções do Tesouro dos EUA de junho de 2025 contra uma rede que usava pistas clandestinas e a mudança de destino para a Europa e a África Ocidental descrita pela unidade antidrogas guianense indicam um tráfico de escala maior do que mostram as apreensões do dia a dia. O relatório dos EUA de 2025 aponta a corrupção e a falta de meios como limites; o Governo da Guiana rejeita parte dessas conclusões. Cada afirmação desta análise indica quem a faz.",
+      "titulo_nl": "Guyana: een doorvoerland tussen de druk op Venezuela, een betwiste grens en een olieboom",
+      "resumen_nl": "Volgens de jaarverslagen van het Amerikaanse ministerie van Buitenlandse Zaken is Guyana al meer dan vijftien jaar een doorvoerpunt voor cocaïne uit Colombia en Venezuela. De grote inbeslagnames van 2024, de sancties van het Amerikaanse ministerie van Financiën van juni 2025 tegen een netwerk dat clandestiene landingsbanen gebruikte, en de verschuiving van de bestemming naar Europa en West-Afrika die de Guyaanse antidrugseenheid beschrijft, wijzen op handel op grotere schaal dan de dagelijkse inbeslagnames laten zien. Het Amerikaanse rapport van 2025 noemt corruptie en een gebrek aan middelen als beperkingen; de regering van Guyana verwerpt een deel van die conclusies. Bij elke bewering in deze analyse staat wie haar doet.",
+      "titulo_fr": "Guyana : un pays de transit entre la pression sur le Venezuela, une frontière disputée et le boom pétrolier",
+      "resumen_fr": "Selon les rapports annuels du département d’État des États-Unis, le Guyana est depuis plus de quinze ans un point de transit de la cocaïne en provenance de Colombie et du Venezuela. Les grandes saisies de 2024, les sanctions du Trésor américain de juin 2025 contre un réseau qui utilisait des pistes clandestines et le changement de destination vers l’Europe et l’Afrique de l’Ouest décrit par l’unité antidrogue guyanienne indiquent un trafic d’une ampleur supérieure à ce que reflètent les saisies courantes. Le rapport américain de 2025 cite la corruption et le manque de moyens comme limites ; le gouvernement du Guyana rejette une partie de ces conclusions. Chaque affirmation de cette analyse indique qui la formule."
     }
   ]
 }
