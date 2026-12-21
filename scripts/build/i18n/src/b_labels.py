@@ -338,4 +338,7 @@ T = {
  'in force': ('vigor', 'van kracht', 'en vigueur'),
  '{0} compared with its neighbours and the countries it shares routes with. The same indicators are computed for all 40 countries and territories on the analysis page.': ('{0} em comparação com seus vizinhos e com os países com os quais compartilha rotas. Os mesmos indicadores são calculados para os 40 países e territórios na página de análise.', '{0} vergeleken met de buurlanden en de landen waarmee het routes deelt. Dezelfde indicatoren worden voor alle 40 landen en gebieden berekend op de analysepagina.', '{0} comparé à ses voisins et aux pays avec lesquels il partage des routes. Les mêmes indicateurs sont calculés pour les 40 pays et territoires sur la page d’analyse.'),
  '{0} profile': ('Ficha de {0}', 'Profiel van {0}', 'Fiche {0}'),
+ 'Official (Suriname)': ('Oficial (Suriname)', 'Officieel (Suriname)', 'Officielle (Suriname)'),
+ 'Official (France)': ('Oficial (França)', 'Officieel (Frankrijk)', 'Officielle (France)'),
+ 'Official (Netherlands)': ('Oficial (Países Baixos)', 'Officieel (Nederland)', 'Officielle (Pays-Bas)'),
 }
