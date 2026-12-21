@@ -26,7 +26,7 @@
       "fecha": "2026-12-21",
       "estado_editorial": "en_revision",
       "titulo_es": "Guyana: un país de tránsito entre la presión sobre Venezuela, la frontera en disputa y el auge petrolero",
-      "resumen_es": "Guyana es desde hace más de quince años un punto de tránsito de cocaína procedente de Colombia y Venezuela. Los grandes decomisos de 2024, las sanciones de EE.UU. de 2025 y el cambio de destino hacia Europa y África Occidental muestran un tráfico de escala mayor de lo que reflejan las incautaciones cotidianas. La cooperación con EE.UU. se ha ampliado, pero las propias evaluaciones externas señalan la corrupción y la falta de medios como límites. Este análisis reúne lo documentado, separa lo que afirma cada fuente de lo que infiere el observatorio y señala qué falta saber.",
+      "resumen_es": "Guyana es desde hace más de quince años un punto de tránsito de cocaína procedente de Colombia y Venezuela, según los informes anuales del Departamento de Estado de EE.UU. Los grandes decomisos de 2024, las sanciones del Tesoro de EE.UU. de junio de 2025 contra una red que usaba pistas clandestinas y el cambio de destino hacia Europa y África Occidental que describe la unidad antidrogas guyanesa indican un tráfico de mayor escala que el que reflejan las incautaciones cotidianas. El informe de EE.UU. de 2025 señala la corrupción y la falta de medios como límites; el Gobierno de Guyana rechaza parte de esas conclusiones. Cada afirmación de este análisis indica quién la hace.",
       "secciones": [
         {
           "k": "datos",
@@ -34,12 +34,12 @@
           "bloques": [
             {
               "t": "h",
-              "p_es": "El observatorio registra en Guyana {casos} casos individuales con un total de {kg} kg de cocaína, {ops} operación conjunta y {rutas} rutas que tocan el país. Dos casos concentran casi todo el peso: el semisumergible interceptado frente a la costa en marzo de 2024 (2.370 kg) y la cocaína enterrada junto a una pista ilegal en Matthews Ridge en agosto de 2024 (4.400 kg).",
+              "p_es": "El observatorio registra en Guyana {casos} casos individuales con un total de {kg} kg de cocaína, {ops} operación conjunta y {rutas} rutas que tocan el país, cada uno con su fuente en su ficha. Dos casos concentran casi todo el peso: el semisumergible interceptado frente a la costa en marzo de 2024 (2.370 kg) y la cocaína enterrada junto a una pista ilegal en Matthews Ridge en agosto de 2024 (4.400 kg).",
               "f": []
             },
             {
               "t": "h",
-              "p_es": "La Unidad Antinarcóticos de Aduanas (CANU) publica balances parciales de todos los narcóticos incautados: 371,24 kg entre enero y marzo de 2026 (de ellos, 113,01 kg de cocaína), 519,49 kg hasta junio y 673 kg hasta agosto. Los balances de junio y agosto no separan la cocaína de la marihuana.",
+              "p_es": "Según los balances de la Unidad Antinarcóticos de Aduanas (CANU) difundidos por la prensa guyanesa, se incautaron 371,24 kg de narcóticos entre enero y marzo de 2026 (de ellos, 113,01 kg de cocaína), 519,49 kg hasta junio y 673 kg hasta agosto. Los balances de junio y agosto no separan la cocaína de la marihuana.",
               "f": [
                 1,
                 2,
@@ -48,8 +48,10 @@
             },
             {
               "t": "a",
-              "p_es": "Las incautaciones miden sobre todo la actividad de las autoridades, no el volumen que pasa. En Guyana un solo hallazgo puede multiplicar por diez el total de un año, y los cargamentos que salen del país suelen descubrirse al llegar a Europa o al Caribe, donde cuentan como incautaciones de otro país. Por eso las cifras de este análisis no deben leerse como una tendencia del tráfico, sino como indicios de qué rutas se usan.",
-              "f": []
+              "p_es": "Las incautaciones miden sobre todo la actividad de las autoridades, no el volumen que pasa. En Guyana un solo hallazgo puede multiplicar por diez el total de un año, y los cargamentos que salen del país suelen descubrirse al llegar a Europa o al Caribe, donde cuentan como incautaciones de otro país (véanse los casos de Bélgica y Colombia citados más abajo). Por eso las cifras de este análisis no deben leerse como una tendencia del tráfico, sino como indicios de qué rutas se usan.",
+              "f": [
+                9
+              ]
             }
           ]
         },
@@ -59,43 +61,14 @@
           "bloques": [
             {
               "t": "h",
-              "p_es": "Según la investigación de InSight Crime publicada en 2025, la principal vía de entrada es Venezuela, por el estado Delta Amacuro, los ríos y la costa. En el interior, sobre todo en la Región 1 (Barima-Waini) y el Esequibo, aterrizan avionetas en pistas clandestinas en la selva. En junio de 2025 el Tesoro de EE.UU. sancionó a una red que, según su comunicado, llevaba toneladas de cocaína en aeronaves desde Colombia hacia pistas de Guyana, y describió búnkeres subterráneos en pistas remotas de Barima-Waini.",
+              "p_es": "Según la investigación de InSight Crime publicada en 2025, la principal vía de entrada es Venezuela, por el estado Delta Amacuro, los ríos y la costa, y en el interior, sobre todo en la Región 1 (Barima-Waini) y el Esequibo, aterrizan avionetas en pistas clandestinas en la selva. La misma investigación no encontró casos probados de colusión de funcionarios guyaneses en el Esequibo y señala la corrupción en Venezuela como el principal motor del tráfico en esa zona.",
               "f": [
-                4,
-                5
+                4
               ]
             },
             {
               "t": "h",
-              "p_es": "Por mar, la droga sale en buques de carga hacia Trinidad y Tobago y en contenedores hacia Europa. En 2020 autoridades belgas encontraron 11,5 toneladas de cocaína en un cargamento de chatarra enviado desde Guyana. En febrero de 2026 la CANU informó que Bélgica y Colombia hallaron cocaína en dos contenedores salidos de Guyana, declarados como arroz y químicos.",
-              "f": [
-                6,
-                7
-              ]
-            },
-            {
-              "t": "h",
-              "p_es": "Por aire comercial, en septiembre de 2025 la CANU interceptó unos 66,8 kg de cocaína en el aeropuerto Cheddi Jagan, a punto de cargarse en un vuelo hacia Ámsterdam. En la frontera con Brasil (Lethem–Bonfim) solo hay hallazgos menores documentados.",
-              "f": [
-                20
-              ]
-            },
-            {
-              "t": "h",
-              "p_es": "El director de la CANU dijo a InSight Crime que, desde 2020, la cocaína que sale de Guyana se dirige más hacia África Occidental y Europa que hacia el Caribe, Canadá y EE.UU.",
-              "f": [
-                6
-              ]
-            }
-          ]
-        },
-        {
-          "k": "capacidades",
-          "titulo_es": "Capacidades del Estado",
-          "bloques": [
-            {
-              "t": "h",
-              "p_es": "La lucha antidrogas está repartida entre la CANU (creada en 1995, con las mismas facultades que la Policía desde 1999), la Policía, la Fuerza de Defensa (GDF) y su Guardia Costera, la Autoridad Tributaria y la Unidad de Inteligencia Financiera. La Estrategia Nacional de Drogas 2022-2026 orienta el trabajo en interdicción, prevención, tratamiento y lavado de activos; su vigencia termina este año y no se encontró un plan sucesor publicado.",
+              "p_es": "Por mar, según InSight Crime, la droga se oculta en contenedores con destino a Europa, a veces con el método del «gancho ciego» (se introduce en contenedores ajenos sin que lo sepa el exportador); en 2020 autoridades belgas encontraron 11,5 toneladas de cocaína en un cargamento de chatarra enviado desde Guyana. Según la CANU, citada por Kaieteur News en febrero de 2026, Bélgica y Colombia hallaron cocaína en dos contenedores salidos de Guyana, declarados como arroz y químicos; la CANU cree que se contaminaron durante el transbordo.",
               "f": [
                 8,
                 9
@@ -103,25 +76,117 @@
             },
             {
               "t": "h",
-              "p_es": "Según InSight Crime, la GDF tiene poco personal para cubrir unos 160.000 km² del Esequibo. En abril de 2024 la Guardia Costera incorporó un patrullero oceánico Metal Shark de 115 pies. En octubre de 2025 Francia ofreció sistemas de radar aéreo y marítimo y el presidente Irfaan Ali dijo que Guyana estaba dispuesta a adquirirlos; no se encontró confirmación de su entrega.",
+              "p_es": "Por aire comercial, según Demerara Waves, en septiembre de 2025 la CANU interceptó unos 66,8 kg de cocaína en el aeropuerto Cheddi Jagan, a punto de cargarse en un vuelo hacia Ámsterdam, y detuvo a un empleado de una empresa de servicios en tierra. En la frontera con Brasil (Lethem–Bonfim) solo hay hallazgos menores documentados en los registros del observatorio.",
               "f": [
-                4,
-                10,
-                11
+                10
               ]
             },
             {
               "t": "h",
-              "p_es": "El informe anual del Departamento de Estado de EE.UU. de 2025 (INCSR) reconoce la cooperación de Guyana, pero señala la corrupción en la Policía, el Ejército y las Aduanas como un obstáculo significativo, y a la Policía, con pocos recursos, como el eslabón débil contra el lavado de dinero. El Gobierno de Guyana rechazó públicamente parte de esas conclusiones por exageradas.",
+              "p_es": "El director de la CANU dijo a InSight Crime que, desde 2020, la cocaína que sale de Guyana se dirige más hacia África Occidental y Europa, mientras que antes iba sobre todo al Caribe, Canadá y EE.UU.",
               "f": [
-                12,
-                13
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "k": "sanciones",
+          "titulo_es": "Las sanciones de EE.UU. de junio de 2025",
+          "bloques": [
+            {
+              "t": "h",
+              "p_es": "El 5 de junio de 2025 la Oficina de Control de Activos Extranjeros (OFAC) del Departamento del Tesoro de EE.UU. sancionó a seis personas, cuatro guyanesas y dos colombianas, con base en la Orden Ejecutiva 14059, que permite sancionar a quienes participan en el tráfico internacional de drogas. Según el comunicado del Tesoro, la red movía cargamentos de toneladas de cocaína desde Colombia y Venezuela en avionetas hacia pistas ilegales de Guyana, y por mar en lanchas y semisumergibles, con destino a África, el Caribe, Europa y EE.UU.",
+              "f": [
+                5
+              ]
+            },
+            {
+              "t": "h",
+              "p_es": "Según el Tesoro, los dos colombianos administraban pistas clandestinas usadas para llevar cocaína en aeronaves desde Colombia a Guyana. Entre los cuatro guyaneses figura un superintendente superior de la Policía, excomandante de la Región 1 (Barima-Waini), a quien el Tesoro acusa de garantizar el paso seguro de la droga por esa región. El Tesoro también describió búnkeres subterráneos en pistas remotas de Barima-Waini.",
+              "f": [
+                5,
+                6
+              ]
+            },
+            {
+              "t": "h",
+              "p_es": "El efecto de la sanción es el bloqueo de todos los bienes e intereses de los sancionados que estén en EE.UU. o en poder de personas estadounidenses, y la prohibición de que personas estadounidenses hagan transacciones con ellos. Según Kaieteur News, a fines de junio de 2025 el Departamento de Estado anunció además una política de restricción de visas para familiares y socios cercanos de personas sancionadas por narcotráfico.",
+              "f": [
+                5,
+                7
               ]
             },
             {
               "t": "a",
-              "p_es": "La combinación de una frontera selvática extensa, pocos medios aéreos y de radar, y una costa con puertos en expansión hace que la capacidad de detección dependa mucho de la información de socios extranjeros: el gran decomiso de 2024 se hizo con apoyo de la DEA.",
-              "f": []
+              "p_es": "Las sanciones no son una condena judicial: son una medida administrativa de EE.UU. basada en su propia información. Este análisis no publica los nombres de las personas sancionadas, que figuran en el comunicado oficial del Tesoro. Su relevancia para el análisis es que un organismo oficial de EE.UU. describe con detalle una red aérea que operaba en Guyana y la implicación de un mando policial.",
+              "f": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "k": "capacidades",
+          "titulo_es": "Capacidades del Estado y limitaciones señaladas",
+          "bloques": [
+            {
+              "t": "h",
+              "p_es": "Según la CANU, la lucha antidrogas está repartida entre la propia CANU (creada en 1995, con las mismas facultades que la Policía desde 1999), la Policía, la Fuerza de Defensa (GDF) y su Guardia Costera, la Autoridad Tributaria y la Unidad de Inteligencia Financiera. Según Guyana Times, la Estrategia Nacional de Drogas 2022-2026 orienta el trabajo en interdicción, prevención, tratamiento y lavado de activos; su vigencia termina este año y el observatorio no encontró un plan sucesor publicado.",
+              "f": [
+                11,
+                12
+              ]
+            },
+            {
+              "t": "h",
+              "p_es": "Según InSight Crime, la GDF tiene poco personal para cubrir unos 160.000 km² del Esequibo. En abril de 2024 la Guardia Costera incorporó un patrullero oceánico Metal Shark de 115 pies. Según Demerara Waves, en octubre de 2025 Francia ofreció sistemas de radar aéreo y marítimo y el presidente Irfaan Ali dijo que Guyana estaba dispuesta a adquirirlos; el observatorio no encontró confirmación de su entrega.",
+              "f": [
+                4,
+                13,
+                14
+              ]
+            },
+            {
+              "t": "h",
+              "p_es": "Según Demerara Waves, el Informe sobre la Estrategia Internacional de Control de Narcóticos (INCSR) de 2025 del Departamento de Estado de EE.UU. afirma que la lucha de Guyana contra el narcotráfico y el lavado de dinero, «profundamente arraigados», se ve obstaculizada por la corrupción que involucra a policías, soldados y funcionarios de aduanas. Según el mismo medio, el informe describe a la Policía, mal pagada y con pocos recursos, como el eslabón débil contra el lavado de dinero, y señala que la mayoría de los investigadores de la Unidad contra el Crimen Organizado Especial (SOCU) son antiguos patrulleros con poca formación en delitos financieros.",
+              "f": [
+                15
+              ]
+            },
+            {
+              "t": "h",
+              "p_es": "Según Kaieteur News, el mismo informe considera débiles a las principales agencias de control y atribuye a los bajos salarios que algunos agentes estén comprometidos. Según News Room Guyana, el informe también reconoce la cooperación de Guyana con EE.UU. y las incautaciones históricas de 2024.",
+              "f": [
+                16,
+                17
+              ]
+            },
+            {
+              "t": "h",
+              "p_es": "El Gobierno de Guyana respondió que una misión del FMI llegó a conclusiones muy distintas sobre el lavado de activos. Según Demerara Waves, el fiscal general Anil Nandlall dijo que muchas afirmaciones del informe sobre delitos financieros de funcionarios no estaban respaldadas por pruebas y contradecían las evaluaciones del GAFIC. Según Guyana Times, el vicepresidente Bharrat Jagdeo consideró el informe en general un reflejo fiel de los esfuerzos antidrogas, pero dijo que partes se basan en evaluaciones de 2019.",
+              "f": [
+                18,
+                19,
+                20
+              ]
+            },
+            {
+              "t": "h",
+              "p_es": "Según Kaieteur News, en septiembre de 2025 la Policía advirtió al público que no sobornara a los agentes y el Gobierno ordenó que los agentes en los puertos de entrada usen cámaras corporales.",
+              "f": [
+                21
+              ]
+            },
+            {
+              "t": "a",
+              "p_es": "Las limitaciones que señalan las fuentes externas (corrupción, salarios bajos, pocos medios aéreos y de radar, una frontera selvática extensa) y la respuesta del Gobierno no son del todo incompatibles: el propio informe de EE.UU. reconoce avances, y el Gobierno ha tomado medidas contra el soborno. Lo que falta para valorar cuál pesa más son datos públicos verificables, como condenas por corrupción o resultados de la SOCU. El gran decomiso de 2024 se hizo con apoyo de la DEA, lo que sugiere que la capacidad de detección depende mucho de la información de socios extranjeros.",
+              "f": [
+                4,
+                15,
+                18,
+                21
+              ]
             }
           ]
         },
@@ -131,16 +196,16 @@
           "bloques": [
             {
               "t": "h",
-              "p_es": "La ley principal es la de Control de Estupefacientes y Sustancias Psicotrópicas de 1988 (capítulo 10:10), reformada por última vez en 2021. Guyana ratificó la Convención de Viena de 1988 en 1993 y la Convención de Palermo en 2004.",
+              "p_es": "La ley principal es la de Control de Estupefacientes y Sustancias Psicotrópicas de 1988 (capítulo 10:10 de las Leyes de Guyana), reformada por última vez en 2021. Según el registro de tratados de la ONU (página Acuerdos de este sitio), Guyana ratificó la Convención de Viena de 1988 en 1993 y la Convención de Palermo en 2004.",
               "f": [
-                14
+                22
               ]
             },
             {
               "t": "h",
-              "p_es": "El Grupo de Acción Financiera del Caribe (GAFIC) adoptó en junio de 2024 la evaluación mutua de cuarta ronda de Guyana, que reconoce avances en el cumplimiento técnico desde 2010 y recomienda acciones prioritarias. Guyana debía informar sus avances en noviembre de 2025.",
+              "p_es": "El Grupo de Acción Financiera del Caribe (GAFIC) adoptó en junio de 2024 la evaluación mutua de cuarta ronda de Guyana, publicada también por el GAFI. Según la cobertura de prensa de su adopción, reconoce avances en el cumplimiento técnico desde 2010 y recomienda acciones prioritarias; Guyana debía informar sus avances en noviembre de 2025. El observatorio no ha revisado todavía las calificaciones detalladas del informe.",
               "f": [
-                15
+                23
               ]
             }
           ]
@@ -151,16 +216,21 @@
           "bloques": [
             {
               "t": "h",
-              "p_es": "El acuerdo con EE.UU. para suprimir el tráfico por mar y aire (shiprider), firmado en 2001, entró en vigor en 2020. En 2024 se amplió el apoyo de la Oficina de Asuntos Antinarcóticos (INL); en diciembre de 2025 ambos gobiernos firmaron una declaración de intención para ampliar la cooperación militar y en 2026 un memorando sobre seguridad y narcotráfico. Según el presidente Ali, el acuerdo shiprider permite a fuerzas de EE.UU. perseguir, interceptar y abordar embarcaciones con droga en aguas guyanesas.",
+              "p_es": "Según el Departamento de Estado, el acuerdo con EE.UU. para suprimir el tráfico por mar y aire (shiprider), firmado en 2001, entró en vigor en 2020. Según la embajada de EE.UU., en marzo de 2024 se amplió el apoyo de la Oficina de Asuntos Antinarcóticos (INL), con un programa de la DEA y apoyo del FBI en los puertos de entrada. Según Caribbean National Weekly, ambos gobiernos firmaron después una declaración de intención para ampliar la cooperación militar, y el presidente Ali dijo que el acuerdo shiprider permite a fuerzas de EE.UU. perseguir, interceptar y abordar embarcaciones con droga en aguas guyanesas.",
               "f": [
-                16,
-                17
+                24,
+                28,
+                25
               ]
             },
             {
               "t": "a",
-              "p_es": "La cooperación con EE.UU. es hoy el principal multiplicador de la capacidad guyanesa. Su contrapartida es una dependencia de prioridades externas: lo que se detecta y se publica refleja también dónde ponen la atención los socios.",
-              "f": []
+              "p_es": "La cooperación con EE.UU. es hoy el principal multiplicador de la capacidad guyanesa según los hechos anteriores. Su contrapartida es una dependencia de prioridades externas: lo que se detecta y se publica refleja también dónde ponen la atención los socios.",
+              "f": [
+                24,
+                25,
+                28
+              ]
             }
           ]
         },
@@ -170,15 +240,18 @@
           "bloques": [
             {
               "t": "h",
-              "p_es": "Venezuela reclama el Esequibo, alrededor de dos tercios del territorio guyanés. La Corte Internacional de Justicia celebró en mayo de 2026 las audiencias de fondo sobre la validez del laudo arbitral de 1899; Venezuela participó, aunque rechaza la competencia de la Corte. A la fecha de este análisis no se encontró una sentencia publicada.",
+              "p_es": "Venezuela reclama el Esequibo, alrededor de dos tercios del territorio guyanés. Según JURIST, la Corte Internacional de Justicia celebró en mayo de 2026 las audiencias de fondo sobre la validez del laudo arbitral de 1899; Venezuela participó, aunque rechaza la competencia de la Corte. A la fecha de este análisis el observatorio no encontró una sentencia publicada.",
               "f": [
-                18
+                26
               ]
             },
             {
               "t": "a",
-              "p_es": "La disputa importa para el narcotráfico porque la zona reclamada es también la de las pistas clandestinas, y porque complica la cooperación entre ambos países en la frontera. El observatorio no toma posición sobre el fondo de la disputa.",
-              "f": []
+              "p_es": "La disputa importa para el narcotráfico porque la zona reclamada es también la de las pistas clandestinas descritas por InSight Crime y el Tesoro de EE.UU., y porque complica la cooperación entre ambos países en la frontera. El observatorio no toma posición sobre el fondo de la disputa.",
+              "f": [
+                4,
+                5
+              ]
             }
           ]
         },
@@ -190,33 +263,116 @@
               "t": "h",
               "p_es": "Según InSight Crime, el director de la CANU dijo que los vuelos no registrados que cruzan Guyana aumentaron después de que empezaron los ataques militares de EE.UU. contra lanchas en el Caribe, en septiembre de 2025. El mismo medio advierte que los nuevos puertos y el crecimiento económico del país lo hacen más atractivo para los traficantes, mientras funcionarios guyaneses rechazan la comparación con Ecuador o Costa Rica.",
               "f": [
-                19
+                27
               ]
             },
             {
               "t": "i",
-              "p_es": "Como inferencia del observatorio: si la presión sobre la salida marítima del norte de Venezuela se mantiene, es plausible que más cargamentos busquen el corredor aéreo hacia el interior de Guyana y el norte de Brasil, y la salida por contenedores desde Georgetown. Con los datos públicos actuales no es posible medir cuánto volumen se desplazó.",
-              "f": []
+              "p_es": "Como inferencia del observatorio, a partir de lo anterior y de las rutas documentadas: si la presión sobre la salida marítima del norte de Venezuela se mantiene, es plausible que más cargamentos busquen el corredor aéreo hacia el interior de Guyana y el norte de Brasil, y la salida por contenedores desde Georgetown. Con los datos públicos actuales no es posible medir cuánto volumen se desplazó.",
+              "f": [
+                4,
+                8,
+                27
+              ]
             }
           ]
         }
       ],
       "vacios_es": [
-        "No hay series oficiales anuales y públicas de cocaína incautada por Guyana; los balances de la CANU mezclan drogas.",
-        "No se encontró el texto completo del INCSR 2026 ni la lista de calificaciones de la evaluación del GAFIC.",
-        "No hay datos públicos sobre detecciones de radar, vuelos no registrados ni pistas inhabilitadas en Guyana.",
-        "Se desconoce si la Estrategia Nacional de Drogas tendrá un plan sucesor para 2027."
+        {
+          "p_es": "No hay series oficiales anuales y públicas de cocaína incautada por Guyana; los balances de la CANU difundidos por la prensa mezclan drogas.",
+          "f": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "p_es": "El observatorio no consultó directamente el texto del INCSR 2025 (lo cita a través de la prensa) y no encontró el del INCSR 2026; tampoco ha revisado las calificaciones detalladas de la evaluación del GAFIC.",
+          "f": [
+            15,
+            23
+          ]
+        },
+        {
+          "p_es": "No hay datos públicos sobre detecciones de radar, vuelos no registrados ni pistas inhabilitadas en Guyana, más allá de declaraciones de la CANU.",
+          "f": [
+            27
+          ]
+        },
+        {
+          "p_es": "No hay datos públicos sobre condenas por corrupción vinculada al narcotráfico ni sobre resultados de la SOCU que permitan contrastar el informe de EE.UU. con la respuesta del Gobierno.",
+          "f": [
+            15,
+            19
+          ]
+        },
+        {
+          "p_es": "Se desconoce si la Estrategia Nacional de Drogas tendrá un plan sucesor para 2027.",
+          "f": [
+            12
+          ]
+        }
       ],
       "conclusiones_es": [
-        "Guyana es un país de tránsito con decomisos ocasionales muy grandes y un flujo cotidiano pequeño en las cifras públicas; la diferencia sugiere que la mayor parte del tráfico no se detecta en el país.",
-        "Las rutas documentadas combinan entrada desde Venezuela por aire, ríos y costa con salida en contenedores y vuelos comerciales hacia Europa y África Occidental.",
-        "La capacidad del Estado crece sobre todo por la cooperación con EE.UU., mientras la corrupción y la falta de medios siguen señaladas como límites por evaluaciones externas."
+        {
+          "p_es": "Guyana es un país de tránsito con decomisos ocasionales muy grandes y un flujo cotidiano pequeño en las cifras públicas; para el observatorio, la diferencia sugiere que la mayor parte del tráfico no se detecta en el país.",
+          "f": [
+            1,
+            2,
+            3,
+            9
+          ]
+        },
+        {
+          "p_es": "Las rutas documentadas por InSight Crime, el Tesoro de EE.UU. y la CANU combinan la entrada desde Colombia y Venezuela por aire, ríos y costa con la salida en contenedores y vuelos comerciales hacia Europa y África Occidental.",
+          "f": [
+            4,
+            5,
+            8,
+            10
+          ]
+        },
+        {
+          "p_es": "El informe de EE.UU. de 2025 y las sanciones del Tesoro apuntan a corrupción dentro de las fuerzas de seguridad; el Gobierno rechaza parte de esas conclusiones y ha tomado medidas contra el soborno. Faltan datos públicos para valorar el alcance real del problema.",
+          "f": [
+            5,
+            15,
+            18,
+            19,
+            21
+          ]
+        },
+        {
+          "p_es": "La capacidad del Estado crece sobre todo por la cooperación con EE.UU.",
+          "f": [
+            24,
+            25,
+            28
+          ]
+        }
       ],
       "vigilar_es": [
-        "Nuevos hallazgos de pistas o avionetas en la Región 1 y en el Esequibo.",
-        "Incautaciones en Europa o África Occidental de contenedores salidos de Georgetown.",
-        "La publicación de un plan nacional de drogas para después de 2026 y el seguimiento del GAFIC.",
-        "La sentencia de la Corte Internacional de Justicia sobre el Esequibo y sus efectos en la frontera."
+        {
+          "p_es": "Nuevos hallazgos de pistas o avionetas en la Región 1 y en el Esequibo.",
+          "f": []
+        },
+        {
+          "p_es": "Incautaciones en Europa o África Occidental de contenedores salidos de Georgetown.",
+          "f": []
+        },
+        {
+          "p_es": "Procesos judiciales en Guyana derivados de las sanciones de 2025 y nuevas designaciones del Tesoro de EE.UU.",
+          "f": []
+        },
+        {
+          "p_es": "La publicación de un plan nacional de drogas para después de 2026, el INCSR 2026 y el seguimiento del GAFIC.",
+          "f": []
+        },
+        {
+          "p_es": "La sentencia de la Corte Internacional de Justicia sobre el Esequibo y sus efectos en la frontera.",
+          "f": []
+        }
       ],
       "comparar": [
         "SUR",
@@ -228,83 +384,143 @@
       "fuentes": [
         {
           "n": "CNW Network: Guyana seizes over 370kg of narcotics in first quarter of 2026",
-          "u": "https://www.caribbeannationalweekly.com/news/guyana-seizes-over-370kg-of-narcotics-in-first-quarter-of-2026/"
+          "u": "https://www.caribbeannationalweekly.com/news/guyana-seizes-over-370kg-of-narcotics-in-first-quarter-of-2026/",
+          "tipo": "prensa"
         },
         {
           "n": "iNews Guyana: Over 519kg narcotics seized in 1st half of 2026 – CANU",
-          "u": "https://inewsguyana.com/over-519kg-narcotics-35-illegal-guns-699-ammo-seized-in-1st-half-of-2026-canu/"
+          "u": "https://inewsguyana.com/over-519kg-narcotics-35-illegal-guns-699-ammo-seized-in-1st-half-of-2026-canu/",
+          "tipo": "prensa"
         },
         {
           "n": "HGPTV: CANU seizes 673kg of narcotics so far this year",
-          "u": "https://www.hgptv.com/canu-seizes-673kg-of-narcotics-and-46-firearms-so-far-this-year/"
+          "u": "https://www.hgptv.com/canu-seizes-673kg-of-narcotics-and-46-firearms-so-far-this-year/",
+          "tipo": "prensa"
         },
         {
-          "n": "InSight Crime: How drug trafficking took root in the disputed Essequibo territory (2025)",
-          "u": "https://insightcrime.org/investigations/drug-trafficking-disputed-essequibo/"
+          "n": "InSight Crime: No Man's Land: How drug trafficking took root in the disputed Essequibo territory (2025)",
+          "u": "https://insightcrime.org/investigations/drug-trafficking-disputed-essequibo/",
+          "tipo": "investigacion"
         },
         {
-          "n": "U.S. Treasury (OFAC): Treasury Targets Network Trafficking Cocaine to the United States and Europe (5 Jun 2025)",
-          "u": "https://home.treasury.gov/news/press-releases/sb0156"
+          "n": "Departamento del Tesoro de EE.UU. (OFAC): Treasury Targets Network Trafficking Cocaine to the United States and Europe (5 jun. 2025)",
+          "u": "https://home.treasury.gov/news/press-releases/sb0156",
+          "tipo": "oficial_eeuu"
+        },
+        {
+          "n": "Stabroek News: Ex Region One police commander among six sanctioned by US over drugs (6 jun. 2025)",
+          "u": "https://www.stabroeknews.com/2025/06/06/news/guyana/ex-region-one-police-commander-among-six-sanctioned-by-us-over-drugs/",
+          "tipo": "prensa"
+        },
+        {
+          "n": "Kaieteur News: U.S. announces visa restrictions on families, associates of sanctioned drug traffickers (28 jun. 2025)",
+          "u": "https://kaieteurnewsonline.com/2025/06/28/u-s-announces-visa-restrictions-on-families-associates-of-sanctioned-drug-traffickers/",
+          "tipo": "prensa"
         },
         {
           "n": "InSight Crime: Corruption, containers and cocaine in Guyana",
-          "u": "https://www.insightcrime.org/news/analysis/corruption-containers-cocaine-guyana/"
+          "u": "https://www.insightcrime.org/news/analysis/corruption-containers-cocaine-guyana/",
+          "tipo": "investigacion"
         },
         {
-          "n": "Kaieteur News: Cocaine found in containers shipped from Guyana intercepted in Belgium, Colombia (13 Feb 2026)",
-          "u": "https://kaieteurnewsonline.com/2026/02/13/cocaine-found-in-containers-shipped-from-guyana-intercepted-in-belgium-colombia/"
+          "n": "Kaieteur News: Cocaine found in containers shipped from Guyana intercepted in Belgium, Colombia (13 feb. 2026)",
+          "u": "https://kaieteurnewsonline.com/2026/02/13/cocaine-found-in-containers-shipped-from-guyana-intercepted-in-belgium-colombia/",
+          "tipo": "prensa"
+        },
+        {
+          "n": "Demerara Waves: Probe into the Netherlands-bound cocaine at CJI airport widens (9 oct. 2025)",
+          "u": "https://demerarawaves.com/2025/10/09/probe-into-the-netherlands-bound-cocaine-at-cji-airport-widens/",
+          "tipo": "prensa"
         },
         {
           "n": "CANU: About us",
-          "u": "https://canu.gov.gy/about-us/"
+          "u": "https://canu.gov.gy/about-us/",
+          "tipo": "oficial_guyana"
         },
         {
           "n": "Guyana Times: Guyana launches national Early Warning System (Estrategia Nacional de Drogas 2022-2026)",
-          "u": "https://guyanatimesgy.com/guyana-launches-national-early-warning-system-to-combat-new-emerging-drug-threats"
+          "u": "https://guyanatimesgy.com/guyana-launches-national-early-warning-system-to-combat-new-emerging-drug-threats",
+          "tipo": "prensa"
         },
         {
           "n": "Army Recognition: Guyana receives new Metal Shark 115 Defiant offshore patrol vessel (2024)",
-          "u": "https://www.armyrecognition.com/news/navy-news/2024/guyana-receives-new-metal-shark-115-defiant-offshore-patrol-vessel"
+          "u": "https://www.armyrecognition.com/news/navy-news/2024/guyana-receives-new-metal-shark-115-defiant-offshore-patrol-vessel",
+          "tipo": "prensa"
         },
         {
-          "n": "Demerara Waves: Guyana ready to acquire French ingredients as France offers radar systems (3 Oct 2025)",
-          "u": "https://demerarawaves.com/2025/10/03/guyana-ready-to-acquire-french-ingredients-as-france-offers-radar-systems-to-gather-intel-on-venezuela/"
+          "n": "Demerara Waves: Guyana ready to acquire French ingredients as France offers radar systems (3 oct. 2025)",
+          "u": "https://demerarawaves.com/2025/10/03/guyana-ready-to-acquire-french-ingredients-as-france-offers-radar-systems-to-gather-intel-on-venezuela/",
+          "tipo": "prensa"
         },
         {
-          "n": "Demerara Waves: Attorney General slams US report on drugs, money laundering, corruption in Guyana (22 Apr 2025)",
-          "u": "https://demerarawaves.com/2025/04/22/attorney-general-slams-us-report-on-drugs-money-laundering-corruption-in-guyana/"
+          "n": "Demerara Waves: US says corruption in law enforcement agencies snarls drug, money laundering probes (22 abr. 2025), sobre el INCSR 2025",
+          "u": "https://demerarawaves.com/2025/04/22/us-says-corruption-in-law-enforcement-agencies-snarl-drug-money-laundering-probes/",
+          "tipo": "prensa"
         },
         {
-          "n": "DPI Guyana: Response to 2025 International Narcotics Control Strategy Report (INCSR)",
-          "u": "https://dpi.gov.gy/response-to-2025-international-narcotics-control-strategy-report-incsr"
+          "n": "Kaieteur News: Govt disappointed with US report on money laundering fight (23 abr. 2025)",
+          "u": "https://kaieteurnewsonline.com/2025/04/23/govt-disappointed-with-us-report-on-money-laundering-fight/",
+          "tipo": "prensa"
         },
         {
-          "n": "Ministry of Legal Affairs of Guyana: Laws of Guyana, Vol. 4 (Cap. 10:10); ONU: estado de ratificaciones (página Acuerdos)",
-          "u": "https://mola.gov.gy//laws/Volume%204%20Cap.%2010.08%20-%2012.211696971083.pdf"
+          "n": "News Room Guyana: Historic drug seizures signal strengthened US-Guyana security partnership – State Dept report (23 abr. 2025)",
+          "u": "https://newsroom.gy/2025/04/23/historic-drug-seizures-signal-strengthened-us-guyana-security-partnership-state-dept-report",
+          "tipo": "prensa"
         },
         {
-          "n": "FATF: Guyana's measures to combat money laundering and terrorist financing (MER 2024)",
-          "u": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/MER-Guyana-2024.html"
+          "n": "Gobierno de Guyana (DPI): Response to 2025 International Narcotics Control Strategy Report (INCSR)",
+          "u": "https://dpi.gov.gy/response-to-2025-international-narcotics-control-strategy-report-incsr",
+          "tipo": "oficial_guyana"
         },
         {
-          "n": "U.S. Department of State: Guyana (20-918), Agreement Concerning Cooperation to Suppress Illicit Traffic by Sea and Air",
-          "u": "https://www.state.gov/guyana-20-918"
+          "n": "Demerara Waves: Attorney General slams US report on drugs, money laundering, corruption in Guyana (22 abr. 2025)",
+          "u": "https://demerarawaves.com/2025/04/22/attorney-general-slams-us-report-on-drugs-money-laundering-corruption-in-guyana/",
+          "tipo": "prensa"
+        },
+        {
+          "n": "Guyana Times: US report is genuine reflection of Guyana's efforts to counter narcotics operations – Jagdeo (abr. 2025)",
+          "u": "https://guyanatimesgy.com/us-report-is-genuine-reflection-of-guyanas-efforts-to-counter-narcotics-operations-jagdeo",
+          "tipo": "prensa"
+        },
+        {
+          "n": "Kaieteur News: 'Stop bribing cops': Police warn public (30 sep. 2025)",
+          "u": "https://kaieteurnewsonline.com/2025/09/30/stop-bribing-cops-police-warn-public/",
+          "tipo": "prensa"
+        },
+        {
+          "n": "Ministerio de Asuntos Jurídicos de Guyana: Laws of Guyana, Vol. 4 (cap. 10:10)",
+          "u": "https://mola.gov.gy//laws/Volume%204%20Cap.%2010.08%20-%2012.211696971083.pdf",
+          "tipo": "oficial_guyana"
+        },
+        {
+          "n": "GAFI/GAFIC: Guyana's measures to combat money laundering and terrorist financing (evaluación mutua 2024)",
+          "u": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/MER-Guyana-2024.html",
+          "tipo": "organismo"
+        },
+        {
+          "n": "Departamento de Estado de EE.UU.: Guyana (20-918), Agreement Concerning Cooperation to Suppress Illicit Traffic by Sea and Air",
+          "u": "https://www.state.gov/guyana-20-918",
+          "tipo": "oficial_eeuu"
         },
         {
           "n": "Caribbean National Weekly: Guyana and United States sign statement of intent to expand military cooperation",
-          "u": "https://www.caribbeannationalweekly.com/posts/guyana-and-united-states-sign-statement-of-intent-to-expand-military-cooperation"
+          "u": "https://www.caribbeannationalweekly.com/posts/guyana-and-united-states-sign-statement-of-intent-to-expand-military-cooperation",
+          "tipo": "prensa"
         },
         {
-          "n": "JURIST: ICJ opens oral hearings as Guyana asks court to affirm century-old boundary with Venezuela (May 2026)",
-          "u": "https://www.jurist.org/news/2026/05/icj-opens-oral-hearings-as-guyana-asks-court-to-affirm-century-old-boundary-with-venezuela/"
+          "n": "JURIST: ICJ opens oral hearings as Guyana asks court to affirm century-old boundary with Venezuela (mayo 2026)",
+          "u": "https://www.jurist.org/news/2026/05/icj-opens-oral-hearings-as-guyana-asks-court-to-affirm-century-old-boundary-with-venezuela/",
+          "tipo": "prensa"
         },
         {
           "n": "InSight Crime: A raíz de los ataques estadounidenses, Guyana podría ser atractiva para los narcos",
-          "u": "https://insightcrime.org/es/noticias/medio-ataques-estadounidenses-guyana-podria-ser-atractiva-narcos/"
+          "u": "https://insightcrime.org/es/noticias/medio-ataques-estadounidenses-guyana-podria-ser-atractiva-narcos/",
+          "tipo": "investigacion"
         },
         {
-          "n": "Demerara Waves: Probe into the Netherlands-bound cocaine at CJI airport widens (9 Oct 2025)",
-          "u": "https://demerarawaves.com/2025/10/09/probe-into-the-netherlands-bound-cocaine-at-cji-airport-widens/"
+          "n": "Embajada de EE.UU. en Guyana: The United States and Guyana Deepen Law Enforcement and Security Cooperation (mar. 2024)",
+          "u": "https://gy.usembassy.gov/the-united-states-and-guyana-deepen-law-enforcement-and-security-cooperation-through-increased-funding-and-capacity-building/",
+          "tipo": "oficial_eeuu"
         }
       ]
     }

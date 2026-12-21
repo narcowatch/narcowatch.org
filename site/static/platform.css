@@ -382,3 +382,4 @@ a.rc-n:hover { text-decoration-thickness: 2px; }
 .an-note { font-size: .85rem; } .an-link { margin: 0 0 var(--s4); font-weight: 600; }
 .an-src li { margin-bottom: 4px; overflow-wrap: anywhere; } .an-method { margin: var(--s3) 0; }
 @media print { .an-cites a { color: inherit; } }
+.an-st { font: 600 .7rem/1.6 var(--m); text-transform: uppercase; letter-spacing: .04em; color: var(--accent-ink); background: #E6F3F3; padding: 0 6px; border-radius: 3px; white-space: nowrap; }
