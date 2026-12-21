@@ -1,0 +1,806 @@
+{
+  "marco": {
+    "revisado": "2026-12-21",
+    "es": {
+      "intro": "Cada análisis de país sigue la misma estructura y usa los mismos indicadores, para que los países puedan compararse. Lo que no se pudo verificar en una fuente abierta se marca como «sin dato verificado», nunca se estima.",
+      "estructura": [
+        "Qué miden y qué no miden los datos",
+        "Panorama del tráfico: rutas, vías y destinos",
+        "Capacidades del Estado",
+        "Marco legal y lavado de activos",
+        "Cooperación internacional",
+        "Contexto político",
+        "Efecto globo",
+        "Indicadores comparables",
+        "Vacíos de información",
+        "Conclusiones y qué vigilar"
+      ],
+      "ritmo": "Se prevé un análisis de país al mes, empezando por Guyana y siguiendo con Surinam, la Guayana Francesa y el norte de Brasil. Cada análisis se revisa al menos una vez al año o cuando cambie un indicador."
+    },
+    "en": {
+      "intro": "Each country analysis follows the same structure and uses the same indicators, so that countries can be compared. Anything that could not be verified in an open source is marked as \"no verified data\" and is never estimated.",
+      "estructura": [
+        "What the data measure and what they do not",
+        "Trafficking overview: routes, modes and destinations",
+        "State capacity",
+        "Legal framework and money laundering",
+        "International cooperation",
+        "Political context",
+        "Balloon effect",
+        "Comparable indicators",
+        "Information gaps",
+        "Conclusions and what to watch"
+      ],
+      "ritmo": "The plan is one country analysis per month, starting with Guyana and continuing with Suriname, French Guiana and northern Brazil. Each analysis is reviewed at least once a year or whenever an indicator changes."
+    },
+    "pt": {
+      "intro": "Cada análise de país segue a mesma estrutura e usa os mesmos indicadores, para que os países possam ser comparados. O que não pôde ser verificado em uma fonte aberta é marcado como «sem dado verificado» e nunca é estimado.",
+      "estructura": [
+        "O que os dados medem e o que não medem",
+        "Panorama do tráfico: rotas, vias e destinos",
+        "Capacidades do Estado",
+        "Marco legal e lavagem de dinheiro",
+        "Cooperação internacional",
+        "Contexto político",
+        "Efeito balão",
+        "Indicadores comparáveis",
+        "Lacunas de informação",
+        "Conclusões e o que acompanhar"
+      ],
+      "ritmo": "Está prevista uma análise de país por mês, começando pela Guiana e seguindo com o Suriname, a Guiana Francesa e o norte do Brasil. Cada análise é revisada pelo menos uma vez por ano ou quando um indicador mudar."
+    },
+    "nl": {
+      "intro": "Elke landenanalyse volgt dezelfde opbouw en gebruikt dezelfde indicatoren, zodat landen met elkaar vergeleken kunnen worden. Wat niet in een open bron kon worden geverifieerd, wordt aangeduid als „geen geverifieerde gegevens” en wordt nooit geschat.",
+      "estructura": [
+        "Wat de gegevens wel en niet meten",
+        "Overzicht van de handel: routes, vervoerswijzen en bestemmingen",
+        "Capaciteit van de staat",
+        "Wettelijk kader en witwassen",
+        "Internationale samenwerking",
+        "Politieke context",
+        "Ballonneffect",
+        "Vergelijkbare indicatoren",
+        "Informatieleemten",
+        "Conclusies en wat te volgen"
+      ],
+      "ritmo": "Het plan is één landenanalyse per maand, te beginnen met Guyana en vervolgens Suriname, Frans-Guyana en het noorden van Brazilië. Elke analyse wordt minstens eenmaal per jaar herzien, of wanneer een indicator verandert."
+    },
+    "fr": {
+      "intro": "Chaque analyse de pays suit la même structure et utilise les mêmes indicateurs, afin que les pays puissent être comparés. Ce qui n’a pas pu être vérifié dans une source ouverte est signalé comme « sans donnée vérifiée » et n’est jamais estimé.",
+      "estructura": [
+        "Ce que les données mesurent et ce qu’elles ne mesurent pas",
+        "Panorama du trafic : routes, modes et destinations",
+        "Capacités de l’État",
+        "Cadre juridique et blanchiment",
+        "Coopération internationale",
+        "Contexte politique",
+        "Effet ballon",
+        "Indicateurs comparables",
+        "Lacunes d’information",
+        "Conclusions et points à suivre"
+      ],
+      "ritmo": "Il est prévu une analyse de pays par mois, en commençant par le Guyana, puis le Suriname, la Guyane française et le nord du Brésil. Chaque analyse est révisée au moins une fois par an ou lorsqu’un indicateur change."
+    }
+  },
+  "analisis": [
+    {
+      "id": "NW-AN-SUR-2026-12",
+      "iso3": "SUR",
+      "slug": "suriname",
+      "fecha": "2026-12-21",
+      "estado_editorial": "publicado",
+      "titulo_es": "Surinam: de los contenedores hacia Europa a los semisumergibles, un país de tránsito bajo nueva presión",
+      "resumen_es": "Según el Departamento de Estado de EE.UU., Surinam es un país de tránsito de cocaína con destino sobre todo a Europa. En diciembre de 2026 las autoridades interceptaron frente a la costa un semisumergible con 6.268 kg de presunta cocaína, según la Fiscalía el mayor decomiso de la historia del país, y la misma Fiscalía procesa un caso por un semisumergible construido en el interior. Un estudio financiado por la Unión Europea señala a Surinam y Guyana como puntos de escala de semisumergibles. El informe de EE.UU. de 2025 advierte que algunos altos funcionarios podrían estar implicados en corrupción y narcotráfico. Cada afirmación de este análisis indica quién la hace.",
+      "comparar": [
+        "GUY",
+        "GUF",
+        "BRA",
+        "VEN",
+        "TTO"
+      ],
+      "fuentes": [
+        {
+          "n": "Waterkant: 6.268 kilo cocaïne in drugsduikboot; vaartuig inmiddels gezonken (15 Dec 2026)",
+          "u": "https://www.waterkant.net/suriname/2026/12/15/6-268-kilo-cocaine-in-drugsduikboot-vaartuig-inmiddels-gezonken/",
+          "tipo": "prensa"
+        },
+        {
+          "n": "Suriname Herald: Ruim 6200 kilo vermoedelijke cocaïne uit drugsduikboot gehaald, vaartuig gezonken (15 Dec 2026)",
+          "u": "https://www.srherald.com/suriname/2026/12/15/ruim-6200-kilo-vermoedelijke-cocaine-uit-drugsduikboot-gehaald-vaartuig-gezonken/",
+          "tipo": "prensa"
+        },
+        {
+          "n": "Waterkant: Grootste drugsvangst ooit in Suriname in vlammen opgegaan (18 Dec 2026)",
+          "u": "https://www.waterkant.net/suriname/2026/12/18/grootste-drugsvangst-ooit-in-suriname-in-vlammen-opgegaan-ruim-6-268-kilo-vernietigd/",
+          "tipo": "prensa"
+        },
+        {
+          "n": "Suriname Herald: OM: semi-duikboot Witagron gebouwd voor grootschalige cocaïnesmokkel (15 Dec 2026)",
+          "u": "https://www.srherald.com/suriname/2026/12/15/om-semi-duikboot-witagron-gebouwd-voor-grootschalige-cocainesmokkel/",
+          "tipo": "prensa"
+        },
+        {
+          "n": "Times of Suriname: 9 suspects arrested (Witagron)",
+          "u": "https://www.surinametimes.com/artikel/9-suspects-arrested",
+          "tipo": "prensa"
+        },
+        {
+          "n": "Congressional Research Service: Suriname: Background and U.S. Relations (R48730)",
+          "u": "https://www.congress.gov/crs-product/R48730",
+          "tipo": "oficial_eeuu"
+        },
+        {
+          "n": "InSight Crime: Suriname Profile",
+          "u": "https://insightcrime.org/suriname-organized-crime-news/suriname/",
+          "tipo": "investigacion"
+        },
+        {
+          "n": "U.S. Department of State: 2016 INCSR, Suriname",
+          "u": "https://2009-2017.state.gov/j/inl/rls/nrcrpt/2016/vol1/253310.htm",
+          "tipo": "oficial_eeuu"
+        },
+        {
+          "n": "CSIS: Building Barriers and Bridges: The Need for International Cooperation to Counter the Caribbean-Europe Drug Trade",
+          "u": "https://www.csis.org/analysis/building-barriers-and-bridges-need-international-cooperation-counter-caribbean-europe-drug",
+          "tipo": "investigacion"
+        },
+        {
+          "n": "VOA / AP: Suriname Authorities Seize Record Amount of Cocaine at Port (Jan 2019)",
+          "u": "https://www.voanews.com/a/suriname-authorities-seize-record-amount-of-cocaine-at-port/4735966.html",
+          "tipo": "prensa"
+        },
+        {
+          "n": "Sénat (France): Mettre fin au trafic de cocaïne en Guyane : l'urgence d'une réponse plus ambitieuse (2020)",
+          "u": "https://www.senat.fr/rap/r19-707/r19-707_mono.html",
+          "tipo": "oficial_francia"
+        },
+        {
+          "n": "Europe 1: Plus de six tonnes de drogues saisies sur des mules aériennes en 2025 (note de l'OFAST)",
+          "u": "https://www.europe1.fr/police-justice/un-phenomene-dampleur-en-france-plus-de-six-tonnes-de-drogues-saisies-sur-des-mules-aeriennes-en-2025-894784",
+          "tipo": "prensa"
+        },
+        {
+          "n": "EL PACCTO 2.0 (European Union): study on Guyana, Suriname and French Guiana (C. Múgica, Mar 2026)",
+          "u": "https://capacity4dev.europa.eu/media/282683/download/b628f814-e4ca-4dd4-8444-dc44b40a8616_en",
+          "tipo": "organismo"
+        },
+        {
+          "n": "Crimesite: In Suriname onderschepte cocaïne kwam overzee uit Colombia (Aug 2026)",
+          "u": "https://www.crimesite.nl/bijna-2-ton-cocaine-onderschept-in-suriname-video/",
+          "tipo": "prensa"
+        },
+        {
+          "n": "Crimesite: Suriname neemt ruim 1,5 ton cocaïne in beslag (Jul 2026)",
+          "u": "https://www.crimesite.nl/suriname-neemt-ruim-15-ton-cocaine-in-beslag/",
+          "tipo": "prensa"
+        },
+        {
+          "n": "Rijksoverheid (Netherlands): Nederland en Suriname verstevigen samenwerking tegen drugssmokkel (29 Feb 2024)",
+          "u": "https://www.rijksoverheid.nl/actueel/nieuws/2024/02/29/nederland-en-suriname-verstevigen-samenwerking-tegen-drugssmokkel",
+          "tipo": "oficial_paisesbajos"
+        },
+        {
+          "n": "Al Jazeera: Suriname elects first female president amid economic uncertainty (7 Jul 2025)",
+          "u": "https://www.aljazeera.com/economy/2025/7/7/suriname-elects-first-female-president-amid-economic-uncertainty",
+          "tipo": "prensa"
+        },
+        {
+          "n": "The Rio Times: Suriname president takes tough line on drug planes (2026)",
+          "u": "https://www.riotimesonline.com/suriname-president-tough-line-drug-planes-2026/",
+          "tipo": "prensa"
+        },
+        {
+          "n": "U.S. Department of State: Suriname (13016), Agreement Concerning Cooperation in Maritime Law Enforcement (1998)",
+          "u": "https://2021-2025.state.gov/13016",
+          "tipo": "oficial_eeuu"
+        },
+        {
+          "n": "FATF/CFATF: Suriname's progress in strengthening measures to tackle money laundering and terrorist financing (Follow-up Report, 2025)",
+          "u": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/Suriname-FUR-2025.html",
+          "tipo": "organismo"
+        },
+        {
+          "n": "S.B. 2024 no. 99: Wet wijziging Wet ter voorkoming en bestrijding van Money Laundering en Terrorismefinanciering",
+          "u": "https://www.sris.sr/wp-content/uploads/2024/08/S.B.-2024-no.-99-WET-wijziging-Wet-ter-voorkoming-en-bestrijding-van-Money-Laundering-en-Terrorismefinanciering.pdf",
+          "tipo": "oficial_surinam"
+        },
+        {
+          "n": "Al Jazeera: Desi Bouterse, Suriname's fugitive former president, dies at 79 (25 Dec 2024)",
+          "u": "https://www.aljazeera.com/news/2024/12/25/desi-bouterse-surinames-fugitive-former-president-dies-at-79",
+          "tipo": "prensa"
+        },
+        {
+          "n": "Sénat (France): Convention d'entraide judiciaire en matière pénale entre la France et le Suriname",
+          "u": "https://www.senat.fr/rap/l24-750/l24-7501.html",
+          "tipo": "oficial_francia"
+        },
+        {
+          "n": "GI-TOC: Brazilian Amazon: New trafficking corridors and expanding criminal control (G. Funari, Sep 2026)",
+          "u": "https://globalinitiative.net/wp-content/uploads/2026/09/Gabriel-Funari-Brazilian-Amazon-New-trafficking-corridors-and-expanding-criminal-control-GI-TOC-September-2026-1.pdf",
+          "tipo": "investigacion"
+        },
+        {
+          "n": "Portal Norte: PF prende grupo que usava aviões para trazer drogas ao Brasil (12 Nov 2025)",
+          "u": "https://portalnorte.com.br/noticias/roraima/2025/11/12/pf-prende-grupo-que-usava-avioes-para-trazer-drogas-ao-brasil/",
+          "tipo": "prensa"
+        },
+        {
+          "n": "Euronews: Europe faces cocaine tsunami despite record maritime seizures, says report (MAOC-N, 17 Dec 2026)",
+          "u": "https://www.euronews.com/video/2026/12/17/europe-faces-cocaine-tsunami-despite-record-maritime-seizures-says-report",
+          "tipo": "prensa"
+        },
+        {
+          "n": "UNODC: Suriname, Narcotics Act of 12 February 1998",
+          "u": "https://www.unodc.org/cld/uploads/res/document/sur/act-of-12-february-1998_html/suriname-act120298.pdf",
+          "tipo": "organismo"
+        }
+      ],
+      "secciones": [
+        {
+          "k": "datos",
+          "titulo_es": "Qué miden y qué no miden los datos",
+          "bloques": [
+            {
+              "t": "h",
+              "p_es": "El observatorio registra en Surinam {casos} caso individual con {kg} kg de cocaína: el semisumergible interceptado en diciembre de 2026. También registra {ops} operación con participación surinamesa y {rutas} rutas que tocan el país, cada una con su fuente en su ficha.",
+              "f": [],
+              "p_en": "The observatory records {casos} individual incident in Suriname with {kg} kg of cocaine: the semi-submersible intercepted in December 2026. It also records {ops} operation involving Suriname and {rutas} routes that touch the country, each with its source on its own page.",
+              "p_pt": "O observatório registra no Suriname {casos} caso individual com {kg} kg de cocaína: o semissubmersível interceptado em dezembro de 2026. Também registra {ops} operação com participação surinamesa e {rutas} rotas que passam pelo país, cada uma com sua fonte na respectiva página.",
+              "p_nl": "Het observatorium registreert in Suriname {casos} afzonderlijke zaak met {kg} kg cocaïne: de semi-onderzeeër die in december 2026 werd onderschept. Daarnaast registreert het {ops} operatie met Surinaamse deelname en {rutas} routes die het land raken, elk met de bron op de eigen pagina.",
+              "p_fr": "L’observatoire recense au Suriname {casos} affaire individuelle portant sur {kg} kg de cocaïne : le semi-submersible intercepté en décembre 2026. Il recense aussi {ops} opération avec participation surinamaise et {rutas} routes qui touchent le pays, chacune avec sa source sur sa propre page."
+            },
+            {
+              "t": "h",
+              "p_es": "Otras incautaciones importantes citadas en este análisis todavía no están en el registro del observatorio, como la de unos 2.300 kg en el puerto de Paramaribo en enero de 2019 (según AP) y la de un barco en julio de 2026 (entre 1.600 y 1.900 kg según distintos artículos de Crimesite).",
+              "f": [
+                10,
+                14,
+                15
+              ],
+              "p_en": "Other major seizures cited in this analysis are not yet in the observatory's records, such as some 2,300 kg at the port of Paramaribo in January 2019 (according to AP) and a ship in July 2026 (between 1,600 and 1,900 kg according to different Crimesite articles).",
+              "p_pt": "Outras apreensões importantes citadas nesta análise ainda não estão no registro do observatório, como a de cerca de 2.300 kg no porto de Paramaribo em janeiro de 2019 (segundo a AP) e a de um navio em julho de 2026 (entre 1.600 e 1.900 kg segundo diferentes artigos do Crimesite).",
+              "p_nl": "Andere grote inbeslagnames die in deze analyse worden genoemd, staan nog niet in de registers van het observatorium, zoals die van ongeveer 2.300 kg in de haven van Paramaribo in januari 2019 (volgens AP) en die van een schip in juli 2026 (tussen 1.600 en 1.900 kg volgens verschillende artikelen van Crimesite).",
+              "p_fr": "D’autres saisies importantes citées dans cette analyse ne figurent pas encore dans les registres de l’observatoire, comme celle d’environ 2 300 kg au port de Paramaribo en janvier 2019 (selon AP) et celle d’un navire en juillet 2026 (entre 1 600 et 1 900 kg selon différents articles de Crimesite)."
+            },
+            {
+              "t": "a",
+              "p_es": "Las incautaciones miden sobre todo la actividad de las autoridades, no el volumen que pasa. En Surinam un solo decomiso puede superar el total de varios años, y buena parte de la cocaína que sale del país se descubre en Europa o en la Guayana Francesa, donde cuenta como incautación de otro país. Por eso las cifras deben leerse como indicios de qué rutas se usan, no como una tendencia del tráfico.",
+              "f": [
+                11,
+                16
+              ],
+              "p_en": "Seizures mainly measure what the authorities do, not how much passes through. In Suriname a single seizure can exceed the total of several years, and much of the cocaine leaving the country is discovered in Europe or French Guiana, where it counts as another country's seizure. The figures should therefore be read as signs of which routes are in use, not as a trafficking trend.",
+              "p_pt": "As apreensões medem sobretudo a atividade das autoridades, não o volume que passa. No Suriname uma única apreensão pode superar o total de vários anos, e boa parte da cocaína que sai do país é descoberta na Europa ou na Guiana Francesa, onde conta como apreensão de outro país. Por isso os números devem ser lidos como indícios das rotas utilizadas, não como uma tendência do tráfico.",
+              "p_nl": "Inbeslagnames meten vooral wat de autoriteiten doen, niet hoeveel er doorheen gaat. In Suriname kan één vangst het totaal van meerdere jaren overtreffen, en een groot deel van de cocaïne die het land verlaat wordt in Europa of Frans-Guyana ontdekt, waar het als inbeslagname van een ander land telt. De cijfers moeten daarom worden gelezen als aanwijzingen voor welke routes worden gebruikt, niet als een trend in de handel.",
+              "p_fr": "Les saisies mesurent surtout l’activité des autorités, pas le volume qui transite. Au Suriname, une seule saisie peut dépasser le total de plusieurs années, et une grande partie de la cocaïne qui quitte le pays est découverte en Europe ou en Guyane française, où elle compte comme saisie d’un autre pays. Les chiffres doivent donc être lus comme des indices des routes utilisées, non comme une tendance du trafic."
+            }
+          ],
+          "titulo_en": "What the data measure and what they do not",
+          "titulo_pt": "O que os dados medem e o que não medem",
+          "titulo_nl": "Wat de gegevens wel en niet meten",
+          "titulo_fr": "Ce que les données mesurent et ce qu’elles ne mesurent pas"
+        },
+        {
+          "k": "panorama",
+          "titulo_es": "Panorama del tráfico: rutas, vías y destinos",
+          "bloques": [
+            {
+              "t": "h",
+              "p_es": "Según la Congressional Research Service de EE.UU., el informe antidrogas del Departamento de Estado de 2025 (INCSR) describe a Surinam como un país de tránsito de drogas, sobre todo de cocaína con destino a Europa. Informes anteriores del mismo departamento indican que la mayor parte sale en contenedores hacia Europa y África, y que pequeñas embarcaciones pesqueras la llevan a buques en alta mar. Según el CSIS, Surinam figura entre los países de salida más frecuentes de la cocaína decomisada por las aduanas de Europa occidental y central.",
+              "f": [
+                6,
+                8,
+                9
+              ],
+              "p_en": "According to the US Congressional Research Service, the State Department's 2025 International Narcotics Control Strategy Report (INCSR) describes Suriname as a transit country for drugs, mainly cocaine bound for Europe. Earlier reports by the same department state that most of it leaves in containers for Europe and Africa, and that small fishing boats take it to ships on the high seas. According to CSIS, Suriname is among the most frequent departure countries for cocaine seized by customs in western and central Europe.",
+              "p_pt": "Segundo o Serviço de Pesquisa do Congresso dos EUA (CRS), o relatório antidrogas do Departamento de Estado de 2025 (INCSR) descreve o Suriname como um país de trânsito de drogas, sobretudo de cocaína destinada à Europa. Relatórios anteriores do mesmo departamento indicam que a maior parte sai em contêineres para a Europa e a África, e que pequenas embarcações pesqueiras a levam a navios em alto-mar. Segundo o CSIS, o Suriname está entre os países de saída mais frequentes da cocaína apreendida pelas alfândegas da Europa ocidental e central.",
+              "p_nl": "Volgens de Congressional Research Service van de VS beschrijft het antidrugsrapport 2025 van het Amerikaanse ministerie van Buitenlandse Zaken (INCSR) Suriname als een doorvoerland voor drugs, vooral cocaïne met bestemming Europa. Eerdere rapporten van hetzelfde ministerie vermelden dat het meeste in containers naar Europa en Afrika vertrekt, en dat kleine vissersboten het naar schepen op volle zee brengen. Volgens CSIS behoort Suriname tot de meest voorkomende vertreklanden van cocaïne die door de douane in West- en Centraal-Europa in beslag wordt genomen.",
+              "p_fr": "Selon le Congressional Research Service des États-Unis, le rapport antidrogue 2025 du département d’État (INCSR) décrit le Suriname comme un pays de transit de drogues, surtout de cocaïne destinée à l’Europe. Des rapports antérieurs du même département indiquent que la plus grande partie part en conteneurs vers l’Europe et l’Afrique, et que de petites embarcations de pêche l’acheminent vers des navires en haute mer. Selon le CSIS, le Suriname figure parmi les pays de départ les plus fréquents de la cocaïne saisie par les douanes d’Europe occidentale et centrale."
+            },
+            {
+              "t": "h",
+              "p_es": "Según el perfil de Surinam de InSight Crime, la droga entra por tierra desde Guyana o por mar, cuando pesqueros venezolanos lanzan paquetes con rastreador GPS en aguas internacionales cerca de la costa, y sale del país por el puerto de Paramaribo y el aeropuerto internacional de Zanderij. El mismo perfil señala que muchos traficantes surinameses trabajan con socios neerlandeses de origen surinamés para exportar cocaína a los Países Bajos.",
+              "f": [
+                7
+              ],
+              "p_en": "According to InSight Crime's Suriname profile, drugs enter overland from Guyana or by sea, when Venezuelan fishing boats drop GPS-tracked packages in international waters near the coast, and leave the country through the port of Paramaribo and Zanderij international airport. The same profile notes that many Surinamese traffickers work with Dutch-Surinamese partners to export cocaine to the Netherlands.",
+              "p_pt": "Segundo o perfil do Suriname do InSight Crime, a droga entra por terra a partir da Guiana ou por mar, quando pesqueiros venezuelanos lançam pacotes com rastreador GPS em águas internacionais perto da costa, e sai do país pelo porto de Paramaribo e pelo aeroporto internacional de Zanderij. O mesmo perfil observa que muitos traficantes surinameses trabalham com parceiros neerlandeses de origem surinamesa para exportar cocaína para os Países Baixos.",
+              "p_nl": "Volgens het Suriname-profiel van InSight Crime komt de drugs over land binnen vanuit Guyana of over zee, wanneer Venezolaanse vissersboten pakketten met GPS-tracker in internationale wateren bij de kust afwerpen, en verlaat zij het land via de haven van Paramaribo en de internationale luchthaven Zanderij. Hetzelfde profiel stelt dat veel Surinaamse handelaren met Nederlands-Surinaamse partners samenwerken om cocaïne naar Nederland uit te voeren.",
+              "p_fr": "Selon le profil du Suriname d’InSight Crime, la drogue entre par voie terrestre depuis le Guyana ou par mer, lorsque des bateaux de pêche vénézuéliens larguent des colis munis de balises GPS dans les eaux internationales près de la côte, et quitte le pays par le port de Paramaribo et l’aéroport international de Zanderij. Le même profil indique que de nombreux trafiquants surinamais travaillent avec des associés néerlandais d’origine surinamaise pour exporter de la cocaïne vers les Pays-Bas."
+            },
+            {
+              "t": "h",
+              "p_es": "Por aire, la Policía Federal de Brasil desarticuló en noviembre de 2025 una red de avionetas que operaba entre Roraima, Guyana y Surinam (Operação 14 BIS). Según un informe de la Global Initiative (GI-TOC) de septiembre de 2026, se envía cocaína desde el norte de Colombia a Surinam en avionetas o lanchas y desde allí se reenvía hacia Amapá, en Brasil.",
+              "f": [
+                24,
+                25
+              ],
+              "p_en": "By air, Brazil's Federal Police dismantled in November 2025 a light-aircraft network operating between Roraima, Guyana and Suriname (Operação 14 BIS). According to a Global Initiative (GI-TOC) report of September 2026, cocaine is sent from northern Colombia to Suriname by light aircraft or speedboat and forwarded from there to Amapá, in Brazil.",
+              "p_pt": "Por via aérea, a Polícia Federal do Brasil desarticulou em novembro de 2025 uma rede de pequenos aviões que operava entre Roraima, a Guiana e o Suriname (Operação 14 BIS). Segundo um relatório da Global Initiative (GI-TOC) de setembro de 2026, a cocaína é enviada do norte da Colômbia para o Suriname em pequenos aviões ou lanchas e de lá reenviada para o Amapá, no Brasil.",
+              "p_nl": "Door de lucht ontmantelde de Braziliaanse federale politie in november 2025 een netwerk van kleine vliegtuigen dat tussen Roraima, Guyana en Suriname actief was (Operação 14 BIS). Volgens een rapport van de Global Initiative (GI-TOC) van september 2026 wordt cocaïne vanuit het noorden van Colombia per klein vliegtuig of speedboot naar Suriname gestuurd en van daaruit doorgestuurd naar Amapá, in Brazilië.",
+              "p_fr": "Par voie aérienne, la police fédérale du Brésil a démantelé en novembre 2025 un réseau de petits avions opérant entre le Roraima, le Guyana et le Suriname (Operação 14 BIS). Selon un rapport de la Global Initiative (GI-TOC) de septembre 2026, de la cocaïne est envoyée du nord de la Colombie vers le Suriname par petits avions ou vedettes, puis réexpédiée vers l’Amapá, au Brésil."
+            },
+            {
+              "t": "h",
+              "p_es": "Hacia la Guayana Francesa, el Senado de Francia documentó en 2020 que grandes cantidades de cocaína cruzan el río Maroni desde Surinam, entre Albina y Saint-Laurent-du-Maroni, y que desde allí correos humanos (mulas) la llevan a Francia en vuelos comerciales desde Cayena. Según una nota de la oficina antidrogas francesa (OFAST) citada por Europe 1, en 2025 se incautaron en Francia más de 6 toneladas de droga a más de mil mulas aéreas, y la cocaína destinada a Francia continental proviene sobre todo de la Guayana Francesa, las Antillas y Brasil.",
+              "f": [
+                11,
+                12
+              ],
+              "p_en": "Towards French Guiana, the French Senate documented in 2020 that large quantities of cocaine cross the Maroni river from Suriname, between Albina and Saint-Laurent-du-Maroni, and that from there human couriers (mules) carry it to France on commercial flights from Cayenne. According to a note from the French anti-drug office (OFAST) cited by Europe 1, more than 6 tonnes of drugs were seized in France from more than a thousand air mules in 2025, and cocaine bound for mainland France comes mainly from French Guiana, the French Antilles and Brazil.",
+              "p_pt": "Em direção à Guiana Francesa, o Senado da França documentou em 2020 que grandes quantidades de cocaína atravessam o rio Maroni a partir do Suriname, entre Albina e Saint-Laurent-du-Maroni, e que de lá correios humanos (mulas) a levam à França em voos comerciais saídos de Caiena. Segundo uma nota do escritório antidrogas francês (OFAST) citada pela Europe 1, em 2025 foram apreendidas na França mais de 6 toneladas de droga com mais de mil mulas aéreas, e a cocaína destinada à França continental vem sobretudo da Guiana Francesa, das Antilhas e do Brasil.",
+              "p_nl": "Richting Frans-Guyana documenteerde de Franse Senaat in 2020 dat grote hoeveelheden cocaïne vanuit Suriname de Marowijnerivier oversteken, tussen Albina en Saint-Laurent-du-Maroni, en dat koeriers (bolletjesslikkers) haar van daaruit met lijnvluchten vanuit Cayenne naar Frankrijk brengen. Volgens een notitie van de Franse antidrugsdienst (OFAST), aangehaald door Europe 1, werd in 2025 in Frankrijk meer dan 6 ton drugs in beslag genomen bij meer dan duizend luchtkoeriers, en komt de cocaïne voor het Franse vasteland vooral uit Frans-Guyana, de Antillen en Brazilië.",
+              "p_fr": "Vers la Guyane française, le Sénat a documenté en 2020 que de grandes quantités de cocaïne traversent le Maroni depuis le Suriname, entre Albina et Saint-Laurent-du-Maroni, et que des passeurs (mules) l’acheminent ensuite vers la France sur des vols commerciaux au départ de Cayenne. Selon une note de l’OFAST citée par Europe 1, plus de 6 tonnes de drogue ont été saisies en France sur plus d’un millier de mules aériennes en 2025, et la cocaïne destinée à la métropole provient surtout de Guyane, des Antilles et du Brésil."
+            },
+            {
+              "t": "h",
+              "p_es": "Según el Gobierno de los Países Bajos, la Aduana neerlandesa interceptó en 2023 unos 523 kg de droga procedente de Surinam, frente a 1.187 kg el año anterior.",
+              "f": [
+                16
+              ],
+              "p_en": "According to the Government of the Netherlands, Dutch Customs intercepted some 523 kg of drugs from Suriname in 2023, compared with 1,187 kg the previous year.",
+              "p_pt": "Segundo o Governo dos Países Baixos, a Alfândega neerlandesa interceptou em 2023 cerca de 523 kg de droga procedente do Suriname, contra 1.187 kg no ano anterior.",
+              "p_nl": "Volgens de Nederlandse regering onderschepte de Nederlandse Douane in 2023 ongeveer 523 kg drugs afkomstig uit Suriname, tegenover 1.187 kg het jaar ervoor.",
+              "p_fr": "Selon le gouvernement des Pays-Bas, la douane néerlandaise a intercepté en 2023 environ 523 kg de drogue en provenance du Suriname, contre 1 187 kg l’année précédente."
+            }
+          ],
+          "titulo_en": "Trafficking overview: routes, modes and destinations",
+          "titulo_pt": "Panorama do tráfico: rotas, vias e destinos",
+          "titulo_nl": "Overzicht van de handel: routes, vervoerswijzen en bestemmingen",
+          "titulo_fr": "Panorama du trafic : routes, modes et destinations"
+        },
+        {
+          "k": "semisumergibles",
+          "titulo_es": "Los semisumergibles: un cambio de método",
+          "bloques": [
+            {
+              "t": "h",
+              "p_es": "Según la Fiscalía de Surinam, citada por Waterkant y Suriname Herald, el 12 o 13 de diciembre de 2026 (las fuentes difieren) la Guardia Costera, la Marina y la unidad de inteligencia antinarcóticos y antiterrorista (CNTI) interceptaron a unos 33 km de la costa un semisumergible con 6.268,33 kg de presunta cocaína, después de que la tripulación de un pesquero avisara de una embarcación en apuros. Tres tripulantes ecuatorianos fueron detenidos; el semisumergible se hundió al intentar remolcarlo. La investigación la dirige el Equipo de Intervención Judicial (JIT) y no se ha informado el destino de la droga. Según Waterkant, la carga fue destruida cinco días después y es el mayor decomiso de la historia del país.",
+              "f": [
+                1,
+                2,
+                3
+              ],
+              "p_en": "According to Suriname's Public Prosecutor's Office, as quoted by Waterkant and Suriname Herald, on 12 or 13 December 2026 (sources differ) the Coast Guard, the Navy and the Counter Narcotics and Terrorism Intelligence unit (CNTI) intercepted a semi-submersible about 33 km off the coast carrying 6,268.33 kg of suspected cocaine, after the crew of a fishing boat reported a vessel in distress. Three Ecuadorian crew members were arrested; the semi-submersible sank during an attempt to tow it. The investigation is led by the Judicial Intervention Team (JIT) and the drugs' destination has not been disclosed. According to Waterkant, the cargo was destroyed five days later and it is the largest seizure in the country's history.",
+              "p_pt": "Segundo o Ministério Público do Suriname, citado pelo Waterkant e pelo Suriname Herald, em 12 ou 13 de dezembro de 2026 (as fontes divergem) a Guarda Costeira, a Marinha e a unidade de inteligência antinarcóticos e antiterrorismo (CNTI) interceptaram a cerca de 33 km da costa um semissubmersível com 6.268,33 kg de suposta cocaína, depois que a tripulação de um pesqueiro avisou de uma embarcação em perigo. Três tripulantes equatorianos foram presos; o semissubmersível afundou durante a tentativa de rebocá-lo. A investigação é conduzida pela Equipe de Intervenção Judicial (JIT) e o destino da droga não foi informado. Segundo o Waterkant, a carga foi destruída cinco dias depois e é a maior apreensão da história do país.",
+              "p_nl": "Volgens het Openbaar Ministerie van Suriname, aangehaald door Waterkant en Suriname Herald, onderschepten de Kustwacht, de Marine en de inlichtingeneenheid Counter Narcotics & Terrorism Intelligence (CNTI) op 12 of 13 december 2026 (de bronnen verschillen) ongeveer 33 km uit de kust een semi-onderzeeër met 6.268,33 kg vermoedelijke cocaïne, nadat de bemanning van een vissersboot een vaartuig in nood had gemeld. Drie Ecuadoraanse bemanningsleden werden aangehouden; de semi-onderzeeër zonk bij een poging hem te slepen. Het onderzoek wordt geleid door het Justitieel Interventieteam (JIT) en de bestemming van de drugs is niet bekendgemaakt. Volgens Waterkant werd de lading vijf dagen later vernietigd en is het de grootste vangst in de geschiedenis van het land.",
+              "p_fr": "Selon le ministère public du Suriname, cité par Waterkant et Suriname Herald, le 12 ou le 13 décembre 2026 (les sources divergent), la garde côtière, la marine et l’unité de renseignement antinarcotiques et antiterroriste (CNTI) ont intercepté à environ 33 km des côtes un semi-submersible transportant 6 268,33 kg de cocaïne présumée, après que l’équipage d’un bateau de pêche a signalé une embarcation en détresse. Trois membres d’équipage équatoriens ont été arrêtés ; le semi-submersible a coulé lors d’une tentative de remorquage. L’enquête est dirigée par l’Équipe d’intervention judiciaire (JIT) et la destination de la drogue n’a pas été communiquée. Selon Waterkant, la cargaison a été détruite cinq jours plus tard et il s’agit de la plus grande saisie de l’histoire du pays."
+            },
+            {
+              "t": "h",
+              "p_es": "En un caso distinto, según Suriname Herald, la Fiscalía sostiene que un semisumergible hallado en construcción en Witagron, en el interior del país, estaba destinado al contrabando de cocaína a gran escala. Según Times of Suriname, junto a él se encontró una pista ilegal y se detuvo a nueve sospechosos; otros medios dan cifras distintas de detenidos.",
+              "f": [
+                4,
+                5
+              ],
+              "p_en": "In a separate case, according to Suriname Herald, the Public Prosecutor's Office maintains that a semi-submersible found under construction at Witagron, in the interior, was intended for large-scale cocaine smuggling. According to Times of Suriname, an illegal airstrip was found next to it and nine suspects were arrested; other outlets give different arrest figures.",
+              "p_pt": "Em outro caso, segundo o Suriname Herald, o Ministério Público sustenta que um semissubmersível encontrado em construção em Witagron, no interior do país, se destinava ao contrabando de cocaína em grande escala. Segundo o Times of Suriname, ao lado dele foi encontrada uma pista ilegal e nove suspeitos foram presos; outros veículos dão números diferentes de presos.",
+              "p_nl": "In een andere zaak stelt het Openbaar Ministerie volgens Suriname Herald dat een semi-onderzeeër die in aanbouw werd aangetroffen in Witagron, in het binnenland, bedoeld was voor grootschalige cocaïnesmokkel. Volgens Times of Suriname werd ernaast een illegale landingsbaan gevonden en werden negen verdachten aangehouden; andere media noemen andere aantallen aanhoudingen.",
+              "p_fr": "Dans une autre affaire, selon Suriname Herald, le ministère public soutient qu’un semi-submersible découvert en construction à Witagron, dans l’intérieur du pays, était destiné à la contrebande de cocaïne à grande échelle. Selon Times of Suriname, une piste illégale a été trouvée à côté et neuf suspects ont été arrêtés ; d’autres médias donnent des chiffres différents."
+            },
+            {
+              "t": "h",
+              "p_es": "Un estudio financiado por la Unión Europea (programa EL PACCTO 2.0, marzo de 2026) sobre Guyana, Surinam y la Guayana Francesa señala a Jamaica, Trinidad y Tobago, Guyana, Surinam y a veces Bahamas como puntos de escala de semisumergibles cargados de cocaína. En diciembre de 2026, el centro europeo de operaciones marítimas antidroga (MAOC-N), según Euronews, advirtió que las redes recurren cada vez más a lanchas rápidas y semisumergibles para evitar los grandes puertos.",
+              "f": [
+                13,
+                26
+              ],
+              "p_en": "A study funded by the European Union (EL PACCTO 2.0 programme, March 2026) on Guyana, Suriname and French Guiana names Jamaica, Trinidad and Tobago, Guyana, Suriname and sometimes the Bahamas as staging points for semi-submersibles loaded with cocaine. In December 2026 the European Maritime Analysis and Operations Centre – Narcotics (MAOC-N), according to Euronews, warned that networks increasingly use speedboats and semi-submersibles to avoid major ports.",
+              "p_pt": "Um estudo financiado pela União Europeia (programa EL PACCTO 2.0, março de 2026) sobre a Guiana, o Suriname e a Guiana Francesa aponta a Jamaica, Trinidad e Tobago, a Guiana, o Suriname e às vezes as Bahamas como pontos de escala de semissubmersíveis carregados de cocaína. Em dezembro de 2026, o centro europeu de operações marítimas antidrogas (MAOC-N), segundo a Euronews, advertiu que as redes recorrem cada vez mais a lanchas rápidas e semissubmersíveis para evitar os grandes portos.",
+              "p_nl": "Een door de Europese Unie gefinancierde studie (programma EL PACCTO 2.0, maart 2026) over Guyana, Suriname en Frans-Guyana noemt Jamaica, Trinidad en Tobago, Guyana, Suriname en soms de Bahama’s als tussenstations voor semi-onderzeeërs met cocaïne. In december 2026 waarschuwde het Europese maritieme antidrugscentrum MAOC-N volgens Euronews dat netwerken steeds vaker speedboten en semi-onderzeeërs gebruiken om grote havens te vermijden.",
+              "p_fr": "Une étude financée par l’Union européenne (programme EL PACCTO 2.0, mars 2026) sur le Guyana, le Suriname et la Guyane française désigne la Jamaïque, Trinité-et-Tobago, le Guyana, le Suriname et parfois les Bahamas comme points d’escale de semi-submersibles chargés de cocaïne. En décembre 2026, le centre européen d’opérations maritimes antidrogue (MAOC-N) a averti, selon Euronews, que les réseaux recourent de plus en plus aux vedettes rapides et aux semi-submersibles pour éviter les grands ports."
+            },
+            {
+              "t": "a",
+              "p_es": "Los dos casos de diciembre muestran que en Surinam ya no solo se usan contenedores y vuelos: también se construyen o reciben semisumergibles, un método que el estudio europeo asocia a la región. Que el decomiso se lograra por el aviso de un pesquero, y no por detección propia, sugiere que la vigilancia marítima sigue siendo limitada. Es una lectura del observatorio, no una afirmación de las fuentes.",
+              "f": [
+                1,
+                4,
+                13
+              ],
+              "p_en": "The two December cases show that Suriname is no longer used only for containers and flights: semi-submersibles are also built or received there, a method the European study associates with the region. That the seizure came from a fishing boat's alert rather than the authorities' own detection suggests that maritime surveillance remains limited. This is the observatory's reading, not a claim made by the sources.",
+              "p_pt": "Os dois casos de dezembro mostram que o Suriname já não é usado apenas para contêineres e voos: ali também se constroem ou recebem semissubmersíveis, um método que o estudo europeu associa à região. O fato de a apreensão ter partido do aviso de um pesqueiro, e não de detecção própria, sugere que a vigilância marítima continua limitada. É uma leitura do observatório, não uma afirmação das fontes.",
+              "p_nl": "De twee zaken van december laten zien dat Suriname niet langer alleen voor containers en vluchten wordt gebruikt: er worden ook semi-onderzeeërs gebouwd of ontvangen, een werkwijze die de Europese studie met de regio verbindt. Dat de vangst voortkwam uit een melding van een vissersboot en niet uit eigen detectie, wijst erop dat het maritieme toezicht beperkt blijft. Dit is een lezing van het observatorium, geen bewering van de bronnen.",
+              "p_fr": "Les deux affaires de décembre montrent que le Suriname ne sert plus seulement aux conteneurs et aux vols : on y construit ou on y reçoit aussi des semi-submersibles, une méthode que l’étude européenne associe à la région. Le fait que la saisie soit partie du signalement d’un bateau de pêche, et non d’une détection propre, suggère que la surveillance maritime reste limitée. Il s’agit d’une lecture de l’observatoire, non d’une affirmation des sources."
+            }
+          ],
+          "titulo_en": "Semi-submersibles: a change of method",
+          "titulo_pt": "Os semissubmersíveis: uma mudança de método",
+          "titulo_nl": "Semi-onderzeeërs: een andere werkwijze",
+          "titulo_fr": "Les semi-submersibles : un changement de méthode"
+        },
+        {
+          "k": "capacidades",
+          "titulo_es": "Capacidades del Estado y limitaciones señaladas",
+          "bloques": [
+            {
+              "t": "h",
+              "p_es": "Según la Fiscalía de Surinam, citada por la prensa, en la interceptación de diciembre de 2026 participaron la Guardia Costera, la Marina del Ejército Nacional, la unidad CNTI y socios internacionales no identificados, y la investigación está a cargo del JIT.",
+              "f": [
+                1,
+                2
+              ],
+              "p_en": "According to Suriname's Public Prosecutor's Office, as quoted by the press, the December 2026 interception involved the Coast Guard, the National Army's Navy, the CNTI unit and unnamed international partners, and the investigation is in the hands of the JIT.",
+              "p_pt": "Segundo o Ministério Público do Suriname, citado pela imprensa, participaram da interceptação de dezembro de 2026 a Guarda Costeira, a Marinha do Exército Nacional, a unidade CNTI e parceiros internacionais não identificados, e a investigação está a cargo da JIT.",
+              "p_nl": "Volgens het Openbaar Ministerie van Suriname, aangehaald door de pers, namen aan de onderschepping van december 2026 de Kustwacht, de Marine van het Nationaal Leger, de eenheid CNTI en niet nader genoemde internationale partners deel, en ligt het onderzoek bij het JIT.",
+              "p_fr": "Selon le ministère public du Suriname, cité par la presse, l’interception de décembre 2026 a mobilisé la garde côtière, la marine de l’Armée nationale, l’unité CNTI et des partenaires internationaux non identifiés, et l’enquête est confiée à la JIT."
+            },
+            {
+              "t": "h",
+              "p_es": "Según el informe del Departamento de Estado de 2016, dos memorandos con la DEA crearon la Unidad de Inteligencia de Narcóticos (NIU), y en la terminal Nieuwe Haven de Paramaribo opera una unidad de control de contenedores del programa de las Naciones Unidas con financiación estadounidense.",
+              "f": [
+                8
+              ],
+              "p_en": "According to the State Department's 2016 report, two memoranda with the DEA created the Narcotics Intelligence Unit (NIU), and a container control unit of the United Nations programme, funded by the United States, operates at the Nieuwe Haven terminal in Paramaribo.",
+              "p_pt": "Segundo o relatório do Departamento de Estado de 2016, dois memorandos com a DEA criaram a Unidade de Inteligência de Narcóticos (NIU), e no terminal Nieuwe Haven de Paramaribo opera uma unidade de controle de contêineres do programa das Nações Unidas com financiamento norte-americano.",
+              "p_nl": "Volgens het rapport van het Amerikaanse ministerie van Buitenlandse Zaken van 2016 werd met twee memoranda met de DEA de Narcotics Intelligence Unit (NIU) opgericht, en is in de terminal Nieuwe Haven in Paramaribo een containercontrole-eenheid van het VN-programma actief, gefinancierd door de VS.",
+              "p_fr": "Selon le rapport du département d’État de 2016, deux mémorandums avec la DEA ont créé l’Unité de renseignement sur les stupéfiants (NIU), et une unité de contrôle des conteneurs du programme des Nations unies, financée par les États-Unis, opère au terminal Nieuwe Haven de Paramaribo."
+            },
+            {
+              "t": "h",
+              "p_es": "Según The Rio Times, la presidenta Jennifer Simons dijo en septiembre de 2026 que no quiere aterrizajes de avionetas con droga en el interior, que Surinam pidió apoyo internacional y que necesita mejor información sobre los movimientos en el interior; según ese medio, los acuerdos firmados con Brasil y EE.UU. esperan la aprobación de la Asamblea Nacional. El observatorio no encontró la declaración en medios surinameses.",
+              "f": [
+                18
+              ],
+              "p_en": "According to The Rio Times, President Jennifer Simons said in September 2026 that she wants no landings of drug planes in the interior, that Suriname has asked for international support and that it needs better information on movements in the interior; according to that outlet, agreements signed with Brazil and the United States await approval by the National Assembly. The observatory did not find the statement in Surinamese media.",
+              "p_pt": "Segundo o The Rio Times, a presidente Jennifer Simons disse em setembro de 2026 que não quer pousos de aviões com droga no interior, que o Suriname pediu apoio internacional e que precisa de melhores informações sobre os movimentos no interior; segundo esse veículo, os acordos assinados com o Brasil e os EUA aguardam a aprovação da Assembleia Nacional. O observatório não encontrou a declaração na imprensa surinamesa.",
+              "p_nl": "Volgens The Rio Times zei president Jennifer Simons in september 2026 dat zij geen landingen van drugsvliegtuigen in het binnenland wil, dat Suriname om internationale steun heeft gevraagd en betere informatie over bewegingen in het binnenland nodig heeft; volgens dat medium wachten overeenkomsten met Brazilië en de VS op goedkeuring door De Nationale Assemblée. Het observatorium vond de uitspraak niet terug in Surinaamse media.",
+              "p_fr": "Selon The Rio Times, la présidente Jennifer Simons a déclaré en septembre 2026 qu’elle ne voulait plus d’atterrissages d’avions de la drogue dans l’intérieur, que le Suriname avait demandé un appui international et qu’il avait besoin de meilleures informations sur les mouvements dans l’intérieur ; selon ce média, des accords signés avec le Brésil et les États-Unis attendent l’approbation de l’Assemblée nationale. L’observatoire n’a pas retrouvé cette déclaration dans la presse surinamaise."
+            },
+            {
+              "t": "h",
+              "p_es": "Según la Congressional Research Service, el informe del Departamento de Estado de 2025 señala que algunos altos funcionarios del Gobierno podrían estar implicados en corrupción y narcotráfico. Según el perfil de InSight Crime, una red de exmilitares, empresarios y funcionarios maneja buena parte del negocio de la cocaína y del oro y del lavado de sus ganancias.",
+              "f": [
+                6,
+                7
+              ],
+              "p_en": "According to the Congressional Research Service, the State Department's 2025 report states that some senior government officials may be involved in corruption and drug trafficking. According to InSight Crime's profile, a network of former military officers, businesspeople and officials runs much of the cocaine and gold business and the laundering of its proceeds.",
+              "p_pt": "Segundo o Serviço de Pesquisa do Congresso, o relatório do Departamento de Estado de 2025 indica que alguns altos funcionários do governo poderiam estar envolvidos em corrupção e narcotráfico. Segundo o perfil do InSight Crime, uma rede de ex-militares, empresários e funcionários controla boa parte do negócio da cocaína e do ouro e da lavagem de seus lucros.",
+              "p_nl": "Volgens de Congressional Research Service stelt het rapport van het Amerikaanse ministerie van Buitenlandse Zaken van 2025 dat sommige hoge regeringsfunctionarissen betrokken kunnen zijn bij corruptie en drugshandel. Volgens het profiel van InSight Crime beheert een netwerk van oud-militairen, ondernemers en functionarissen een groot deel van de cocaïne- en goudhandel en het witwassen van de opbrengsten.",
+              "p_fr": "Selon le Congressional Research Service, le rapport du département d’État de 2025 indique que certains hauts responsables du gouvernement pourraient être impliqués dans la corruption et le trafic de drogue. Selon le profil d’InSight Crime, un réseau d’anciens militaires, d’hommes d’affaires et de fonctionnaires contrôle une grande partie du commerce de la cocaïne et de l’or et du blanchiment de leurs profits."
+            },
+            {
+              "t": "a",
+              "p_es": "Las fuentes externas coinciden en dos límites: la capacidad de detectar lo que entra por el interior y por mar, y el riesgo de corrupción. El observatorio no encontró una respuesta oficial del Gobierno surinamés a esas observaciones del informe de EE.UU. de 2025, ni datos públicos sobre condenas por corrupción vinculada al narcotráfico que permitan valorarlas.",
+              "f": [
+                6,
+                7,
+                18
+              ],
+              "p_en": "Outside sources agree on two constraints: the capacity to detect what comes in through the interior and by sea, and the risk of corruption. The observatory found no official response from the Surinamese government to those observations in the 2025 US report, nor public data on corruption convictions linked to drug trafficking that would allow them to be assessed.",
+              "p_pt": "As fontes externas coincidem em duas limitações: a capacidade de detectar o que entra pelo interior e por mar, e o risco de corrupção. O observatório não encontrou uma resposta oficial do Governo surinamês a essas observações do relatório dos EUA de 2025, nem dados públicos sobre condenações por corrupção ligada ao narcotráfico que permitam avaliá-las.",
+              "p_nl": "De externe bronnen zijn het eens over twee beperkingen: het vermogen om te ontdekken wat via het binnenland en over zee binnenkomt, en het risico van corruptie. Het observatorium vond geen officiële reactie van de Surinaamse regering op die opmerkingen in het Amerikaanse rapport van 2025, en geen openbare gegevens over veroordelingen wegens drugsgerelateerde corruptie waarmee ze kunnen worden beoordeeld.",
+              "p_fr": "Les sources extérieures convergent sur deux limites : la capacité à détecter ce qui entre par l’intérieur et par la mer, et le risque de corruption. L’observatoire n’a trouvé ni réponse officielle du gouvernement surinamais à ces observations du rapport américain de 2025, ni données publiques sur des condamnations pour corruption liée au trafic de drogue permettant de les évaluer."
+            }
+          ],
+          "titulo_en": "State capacity and reported constraints",
+          "titulo_pt": "Capacidades do Estado e limitações apontadas",
+          "titulo_nl": "Capaciteit van de staat en genoemde beperkingen",
+          "titulo_fr": "Capacités de l’État et limites signalées"
+        },
+        {
+          "k": "marco",
+          "titulo_es": "Marco legal y lavado de activos",
+          "bloques": [
+            {
+              "t": "h",
+              "p_es": "La legislación de drogas se basa en la Ley de Estupefacientes de 1998 (S.B. 1998 n.º 14), recogida por la UNODC. Según el registro de tratados de la ONU (página Acuerdos de este sitio), Surinam ratificó la Convención de Viena de 1988 en 1992 y la Convención de Palermo en 2007.",
+              "f": [
+                27
+              ],
+              "p_en": "Drug legislation is based on the Narcotics Act of 1998 (S.B. 1998 no. 14), held by UNODC. According to the UN treaty register (Agreements page of this site), Suriname ratified the 1988 Vienna Convention in 1992 and the Palermo Convention in 2007.",
+              "p_pt": "A legislação sobre drogas se baseia na Lei de Entorpecentes de 1998 (S.B. 1998 n.º 14), compilada pelo UNODC. Segundo o registro de tratados da ONU (página Acordos deste site), o Suriname ratificou a Convenção de Viena de 1988 em 1992 e a Convenção de Palermo em 2007.",
+              "p_nl": "De drugswetgeving is gebaseerd op de Wet Verdovende Middelen van 1998 (S.B. 1998 no. 14), opgenomen door UNODC. Volgens het verdragenregister van de VN (pagina Verdragen van deze site) ratificeerde Suriname het Verdrag van Wenen van 1988 in 1992 en het Verdrag van Palermo in 2007.",
+              "p_fr": "La législation sur les drogues repose sur la loi de 1998 sur les stupéfiants (S.B. 1998 n° 14), recensée par l’ONUDC. Selon le registre des traités de l’ONU (page Accords de ce site), le Suriname a ratifié la Convention de Vienne de 1988 en 1992 et la Convention de Palerme en 2007."
+            },
+            {
+              "t": "h",
+              "p_es": "La ley contra el lavado de dinero y la financiación del terrorismo de 2022 se reformó en 2024 (S.B. 2024 n.º 99). Según el Grupo de Acción Financiera del Caribe (GAFIC), en su informe de seguimiento de 2025 Surinam sigue en seguimiento intensificado por sus calificaciones de eficacia, aunque ha mejorado calificaciones de cumplimiento técnico en sus informes de seguimiento; el siguiente informe estaba previsto para noviembre de 2026.",
+              "f": [
+                20,
+                21
+              ],
+              "p_en": "The 2022 law against money laundering and terrorist financing was amended in 2024 (S.B. 2024 no. 99). According to the Caribbean Financial Action Task Force (CFATF), in its 2025 follow-up report Suriname remains in enhanced follow-up because of its effectiveness ratings, although it has improved technical compliance ratings in its follow-up reports; the next report was due in November 2026.",
+              "p_pt": "A lei contra a lavagem de dinheiro e o financiamento do terrorismo de 2022 foi reformada em 2024 (S.B. 2024 n.º 99). Segundo o Grupo de Ação Financeira do Caribe (GAFIC), em seu relatório de acompanhamento de 2025 o Suriname continua em acompanhamento reforçado por suas classificações de eficácia, embora tenha melhorado classificações de cumprimento técnico em seus relatórios de acompanhamento; o relatório seguinte estava previsto para novembro de 2026.",
+              "p_nl": "De wet ter voorkoming en bestrijding van witwassen en terrorismefinanciering van 2022 werd in 2024 gewijzigd (S.B. 2024 no. 99). Volgens de Caribbean Financial Action Task Force (CFATF) blijft Suriname in zijn vervolgrapport van 2025 onder verscherpt toezicht vanwege zijn effectiviteitsbeoordelingen, al heeft het in zijn vervolgrapporten betere beoordelingen voor technische naleving gekregen; het volgende rapport stond gepland voor november 2026.",
+              "p_fr": "La loi de 2022 contre le blanchiment et le financement du terrorisme a été modifiée en 2024 (S.B. 2024 n° 99). Selon le Groupe d’action financière des Caraïbes (GAFIC), dans son rapport de suivi de 2025, le Suriname reste en suivi renforcé en raison de ses notations d’efficacité, bien qu’il ait amélioré ses notations de conformité technique dans ses rapports de suivi ; le rapport suivant était prévu pour novembre 2026."
+            }
+          ],
+          "titulo_en": "Legal framework and money laundering",
+          "titulo_pt": "Marco legal e lavagem de dinheiro",
+          "titulo_nl": "Wettelijk kader en witwassen",
+          "titulo_fr": "Cadre juridique et blanchiment"
+        },
+        {
+          "k": "cooperacion",
+          "titulo_es": "Cooperación internacional",
+          "bloques": [
+            {
+              "t": "h",
+              "p_es": "Según el Departamento de Estado, el acuerdo con EE.UU. de cooperación para la aplicación de la ley en el mar contra el narcotráfico se firmó el 31 de diciembre de 1998 y entró en vigor en 1999.",
+              "f": [
+                19
+              ],
+              "p_en": "According to the State Department, the US agreement on cooperation in maritime law enforcement against drug trafficking was signed on 31 December 1998 and entered into force in 1999.",
+              "p_pt": "Segundo o Departamento de Estado, o acordo com os EUA de cooperação para a aplicação da lei no mar contra o narcotráfico foi assinado em 31 de dezembro de 1998 e entrou em vigor em 1999.",
+              "p_nl": "Volgens het Amerikaanse ministerie van Buitenlandse Zaken werd de overeenkomst met de VS over samenwerking bij de maritieme rechtshandhaving tegen drugshandel op 31 december 1998 ondertekend en trad zij in 1999 in werking.",
+              "p_fr": "Selon le département d’État, l’accord avec les États-Unis de coopération en matière d’application de la loi en mer contre le trafic de drogue a été signé le 31 décembre 1998 et est entré en vigueur en 1999."
+            },
+            {
+              "t": "h",
+              "p_es": "Según el Gobierno de los Países Bajos, en febrero de 2024 ambos países acordaron reforzar la cooperación entre sus aduanas contra el contrabando por los puertos marítimos, sumada a la cooperación existente en los aeropuertos.",
+              "f": [
+                16
+              ],
+              "p_en": "According to the Government of the Netherlands, in February 2024 the two countries agreed to strengthen cooperation between their customs services against smuggling through seaports, in addition to existing cooperation at airports.",
+              "p_pt": "Segundo o Governo dos Países Baixos, em fevereiro de 2024 os dois países acordaram reforçar a cooperação entre suas alfândegas contra o contrabando pelos portos marítimos, somada à cooperação já existente nos aeroportos.",
+              "p_nl": "Volgens de Nederlandse regering spraken beide landen in februari 2024 af de samenwerking tussen hun douanediensten tegen smokkel via zeehavens te versterken, naast de bestaande samenwerking op luchthavens.",
+              "p_fr": "Selon le gouvernement des Pays-Bas, les deux pays ont convenu en février 2024 de renforcer la coopération entre leurs douanes contre la contrebande par les ports maritimes, en plus de la coopération existante dans les aéroports."
+            },
+            {
+              "t": "h",
+              "p_es": "Con Francia, el Senado francés señaló en 2020 que la débil cooperación judicial impedía a los investigadores franceses seguir los casos en la orilla surinamesa del Maroni; después, el Parlamento francés examinó un convenio de asistencia judicial en materia penal con Surinam.",
+              "f": [
+                11,
+                23
+              ],
+              "p_en": "With France, the French Senate noted in 2020 that weak judicial cooperation prevented French investigators from following cases on the Surinamese bank of the Maroni; the French Parliament later examined a convention on mutual legal assistance in criminal matters with Suriname.",
+              "p_pt": "Com a França, o Senado francês apontou em 2020 que a fraca cooperação judicial impedia os investigadores franceses de acompanhar os casos na margem surinamesa do Maroni; depois, o Parlamento francês examinou uma convenção de assistência judiciária em matéria penal com o Suriname.",
+              "p_nl": "Met Frankrijk: de Franse Senaat stelde in 2020 dat de zwakke justitiële samenwerking Franse rechercheurs belette zaken aan de Surinaamse oever van de Marowijne te volgen; daarna behandelde het Franse parlement een verdrag over wederzijdse rechtshulp in strafzaken met Suriname.",
+              "p_fr": "Avec la France, le Sénat a relevé en 2020 que la faiblesse de la coopération judiciaire empêchait les enquêteurs français de suivre les affaires sur la rive surinamaise du Maroni ; le Parlement français a ensuite examiné une convention d’entraide judiciaire en matière pénale avec le Suriname."
+            },
+            {
+              "t": "a",
+              "p_es": "Surinam tiene vínculos de cooperación simultáneos con los Países Bajos, Francia (por la frontera con la Guayana Francesa), Brasil y EE.UU. Eso multiplica las fuentes de información, pero el tráfico se descubre a menudo fuera del país, lo que hace que la cooperación sea decisiva para que Surinam actúe antes de que la droga salga.",
+              "f": [
+                11,
+                16,
+                19
+              ],
+              "p_en": "Suriname has simultaneous cooperation ties with the Netherlands, France (through the border with French Guiana), Brazil and the United States. That multiplies sources of information, but trafficking is often discovered outside the country, which makes cooperation decisive for Suriname to act before the drugs leave.",
+              "p_pt": "O Suriname tem vínculos de cooperação simultâneos com os Países Baixos, a França (pela fronteira com a Guiana Francesa), o Brasil e os EUA. Isso multiplica as fontes de informação, mas o tráfico é muitas vezes descoberto fora do país, o que torna a cooperação decisiva para que o Suriname atue antes de a droga sair.",
+              "p_nl": "Suriname heeft tegelijk samenwerkingsbanden met Nederland, Frankrijk (via de grens met Frans-Guyana), Brazilië en de VS. Dat vergroot het aantal informatiebronnen, maar de handel wordt vaak buiten het land ontdekt, waardoor samenwerking beslissend is om Suriname te laten optreden voordat de drugs vertrekken.",
+              "p_fr": "Le Suriname entretient des liens de coopération simultanés avec les Pays-Bas, la France (par la frontière avec la Guyane), le Brésil et les États-Unis. Cela multiplie les sources d’information, mais le trafic est souvent découvert hors du pays, ce qui rend la coopération décisive pour que le Suriname agisse avant que la drogue ne parte."
+            }
+          ],
+          "titulo_en": "International cooperation",
+          "titulo_pt": "Cooperação internacional",
+          "titulo_nl": "Internationale samenwerking",
+          "titulo_fr": "Coopération internationale"
+        },
+        {
+          "k": "politica",
+          "titulo_es": "Contexto político",
+          "bloques": [
+            {
+              "t": "h",
+              "p_es": "La Asamblea Nacional eligió en julio de 2025 a Jennifer Geerlings-Simons, del Partido Nacional Democrático (NDP), como primera presidenta del país, según Al Jazeera.",
+              "f": [
+                17
+              ],
+              "p_en": "The National Assembly elected Jennifer Geerlings-Simons, of the National Democratic Party (NDP), as the country's first female president in July 2025, according to Al Jazeera.",
+              "p_pt": "A Assembleia Nacional elegeu em julho de 2025 Jennifer Geerlings-Simons, do Partido Nacional Democrático (NDP), como a primeira presidente do país, segundo a Al Jazeera.",
+              "p_nl": "De Nationale Assemblée koos in juli 2025 Jennifer Geerlings-Simons, van de Nationale Democratische Partij (NDP), tot de eerste vrouwelijke president van het land, volgens Al Jazeera.",
+              "p_fr": "L’Assemblée nationale a élu en juillet 2025 Jennifer Geerlings-Simons, du Parti national démocratique (NDP), première femme présidente du pays, selon Al Jazeera."
+            },
+            {
+              "t": "h",
+              "p_es": "En 1999 un tribunal neerlandés condenó en ausencia por tráfico de cocaína a Dési Bouterse, exjefe militar y presidente entre 2010 y 2020, que siempre negó los cargos; la condena no se ejecutó porque ambos países no tienen tratado de extradición. Según Al Jazeera, Bouterse murió prófugo en diciembre de 2024, tras haber sido condenado en Surinam por los asesinatos de 1982.",
+              "f": [
+                6,
+                22
+              ],
+              "p_en": "In 1999 a Dutch court convicted Dési Bouterse, former military leader and president from 2010 to 2020, in absentia of cocaine trafficking; he always denied the charges, and the sentence was never enforced because the two countries have no extradition treaty. According to Al Jazeera, Bouterse died a fugitive in December 2024, after being convicted in Suriname for the 1982 killings.",
+              "p_pt": "Em 1999 um tribunal neerlandês condenou à revelia por tráfico de cocaína Dési Bouterse, ex-chefe militar e presidente entre 2010 e 2020, que sempre negou as acusações; a condenação não foi executada porque os dois países não têm tratado de extradição. Segundo a Al Jazeera, Bouterse morreu foragido em dezembro de 2024, depois de ter sido condenado no Suriname pelos assassinatos de 1982.",
+              "p_nl": "In 1999 veroordeelde een Nederlandse rechtbank Dési Bouterse, oud-legerleider en president van 2010 tot 2020, bij verstek voor cocaïnehandel; hij heeft de beschuldigingen altijd ontkend, en het vonnis werd nooit uitgevoerd omdat beide landen geen uitleveringsverdrag hebben. Volgens Al Jazeera overleed Bouterse in december 2024 als voortvluchtige, nadat hij in Suriname was veroordeeld voor de moorden van 1982.",
+              "p_fr": "En 1999, un tribunal néerlandais a condamné par contumace pour trafic de cocaïne Dési Bouterse, ancien chef militaire et président de 2010 à 2020, qui a toujours nié les faits ; la peine n’a jamais été exécutée faute de traité d’extradition entre les deux pays. Selon Al Jazeera, Bouterse est mort en fuite en décembre 2024, après avoir été condamné au Suriname pour les assassinats de 1982."
+            },
+            {
+              "t": "a",
+              "p_es": "El caso Bouterse explica por qué la relación entre política y narcotráfico es un tema sensible en Surinam y en su relación con los Países Bajos. El observatorio no atribuye responsabilidades a partidos o gobiernos actuales sin una fuente que lo documente.",
+              "f": [
+                6,
+                22
+              ],
+              "p_en": "The Bouterse case explains why the relationship between politics and drug trafficking is a sensitive issue in Suriname and in its relations with the Netherlands. The observatory does not attribute responsibility to current parties or governments without a source documenting it.",
+              "p_pt": "O caso Bouterse explica por que a relação entre política e narcotráfico é um tema sensível no Suriname e em sua relação com os Países Baixos. O observatório não atribui responsabilidades a partidos ou governos atuais sem uma fonte que o documente.",
+              "p_nl": "De zaak-Bouterse verklaart waarom de relatie tussen politiek en drugshandel een gevoelig onderwerp is in Suriname en in de betrekkingen met Nederland. Het observatorium wijst geen verantwoordelijkheid toe aan huidige partijen of regeringen zonder een bron die dat documenteert.",
+              "p_fr": "L’affaire Bouterse explique pourquoi la relation entre politique et trafic de drogue est un sujet sensible au Suriname et dans ses relations avec les Pays-Bas. L’observatoire n’attribue pas de responsabilités aux partis ou gouvernements actuels sans source qui le documente."
+            }
+          ],
+          "titulo_en": "Political context",
+          "titulo_pt": "Contexto político",
+          "titulo_nl": "Politieke context",
+          "titulo_fr": "Contexte politique"
+        },
+        {
+          "k": "globo",
+          "titulo_es": "Efecto globo",
+          "bloques": [
+            {
+              "t": "h",
+              "p_es": "El estudio EL PACCTO 2.0 afirma que no hay señales de que el flujo de cocaína hacia la Unión Europea haya disminuido tras el despliegue naval de EE.UU. en el Caribe. Según Crimesite, la policía colombiana atribuyó el cargamento interceptado en julio de 2026 cerca del puerto de Paramaribo a una ruta desde La Guajira en lanchas rápidas que rodean Venezuela.",
+              "f": [
+                13,
+                14
+              ],
+              "p_en": "The EL PACCTO 2.0 study states that there are no signs that the flow of cocaine to the European Union has decreased since the US naval deployment in the Caribbean. According to Crimesite, Colombian police attributed the shipment intercepted in July 2026 near the port of Paramaribo to a route from La Guajira on speedboats that skirt Venezuela.",
+              "p_pt": "O estudo EL PACCTO 2.0 afirma que não há sinais de que o fluxo de cocaína para a União Europeia tenha diminuído após o deslocamento naval dos EUA no Caribe. Segundo o Crimesite, a polícia colombiana atribuiu a carga interceptada em julho de 2026 perto do porto de Paramaribo a uma rota a partir de La Guajira em lanchas rápidas que contornam a Venezuela.",
+              "p_nl": "De studie EL PACCTO 2.0 stelt dat er geen tekenen zijn dat de cocaïnestroom naar de Europese Unie is afgenomen sinds de Amerikaanse marine-inzet in het Caribisch gebied. Volgens Crimesite schreef de Colombiaanse politie de lading die in juli 2026 bij de haven van Paramaribo werd onderschept toe aan een route vanuit La Guajira met speedboten die om Venezuela heen varen.",
+              "p_fr": "L’étude EL PACCTO 2.0 affirme qu’il n’y a aucun signe de baisse du flux de cocaïne vers l’Union européenne depuis le déploiement naval américain dans les Caraïbes. Selon Crimesite, la police colombienne a attribué la cargaison interceptée en juillet 2026 près du port de Paramaribo à une route partant de La Guajira en vedettes rapides contournant le Venezuela."
+            },
+            {
+              "t": "i",
+              "p_es": "Como inferencia del observatorio, a partir de lo anterior: si la presión sobre la salida marítima del norte de Venezuela se mantiene, es plausible que más cargamentos pasen por Surinam, tanto por mar (lanchas y semisumergibles) como por aire hacia el interior y hacia Amapá. Los dos grandes decomisos de 2026 son compatibles con esa hipótesis, pero no bastan para demostrarla.",
+              "f": [
+                1,
+                13,
+                14,
+                24
+              ],
+              "p_en": "As an inference by the observatory, based on the above: if pressure on the maritime exit from northern Venezuela continues, it is plausible that more shipments will pass through Suriname, both by sea (speedboats and semi-submersibles) and by air into the interior and towards Amapá. The two large seizures of 2026 are consistent with this hypothesis but are not enough to prove it.",
+              "p_pt": "Como inferência do observatório, a partir do exposto: se a pressão sobre a saída marítima do norte da Venezuela se mantiver, é plausível que mais cargas passem pelo Suriname, tanto por mar (lanchas e semissubmersíveis) quanto por ar rumo ao interior e ao Amapá. As duas grandes apreensões de 2026 são compatíveis com essa hipótese, mas não bastam para demonstrá-la.",
+              "p_nl": "Als gevolgtrekking van het observatorium, op basis van het bovenstaande: als de druk op de zeeroute vanuit het noorden van Venezuela aanhoudt, is het aannemelijk dat meer ladingen via Suriname gaan, zowel over zee (speedboten en semi-onderzeeërs) als door de lucht naar het binnenland en richting Amapá. De twee grote vangsten van 2026 passen bij die hypothese, maar zijn niet genoeg om haar te bewijzen.",
+              "p_fr": "Comme inférence de l’observatoire, à partir de ce qui précède : si la pression sur la sortie maritime du nord du Venezuela se maintient, il est plausible que davantage de cargaisons passent par le Suriname, par mer (vedettes et semi-submersibles) comme par air vers l’intérieur et vers l’Amapá. Les deux grandes saisies de 2026 sont compatibles avec cette hypothèse, mais ne suffisent pas à la démontrer."
+            }
+          ],
+          "titulo_en": "Balloon effect",
+          "titulo_pt": "Efeito balão",
+          "titulo_nl": "Ballonneffect",
+          "titulo_fr": "Effet ballon"
+        }
+      ],
+      "vacios_es": [
+        {
+          "p_es": "No hay series oficiales anuales y públicas de cocaína incautada en Surinam.",
+          "f": [],
+          "p_en": "There are no public official annual series of cocaine seized in Suriname.",
+          "p_pt": "Não há séries oficiais anuais e públicas de cocaína apreendida no Suriname.",
+          "p_nl": "Er zijn geen openbare officiële jaarreeksen van in Suriname in beslag genomen cocaïne.",
+          "p_fr": "Il n’existe pas de séries officielles annuelles et publiques de cocaïne saisie au Suriname."
+        },
+        {
+          "p_es": "El observatorio cita el INCSR 2025 a través de la Congressional Research Service y no ha consultado el texto completo.",
+          "f": [
+            6
+          ],
+          "p_en": "The observatory cites the 2025 INCSR through the Congressional Research Service and has not consulted the full text.",
+          "p_pt": "O observatório cita o INCSR 2025 por meio do Serviço de Pesquisa do Congresso e não consultou o texto completo.",
+          "p_nl": "Het observatorium citeert het INCSR 2025 via de Congressional Research Service en heeft de volledige tekst niet geraadpleegd.",
+          "p_fr": "L’observatoire cite l’INCSR 2025 par l’intermédiaire du Congressional Research Service et n’a pas consulté le texte complet."
+        },
+        {
+          "p_es": "Las cifras del barco de julio de 2026 y del número de detenidos en Witagron varían según el medio.",
+          "f": [
+            5,
+            14,
+            15
+          ],
+          "p_en": "The figures for the July 2026 ship and the number of people arrested at Witagron vary between outlets.",
+          "p_pt": "Os números do navio de julho de 2026 e de presos em Witagron variam conforme o veículo.",
+          "p_nl": "De cijfers over het schip van juli 2026 en het aantal aanhoudingen in Witagron verschillen per medium.",
+          "p_fr": "Les chiffres du navire de juillet 2026 et du nombre d’arrestations à Witagron varient selon les médias."
+        },
+        {
+          "p_es": "No hay datos públicos sobre pistas clandestinas detectadas o inhabilitadas en el interior.",
+          "f": [
+            18
+          ],
+          "p_en": "There are no public data on clandestine airstrips detected or disabled in the interior.",
+          "p_pt": "Não há dados públicos sobre pistas clandestinas detectadas ou inutilizadas no interior.",
+          "p_nl": "Er zijn geen openbare gegevens over clandestiene landingsbanen die in het binnenland zijn ontdekt of onbruikbaar gemaakt.",
+          "p_fr": "Il n’existe pas de données publiques sur les pistes clandestines détectées ou neutralisées dans l’intérieur."
+        },
+        {
+          "p_es": "Se desconoce el contenido de los acuerdos con Brasil y EE.UU. que, según The Rio Times, esperan aprobación parlamentaria.",
+          "f": [
+            18
+          ],
+          "p_en": "The content of the agreements with Brazil and the United States that, according to The Rio Times, await parliamentary approval is unknown.",
+          "p_pt": "Não se conhece o conteúdo dos acordos com o Brasil e os EUA que, segundo o The Rio Times, aguardam aprovação parlamentar.",
+          "p_nl": "De inhoud van de overeenkomsten met Brazilië en de VS die volgens The Rio Times op parlementaire goedkeuring wachten, is onbekend.",
+          "p_fr": "Le contenu des accords avec le Brésil et les États-Unis qui, selon The Rio Times, attendent l’approbation parlementaire est inconnu."
+        }
+      ],
+      "conclusiones_es": [
+        {
+          "p_es": "Surinam combina tres vías de salida documentadas: contenedores hacia Europa, mulas por la Guayana Francesa y, con dos casos en 2026, semisumergibles.",
+          "f": [
+            1,
+            8,
+            11,
+            13
+          ],
+          "p_en": "Suriname combines three documented exit routes: containers to Europe, mules through French Guiana and, with two cases in 2026, semi-submersibles.",
+          "p_pt": "O Suriname combina três vias de saída documentadas: contêineres para a Europa, mulas pela Guiana Francesa e, com dois casos em 2026, semissubmersíveis.",
+          "p_nl": "Suriname combineert drie gedocumenteerde uitvoerroutes: containers naar Europa, koeriers via Frans-Guyana en, met twee zaken in 2026, semi-onderzeeërs.",
+          "p_fr": "Le Suriname combine trois voies de sortie documentées : les conteneurs vers l’Europe, les mules via la Guyane française et, avec deux affaires en 2026, les semi-submersibles."
+        },
+        {
+          "p_es": "Las fuentes externas señalan riesgos de corrupción en altos niveles; faltan datos públicos para valorar su alcance actual.",
+          "f": [
+            6,
+            7
+          ],
+          "p_en": "Outside sources point to risks of high-level corruption; public data are lacking to assess their current extent.",
+          "p_pt": "As fontes externas apontam riscos de corrupção em altos níveis; faltam dados públicos para avaliar seu alcance atual.",
+          "p_nl": "Externe bronnen wijzen op risico’s van corruptie op hoog niveau; er ontbreken openbare gegevens om de huidige omvang te beoordelen.",
+          "p_fr": "Les sources extérieures signalent des risques de corruption à haut niveau ; les données publiques manquent pour en évaluer l’ampleur actuelle."
+        },
+        {
+          "p_es": "La interceptación récord de diciembre de 2026 se originó en un aviso de un pesquero, lo que apunta a límites en la vigilancia marítima propia.",
+          "f": [
+            1,
+            2
+          ],
+          "p_en": "The record interception of December 2026 began with a fishing boat's alert, which points to limits in the country's own maritime surveillance.",
+          "p_pt": "A interceptação recorde de dezembro de 2026 partiu do aviso de um pesqueiro, o que aponta limites na vigilância marítima própria.",
+          "p_nl": "De recordonderschepping van december 2026 begon met een melding van een vissersboot, wat wijst op beperkingen in het eigen maritieme toezicht.",
+          "p_fr": "L’interception record de décembre 2026 est partie du signalement d’un bateau de pêche, ce qui indique des limites dans la surveillance maritime propre au pays."
+        },
+        {
+          "p_es": "La cooperación con los Países Bajos, Francia, Brasil y EE.UU. es decisiva porque gran parte del tráfico se detecta fuera del país.",
+          "f": [
+            11,
+            16,
+            19
+          ],
+          "p_en": "Cooperation with the Netherlands, France, Brazil and the United States is decisive because much of the trafficking is detected outside the country.",
+          "p_pt": "A cooperação com os Países Baixos, a França, o Brasil e os EUA é decisiva porque grande parte do tráfico é detectada fora do país.",
+          "p_nl": "Samenwerking met Nederland, Frankrijk, Brazilië en de VS is beslissend, omdat een groot deel van de handel buiten het land wordt ontdekt.",
+          "p_fr": "La coopération avec les Pays-Bas, la France, le Brésil et les États-Unis est décisive, car une grande partie du trafic est détectée hors du pays."
+        }
+      ],
+      "vigilar_es": [
+        {
+          "p_es": "El resultado judicial del caso Witagron y la investigación del semisumergible de diciembre.",
+          "f": [],
+          "p_en": "The court outcome of the Witagron case and the investigation into the December semi-submersible.",
+          "p_pt": "O resultado judicial do caso Witagron e a investigação do semissubmersível de dezembro.",
+          "p_nl": "De uitkomst van de rechtszaak over Witagron en het onderzoek naar de semi-onderzeeër van december.",
+          "p_fr": "L’issue judiciaire de l’affaire Witagron et l’enquête sur le semi-submersible de décembre."
+        },
+        {
+          "p_es": "Nuevos semisumergibles o lanchas interceptados frente a la costa de Surinam.",
+          "f": [],
+          "p_en": "New semi-submersibles or speedboats intercepted off the coast of Suriname.",
+          "p_pt": "Novos semissubmersíveis ou lanchas interceptados na costa do Suriname.",
+          "p_nl": "Nieuwe semi-onderzeeërs of speedboten die voor de Surinaamse kust worden onderschept.",
+          "p_fr": "De nouveaux semi-submersibles ou vedettes interceptés au large du Suriname."
+        },
+        {
+          "p_es": "La aprobación parlamentaria de los acuerdos con Brasil y EE.UU. sobre el interior.",
+          "f": [],
+          "p_en": "Parliamentary approval of the agreements with Brazil and the United States on the interior.",
+          "p_pt": "A aprovação parlamentar dos acordos com o Brasil e os EUA sobre o interior.",
+          "p_nl": "De parlementaire goedkeuring van de overeenkomsten met Brazilië en de VS over het binnenland.",
+          "p_fr": "L’approbation parlementaire des accords avec le Brésil et les États-Unis sur l’intérieur."
+        },
+        {
+          "p_es": "El próximo informe de seguimiento del GAFIC y el INCSR 2026.",
+          "f": [],
+          "p_en": "The next CFATF follow-up report and the 2026 INCSR.",
+          "p_pt": "O próximo relatório de acompanhamento do GAFIC e o INCSR 2026.",
+          "p_nl": "Het volgende vervolgrapport van de CFATF en het INCSR 2026.",
+          "p_fr": "Le prochain rapport de suivi du GAFIC et l’INCSR 2026."
+        },
+        {
+          "p_es": "Las incautaciones en la Guayana Francesa y en Europa de cargamentos procedentes de Surinam.",
+          "f": [],
+          "p_en": "Seizures in French Guiana and Europe of shipments coming from Suriname.",
+          "p_pt": "As apreensões na Guiana Francesa e na Europa de cargas procedentes do Suriname.",
+          "p_nl": "Inbeslagnames in Frans-Guyana en Europa van ladingen uit Suriname.",
+          "p_fr": "Les saisies en Guyane française et en Europe de cargaisons en provenance du Suriname."
+        }
+      ],
+      "titulo_en": "Suriname: from containers bound for Europe to semi-submersibles, a transit country under new pressure",
+      "resumen_en": "According to the US State Department, Suriname is a transit country for cocaine bound mainly for Europe. In December 2026 the authorities intercepted a semi-submersible off the coast carrying 6,268 kg of suspected cocaine, according to the Public Prosecutor's Office the largest seizure in the country's history, and the same office is prosecuting a case over a semi-submersible built in the interior. A study funded by the European Union names Suriname and Guyana as staging points for semi-submersibles. The 2025 US report warns that some senior officials may be involved in corruption and drug trafficking. Every statement in this analysis says who makes it.",
+      "titulo_pt": "Suriname: dos contêineres para a Europa aos semissubmersíveis, um país de trânsito sob nova pressão",
+      "resumen_pt": "Segundo o Departamento de Estado dos EUA, o Suriname é um país de trânsito de cocaína destinada sobretudo à Europa. Em dezembro de 2026 as autoridades interceptaram na costa um semissubmersível com 6.268 kg de suposta cocaína, segundo o Ministério Público a maior apreensão da história do país, e o mesmo Ministério Público processa um caso sobre um semissubmersível construído no interior. Um estudo financiado pela União Europeia aponta o Suriname e a Guiana como pontos de escala de semissubmersíveis. O relatório dos EUA de 2025 adverte que alguns altos funcionários poderiam estar envolvidos em corrupção e narcotráfico. Cada afirmação desta análise indica quem a faz.",
+      "titulo_nl": "Suriname: van containers naar Europa tot semi-onderzeeërs, een doorvoerland onder nieuwe druk",
+      "resumen_nl": "Volgens het Amerikaanse ministerie van Buitenlandse Zaken is Suriname een doorvoerland voor cocaïne die vooral voor Europa bestemd is. In december 2026 onderschepten de autoriteiten voor de kust een semi-onderzeeër met 6.268 kg vermoedelijke cocaïne, volgens het Openbaar Ministerie de grootste vangst in de geschiedenis van het land, en hetzelfde OM vervolgt een zaak over een semi-onderzeeër die in het binnenland werd gebouwd. Een door de Europese Unie gefinancierde studie noemt Suriname en Guyana als tussenstations voor semi-onderzeeërs. Het Amerikaanse rapport van 2025 waarschuwt dat sommige hoge functionarissen betrokken kunnen zijn bij corruptie en drugshandel. Bij elke bewering in deze analyse staat wie haar doet.",
+      "titulo_fr": "Suriname : des conteneurs vers l’Europe aux semi-submersibles, un pays de transit sous une nouvelle pression",
+      "resumen_fr": "Selon le département d’État des États-Unis, le Suriname est un pays de transit de la cocaïne destinée surtout à l’Europe. En décembre 2026, les autorités ont intercepté au large des côtes un semi-submersible transportant 6 268 kg de cocaïne présumée, selon le ministère public la plus grande saisie de l’histoire du pays, et le même ministère public poursuit une affaire concernant un semi-submersible construit dans l’intérieur. Une étude financée par l’Union européenne désigne le Suriname et le Guyana comme points d’escale de semi-submersibles. Le rapport américain de 2025 avertit que certains hauts responsables pourraient être impliqués dans la corruption et le trafic de drogue. Chaque affirmation de cette analyse indique qui la formule."
+    }
+  ]
+}

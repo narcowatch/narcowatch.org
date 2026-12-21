@@ -152,7 +152,7 @@ async function main() {
   const srv = await serve();
   const port = srv.address().port;
   const L = ['es', 'en', 'pt', 'nl', 'fr'];
-  const paths = ['/', '/latest/', '/incidents/', '/countries/', '/countries/guyana/', '/modes/', '/operations/', '/analysis/', '/reports/', '/report/', '/data/', '/methodology/', '/about/'];
+  const paths = ['/', '/latest/', '/incidents/', '/countries/', '/countries/guyana/', '/modes/', '/operations/', '/analysis/', '/analysis/countries/suriname/', '/reports/', '/report/', '/data/', '/methodology/', '/about/'];
   const inc = JSON.parse(fs.readFileSync(path.join(ROOT, 'db', 'incidents.json'), 'utf8'))[0].id;
   const reps = JSON.parse(fs.readFileSync(path.join(ROOT, 'db', 'reports.json'), 'utf8'));
   paths.push(`/incidents/${inc}/`, ...['boletin', 'semanal', 'mensual', 'diario', 'especial'].map((t) => reps.find((r) => r.tipo === t)).filter(Boolean).map((r) => `/reports/${r.id}/`));

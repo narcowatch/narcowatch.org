@@ -371,3 +371,15 @@ a.rc-n:hover { text-decoration-thickness: 2px; }
 .den-card h3 { margin: 0; font-size: 1.05rem; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; } .den-inst { margin: 0; color: var(--secondary); font-size: .9rem; }
 .den-card dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 4px 0; } .den-card dt { color: var(--muted); font-size: .85rem; } .den-card dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
 .den-src { margin: 0; font-size: .8rem; color: var(--muted); }
+/* fase 2: análisis por país */
+.an-b { border-left: 3px solid #23613D; padding: 2px 0 2px 12px; margin: 0 0 var(--s3); }
+.an-b.an-a { border-color: var(--accent-ink); } .an-b.an-i { border-color: var(--warning-ink); }
+.an-b > p { margin: 0 0 4px; } .an-lab { display: inline-block; font: 600 .72rem/1.6 var(--m); text-transform: uppercase; letter-spacing: .06em; padding: 0 8px; border-radius: 3px; background: #E6F2EC; color: #23613D; }
+.an-a .an-lab { background: #E6F3F3; color: var(--accent-ink); } .an-i .an-lab { background: #FBF1E2; color: var(--warning-ink); }
+.an-cites a { font: .8rem var(--m); text-decoration: none; margin-left: 2px; }
+.an-draft { display: inline-block; background: #FBF1E2; color: var(--warning-ink); font-weight: 600; padding: 2px 10px; border-radius: 3px; }
+.an-ind table { font-size: .88rem; } .an-ind th[scope="row"] { white-space: nowrap; font-weight: 500; } .an-ind tr.an-hi > * { background: #E6F3F3; font-weight: 600; }
+.an-note { font-size: .85rem; } .an-link { margin: 0 0 var(--s4); font-weight: 600; }
+.an-src li { margin-bottom: 4px; overflow-wrap: anywhere; } .an-method { margin: var(--s3) 0; }
+@media print { .an-cites a { color: inherit; } }
+.an-st { font: 600 .7rem/1.6 var(--m); text-transform: uppercase; letter-spacing: .04em; color: var(--accent-ink); background: #E6F3F3; padding: 0 6px; border-radius: 3px; white-space: nowrap; }
