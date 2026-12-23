@@ -817,7 +817,7 @@ function bulletinSvg(L, r) {
   const boxH = 74 + (al.length ? al.reduce((t, [, ls]) => t + ls.length * 23 + 22, 0) : 40), ay = H - 92 - 28 - boxH;
   // mapa de la semana
   const my = ky + 156, mw = 600, mh = ay - 28 - my;
-  const box = [[-92.5, 2], [-55, 24]], inBox = (lon, lat) => lon >= box[0][0] && lon <= box[1][0] && lat >= box[0][1] && lat <= box[1][1];
+  const box = [[-92.5, 1], [-49, 24]], inBox = (lon, lat) => lon >= box[0][0] && lon <= box[1][0] && lat >= box[0][1] && lat <= box[1][1];
   const frame = { type: 'Feature', geometry: { type: 'MultiPoint', coordinates: box } };
   const proj = d3.geoMercator().fitExtent([[M, my], [M + mw, my + mh]], frame).clipExtent([[M, my], [M + mw, my + mh]]);
   const gp = d3.geoPath(proj).digits(1);
@@ -834,10 +834,28 @@ function bulletinSvg(L, r) {
   const sinPeso = k.paises.filter((i) => !(i in kgp) && CBY[i]?.centroide && r.incidentes.some((id) => INC_ALL.find((x) => x.id === id)?.iso3 === i));
   s += sinPeso.map((i) => { const [cx, cy] = proj(CBY[i].centroide); return `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="7" fill="#FFFFFF" stroke="#101D2C" stroke-width="2"/>`; }).join('');
   s += Object.entries(kgp).filter(([i]) => CBY[i]?.centroide).map(([i, kg]) => { const [cx, cy] = proj(CBY[i].centroide); return `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${Math.max(7, rs(kg)).toFixed(1)}" fill="#B94343" fill-opacity=".72" stroke="#FFFFFF" stroke-width="1.5"/>`; }).join('');
-  s += Object.entries(kgp).filter(([i]) => CBY[i]?.centroide).slice(0, 5).map(([i, kg]) => { const [cx, cy] = proj(CBY[i].centroide); const rr = Math.max(7, rs(kg)); return `<text x="${cx.toFixed(1)}" y="${(cy + rr + 17).toFixed(1)}" font-size="14" font-weight="700" text-anchor="middle" fill="#101D2C" stroke="#EAF0F5" stroke-width="4" paint-order="stroke">${esc(`${cByIso(L, i)} ${nf(L, kg)} kg`)}</text>`; }).join('');
+  // etiquetas: cada una toma el primer lugar libre (debajo, encima, derecha, izquierda) sin salirse del mapa
+  // ni tapar la leyenda, los círculos, las rutas u otra etiqueta; si no hay ninguno, el que menos se encima
+  const conKg = Object.entries(kgp).filter(([i]) => CBY[i]?.centroide).map(([i, kg]) => { const [cx, cy] = proj(CBY[i].centroide); return { i, kg, cx, cy, rr: Math.max(7, rs(kg)) }; });
+  const ocupado = [[M, my + mh - 60, M + 245, my + mh], ...(rts.length ? [[M + mw - 205, my + 8, M + mw, my + 36]] : []), ...conKg.map((c) => [c.cx - c.rr, c.cy - c.rr, c.cx + c.rr, c.cy + c.rr]), ...sinPeso.map((i) => { const [x, y] = proj(CBY[i].centroide); return [x - 8, y - 8, x + 8, y + 8]; }),
+    // puntos a lo largo de cada ruta (misma curva que se dibuja arriba)
+    ...rts.flatMap((x) => { const a = proj([x.o_lon, x.o_lat]), b = proj([x.d_lon, x.d_lat]), q = x.modalidad === 'Aéreo' ? 0.22 : 0.12, c = [(a[0] + b[0]) / 2 - (b[1] - a[1]) * q, (a[1] + b[1]) / 2 + (b[0] - a[0]) * q]; return d3.range(0, 1.01, 0.1).map((t) => { const [px, py] = [0, 1].map((n) => (1 - t) ** 2 * a[n] + 2 * t * (1 - t) * c[n] + t * t * b[n]); return [px - 4, py - 4, px + 4, py + 4]; }); })];
+  const encima = (a, b) => Math.max(0, Math.min(a[2], b[2]) - Math.max(a[0], b[0])) * Math.max(0, Math.min(a[3], b[3]) - Math.max(a[1], b[1]));
+  s += conKg.slice(0, 5).map(({ i, kg, cx, cy, rr }) => {
+    const txt = `${cByIso(L, i)} ${nf(L, kg)} kg`, hw = txt.length * 4.1;
+    let best = null;
+    for (const [x, y] of [[cx, cy + rr + 17], [cx, cy - rr - 7], [cx + rr + 6 + hw, cy + 5], [cx - rr - 6 - hw, cy + 5]]) {
+      const lx = Math.max(M + 8 + hw, Math.min(M + mw - 8 - hw, x)), ly = Math.max(my + 18, Math.min(my + mh - 8, y));
+      const b = [lx - hw, ly - 12, lx + hw, ly + 4], c = ocupado.reduce((t, o) => t + encima(b, o), 0);
+      if (!best || c < best.c) best = { lx, ly, b, c };
+      if (!c) break;
+    }
+    ocupado.push(best.b);
+    return `<text x="${best.lx.toFixed(1)}" y="${best.ly.toFixed(1)}" font-size="14" font-weight="700" text-anchor="middle" fill="#101D2C" stroke="#EAF0F5" stroke-width="4" paint-order="stroke">${esc(txt)}</text>`;
+  }).join('');
   s += `<circle cx="${M + 22}" cy="${my + mh - 46}" r="8" fill="#B94343" fill-opacity=".72"/>` + T(M + 38, my + mh - 41, tx(L, 'Kilos incautados en la semana', 'Kilograms seized in the week'), { size: 14 });
   s += `<circle cx="${M + 22}" cy="${my + mh - 22}" r="6" fill="#FFFFFF" stroke="#101D2C" stroke-width="2"/>` + T(M + 38, my + mh - 17, tx(L, 'Caso sin peso publicado', 'Incident without published weight'), { size: 14 });
-  if (rts.length) s += `<path d="M${M + mw - 250} ${my + mh - 22}h30" stroke="#168B8A" stroke-width="3" stroke-dasharray="8 5"/>` + T(M + mw - 212, my + mh - 17, tx(L, 'Ruta actualizada', 'Updated route'), { size: 14 });
+  if (rts.length) s += `<path d="M${M + mw - 200} ${my + 24}h30" stroke="#168B8A" stroke-width="3" stroke-dasharray="8 5"/>` + T(M + mw - 162, my + 29, tx(L, 'Ruta actualizada', 'Updated route'), { size: 14 });
   // columna derecha: kilos por vía y países
   const cx0 = M + mw + 30, cw = W - M - cx0;
   s += T(cx0, my + 18, tx(L, 'Kilos por vía', 'Kilograms by mode'), { size: 20, w: 700 });
