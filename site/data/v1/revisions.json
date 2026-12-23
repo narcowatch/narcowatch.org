@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.16",
-  "generado": "2026-12-21T14:59:07.618Z",
+  "version": "2026.12.23",
+  "generado": "2026-12-23T12:27:40.840Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "revisions",
-  "registros": 82
+  "registros": 93
  },
  "data": [
   {
@@ -316,6 +316,20 @@
    "nota_en": "Record added to the observatory."
   },
   {
+   "registro": "NW-CRI-2026-0005",
+   "fecha": "2026-12-23",
+   "tipo": "creacion",
+   "nota_es": "Registro incorporado al observatorio.",
+   "nota_en": "Record added to the observatory."
+  },
+  {
+   "registro": "NW-TTO-2026-0001",
+   "fecha": "2026-12-23",
+   "tipo": "creacion",
+   "nota_es": "Registro incorporado al observatorio.",
+   "nota_en": "Record added to the observatory."
+  },
+  {
    "registro": "NW-SUR-2026-0001",
    "fecha": "2026-12-16",
    "tipo": "creacion",
@@ -325,6 +339,48 @@
   {
    "registro": "NW-COL-2026-0001",
    "fecha": "2026-12-16",
+   "tipo": "creacion",
+   "nota_es": "Registro incorporado al observatorio.",
+   "nota_en": "Record added to the observatory."
+  },
+  {
+   "registro": "NW-TTO-2026-0002",
+   "fecha": "2026-12-23",
+   "tipo": "creacion",
+   "nota_es": "Registro incorporado al observatorio.",
+   "nota_en": "Record added to the observatory."
+  },
+  {
+   "registro": "NW-HND-2026-0005",
+   "fecha": "2026-12-23",
+   "tipo": "creacion",
+   "nota_es": "Registro incorporado al observatorio.",
+   "nota_en": "Record added to the observatory."
+  },
+  {
+   "registro": "NW-CRI-2026-0006",
+   "fecha": "2026-12-23",
+   "tipo": "creacion",
+   "nota_es": "Registro incorporado al observatorio.",
+   "nota_en": "Record added to the observatory."
+  },
+  {
+   "registro": "NW-CRI-2026-0007",
+   "fecha": "2026-12-23",
+   "tipo": "creacion",
+   "nota_es": "Registro incorporado al observatorio.",
+   "nota_en": "Record added to the observatory."
+  },
+  {
+   "registro": "NW-DOM-2026-0005",
+   "fecha": "2026-12-23",
+   "tipo": "creacion",
+   "nota_es": "Registro incorporado al observatorio.",
+   "nota_en": "Record added to the observatory."
+  },
+  {
+   "registro": "NW-DOM-2026-0006",
+   "fecha": "2026-12-23",
    "tipo": "creacion",
    "nota_es": "Registro incorporado al observatorio.",
    "nota_en": "Record added to the observatory."
@@ -526,6 +582,13 @@
    "nota_en": "Record added to the observatory."
   },
   {
+   "registro": "NW-OP-USA-2026-0001",
+   "fecha": "2026-12-23",
+   "tipo": "creacion",
+   "nota_es": "Registro incorporado al observatorio.",
+   "nota_en": "Record added to the observatory."
+  },
+  {
    "registro": "NW-OP-PRI-2026-0001",
    "fecha": "2026-12-06",
    "tipo": "creacion",
@@ -570,6 +633,20 @@
   {
    "registro": "NW-OP-ECU-2026-0003",
    "fecha": "2026-12-11",
+   "tipo": "creacion",
+   "nota_es": "Registro incorporado al observatorio.",
+   "nota_en": "Record added to the observatory."
+  },
+  {
+   "registro": "NW-OP-DOM-2026-0004",
+   "fecha": "2026-12-23",
+   "tipo": "creacion",
+   "nota_es": "Registro incorporado al observatorio.",
+   "nota_en": "Record added to the observatory."
+  },
+  {
+   "registro": "NW-OP-TTO-2026-0001",
+   "fecha": "2026-12-23",
    "tipo": "creacion",
    "nota_es": "Registro incorporado al observatorio.",
    "nota_en": "Record added to the observatory."

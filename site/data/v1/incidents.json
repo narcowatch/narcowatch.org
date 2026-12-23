@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.16",
-  "generado": "2026-12-21T14:59:07.618Z",
+  "version": "2026.12.23",
+  "generado": "2026-12-23T12:27:40.840Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "incidents",
-  "registros": 43
+  "registros": 51
  },
  "data": [
   {
@@ -1407,6 +1407,76 @@
    "cuenta_en_estadisticas": true
   },
   {
+   "id": "NW-CRI-2026-0005",
+   "legacy_id": "R-a-20261215-1",
+   "titulo_es": "2.015 kg de cocaína por vía marítima en Costa Rica",
+   "titulo_en": "2,015 kg of cocaine via maritime route in Costa Rica",
+   "fecha_evento": "2026-12",
+   "fecha_publicacion": "2026-12-23",
+   "fecha_actualizacion": "2026-12-23",
+   "pais": "Costa Rica",
+   "iso3": "CRI",
+   "region": "Centroamérica",
+   "modalidad": "Marítimo",
+   "categoria": "incautacion",
+   "sustancia": "cocaína",
+   "cantidad": 2015,
+   "unidad": "kg",
+   "destino": "Sin informar",
+   "resumen_es": "Guardacostas, con apoyo de la DEA, intercepta el 13 dic una lancha cerca de San Pedrillo (Bahía Drake) con 2.015 paquetes de cocaína, unos 2.015 kg según CR Hoy; 2 detenidos colombianos. Fuente única: Ministerio de Seguridad.",
+   "resumen_en": "The Coast Guard, with DEA support, intercepts a boat near San Pedrillo (Drake Bay) on 13 Dec with 2,015 packages of cocaine, about 2,015 kg according to CR Hoy; 2 Colombians detained. Single source: Ministry of Security.",
+   "instituciones": [
+    "dea"
+   ],
+   "fuentes": [
+    "S-86df339e5a"
+   ],
+   "verificacion": "fuente_unica",
+   "estado_editorial": "publicado",
+   "limitaciones_es": [
+    "La fuente no informa el destino de la droga."
+   ],
+   "limitaciones_en": [
+    "The source does not report the drug's destination."
+   ],
+   "operaciones_relacionadas": [],
+   "cuenta_en_estadisticas": true
+  },
+  {
+   "id": "NW-TTO-2026-0001",
+   "legacy_id": "R-a-20261215-2",
+   "titulo_es": "124 kg de cocaína por vía terrestre en Trinidad y Tobago",
+   "titulo_en": "124 kg of cocaine via land route in Trinidad and Tobago",
+   "fecha_evento": "2026-12",
+   "fecha_publicacion": "2026-12-23",
+   "fecha_actualizacion": "2026-12-23",
+   "pais": "Trinidad y Tobago",
+   "iso3": "TTO",
+   "region": "Caribe",
+   "modalidad": "Terrestre",
+   "categoria": "incautacion",
+   "sustancia": "cocaína",
+   "cantidad": 124.32,
+   "unidad": "kg",
+   "destino": "Sin informar",
+   "resumen_es": "La Policía (CID de la División Sur) halla 111 paquetes de cocaína (124,32 kg) en un almacén de Freeport, el 13 o 14 dic según el medio; dos hombres huyeron, sin detenidos. Fuente única: Policía.",
+   "resumen_en": "Police (Southern Division CID) find 111 packages of cocaine (124.32 kg) in a warehouse in Freeport, on 13 or 14 Dec depending on the outlet; two men fled, no arrests. Single source: Police.",
+   "instituciones": [],
+   "fuentes": [
+    "S-73623dc9a2"
+   ],
+   "verificacion": "fuente_unica",
+   "estado_editorial": "publicado",
+   "limitaciones_es": [
+    "La fuente no informa el destino de la droga."
+   ],
+   "limitaciones_en": [
+    "The source does not report the drug's destination."
+   ],
+   "operaciones_relacionadas": [],
+   "cuenta_en_estadisticas": true
+  },
+  {
    "id": "NW-SUR-2026-0001",
    "legacy_id": "R-a-20261216-1",
    "titulo_es": "6.268 kg de cocaína por vía marítima en Surinam",
@@ -1475,6 +1545,212 @@
    ],
    "limitaciones_en": [
     "Based only on press summaries; the full article could not be consulted.",
+    "The source does not report the drug's destination."
+   ],
+   "operaciones_relacionadas": [],
+   "cuenta_en_estadisticas": true
+  },
+  {
+   "id": "NW-TTO-2026-0002",
+   "legacy_id": "R-a-20261218-1",
+   "titulo_es": "76 kg de cocaína por vía terrestre en Trinidad y Tobago",
+   "titulo_en": "76 kg of cocaine via land route in Trinidad and Tobago",
+   "fecha_evento": "2026-12",
+   "fecha_publicacion": "2026-12-23",
+   "fecha_actualizacion": "2026-12-23",
+   "pais": "Trinidad y Tobago",
+   "iso3": "TTO",
+   "region": "Caribe",
+   "modalidad": "Terrestre",
+   "categoria": "incautacion",
+   "sustancia": "cocaína",
+   "cantidad": 76.14,
+   "unidad": "kg",
+   "destino": "Sin informar",
+   "resumen_es": "La Policía (División Suroeste) halla el 17 dic, en una vivienda de Point Fortin, 70 paquetes de presunta cocaína (76,14 kg); un detenido.",
+   "resumen_en": "Police (South Western Division) find 70 packages of suspected cocaine (76.14 kg) in a house in Point Fortin on 17 Dec; one person detained.",
+   "instituciones": [],
+   "fuentes": [
+    "S-c99c8b5c73"
+   ],
+   "verificacion": "fuente_unica",
+   "estado_editorial": "publicado",
+   "limitaciones_es": [
+    "La fuente no informa el destino de la droga."
+   ],
+   "limitaciones_en": [
+    "The source does not report the drug's destination."
+   ],
+   "operaciones_relacionadas": [],
+   "cuenta_en_estadisticas": true
+  },
+  {
+   "id": "NW-HND-2026-0005",
+   "legacy_id": "R-a-20261220-1",
+   "titulo_es": "4 kg de cocaína por vía terrestre en Honduras",
+   "titulo_en": "4 kg of cocaine via land route in Honduras",
+   "fecha_evento": "2026-12",
+   "fecha_publicacion": "2026-12-23",
+   "fecha_actualizacion": "2026-12-23",
+   "pais": "Honduras",
+   "iso3": "HND",
+   "region": "Centroamérica",
+   "modalidad": "Terrestre",
+   "categoria": "incautacion",
+   "sustancia": "cocaína",
+   "cantidad": 4,
+   "unidad": "kg",
+   "destino": "Sin informar",
+   "resumen_es": "La DAET detiene el 17 dic a dos hombres en un centro comercial de San Pedro Sula (Cortés) con unos 4 kg de supuesta cocaína; decomisa dos vehículos. Fuente única: Policía (DAET).",
+   "resumen_en": "The DAET detains two men on 17 Dec at a shopping centre in San Pedro Sula (Cortés) with about 4 kg of suspected cocaine; two vehicles seized. Single source: Police (DAET).",
+   "instituciones": [],
+   "fuentes": [
+    "S-79efa3ba30"
+   ],
+   "verificacion": "fuente_unica",
+   "estado_editorial": "publicado",
+   "limitaciones_es": [
+    "La fuente no informa el destino de la droga."
+   ],
+   "limitaciones_en": [
+    "The source does not report the drug's destination."
+   ],
+   "operaciones_relacionadas": [],
+   "cuenta_en_estadisticas": true
+  },
+  {
+   "id": "NW-CRI-2026-0006",
+   "legacy_id": "R-a-20261221-2",
+   "titulo_es": "600 kg de cocaína por vía marítima en Costa Rica",
+   "titulo_en": "600 kg of cocaine via maritime route in Costa Rica",
+   "fecha_evento": "2026-12",
+   "fecha_publicacion": "2026-12-23",
+   "fecha_actualizacion": "2026-12-23",
+   "pais": "Costa Rica",
+   "iso3": "CRI",
+   "region": "Centroamérica",
+   "modalidad": "Marítimo",
+   "categoria": "incautacion",
+   "sustancia": "cocaína",
+   "cantidad": 600,
+   "unidad": "kg",
+   "destino": "Europa",
+   "resumen_es": "La Policía de Control de Drogas halla el 16 dic unos 600 kg de cocaína entre plantas ornamentales en un contenedor en la terminal de Moín (Limón), con destino a Bélgica. Informado por el Ministerio de Seguridad Pública.",
+   "resumen_en": "The Drug Control Police find about 600 kg of cocaine among ornamental plants in a container at the Moín terminal (Limón) on 16 Dec, bound for Belgium. Reported by the Ministry of Public Security.",
+   "instituciones": [],
+   "fuentes": [
+    "S-a7b87f1628"
+   ],
+   "verificacion": "fuente_unica",
+   "estado_editorial": "publicado",
+   "limitaciones_es": [],
+   "limitaciones_en": [],
+   "operaciones_relacionadas": [],
+   "cuenta_en_estadisticas": true
+  },
+  {
+   "id": "NW-CRI-2026-0007",
+   "legacy_id": "R-a-20261221-2b",
+   "titulo_es": "125 kg de cocaína por vía marítima en Costa Rica",
+   "titulo_en": "125 kg of cocaine via maritime route in Costa Rica",
+   "fecha_evento": "2026-12",
+   "fecha_publicacion": "2026-12-23",
+   "fecha_actualizacion": "2026-12-23",
+   "pais": "Costa Rica",
+   "iso3": "CRI",
+   "region": "Centroamérica",
+   "modalidad": "Marítimo",
+   "categoria": "incautacion",
+   "sustancia": "cocaína",
+   "cantidad": 125,
+   "unidad": "kg",
+   "destino": "Sin informar",
+   "resumen_es": "La Policía de Control de Drogas halla el 16 dic unos 125 kg de cocaína en carretes de madera en un contenedor en el puerto de Caldera (Puntarenas), con destino a Guatemala. Informado por el Ministerio de Seguridad Pública.",
+   "resumen_en": "The Drug Control Police find about 125 kg of cocaine in wooden reels in a container at the port of Caldera (Puntarenas) on 16 Dec, bound for Guatemala. Reported by the Ministry of Public Security.",
+   "instituciones": [],
+   "fuentes": [
+    "S-a7b87f1628"
+   ],
+   "verificacion": "fuente_unica",
+   "estado_editorial": "publicado",
+   "limitaciones_es": [
+    "La fuente no informa el destino de la droga."
+   ],
+   "limitaciones_en": [
+    "The source does not report the drug's destination."
+   ],
+   "operaciones_relacionadas": [],
+   "cuenta_en_estadisticas": true
+  },
+  {
+   "id": "NW-DOM-2026-0005",
+   "legacy_id": "R-a-20261222-1",
+   "titulo_es": "Incautación por vía aérea en República Dominicana (peso no publicado)",
+   "titulo_en": "Seizure via air route in Dominican Republic (weight not published)",
+   "fecha_evento": "2026-12",
+   "fecha_publicacion": "2026-12-23",
+   "fecha_actualizacion": "2026-12-23",
+   "pais": "República Dominicana",
+   "iso3": "DOM",
+   "region": "Caribe",
+   "modalidad": "Aéreo",
+   "categoria": "incautacion",
+   "sustancia": "cocaína",
+   "cantidad": null,
+   "unidad": null,
+   "destino": "Europa",
+   "resumen_es": "La DNCD halla 199 láminas de presunta cocaína ocultas en botones funerarios en una empresa de envíos del Distrito Nacional, rumbo a Francia (informado el 21 dic). Peso por determinar (Inacif). Vía aérea probable.",
+   "resumen_en": "The DNCD finds 199 sheets of suspected cocaine hidden in funeral buttons at a shipping company in the National District, bound for France (reported on 21 Dec). Weight to be determined (Inacif). Air route likely.",
+   "instituciones": [
+    "dncd"
+   ],
+   "fuentes": [
+    "S-2dd547880f"
+   ],
+   "verificacion": "fuente_unica",
+   "estado_editorial": "publicado",
+   "limitaciones_es": [
+    "La fuente no publica el peso."
+   ],
+   "limitaciones_en": [
+    "The source does not publish the weight."
+   ],
+   "operaciones_relacionadas": [],
+   "cuenta_en_estadisticas": true
+  },
+  {
+   "id": "NW-DOM-2026-0006",
+   "legacy_id": "R-a-20261222-2",
+   "titulo_es": "Incautación por vía terrestre en República Dominicana (peso no publicado)",
+   "titulo_en": "Seizure via land route in Dominican Republic (weight not published)",
+   "fecha_evento": "2026-12",
+   "fecha_publicacion": "2026-12-23",
+   "fecha_actualizacion": "2026-12-23",
+   "pais": "República Dominicana",
+   "iso3": "DOM",
+   "region": "Caribe",
+   "modalidad": "Terrestre",
+   "categoria": "incautacion",
+   "sustancia": "cocaína",
+   "cantidad": null,
+   "unidad": null,
+   "destino": "Sin informar",
+   "resumen_es": "La DNCD y el Ministerio Público hallan 17 paquetes de presunta cocaína y combustible en una vivienda de Buen Hombre, Villa Vásquez (Montecristi), informado el 20 dic; buscan a varios hombres. Peso no informado. Fuente única: DNCD.",
+   "resumen_en": "The DNCD and the Public Prosecutor's Office find 17 packages of suspected cocaine and fuel in a house in Buen Hombre, Villa Vásquez (Montecristi), reported on 20 Dec; several men are being sought. Weight not reported. Single source: DNCD.",
+   "instituciones": [
+    "dncd"
+   ],
+   "fuentes": [
+    "S-4acee374e3"
+   ],
+   "verificacion": "fuente_unica",
+   "estado_editorial": "publicado",
+   "limitaciones_es": [
+    "La fuente no publica el peso.",
+    "La fuente no informa el destino de la droga."
+   ],
+   "limitaciones_en": [
+    "The source does not publish the weight.",
     "The source does not report the drug's destination."
    ],
    "operaciones_relacionadas": [],

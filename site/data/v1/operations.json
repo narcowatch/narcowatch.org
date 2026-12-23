@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.16",
-  "generado": "2026-12-21T14:59:07.618Z",
+  "version": "2026.12.23",
+  "generado": "2026-12-23T12:27:40.840Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "operations",
-  "registros": 31
+  "registros": 34
  },
  "data": [
   {
@@ -1033,6 +1033,46 @@
    "verificacion": "basado_en_resumen"
   },
   {
+   "id": "NW-OP-USA-2026-0001",
+   "legacy_id": "R-a-20261222-3",
+   "nombre_es": "Interdicción de la Guardia Costera de EE.UU. en el Pacífico oriental (5.650 kg)",
+   "nombre_en": "US Coast Guard interdiction in the Eastern Pacific (5,650 kg)",
+   "fecha": "2026-12",
+   "fecha_publicacion": "2026-12-23",
+   "paises": [
+    "EE.UU."
+   ],
+   "iso3": [
+    "USA"
+   ],
+   "instituciones": [
+    "jiatf-sur"
+   ],
+   "agencias_es": [
+    "Guardia Costera de EE.UU.",
+    "JIATF-Sur"
+   ],
+   "agencias_en": [
+    "US Coast Guard",
+    "JIATF-South"
+   ],
+   "zona_es": "Pacífico oriental (posición no divulgada)",
+   "zona_en": "Eastern Pacific (position not disclosed)",
+   "modalidad": "Marítimo",
+   "resultados_es": "5.650 kg de cocaína en una sola interdicción de una lancha rápida, con apoyo de un helicóptero embarcado; tres detenidos. Anunciada el 16 dic; fecha exacta del hecho no informada. Fuente única.",
+   "resultados_en": "5,650 kg of cocaine in a single interdiction of a go-fast boat, supported by a shipborne helicopter; three people detained. Announced on 16 Dec; exact date of the event not reported. Single source.",
+   "cantidad": 5650,
+   "unidad": "kg",
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-be584c07e1"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "fuente_unica"
+  },
+  {
    "id": "NW-OP-PRI-2026-0001",
    "legacy_id": "R-a-20261203-2",
    "nombre_es": "Balance de la Guardia Costera en Puerto Rico (año fiscal 2026)",
@@ -1324,6 +1364,85 @@
    "sustancia": "cocaína",
    "fuentes": [
     "S-10276f54bc"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "fuente_unica"
+  },
+  {
+   "id": "NW-OP-DOM-2026-0004",
+   "legacy_id": "R-a-20261218-2",
+   "nombre_es": "Balance antidrogas 2026 de la DNCD (reconocido por la DEA)",
+   "nombre_en": "DNCD 2026 anti-drug balance (recognised by the DEA)",
+   "fecha": "2026-12-15",
+   "fecha_publicacion": "2026-12-23",
+   "paises": [
+    "República Dominicana",
+    "EE.UU."
+   ],
+   "iso3": [
+    "DOM",
+    "USA"
+   ],
+   "instituciones": [
+    "dea",
+    "dncd"
+   ],
+   "agencias_es": [
+    "DNCD",
+    "DEA (División del Caribe)"
+   ],
+   "agencias_en": [
+    "DNCD",
+    "DEA (Caribbean Division)"
+   ],
+   "zona_es": "República Dominicana y operaciones de cooperación internacional",
+   "zona_en": "Dominican Republic and international cooperation operations",
+   "modalidad": "Sin precisar",
+   "resultados_es": "Del 1 ene al 15 dic 2026: unos 38.629 kg de sustancias controladas (sin desglose de cocaína), 47.911 detenidos, 21 embarcaciones, 1.990 vehículos y 404 armas ocupadas; 65 extraditados o deportados. Cifras de la DNCD.",
+   "resultados_en": "From 1 Jan to 15 Dec 2026: about 38,629 kg of controlled substances (cocaine not broken out), 47,911 people detained, and 21 vessels, 1,990 vehicles and 404 weapons seized; 65 people extradited or deported. DNCD figures.",
+   "cantidad": null,
+   "unidad": null,
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-bdebe31f86"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "fuente_unica"
+  },
+  {
+   "id": "NW-OP-TTO-2026-0001",
+   "legacy_id": "R-a-20261220-3",
+   "nombre_es": "Balance anual de incautaciones de drogas de la Policía de Trinidad y Tobago (1 ene–17 dic 2026)",
+   "nombre_en": "Trinidad and Tobago Police annual drug seizure balance (1 Jan–17 Dec 2026)",
+   "fecha": "2026-12-17",
+   "fecha_publicacion": "2026-12-23",
+   "paises": [
+    "Trinidad y Tobago"
+   ],
+   "iso3": [
+    "TTO"
+   ],
+   "instituciones": [],
+   "agencias_es": [
+    "Servicio de Policía de Trinidad y Tobago (TTPS)"
+   ],
+   "agencias_en": [
+    "Trinidad and Tobago Police Service (TTPS)"
+   ],
+   "zona_es": "Trinidad y Tobago",
+   "zona_en": "Trinidad and Tobago",
+   "modalidad": "Sin precisar",
+   "resultados_es": "Según datos policiales, al menos 18 operaciones mayores con 3.571,695 kg de narcóticos (todas las drogas, sin total anual de cocaína) y un valor cercano a TT$1.000 millones. Fuente única.",
+   "resultados_en": "According to police data, at least 18 major operations with 3,571.695 kg of narcotics (all drugs, with no annual cocaine total) and a value of close to TT$1,000 million. Single source.",
+   "cantidad": null,
+   "unidad": null,
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-bf47e2abc9"
    ],
    "incidente_relacionado": null,
    "cuenta_en_estadisticas": true,

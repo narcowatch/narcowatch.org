@@ -505,6 +505,55 @@
   "automatico": true
  },
  {
+  "id": "NW-REP-DIA-2026-12-23",
+  "tipo": "diario",
+  "tema": "region",
+  "fecha": "2026-12-23",
+  "desde": "2026-12-23",
+  "hasta": "2026-12-23",
+  "titulo_es": "Boletín diario del 23 de diciembre de 2026",
+  "titulo_en": "Daily bulletin, December 23, 2026",
+  "resumen_es": "Registros incorporados al observatorio este día: 8 casos (2.944 kg de cocaína) y 3 operaciones.",
+  "resumen_en": "Records added to the observatory on this day: 8 cases (2,944 kg of cocaine) and 3 operations.",
+  "kpis": {
+   "casos": 8,
+   "kg": 2944.46,
+   "casos_sin_peso": 2,
+   "operaciones": 3,
+   "paises": [
+    "CRI",
+    "DOM",
+    "HND",
+    "TTO",
+    "USA"
+   ],
+   "por_via": {
+    "Aéreo": 1,
+    "Marítimo": 3,
+    "Fluvial": 0,
+    "Terrestre": 4
+   }
+  },
+  "incidentes": [
+   "NW-CRI-2026-0005",
+   "NW-TTO-2026-0001",
+   "NW-TTO-2026-0002",
+   "NW-HND-2026-0005",
+   "NW-CRI-2026-0006",
+   "NW-CRI-2026-0007",
+   "NW-DOM-2026-0005",
+   "NW-DOM-2026-0006"
+  ],
+  "operaciones": [
+   "NW-OP-USA-2026-0001",
+   "NW-OP-DOM-2026-0004",
+   "NW-OP-TTO-2026-0001"
+  ],
+  "fuentes": [],
+  "estado_editorial": "publicado",
+  "automatico": true
+ },
+ {
   "id": "NW-REP-MES-2026-02",
   "tipo": "mensual",
   "tema": "region",
@@ -1076,19 +1125,19 @@
   "id": "NW-REP-MES-2026-12",
   "tipo": "mensual",
   "tema": "region",
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-23",
   "desde": "2026-12-01",
-  "hasta": "2026-12-16",
+  "hasta": "2026-12-23",
   "parcial": true,
   "titulo_es": "Informe mensual: diciembre de 2026 (parcial)",
   "titulo_en": "Monthly report: December 2026 (partial)",
-  "resumen_es": "El observatorio documenta 18 casos con fecha en diciembre de 2026 (25.944 kg de cocaína con peso publicado) y 9 operaciones: 7 casos más que en noviembre. El mes aún no termina. Son hechos documentados en fuentes abiertas, no el total real del tráfico.",
-  "resumen_en": "The observatory documents 18 cases dated December 2026 (25,944 kg of cocaine with published weight) and 9 operations: 7 cases more than in November. The month is not over yet. These are events documented in open sources, not the real total of trafficking.",
+  "resumen_es": "El observatorio documenta 26 casos con fecha en diciembre de 2026 (28.889 kg de cocaína con peso publicado) y 12 operaciones: 15 casos más que en noviembre. El mes aún no termina. Son hechos documentados en fuentes abiertas, no el total real del tráfico.",
+  "resumen_en": "The observatory documents 26 cases dated December 2026 (28,889 kg of cocaine with published weight) and 12 operations: 15 cases more than in November. The month is not over yet. These are events documented in open sources, not the real total of trafficking.",
   "kpis": {
-   "casos": 18,
-   "kg": 25944.32,
-   "casos_sin_peso": 3,
-   "operaciones": 9,
+   "casos": 26,
+   "kg": 28888.780000000002,
+   "casos_sin_peso": 5,
+   "operaciones": 12,
    "paises": [
     "BRA",
     "COL",
@@ -1106,15 +1155,16 @@
     "PAN",
     "PRI",
     "SUR",
+    "TTO",
     "USA",
     "VEN",
     "VIR"
    ],
    "por_via": {
-    "Aéreo": 2,
-    "Marítimo": 9,
+    "Aéreo": 3,
+    "Marítimo": 12,
     "Fluvial": 0,
-    "Terrestre": 7
+    "Terrestre": 11
    }
   },
   "kpis_mes_anterior": {
@@ -1157,8 +1207,16 @@
    "NW-MTQ-2026-0002",
    "NW-CRI-2026-0004",
    "NW-PAN-2026-0005",
+   "NW-CRI-2026-0005",
+   "NW-TTO-2026-0001",
    "NW-SUR-2026-0001",
    "NW-COL-2026-0001",
+   "NW-TTO-2026-0002",
+   "NW-HND-2026-0005",
+   "NW-CRI-2026-0006",
+   "NW-CRI-2026-0007",
+   "NW-DOM-2026-0005",
+   "NW-DOM-2026-0006",
    "NW-ECU-2026-0001",
    "NW-PRI-2026-0001",
    "NW-DOM-2026-0003"
@@ -1166,13 +1224,16 @@
   "operaciones": [
    "NW-OP-PAN-2026-0001",
    "NW-OP-COL-2026-0004",
+   "NW-OP-USA-2026-0001",
    "NW-OP-PRI-2026-0001",
    "NW-OP-BRA-2026-0004",
    "NW-OP-HND-2026-0003",
    "NW-OP-ECU-2026-0002",
    "NW-OP-CRI-2026-0004",
    "NW-OP-OTR-2026-0001",
-   "NW-OP-ECU-2026-0003"
+   "NW-OP-ECU-2026-0003",
+   "NW-OP-DOM-2026-0004",
+   "NW-OP-TTO-2026-0001"
   ],
   "fuentes": [],
   "estado_editorial": "publicado",
@@ -1361,6 +1422,179 @@
    "CANU and GDF reports on unregistered flights or airstrips in Region 1 (Barima-Waini) and Region 9 (Rupununi).",
    "The weight of the Panama (Operation Nereo) and Guatemala loads, if published.",
    "New US strikes on boats and any event off Guyana or Suriname."
+  ]
+ },
+ {
+  "id": "NW-REP-SEM-2026-W51",
+  "tipo": "boletin",
+  "tema": "region",
+  "fecha": "2026-12-21",
+  "desde": "2026-12-14",
+  "hasta": "2026-12-20",
+  "titulo_es": "Un semisumergible en Surinam aporta más de la mitad de los kilos registrados en la semana",
+  "titulo_en": "A semi-submersible in Suriname accounts for more than half of the kilos recorded in the week",
+  "resumen_es": "Del 14 al 20 de diciembre el observatorio publicó 5 casos (unos 11.725 kg de cocaína) y 1 operación, todos por vía marítima. El semisumergible interceptado frente a Surinam el 13 de diciembre, con 6.268,33 kg, suma el 53 % de los kilos de la semana. En Guyana no se encontraron incautaciones nuevas; se actualizó la ruta R08 desde la costa guyanesa.",
+  "resumen_en": "From 14 to 20 December the observatory published 5 cases (about 11,725 kg of cocaine) and 1 operation, all by sea. The semi-submersible intercepted off Suriname on 13 December, with 6,268.33 kg, accounts for 53% of the week's kilos. No new seizures were found in Guyana; route R08 from the Guyanese coast was updated.",
+  "kpis": {
+   "casos": 5,
+   "kg": 11725.33,
+   "casos_sin_peso": 1,
+   "operaciones": 1,
+   "paises": [
+    "COL",
+    "CRI",
+    "GTM",
+    "NLD",
+    "PAN",
+    "SUR",
+    "USA"
+   ],
+   "por_via": {
+    "Aéreo": 0,
+    "Marítimo": 5,
+    "Fluvial": 0,
+    "Terrestre": 0
+   },
+   "kg_por_pais": {
+    "SUR": 6268.33,
+    "COL": 3402,
+    "CRI": 1300,
+    "PAN": 755
+   },
+   "kg_por_via": {
+    "Aéreo": 0,
+    "Marítimo": 11725.33,
+    "Fluvial": 0,
+    "Terrestre": 0
+   }
+  },
+  "kpis_semana_anterior": {
+   "casos": 11,
+   "kg": 13052.54,
+   "casos_sin_peso": 4,
+   "operaciones": 8,
+   "paises": [
+    "COL",
+    "CRI",
+    "CYM",
+    "DOM",
+    "ECU",
+    "ESP",
+    "GTM",
+    "GUY",
+    "HND",
+    "MTQ",
+    "NIC",
+    "NLD",
+    "PAN",
+    "PRI",
+    "USA",
+    "VEN"
+   ],
+   "por_via": {
+    "Aéreo": 1,
+    "Marítimo": 5,
+    "Fluvial": 0,
+    "Terrestre": 5
+   }
+  },
+  "incidentes": [
+   "NW-GTM-2026-0002",
+   "NW-CRI-2026-0004",
+   "NW-PAN-2026-0005",
+   "NW-SUR-2026-0001",
+   "NW-COL-2026-0001"
+  ],
+  "operaciones": [
+   "NW-OP-COL-2026-0005"
+  ],
+  "rutas": [
+   "R08",
+   "R21",
+   "R23"
+  ],
+  "alertas": [
+   {
+    "nivel": "media",
+    "texto_es": "Si se confirma que el semisumergible interceptado frente a Surinam salió del norte de Brasil, indicaría el uso de la costa atlántica amazónica para envíos de gran volumen que conviene vigilar.",
+    "texto_en": "If it is confirmed that the semi-submersible intercepted off Suriname left from northern Brazil, it would indicate use of the Amazonian Atlantic coast for large-volume shipments that should be watched."
+   },
+   {
+    "nivel": "media",
+    "texto_es": "Si las autoridades vinculan oficialmente el hallazgo de Paramaribo del 19 de diciembre con el semisumergible, indicaría una red con logística en tierra en Surinam y no solo tránsito marítimo.",
+    "texto_en": "If the authorities officially link the Paramaribo find of 19 December with the semi-submersible, it would indicate a network with logistics on land in Suriname and not only maritime transit."
+   },
+   {
+    "nivel": "baja",
+    "texto_es": "Si se mantienen las semanas sin decomisos de la CANU mientras crecen los de Surinam y Venezuela, podría indicar un cambio de rutas o menor detección en Guyana; requiere balances oficiales para confirmarlo.",
+    "texto_en": "If the weeks without CANU seizures continue while those of Suriname and Venezuela grow, it could indicate a change of routes or lower detection in Guyana; official balances are needed to confirm it."
+   }
+  ],
+  "fuentes": [
+   "S-1982b73817",
+   "S-f182a30be4",
+   "S-1a793ee9b0",
+   "S-ad5ff4fe14",
+   "S-0eb2f221f6",
+   "S-d56a4c0989",
+   "S-46d2fd7b65",
+   "S-9b55618789",
+   "S-fc61193964"
+  ],
+  "estado_editorial": "publicado",
+  "analisis_es": [
+   "Del 14 al 20 de diciembre el observatorio publicó 5 casos con unos 11.725 kg de cocaína y 1 operación. El mayor es el semisumergible interceptado el 13 de diciembre a unos 33 km de la costa de Surinam con 6.268,33 kg de presunta cocaína según el pesaje del Ministerio Público, probablemente el mayor decomiso del país; sus 3 tripulantes, ecuatorianos, quedaron detenidos. Representa cerca del 53 % de los kilos de la semana.",
+   "Los semisumergibles explican el grueso del volumen: junto con el interceptado por la Armada de Colombia en el Pacífico (unos 3.402 kg, rumbo a Costa Rica según el anuncio oficial), suman unos 9.670 kg, alrededor del 82 % del total. Los dos casos se basan en resúmenes de prensa.",
+   "Los otros tres casos también son marítimos: 1.300 kg en una lancha interceptada a la entrada del golfo Dulce (Costa Rica), con inteligencia de la Armada de Colombia y apoyo de EE.UU.; 755 kg en 18 maletines dentro de un contenedor en un puerto del Pacífico de Panamá, procedente de Australia y en transbordo hacia Egipto; y un operativo de Guatemala del 15 de noviembre, destacado por JIATF-Sur, con 550 paquetes cuyo peso no se publicó y que por eso no suma kilos.",
+   "La única operación publicada es la interdicción del buque neerlandés Zr.Ms. Friesland en el Caribe (27-28 de noviembre, difundida el 11 de diciembre), con más de 1.500 kg de cocaína bajo custodia de la Guardia Costera de EE.UU. Se actualizaron con fuentes de 2026 las rutas R08 (costa de Guyana hacia África Occidental y Europa), R21 (Arauca–Apure) y R23 (Chocó–Darién)."
+  ],
+  "analisis_en": [
+   "From 14 to 20 December the observatory published 5 cases with about 11,725 kg of cocaine and 1 operation. The largest is the semi-submersible intercepted on 13 December about 33 km off the coast of Suriname with 6,268.33 kg of suspected cocaine according to the Public Prosecution Service's weighing, probably the country's largest seizure; its 3 crew members, Ecuadorians, were detained. It represents about 53% of the week's kilos.",
+   "Semi-submersibles explain the bulk of the volume: together with the one intercepted by the Colombian Navy in the Pacific (about 3,402 kg, bound for Costa Rica according to the official announcement), they add up to about 9,670 kg, around 82% of the total. Both cases are based on press summaries.",
+   "The other three cases are also maritime: 1,300 kg on a boat intercepted at the entrance to the Golfo Dulce (Costa Rica), with intelligence from the Colombian Navy and US support; 755 kg in 18 bags inside a container at a Pacific port in Panama, coming from Australia and in transshipment to Egypt; and a Guatemalan operation of 15 November, highlighted by JIATF-South, with 550 packages whose weight was not published and which therefore adds no kilos.",
+   "The only operation published is the interdiction by the Dutch ship Zr.Ms. Friesland in the Caribbean (27-28 November, made public on 11 December), with more than 1,500 kg of cocaine in the custody of the US Coast Guard. Routes R08 (Guyana coast to West Africa and Europe), R21 (Arauca–Apure) and R23 (Chocó–Darién) were updated with 2026 sources."
+  ],
+  "guyana_es": [
+   "Entre el 14 y el 20 de diciembre no se encontraron en fuentes abiertas incautaciones nuevas de cocaína de la CANU o la Policía de Guyana, ni reportes de vuelos no registrados o pistas ilegales en la Región 1 (Barima-Waini), la Región 9 (Rupununi) o el Esequibo. El último hecho verificable sigue siendo el decomiso de unos 4,6 kg en el Corentyne (Berbice) del 6 de diciembre. La ruta R08 se complementó con la información de la CANU (feb. 2026) sobre cocaína hallada en Bélgica y Colombia en dos contenedores salidos de Guyana, declarados como arroz y químicos.",
+   "En Surinam, además del semisumergible del 13 de diciembre, el sábado 19 de diciembre las autoridades intervinieron un puerto y una vivienda en Paramaribo y hallaron más de 500 kg de presuntas drogas, cinco armas de fuego (en el puerto) y vehículos, con 8 detenidos. El Ministerio Público no ha confirmado el tipo de droga; Waterkant, con fuentes sin identificar, habla de casi 600 kg de cocaína. El hecho aún no es un registro publicado del observatorio. En el mismo país, la fiscalía pidió el 15 de diciembre penas de prisión en el caso del semisumergible en construcción hallado en febrero cerca de una pista ilegal en Witagron, según Rio Times.",
+   "Para la Guayana Francesa no se encontraron incautaciones nuevas en la semana."
+  ],
+  "guyana_en": [
+   "Between 14 and 20 December no new cocaine seizures by CANU or the Guyana Police were found in open sources, nor reports of unregistered flights or illegal airstrips in Region 1 (Barima-Waini), Region 9 (Rupununi) or the Essequibo. The latest verifiable event remains the seizure of about 4.6 kg in the Corentyne (Berbice) on 6 December. Route R08 was supplemented with CANU information (Feb. 2026) on cocaine found in Belgium and Colombia in two containers that left Guyana, declared as rice and chemicals.",
+   "In Suriname, in addition to the semi-submersible of 13 December, on Saturday 19 December the authorities raided a port and a house in Paramaribo and found more than 500 kg of suspected drugs, five firearms (at the port) and vehicles, with 8 people detained. The Public Prosecution Service has not confirmed the type of drug; Waterkant, citing unidentified sources, speaks of almost 600 kg of cocaine. The event is not yet a published record of the observatory. In the same country, prosecutors on 15 December requested prison sentences in the case of the semi-submersible under construction found in February near an illegal airstrip in Witagron, according to Rio Times.",
+   "For French Guiana no new seizures were found in the week."
+  ],
+  "globo_es": [
+   "Según Marine Insight y Rio Times, los tripulantes del semisumergible interceptado frente a Surinam dijeron haber salido del norte de Brasil y haber estado a la deriva unos 20 días; las autoridades no han establecido un vínculo con el semisumergible en construcción hallado en Witagron en febrero. No se encontraron hechos nuevos en Roraima, Amapá, Pacaraima ni en el cruce Bonfim–Lethem.",
+   "Como inferencia del observatorio: si se confirma el punto de partida en el norte de Brasil, la costa atlántica amazónica y las Guayanas estarían funcionando como plataforma de envíos de gran volumen en semisumergible, lo que sería coherente con la presión sobre la costa venezolana, aunque los datos de esta semana no permiten afirmar un desplazamiento."
+  ],
+  "globo_en": [
+   "According to Marine Insight and Rio Times, the crew of the semi-submersible intercepted off Suriname said they had left from northern Brazil and had been adrift for about 20 days; the authorities have not established a link with the semi-submersible under construction found in Witagron in February. No new events were found in Roraima, Amapá, Pacaraima or at the Bonfim–Lethem crossing.",
+   "As an inference by the observatory: if the departure point in northern Brazil is confirmed, the Amazonian Atlantic coast and the Guianas would be functioning as a platform for large-volume semi-submersible shipments, which would be consistent with the pressure on the Venezuelan coast, although this week's data do not allow a displacement to be asserted."
+  ],
+  "conclusiones_es": [
+   "La semana estuvo dominada por dos semisumergibles, uno en el Atlántico frente a Surinam y otro en el Pacífico colombiano, que suman alrededor del 82 % de los kilos registrados.",
+   "Todos los casos y la operación publicados en la semana son marítimos.",
+   "Surinam registra el mayor decomiso de su historia.",
+   "Guyana no registró incautaciones nuevas verificables; la novedad para el país es documental (ruta R08)."
+  ],
+  "conclusiones_en": [
+   "The week was dominated by two semi-submersibles, one in the Atlantic off Suriname and the other in the Colombian Pacific, which add up to around 82% of the kilos recorded.",
+   "All the cases and the operation published in the week are maritime.",
+   "Suriname records the largest seizure in its history.",
+   "Guyana recorded no new verifiable seizures; the news for the country is documentary (route R08)."
+  ],
+  "vigilar_es": [
+   "La investigación del Ministerio Público de Surinam sobre el origen del semisumergible y su posible relación con el hallazgo de Paramaribo.",
+   "Comunicados de la CANU y balances de fin de año de Guyana y Surinam.",
+   "Nuevas interceptaciones de semisumergibles en el Atlántico frente a las Guayanas y el norte de Brasil.",
+   "Actividad en los puertos del Pacífico de Costa Rica y Panamá con contenedores en transbordo."
+  ],
+  "vigilar_en": [
+   "The investigation by Suriname's Public Prosecution Service into the origin of the semi-submersible and its possible relationship with the Paramaribo find.",
+   "CANU statements and year-end balances from Guyana and Suriname.",
+   "New interceptions of semi-submersibles in the Atlantic off the Guianas and northern Brazil.",
+   "Activity in the Pacific ports of Costa Rica and Panama with containers in transshipment."
   ]
  }
 ]

@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.16",
-  "generado": "2026-12-21T14:59:07.618Z",
+  "version": "2026.12.23",
+  "generado": "2026-12-23T12:27:40.840Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "sources",
-  "registros": 321
+  "registros": 339
  },
  "data": [
   {
@@ -143,6 +143,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-0eb2f221f6",
+   "nombre": "Suriname Herald (Ministerio Público, hallazgo en Paramaribo)",
+   "url": "https://www.srherald.com/suriname/2026/12/20/informatie-over-laden-drugs-in-boot-leidt-tot-acht-aanhoudingen-en-vondst-ruim-500-kilo-vermoedelijke-drugs/",
+   "dominio": "srherald.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-0f0aa32de0",
    "nombre": "Hondudiario",
    "url": "https://www.hondudiario.com/2026/12/02/policia-decomisa-67-kilos-de-presunta-cocaina-valorados-en-mas-de-18-millones-de-lempiras/",
@@ -235,6 +243,22 @@
    "nombre": "The Gleaner: Basil Jarrett, fear of a new cocaine epidemic (Jul 2026)",
    "url": "https://jamaica-gleaner.com/article/commentary/20260723/basil-jarrett-fear-new-cocaine-epidemic",
    "dominio": "jamaica-gleaner.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-1982b73817",
+   "nombre": "NL Times (semisumergible en Surinam)",
+   "url": "https://nltimes.nl/2026/12/16/submarine-drifting-suriname-found-carrying-6268-kg-cocaine-record-bust",
+   "dominio": "nltimes.nl",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-1a793ee9b0",
+   "nombre": "Rio Times (semisumergible y caso Witagron)",
+   "url": "https://riotimesonline.com/suriname-drug-submarine-6268-kg-cocaine-seized",
+   "dominio": "riotimesonline.com",
    "tipo": "prensa",
    "consultado": "2026-11"
   },
@@ -503,6 +527,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-2dd547880f",
+   "nombre": "Listín Diario",
+   "url": "https://listindiario.com/la-republica/20261221/dncd-ocupa-199-laminas-presunta-cocaina-ocultas-botones-funerarios-serian-enviados-francia_934519.html",
+   "dominio": "listindiario.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-2e2d17bf7b",
    "nombre": "La Estrella de Panamá: Salas-Becker, inconstitucional y nulo (opinión)",
    "url": "https://laestrella.com.pa/opinion/columnistas/190225/nulo-salas-becker-inconstitucional",
@@ -724,6 +756,14 @@
    "url": "https://www.unodc.org/cld/es/document/slv/2003/ley_reguladora_de_actividades_relativas_a_las_drogas.html",
    "dominio": "unodc.org",
    "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-4acee374e3",
+   "nombre": "Acento",
+   "url": "https://acento.com.do/actualidad/dncd-decomisa-17-paquetes-de-presunta-cocaina-en-una-vivienda-de-montecristi-9811330.html",
+   "dominio": "acento.com.do",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -1175,6 +1215,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-73623dc9a2",
+   "nombre": "CNC3 (Trinidad y Tobago)",
+   "url": "https://www.cnc3.co.tt/over-173m-worth-of-cocaine-seized-in-freeport/",
+   "dominio": "cnc3.co.tt",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-73e3d07637",
    "nombre": "The Epoch Times",
    "url": "https://www.theepochtimes.com/us/colombia-costa-rica-partner-with-us-to-seize-2-65-tons-of-cocaine-6073636",
@@ -1252,6 +1300,14 @@
    "url": "https://insightcrime.org/news/insight-crimes-2025-cocaine-seizure-round-up/",
    "dominio": "insightcrime.org",
    "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-79efa3ba30",
+   "nombre": "El País (Honduras)",
+   "url": "https://www.elpais.hn/decomisan-cuatro-kilos-de-supuesta-cocaina-en-un-centro-comercial-de-san-pedro-sula/",
+   "dominio": "elpais.hn",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -1372,6 +1428,14 @@
    "url": "https://insightcrime.org/news/us-strikes-guyana-drug-trafficking-hub/",
    "dominio": "insightcrime.org",
    "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-86df339e5a",
+   "nombre": "La Teja; CR Hoy (Costa Rica)",
+   "url": "https://www.lateja.cr/sucesos/quinta-lancha-en-una-semana-decomisan-mas-de-dos/UXAVQ65SXNCY3FPUMMSVX4KDWE/story/",
+   "dominio": "lateja.cr",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -1575,6 +1639,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-9b55618789",
+   "nombre": "La Prensa de Panamá (Operación Oro, ruta R23)",
+   "url": "https://www.prensa.com/judiciales/operacion-oro-names-y-cocaina-en-una-trama-ligada-al-clan-del-golfo/",
+   "dominio": "prensa.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-9b8d80862d",
    "nombre": "OCCRP: UN Sounds Alarm on Haiti's Growing Role in Global Drug Trade",
    "url": "https://www.occrp.org/en/news/un-sounds-alarm-on-haitis-growing-role-in-global-drug-trade",
@@ -1751,6 +1823,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-a7b87f1628",
+   "nombre": "CR Hoy; EFE vía Proceso Digital",
+   "url": "https://crhoy.com/nacionales/decomisan-725-kilos-de-cocaina-destinadas-a-belgica-y-guatemala/",
+   "dominio": "crhoy.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-a8a8a0a64d",
    "nombre": "Prensa Latina",
    "url": "https://www.prensa-latina.cu/?p=1527963",
@@ -1803,6 +1883,14 @@
    "nombre": "Stars and Stripes (ataque en el Pacífico oriental)",
    "url": "https://www.stripes.com/theaters/americas/2026-12-11/us-strike-suspected-drug-boat-kills-2-23730177.html",
    "dominio": "stripes.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-ad5ff4fe14",
+   "nombre": "Crimesite (hallazgo en Paramaribo)",
+   "url": "https://crimesite.com/sr/acht-arrestaties-en-500-kilo-drugs-onderschept-bij-invallen-paramaribo-63864295",
+   "dominio": "crimesite.com",
    "tipo": "prensa",
    "consultado": "2026-11"
   },
@@ -1983,6 +2071,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-bdebe31f86",
+   "nombre": "CDN (República Dominicana), con datos de la DNCD",
+   "url": "https://cdn.com.do/nacionales/dea-reconoce-resultados-de-rd-contra-el-narcotrafico-en-2026/",
+   "dominio": "cdn.com.do",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-be48b2c512",
    "nombre": "ARCSA (Ecuador): Ley Orgánica de Prevención Integral del Fenómeno Socio Económico de las Drogas",
    "url": "https://www.controlsanitario.gob.ec/wp-content/uploads/downloads/2021/01/Ley-Organica-de-Prevencion-Integral-del-Fenomeno-Socio-Economico-de-las-drogas-y-de-regulacion-y-control-del-uso-de-sustancias-catalogadas-sujetas-a-fiscalizacion_Ley-0.pdf",
@@ -1995,6 +2091,22 @@
    "nombre": "INews Guyana",
    "url": "https://inewsguyana.com/over-519kg-narcotics-35-illegal-guns-699-ammo-seized-in-1st-half-of-2026-canu/",
    "dominio": "inewsguyana.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-be584c07e1",
+   "nombre": "Baird Maritime",
+   "url": "https://www.bairdmaritime.com/security/non-naval-security/coast-guard/coast-guard-pacific-cocaine-seizure",
+   "dominio": "bairdmaritime.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-bf47e2abc9",
+   "nombre": "Trinidad Express",
+   "url": "https://trinidadexpress.com/news/local/1b-in-drugs-seized-in-2026/article_be408196-1465-4e32-821d-6302f3e3ce7e.html",
+   "dominio": "trinidadexpress.com",
    "tipo": "prensa",
    "consultado": "2026-11"
   },
@@ -2084,6 +2196,14 @@
    "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2022/06/operacao-odisseu-desarticula-organizacao-criminosa-de-trafico-de-drogas-que-atuaria-em-varios-estados-do-brasil",
    "dominio": "gov.br",
    "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-c99c8b5c73",
+   "nombre": "Trinidad Guardian",
+   "url": "https://www.guardian.co.tt/news/man-held-as-35m-in-cocaine-seized-in-point-fortin-6.2.2733686.82b3a53c65",
+   "dominio": "guardian.co.tt",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -2180,6 +2300,14 @@
    "url": "https://insightcrime.org/news/colombia-hits-historic-levels-cocaine-cultivation-production-unodc/",
    "dominio": "insightcrime.org",
    "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-d56a4c0989",
+   "nombre": "Waterkant (hallazgo en Paramaribo)",
+   "url": "https://www.waterkant.net/suriname/2026/12/20/drugsinval-bonistraat-honderden-kilos-cocaine-in-beslag-genomen-ondernemer-aangehouden/",
+   "dominio": "waterkant.net",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -2471,6 +2599,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-f182a30be4",
+   "nombre": "Marine Insight (semisumergible en Surinam)",
+   "url": "https://www.marineinsight.com/suriname-cocaine-seizure-semi-submersible/",
+   "dominio": "marineinsight.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-f5bb26f2e4",
    "nombre": "The Haitian Times: For 36th year, US renews Haiti's designation as major drug transit route (Sep 2025)",
    "url": "https://haitiantimes.com/2025/09/26/haiti-trump-drug-transit-designation/",
@@ -2555,6 +2691,14 @@
    "nombre": "Newsroom Panama: There are Major Structures that Dominate the Criminal Landscape in Panama (May 2026)",
    "url": "https://newsroompanama.com/2026/05/24/there-are-major-structures-that-dominate-the-criminal-landscape-in-panama/",
    "dominio": "newsroompanama.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-fc61193964",
+   "nombre": "Cambio (Apure, ruta R21)",
+   "url": "https://cambiocolombia.com/pais/articulo/2026/11/bombardeo-contra-el-eln-en-venezuela-habria-tenido-apoyo-de-drones-e-inteligencia-de-estados-unidos-segun-the-new-york-times",
+   "dominio": "cambiocolombia.com",
    "tipo": "prensa",
    "consultado": "2026-11"
   },
