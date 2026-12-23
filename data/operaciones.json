@@ -945,5 +945,144 @@
   "fuente": "Baird Maritime",
   "url": "https://www.bairdmaritime.com/security/non-naval-security/coast-guard/coast-guard-pacific-cocaine-seizure",
   "agregado": "2026-12-23"
+ },
+ {
+  "id": "R-i2j4ddc0lv1fcwtu9mnb",
+  "fecha": "2026-12",
+  "orden": 1022,
+  "nombre_es": "Balance de decomisos de Costa Rica con desglose de cocaína (2026, cifras del OIJ)",
+  "nombre_en": "Costa Rica seizure balance with cocaine breakdown (2026, OIJ figures)",
+  "paises": [
+   "Costa Rica"
+  ],
+  "agencias_es": [
+   "OIJ",
+   "Cuerpos policiales de Costa Rica"
+  ],
+  "agencias_en": [
+   "OIJ",
+   "Costa Rican police forces"
+  ],
+  "zona_es": "Costa Rica (nacional)",
+  "zona_en": "Costa Rica (nationwide)",
+  "modalidad": "Sin precisar",
+  "res_es": "Unas 104,4 t de droga en 2026: 62,51 t de cocaína y 41,88 t de marihuana, frente a 74,5 t en 2025. Actualiza el balance de más de 78 t e incluye decomisos ya registrados. Basado en resúmenes de prensa.",
+  "res_en": "About 104.4 t of drugs in 2026: 62.51 t of cocaine and 41.88 t of marijuana, compared with 74.5 t in 2025. Updates the balance of more than 78 t and includes seizures already recorded. Based on press summaries.",
+  "kg": 62510,
+  "fuente": "CRHoy",
+  "url": "https://crhoy.com/nacionales/2026-cerrara-como-el-ano-con-mayor-cantidad-de-droga-decomisada/",
+  "agregado": "2026-12-23"
+ },
+ {
+  "id": "R-ip0ee5hquehsghc7atj0",
+  "fecha": "2026-12-16",
+  "orden": 1023,
+  "nombre_es": "Sanciones de la OFAC a una red de narcotráfico con base en Bahamas",
+  "nombre_en": "OFAC sanctions on a Bahamas-based drug trafficking network",
+  "paises": [
+   "Bahamas",
+   "Colombia",
+   "Venezuela",
+   "Jamaica",
+   "República Dominicana",
+   "Haití"
+  ],
+  "agencias_es": [
+   "Departamento del Tesoro de EE.UU. (OFAC)",
+   "Departamento de Estado de EE.UU."
+  ],
+  "agencias_en": [
+   "US Department of the Treasury (OFAC)",
+   "US Department of State"
+  ],
+  "zona_es": "Bahamas (incluidas las islas Bimini) y Caribe",
+  "zona_en": "The Bahamas (including the Bimini islands) and the Caribbean",
+  "modalidad": "Sin precisar",
+  "res_es": "17 personas y 6 empresas sancionadas, una aeronave identificada como bien bloqueado y restricciones de visa a 20 familiares y socios. Según el Tesoro, la red mueve unos 15.000 kg de cocaína al año. Basado en resúmenes de prensa.",
+  "res_en": "17 people and 6 companies sanctioned, one aircraft identified as blocked property and visa restrictions on 20 relatives and associates. According to the Treasury, the network moves about 15,000 kg of cocaine a year. Based on press summaries.",
+  "kg": null,
+  "fuente": "Departamento del Tesoro de EE.UU. (comunicado sb0716), vía resúmenes de prensa",
+  "url": "https://home.treasury.gov/news/press-releases/sb0716",
+  "agregado": "2026-12-23"
+ },
+ {
+  "id": "R-ki2s5lvf9elifyb82e13",
+  "fecha": "2026-12-19",
+  "orden": 1024,
+  "nombre_es": "Tres ataques del Comando Sur a presuntas narcolanchas (17 a 19 dic 2026)",
+  "nombre_en": "Three Southern Command strikes on alleged drug boats (17 to 19 Dec 2026)",
+  "paises": [
+   "Otro"
+  ],
+  "agencias_es": [
+   "Comando Sur de EE.UU.",
+   "Fuerza de Tarea Conjunta Hemisferio Occidental"
+  ],
+  "agencias_en": [
+   "US Southern Command",
+   "Joint Task Force Western Hemisphere"
+  ],
+  "zona_es": "Caribe (17 y 19 dic) y Pacífico oriental (18 dic)",
+  "zona_en": "Caribbean (17 and 19 Dec) and Eastern Pacific (18 Dec)",
+  "modalidad": "Marítimo",
+  "res_es": "Siete muertos (3 el 17 dic y 4 el 19 dic, en el Caribe) y tres sobrevivientes el 18 dic en el Pacífico. Sin droga incautada informada. Cifras solo del Comando Sur. Basado en resúmenes.",
+  "res_en": "Seven dead (3 on 17 Dec and 4 on 19 Dec, in the Caribbean) and three survivors on 18 Dec in the Pacific. No drugs reported seized. Figures from Southern Command only. Based on summaries.",
+  "kg": null,
+  "fuente": "Comando Sur de EE.UU. (comunicado del 19 dic), vía resúmenes de prensa",
+  "url": "https://www.southcom.mil/News/PressReleases/Article/4682638/lethal-kinetic-strike-december-19-2026/",
+  "agregado": "2026-12-23"
+ },
+ {
+  "id": "R-p6zeouplagjm8f9ugw9b",
+  "fecha": "2026-12-22",
+  "orden": 1025,
+  "nombre_es": "Ataque del Comando Sur a una presunta narcolancha en el Caribe (22 dic 2026)",
+  "nombre_en": "Southern Command strike on an alleged drug boat in the Caribbean (22 Dec 2026)",
+  "paises": [
+   "Otro"
+  ],
+  "agencias_es": [
+   "Comando Sur de EE.UU."
+  ],
+  "agencias_en": [
+   "US Southern Command"
+  ],
+  "zona_es": "Mar Caribe (ubicación exacta no divulgada)",
+  "zona_en": "Caribbean Sea (exact location not disclosed)",
+  "modalidad": "Marítimo",
+  "res_es": "Dos muertos. Sin droga incautada informada. AP cuenta al menos 259 muertos en estos ataques desde septiembre de 2025, en el Caribe y el Pacífico oriental. Versión solo del Comando Sur. Basado en resúmenes de prensa.",
+  "res_en": "Two dead. No drugs reported seized. AP counts at least 259 dead in these strikes since September 2025, in the Caribbean and the Eastern Pacific. Southern Command's account only. Based on press summaries.",
+  "kg": null,
+  "fuente": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean",
+  "agregado": "2026-12-23"
+ },
+ {
+  "id": "R-vpnxpav2co8idff43jiz",
+  "fecha": "2026-12-15",
+  "orden": 1026,
+  "nombre_es": "Investigación de la Fiscalía de Nueva York (SDNY) y la DEA sobre corrupción policial en Bahamas",
+  "nombre_en": "New York prosecutors (SDNY) and DEA investigation into police corruption in The Bahamas",
+  "paises": [
+   "Bahamas",
+   "EE.UU."
+  ],
+  "agencias_es": [
+   "Fiscalía Federal del Distrito Sur de Nueva York",
+   "DEA"
+  ],
+  "agencias_en": [
+   "US Attorney's Office for the Southern District of New York",
+   "DEA"
+  ],
+  "zona_es": "Bahamas; arresto en Florida",
+  "zona_en": "The Bahamas; arrest in Florida",
+  "modalidad": "Aéreo",
+  "res_es": "Arresto de un excomisionado de la Real Policía de Bahamas (2022-2024), acusado de conspirar para importar cocaína; la acusación ampliada suma 15 imputados desde nov 2024, entre ellos policías, militares y pilotos, por aviones con cocaína recibidos en Bahamas.",
+  "res_en": "Arrest of a former commissioner of the Royal Bahamas Police Force (2022-2024), accused of conspiring to import cocaine; the expanded indictment brings the total to 15 defendants since Nov 2024, among them police, military personnel and pilots, over aircraft carrying cocaine received in The Bahamas.",
+  "kg": null,
+  "fuente": "Departamento de Justicia de EE.UU. (SDNY)",
+  "url": "https://www.justice.gov/usao-sdny/pr/former-commissioner-royal-bahamas-police-force-arrested-connection-investigation-large",
+  "agregado": "2026-12-23"
  }
 ]

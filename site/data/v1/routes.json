@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.12.23",
-  "generado": "2026-12-23T14:10:25.249Z",
+  "generado": "2026-12-23T14:15:18.211Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "routes",
-  "registros": 38
+  "registros": 39
  },
  "data": [
   {
@@ -817,17 +817,28 @@
     "Brasil"
    ],
    "estado": {
-    "es": "Documentada, sin fuente reciente",
-    "en": "Documented, no recent source"
+    "es": "Documentada",
+    "en": "Documented"
    },
-   "desc_es": "Cruce en lancha hacia Brasil; desde Manaos se distribuye en el país o sigue a la exportación",
-   "desc_en": "Boat crossing into Brazil; from Manaus it is sold domestically or moved on for export",
+   "desc_es": "Cruce en lancha hacia Brasil; desde Manaos se distribuye en el país o sigue a la exportación. GI-TOC (sep. 2026) afirma que la cocaína entra a Brasil por el alto río Negro, en la frontera con Colombia, y baja hacia Manaos o usa la logística de la minería ilegal. Los resúmenes vistos no mencionan el Vaupés.",
+   "desc_en": "Boat crossing into Brazil; from Manaus it is sold domestically or moved on for export. GI-TOC (Sept. 2026) states that cocaine enters Brazil via the upper Negro River, on the border with Colombia, and moves down to Manaus or uses illegal mining logistics. The summaries seen do not mention the Vaupés.",
    "declive": false,
-   "fuente": "Diálogo Américas",
-   "url": "https://dialogo-americas.com/articles/amazon-brazilian-criminal-groups-and-farc-dissidents-join-forces-for-cocaine-trafficking/",
-   "anio_fuente": null,
+   "fuente": "GI-TOC (Global Initiative)",
+   "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Gabriel-Funari-Brazilian-Amazon-New-trafficking-corridors-and-expanding-criminal-control-GI-TOC-September-2026-1.pdf",
+   "anio_fuente": 2026,
    "ambito": "regional",
-   "alta": "2026-12-02"
+   "alta": "2026-12-02",
+   "fuentes_previas": [
+    {
+     "fuente": "Diálogo Américas",
+     "url": "https://dialogo-americas.com/articles/amazon-brazilian-criminal-groups-and-farc-dissidents-join-forces-for-cocaine-trafficking/",
+     "anio_fuente": null
+    }
+   ],
+   "panel_act": [
+    "zo4uafc7mscdsefvnwvt"
+   ],
+   "actualizada": "2026-12-23"
   },
   {
    "id": "R28",
@@ -1232,6 +1243,39 @@
    "ambito": "mundial",
    "alta": "2026-12-06",
    "panel_id": "k01b4yny6yd1uj6uybiu"
+  },
+  {
+   "id": "R39",
+   "o_es": "Costa Caribe de Colombia",
+   "o_en": "Caribbean coast of Colombia",
+   "d_es": "Islas Bimini (Bahamas)",
+   "d_en": "Bimini islands (The Bahamas)",
+   "o_lat": 11,
+   "o_lon": -74.8,
+   "d_lat": 25.73,
+   "d_lon": -79.28,
+   "modalidad": "Aéreo",
+   "paises": [
+    "Colombia",
+    "Venezuela",
+    "Bahamas",
+    "Jamaica",
+    "República Dominicana",
+    "Haití"
+   ],
+   "estado": {
+    "es": "Activa",
+    "en": "Active"
+   },
+   "desc_es": "Según el Tesoro de EE.UU. (dic. 2026), una red bahameña recibe cocaína de Colombia directamente o vía Jamaica, y de Venezuela vía República Dominicana o Haití, por aire y mar. Se elige Aéreo por las aeronaves citadas.",
+   "desc_en": "According to the US Treasury (Dec. 2026), a Bahamian network receives cocaine from Colombia directly or via Jamaica, and from Venezuela via the Dominican Republic or Haiti, by air and sea. Air is chosen because of the aircraft cited.",
+   "declive": false,
+   "fuente": "Departamento del Tesoro de EE.UU. (comunicado sb0716), vía resúmenes de prensa",
+   "url": "https://home.treasury.gov/news/press-releases/sb0716",
+   "anio_fuente": 2026,
+   "ambito": "regional",
+   "alta": "2026-12-23",
+   "panel_id": "psfp9cakgsbs5egvp429"
   }
  ]
 }

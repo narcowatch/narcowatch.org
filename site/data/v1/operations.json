@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.12.23",
-  "generado": "2026-12-23T14:10:25.249Z",
+  "generado": "2026-12-23T14:15:18.211Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "operations",
-  "registros": 34
+  "registros": 39
  },
  "data": [
   {
@@ -1073,6 +1073,46 @@
    "verificacion": "fuente_unica"
   },
   {
+   "id": "NW-OP-CRI-2026-0005",
+   "legacy_id": "R-i2j4ddc0lv1fcwtu9mnb",
+   "nombre_es": "Balance de decomisos de Costa Rica con desglose de cocaína (2026, cifras del OIJ)",
+   "nombre_en": "Costa Rica seizure balance with cocaine breakdown (2026, OIJ figures)",
+   "fecha": "2026-12",
+   "fecha_publicacion": "2026-12-23",
+   "paises": [
+    "Costa Rica"
+   ],
+   "iso3": [
+    "CRI"
+   ],
+   "instituciones": [
+    "oij"
+   ],
+   "agencias_es": [
+    "OIJ",
+    "Cuerpos policiales de Costa Rica"
+   ],
+   "agencias_en": [
+    "OIJ",
+    "Costa Rican police forces"
+   ],
+   "zona_es": "Costa Rica (nacional)",
+   "zona_en": "Costa Rica (nationwide)",
+   "modalidad": "Sin precisar",
+   "resultados_es": "Unas 104,4 t de droga en 2026: 62,51 t de cocaína y 41,88 t de marihuana, frente a 74,5 t en 2025. Actualiza el balance de más de 78 t e incluye decomisos ya registrados. Basado en resúmenes de prensa.",
+   "resultados_en": "About 104.4 t of drugs in 2026: 62.51 t of cocaine and 41.88 t of marijuana, compared with 74.5 t in 2025. Updates the balance of more than 78 t and includes seizures already recorded. Based on press summaries.",
+   "cantidad": 62510,
+   "unidad": "kg",
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-24d26137eb"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "basado_en_resumen"
+  },
+  {
    "id": "NW-OP-PRI-2026-0001",
    "legacy_id": "R-a-20261203-2",
    "nombre_es": "Balance de la Guardia Costera en Puerto Rico (año fiscal 2026)",
@@ -1414,6 +1454,96 @@
    "verificacion": "fuente_unica"
   },
   {
+   "id": "NW-OP-BHS-2026-0001",
+   "legacy_id": "R-vpnxpav2co8idff43jiz",
+   "nombre_es": "Investigación de la Fiscalía de Nueva York (SDNY) y la DEA sobre corrupción policial en Bahamas",
+   "nombre_en": "New York prosecutors (SDNY) and DEA investigation into police corruption in The Bahamas",
+   "fecha": "2026-12-15",
+   "fecha_publicacion": "2026-12-23",
+   "paises": [
+    "Bahamas",
+    "EE.UU."
+   ],
+   "iso3": [
+    "BHS",
+    "USA"
+   ],
+   "instituciones": [
+    "dea"
+   ],
+   "agencias_es": [
+    "Fiscalía Federal del Distrito Sur de Nueva York",
+    "DEA"
+   ],
+   "agencias_en": [
+    "US Attorney's Office for the Southern District of New York",
+    "DEA"
+   ],
+   "zona_es": "Bahamas; arresto en Florida",
+   "zona_en": "The Bahamas; arrest in Florida",
+   "modalidad": "Aéreo",
+   "resultados_es": "Arresto de un excomisionado de la Real Policía de Bahamas (2022-2024), acusado de conspirar para importar cocaína; la acusación ampliada suma 15 imputados desde nov 2024, entre ellos policías, militares y pilotos, por aviones con cocaína recibidos en Bahamas.",
+   "resultados_en": "Arrest of a former commissioner of the Royal Bahamas Police Force (2022-2024), accused of conspiring to import cocaine; the expanded indictment brings the total to 15 defendants since Nov 2024, among them police, military personnel and pilots, over aircraft carrying cocaine received in The Bahamas.",
+   "cantidad": null,
+   "unidad": null,
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-d3e216531b"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "fuente_unica"
+  },
+  {
+   "id": "NW-OP-BHS-2026-0002",
+   "legacy_id": "R-ip0ee5hquehsghc7atj0",
+   "nombre_es": "Sanciones de la OFAC a una red de narcotráfico con base en Bahamas",
+   "nombre_en": "OFAC sanctions on a Bahamas-based drug trafficking network",
+   "fecha": "2026-12-16",
+   "fecha_publicacion": "2026-12-23",
+   "paises": [
+    "Bahamas",
+    "Colombia",
+    "Venezuela",
+    "Jamaica",
+    "República Dominicana",
+    "Haití"
+   ],
+   "iso3": [
+    "BHS",
+    "COL",
+    "VEN",
+    "JAM",
+    "DOM",
+    "HTI"
+   ],
+   "instituciones": [],
+   "agencias_es": [
+    "Departamento del Tesoro de EE.UU. (OFAC)",
+    "Departamento de Estado de EE.UU."
+   ],
+   "agencias_en": [
+    "US Department of the Treasury (OFAC)",
+    "US Department of State"
+   ],
+   "zona_es": "Bahamas (incluidas las islas Bimini) y Caribe",
+   "zona_en": "The Bahamas (including the Bimini islands) and the Caribbean",
+   "modalidad": "Sin precisar",
+   "resultados_es": "17 personas y 6 empresas sancionadas, una aeronave identificada como bien bloqueado y restricciones de visa a 20 familiares y socios. Según el Tesoro, la red mueve unos 15.000 kg de cocaína al año. Basado en resúmenes de prensa.",
+   "resultados_en": "17 people and 6 companies sanctioned, one aircraft identified as blocked property and visa restrictions on 20 relatives and associates. According to the Treasury, the network moves about 15,000 kg of cocaine a year. Based on press summaries.",
+   "cantidad": null,
+   "unidad": null,
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-4fe0c80521"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "basado_en_resumen"
+  },
+  {
    "id": "NW-OP-TTO-2026-0001",
    "legacy_id": "R-a-20261220-3",
    "nombre_es": "Balance anual de incautaciones de drogas de la Policía de Trinidad y Tobago (1 ene–17 dic 2026)",
@@ -1448,6 +1578,84 @@
    "cuenta_en_estadisticas": true,
    "estado_editorial": "publicado",
    "verificacion": "fuente_unica"
+  },
+  {
+   "id": "NW-OP-OTR-2026-0002",
+   "legacy_id": "R-ki2s5lvf9elifyb82e13",
+   "nombre_es": "Tres ataques del Comando Sur a presuntas narcolanchas (17 a 19 dic 2026)",
+   "nombre_en": "Three Southern Command strikes on alleged drug boats (17 to 19 Dec 2026)",
+   "fecha": "2026-12-19",
+   "fecha_publicacion": "2026-12-23",
+   "paises": [
+    "Otro"
+   ],
+   "iso3": [
+    "OTR"
+   ],
+   "instituciones": [
+    "southcom"
+   ],
+   "agencias_es": [
+    "Comando Sur de EE.UU.",
+    "Fuerza de Tarea Conjunta Hemisferio Occidental"
+   ],
+   "agencias_en": [
+    "US Southern Command",
+    "Joint Task Force Western Hemisphere"
+   ],
+   "zona_es": "Caribe (17 y 19 dic) y Pacífico oriental (18 dic)",
+   "zona_en": "Caribbean (17 and 19 Dec) and Eastern Pacific (18 Dec)",
+   "modalidad": "Marítimo",
+   "resultados_es": "Siete muertos (3 el 17 dic y 4 el 19 dic, en el Caribe) y tres sobrevivientes el 18 dic en el Pacífico. Sin droga incautada informada. Cifras solo del Comando Sur. Basado en resúmenes.",
+   "resultados_en": "Seven dead (3 on 17 Dec and 4 on 19 Dec, in the Caribbean) and three survivors on 18 Dec in the Pacific. No drugs reported seized. Figures from Southern Command only. Based on summaries.",
+   "cantidad": null,
+   "unidad": null,
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-410a604b18"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "basado_en_resumen"
+  },
+  {
+   "id": "NW-OP-OTR-2026-0003",
+   "legacy_id": "R-p6zeouplagjm8f9ugw9b",
+   "nombre_es": "Ataque del Comando Sur a una presunta narcolancha en el Caribe (22 dic 2026)",
+   "nombre_en": "Southern Command strike on an alleged drug boat in the Caribbean (22 Dec 2026)",
+   "fecha": "2026-12-22",
+   "fecha_publicacion": "2026-12-23",
+   "paises": [
+    "Otro"
+   ],
+   "iso3": [
+    "OTR"
+   ],
+   "instituciones": [
+    "southcom"
+   ],
+   "agencias_es": [
+    "Comando Sur de EE.UU."
+   ],
+   "agencias_en": [
+    "US Southern Command"
+   ],
+   "zona_es": "Mar Caribe (ubicación exacta no divulgada)",
+   "zona_en": "Caribbean Sea (exact location not disclosed)",
+   "modalidad": "Marítimo",
+   "resultados_es": "Dos muertos. Sin droga incautada informada. AP cuenta al menos 259 muertos en estos ataques desde septiembre de 2025, en el Caribe y el Pacífico oriental. Versión solo del Comando Sur. Basado en resúmenes de prensa.",
+   "resultados_en": "Two dead. No drugs reported seized. AP counts at least 259 dead in these strikes since September 2025, in the Caribbean and the Eastern Pacific. Southern Command's account only. Based on press summaries.",
+   "cantidad": null,
+   "unidad": null,
+   "sustancia": "cocaína",
+   "fuentes": [
+    "S-601a1418e4"
+   ],
+   "incidente_relacionado": null,
+   "cuenta_en_estadisticas": true,
+   "estado_editorial": "publicado",
+   "verificacion": "basado_en_resumen"
   }
  ]
 }

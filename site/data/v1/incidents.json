@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "NarcoWatch",
   "version": "2026.12.23",
-  "generado": "2026-12-23T14:10:25.249Z",
+  "generado": "2026-12-23T14:15:18.211Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "incidents",
-  "registros": 51
+  "registros": 54
  },
  "data": [
   {
@@ -1757,6 +1757,42 @@
    "cuenta_en_estadisticas": true
   },
   {
+   "id": "NW-ECU-2026-0002",
+   "legacy_id": "R-c6kbatckc511wh4kuwyf",
+   "titulo_es": "1.500 kg de cocaína por vía marítima en Ecuador",
+   "titulo_en": "1,500 kg of cocaine via maritime route in Ecuador",
+   "fecha_evento": "2026-12",
+   "fecha_publicacion": "2026-12-23",
+   "fecha_actualizacion": "2026-12-23",
+   "pais": "Ecuador",
+   "iso3": "ECU",
+   "region": "Sudamérica",
+   "modalidad": "Marítimo",
+   "categoria": "incautacion",
+   "sustancia": "cocaína",
+   "cantidad": 1500,
+   "unidad": "kg",
+   "destino": "Sin informar",
+   "resumen_es": "Operación Eclipse: 47 bultos de presunta cocaína en un pesquero cerca de Galápagos (informado el 19 dic); 13 detenidos. Defensa estima 1,5 a 2 t e Interior, 2,35 t; se usa el mínimo. Rumbo a Norteamérica. Basado en resúmenes.",
+   "resumen_en": "Operation Eclipse: 47 bundles of suspected cocaine on a fishing vessel near the Galápagos (reported on 19 Dec); 13 people detained. Defence estimates 1.5 to 2 t and Interior 2.35 t; the minimum is used. Bound for North America. Based on summaries.",
+   "instituciones": [],
+   "fuentes": [
+    "S-257f52bad6"
+   ],
+   "verificacion": "basado_en_resumen",
+   "estado_editorial": "publicado",
+   "limitaciones_es": [
+    "Basado solo en resúmenes de prensa; no se pudo consultar la nota completa.",
+    "La fuente no informa el destino de la droga."
+   ],
+   "limitaciones_en": [
+    "Based only on press summaries; the full article could not be consulted.",
+    "The source does not report the drug's destination."
+   ],
+   "operaciones_relacionadas": [],
+   "cuenta_en_estadisticas": true
+  },
+  {
    "id": "NW-ECU-2026-0001",
    "legacy_id": "R-csumx16cmljhbc29kkp1",
    "titulo_es": "1.078 kg de cocaína por vía marítima en Ecuador",
@@ -1829,6 +1865,36 @@
    "cuenta_en_estadisticas": true
   },
   {
+   "id": "NW-HND-2026-0006",
+   "legacy_id": "R-hyq2ym2op5y3eafm2bpn",
+   "titulo_es": "2 kg de cocaína por vía aérea en Honduras",
+   "titulo_en": "2 kg of cocaine via air route in Honduras",
+   "fecha_evento": "2026-12",
+   "fecha_publicacion": "2026-12-23",
+   "fecha_actualizacion": "2026-12-23",
+   "pais": "Honduras",
+   "iso3": "HND",
+   "region": "Centroamérica",
+   "modalidad": "Aéreo",
+   "categoria": "incautacion",
+   "sustancia": "cocaína",
+   "cantidad": 2.198,
+   "unidad": "kg",
+   "destino": "EE.UU.",
+   "resumen_es": "Agentes antidrogas y el Ministerio Público hallan el 7 dic en la aduana La Mesa (aeropuerto Ramón Villeda Morales) 8 envases de crema con doble fondo y 2,198 kg de supuesta cocaína en una encomienda hacia EE.UU.",
+   "resumen_en": "Anti-drug agents and the Public Prosecutor's Office find on 7 Dec at the La Mesa customs office (Ramón Villeda Morales airport) 8 cream containers with false bottoms and 2.198 kg of suspected cocaine in a parcel bound for the US.",
+   "instituciones": [],
+   "fuentes": [
+    "S-727f974202"
+   ],
+   "verificacion": "fuente_unica",
+   "estado_editorial": "publicado",
+   "limitaciones_es": [],
+   "limitaciones_en": [],
+   "operaciones_relacionadas": [],
+   "cuenta_en_estadisticas": true
+  },
+  {
    "id": "NW-DOM-2026-0003",
    "legacy_id": "R-oh1svtpfz19xi260jo0c",
    "titulo_es": "Incautación por vía aérea en República Dominicana (peso no publicado)",
@@ -1860,6 +1926,44 @@
    ],
    "limitaciones_en": [
     "The source does not publish the weight."
+   ],
+   "operaciones_relacionadas": [],
+   "cuenta_en_estadisticas": true
+  },
+  {
+   "id": "NW-SUR-2026-0002",
+   "legacy_id": "R-tjrwlrpnxbpzc8erz2p2",
+   "titulo_es": "500 kg de cocaína por vía terrestre en Surinam",
+   "titulo_en": "500 kg of cocaine via land route in Suriname",
+   "fecha_evento": "2026-12",
+   "fecha_publicacion": "2026-12-23",
+   "fecha_actualizacion": "2026-12-23",
+   "pais": "Surinam",
+   "iso3": "SUR",
+   "region": "Guayanas",
+   "modalidad": "Terrestre",
+   "categoria": "incautacion",
+   "sustancia": "cocaína",
+   "cantidad": 500,
+   "unidad": "kg",
+   "destino": "Sin informar",
+   "resumen_es": "La Policía halla el sábado 19 dic en una vivienda de Paramaribo más de 500 kg de cocaína, armas de fuego y vehículos; 8 detenidos. Otro reporte habla de casi 600 kg; se usa la cifra menor. Basado en resúmenes de prensa.",
+   "resumen_en": "Police find more than 500 kg of cocaine, firearms and vehicles in a house in Paramaribo on Saturday 19 Dec; 8 people detained. Another report speaks of almost 600 kg; the lower figure is used. Based on press summaries.",
+   "instituciones": [],
+   "fuentes": [
+    "S-ad5ff4fe14"
+   ],
+   "verificacion": "basado_en_resumen",
+   "estado_editorial": "publicado",
+   "limitaciones_es": [
+    "Basado solo en resúmenes de prensa; no se pudo consultar la nota completa.",
+    "Las fuentes difieren en la cifra; se usa la menor u oficial.",
+    "La fuente no informa el destino de la droga."
+   ],
+   "limitaciones_en": [
+    "Based only on press summaries; the full article could not be consulted.",
+    "Sources differ on the figure; the lower or official one is used.",
+    "The source does not report the drug's destination."
    ],
    "operaciones_relacionadas": [],
    "cuenta_en_estadisticas": true

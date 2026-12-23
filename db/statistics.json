@@ -372,6 +372,38 @@
   "legacy_id": "R-a-20261202-2"
  },
  {
+  "id": "ST-R-7uhpqdk2avq6t2fssdb5",
+  "tipo": "pistas_reporte",
+  "pais": "Venezuela",
+  "iso3": "VEN",
+  "fecha": "2026-10",
+  "lat": 6.58,
+  "lon": -66.75,
+  "valor": 1,
+  "unidad": "pistas",
+  "zona_es": "Los Pijiguaos, municipio Cedeño (Bolívar)",
+  "zona_en": "Los Pijiguaos, Cedeño municipality (Bolívar)",
+  "accion_es": "Inhabilitadas",
+  "accion_en": "Disabled",
+  "periodo_es": "Operativo puntual",
+  "periodo_en": "One-off operation",
+  "motivo": "Narcotráfico y minería ilegal",
+  "motivo_en": "Drug trafficking and illegal mining",
+  "narco": true,
+  "instituciones": [
+   "fanb"
+  ],
+  "agencias_es": "FANB (REDI N.º 6 Guayana)",
+  "agencias_en": "FANB (REDI No. 6 Guayana)",
+  "operacion": "Operación Roraima",
+  "nota_es": "La FANB dice que la pista servía al narcotráfico; en el mismo procedimiento neutralizó un campamento de minería ilegal. Cifra solo de la FANB, sin confirmación independiente. Basado en resúmenes.",
+  "nota_en": "The FANB says the airstrip served drug trafficking; in the same procedure it neutralised an illegal mining camp. Figure from the FANB only, without independent confirmation. Based on summaries.",
+  "fuentes": [
+   "S-16868ef030"
+  ],
+  "legacy_id": "R-7uhpqdk2avq6t2fssdb5"
+ },
+ {
   "id": "ST-INC-PAN-2024",
   "tipo": "incautacion_anual",
   "pais": "Panamá",

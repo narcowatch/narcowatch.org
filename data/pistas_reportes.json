@@ -273,5 +273,30 @@
   "nota_en": "750 m airstrip; according to the president, it was used to move cocaine and illegal gold to Panama and Central America; one outlet links it to the Gulf Clan and the ELN. Based only on press summaries; exact date unconfirmed.",
   "fuente": "El Heraldo / Cambio / Presidencia de Colombia",
   "url": "https://www.elheraldo.co/colombia/2026/12/01/destruyen-pista-clandestina-de-750-metros-utilizada-por-el-clan-del-golfo-y-el-eln-en-yondo-antioquia/"
+ },
+ {
+  "id": "R-7uhpqdk2avq6t2fssdb5",
+  "fecha": "2026-10",
+  "pais": "Venezuela",
+  "pais_en": "Venezuela",
+  "lat": 6.58,
+  "lon": -66.75,
+  "pistas": 1,
+  "zona_es": "Los Pijiguaos, municipio Cedeño (Bolívar)",
+  "zona_en": "Los Pijiguaos, Cedeño municipality (Bolívar)",
+  "accion_es": "Inhabilitadas",
+  "accion_en": "Disabled",
+  "periodo_es": "Operativo puntual",
+  "periodo_en": "One-off operation",
+  "motivo": "Narcotráfico y minería ilegal",
+  "motivo_en": "Drug trafficking and illegal mining",
+  "narco": true,
+  "agencias_es": "FANB (REDI N.º 6 Guayana)",
+  "agencias_en": "FANB (REDI No. 6 Guayana)",
+  "operacion": "Operación Roraima",
+  "nota_es": "La FANB dice que la pista servía al narcotráfico; en el mismo procedimiento neutralizó un campamento de minería ilegal. Cifra solo de la FANB, sin confirmación independiente. Basado en resúmenes.",
+  "nota_en": "The FANB says the airstrip served drug trafficking; in the same procedure it neutralised an illegal mining camp. Figure from the FANB only, without independent confirmation. Based on summaries.",
+  "fuente": "Diario Primicia",
+  "url": "https://primicia.com.ve/sucesos/fanb-inhabilita-pista-clandestina-en-los-pijiguaos/"
  }
 ]

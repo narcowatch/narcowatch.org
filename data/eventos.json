@@ -714,5 +714,47 @@
   "fuente": "Acento",
   "url": "https://acento.com.do/actualidad/dncd-decomisa-17-paquetes-de-presunta-cocaina-en-una-vivienda-de-montecristi-9811330.html",
   "agregado": "2026-12-23"
+ },
+ {
+  "id": "R-c6kbatckc511wh4kuwyf",
+  "fecha": "2026-12",
+  "pais": "Ecuador",
+  "pais_en": "Ecuador",
+  "modalidad": "Marítimo",
+  "destino": "Sin informar",
+  "kg": 1500,
+  "desc_es": "Operación Eclipse: 47 bultos de presunta cocaína en un pesquero cerca de Galápagos (informado el 19 dic); 13 detenidos. Defensa estima 1,5 a 2 t e Interior, 2,35 t; se usa el mínimo. Rumbo a Norteamérica. Basado en resúmenes.",
+  "desc_en": "Operation Eclipse: 47 bundles of suspected cocaine on a fishing vessel near the Galápagos (reported on 19 Dec); 13 people detained. Defence estimates 1.5 to 2 t and Interior 2.35 t; the minimum is used. Bound for North America. Based on summaries.",
+  "fuente": "Primicias (Ecuador)",
+  "url": "https://www.primicias.ec/sucesos/detenidos-droga-galapagos-operativo-eclipse-narcotrafico-estados-unidos-140043/",
+  "agregado": "2026-12-23"
+ },
+ {
+  "id": "R-hyq2ym2op5y3eafm2bpn",
+  "fecha": "2026-12",
+  "pais": "Honduras",
+  "pais_en": "Honduras",
+  "modalidad": "Aéreo",
+  "destino": "EE.UU.",
+  "kg": 2.198,
+  "desc_es": "Agentes antidrogas y el Ministerio Público hallan el 7 dic en la aduana La Mesa (aeropuerto Ramón Villeda Morales) 8 envases de crema con doble fondo y 2,198 kg de supuesta cocaína en una encomienda hacia EE.UU.",
+  "desc_en": "Anti-drug agents and the Public Prosecutor's Office find on 7 Dec at the La Mesa customs office (Ramón Villeda Morales airport) 8 cream containers with false bottoms and 2.198 kg of suspected cocaine in a parcel bound for the US.",
+  "fuente": "La Tribuna (Honduras)",
+  "url": "https://www.latribuna.hn/2026/12/08/detectan-mas-de-dos-kilos-de-supuesta-cocaina-ocultos-en-recipientes-de-crema/",
+  "agregado": "2026-12-23"
+ },
+ {
+  "id": "R-tjrwlrpnxbpzc8erz2p2",
+  "fecha": "2026-12",
+  "pais": "Surinam",
+  "pais_en": "Suriname",
+  "modalidad": "Terrestre",
+  "destino": "Sin informar",
+  "kg": 500,
+  "desc_es": "La Policía halla el sábado 19 dic en una vivienda de Paramaribo más de 500 kg de cocaína, armas de fuego y vehículos; 8 detenidos. Otro reporte habla de casi 600 kg; se usa la cifra menor. Basado en resúmenes de prensa.",
+  "desc_en": "Police find more than 500 kg of cocaine, firearms and vehicles in a house in Paramaribo on Saturday 19 Dec; 8 people detained. Another report speaks of almost 600 kg; the lower figure is used. Based on press summaries.",
+  "fuente": "Crimesite (Surinam), dic. 2026",
+  "url": "https://crimesite.com/sr/acht-arrestaties-en-500-kilo-drugs-onderschept-bij-invallen-paramaribo-63864295",
+  "agregado": "2026-12-23"
  }
 ]

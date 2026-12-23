@@ -513,25 +513,33 @@
   "hasta": "2026-12-23",
   "titulo_es": "Boletín diario del 23 de diciembre de 2026",
   "titulo_en": "Daily bulletin, December 23, 2026",
-  "resumen_es": "Registros incorporados al observatorio este día: 8 casos (2.944 kg de cocaína) y 3 operaciones.",
-  "resumen_en": "Records added to the observatory on this day: 8 cases (2,944 kg of cocaine) and 3 operations.",
+  "resumen_es": "Registros incorporados al observatorio este día: 11 casos (4.947 kg de cocaína) y 8 operaciones.",
+  "resumen_en": "Records added to the observatory on this day: 11 cases (4,947 kg of cocaine) and 8 operations.",
   "kpis": {
-   "casos": 8,
-   "kg": 2944.46,
+   "casos": 11,
+   "kg": 4946.658,
    "casos_sin_peso": 2,
-   "operaciones": 3,
+   "operaciones": 8,
    "paises": [
+    "BHS",
+    "COL",
     "CRI",
     "DOM",
+    "ECU",
     "HND",
+    "HTI",
+    "JAM",
+    "OTR",
+    "SUR",
     "TTO",
-    "USA"
+    "USA",
+    "VEN"
    ],
    "por_via": {
-    "Aéreo": 1,
-    "Marítimo": 3,
+    "Aéreo": 2,
+    "Marítimo": 4,
     "Fluvial": 0,
-    "Terrestre": 4
+    "Terrestre": 5
    }
   },
   "incidentes": [
@@ -542,12 +550,20 @@
    "NW-CRI-2026-0006",
    "NW-CRI-2026-0007",
    "NW-DOM-2026-0005",
-   "NW-DOM-2026-0006"
+   "NW-DOM-2026-0006",
+   "NW-ECU-2026-0002",
+   "NW-HND-2026-0006",
+   "NW-SUR-2026-0002"
   ],
   "operaciones": [
    "NW-OP-USA-2026-0001",
+   "NW-OP-CRI-2026-0005",
    "NW-OP-DOM-2026-0004",
-   "NW-OP-TTO-2026-0001"
+   "NW-OP-BHS-2026-0001",
+   "NW-OP-BHS-2026-0002",
+   "NW-OP-TTO-2026-0001",
+   "NW-OP-OTR-2026-0002",
+   "NW-OP-OTR-2026-0003"
   ],
   "fuentes": [],
   "estado_editorial": "publicado",
@@ -1131,14 +1147,15 @@
   "parcial": true,
   "titulo_es": "Informe mensual: diciembre de 2026 (parcial)",
   "titulo_en": "Monthly report: December 2026 (partial)",
-  "resumen_es": "El observatorio documenta 26 casos con fecha en diciembre de 2026 (28.889 kg de cocaína con peso publicado) y 12 operaciones: 15 casos más que en noviembre. El mes aún no termina. Son hechos documentados en fuentes abiertas, no el total real del tráfico.",
-  "resumen_en": "The observatory documents 26 cases dated December 2026 (28,889 kg of cocaine with published weight) and 12 operations: 15 cases more than in November. The month is not over yet. These are events documented in open sources, not the real total of trafficking.",
+  "resumen_es": "El observatorio documenta 29 casos con fecha en diciembre de 2026 (30.891 kg de cocaína con peso publicado) y 17 operaciones: 18 casos más que en noviembre. El mes aún no termina. Son hechos documentados en fuentes abiertas, no el total real del tráfico.",
+  "resumen_en": "The observatory documents 29 cases dated December 2026 (30,891 kg of cocaine with published weight) and 17 operations: 18 cases more than in November. The month is not over yet. These are events documented in open sources, not the real total of trafficking.",
   "kpis": {
-   "casos": 26,
-   "kg": 28888.780000000002,
+   "casos": 29,
+   "kg": 30890.978,
    "casos_sin_peso": 5,
-   "operaciones": 12,
+   "operaciones": 17,
    "paises": [
+    "BHS",
     "BRA",
     "COL",
     "CRI",
@@ -1148,6 +1165,8 @@
     "GTM",
     "GUY",
     "HND",
+    "HTI",
+    "JAM",
     "MTQ",
     "NIC",
     "NLD",
@@ -1161,10 +1180,10 @@
     "VIR"
    ],
    "por_via": {
-    "Aéreo": 3,
-    "Marítimo": 12,
+    "Aéreo": 4,
+    "Marítimo": 13,
     "Fluvial": 0,
-    "Terrestre": 11
+    "Terrestre": 12
    }
   },
   "kpis_mes_anterior": {
@@ -1217,14 +1236,18 @@
    "NW-CRI-2026-0007",
    "NW-DOM-2026-0005",
    "NW-DOM-2026-0006",
+   "NW-ECU-2026-0002",
    "NW-ECU-2026-0001",
    "NW-PRI-2026-0001",
-   "NW-DOM-2026-0003"
+   "NW-HND-2026-0006",
+   "NW-DOM-2026-0003",
+   "NW-SUR-2026-0002"
   ],
   "operaciones": [
    "NW-OP-PAN-2026-0001",
    "NW-OP-COL-2026-0004",
    "NW-OP-USA-2026-0001",
+   "NW-OP-CRI-2026-0005",
    "NW-OP-PRI-2026-0001",
    "NW-OP-BRA-2026-0004",
    "NW-OP-HND-2026-0003",
@@ -1233,7 +1256,11 @@
    "NW-OP-OTR-2026-0001",
    "NW-OP-ECU-2026-0003",
    "NW-OP-DOM-2026-0004",
-   "NW-OP-TTO-2026-0001"
+   "NW-OP-BHS-2026-0001",
+   "NW-OP-BHS-2026-0002",
+   "NW-OP-TTO-2026-0001",
+   "NW-OP-OTR-2026-0002",
+   "NW-OP-OTR-2026-0003"
   ],
   "fuentes": [],
   "estado_editorial": "publicado",
