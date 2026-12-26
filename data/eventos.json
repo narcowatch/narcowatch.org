@@ -756,5 +756,47 @@
   "fuente": "Crimesite (Surinam), dic. 2026",
   "url": "https://crimesite.com/sr/acht-arrestaties-en-500-kilo-drugs-onderschept-bij-invallen-paramaribo-63864295",
   "agregado": "2026-12-23"
+ },
+ {
+  "id": "R-cf0mvb42ns939jwpmgro",
+  "fecha": "2026-12",
+  "pais": "República Dominicana",
+  "pais_en": "Dominican Republic",
+  "modalidad": "Marítimo",
+  "destino": "Sin informar",
+  "kg": 1300,
+  "desc_es": "La DNCD intercepta tres lanchas frente a Cabo Rojo (Pedernales) con 1.319 paquetes de presunta cocaína, unas 1,3 t; 13 detenidos. Apoyo de DEA y JIATF-Sur. Informado el 24 dic; peso exacto pendiente de INACIF. Basado en resúmenes de prensa",
+  "desc_en": "The DNCD intercepts three boats off Cabo Rojo (Pedernales) with 1,319 packages of suspected cocaine, about 1.3 t; 13 arrested. Support from the DEA and JIATF-South. Reported on 24 Dec; exact weight pending from INACIF. Based on press summaries.",
+  "fuente": "Infobae",
+  "url": "https://www.infobae.com/republica-dominicana/2026/12/24/incautan-1319-paquetes-de-presunta-cocaina-en-pedernales-arrestan-a-7-colombianos-4-dominicanos-y-2-haitianos/",
+  "agregado": "2026-12-26"
+ },
+ {
+  "id": "R-cp0icgoqaewuda1k70hw",
+  "fecha": "2026-12",
+  "pais": "Ecuador",
+  "pais_en": "Ecuador",
+  "modalidad": "Marítimo",
+  "destino": "Sin informar",
+  "kg": 80,
+  "desc_es": "La Policía halla 80 kg de cocaína en los parantes laterales de un contenedor que iba a entrar al puerto de Guayaquil (informado el 22 dic); un detenido. Vía marítima supuesta por ir a puerto. Basado en resúmenes de prensa.",
+  "desc_en": "Police find 80 kg of cocaine in the side posts of a container about to enter the port of Guayaquil (reported on 22 Dec); one arrested. Maritime mode assumed because it was bound for the port. Based on press summaries.",
+  "fuente": "Policía Nacional del Ecuador",
+  "url": "https://noticias.policia.gob.ec/policia-nacional-incauta-80-kilogramos-de-cocaina-ocultos-en-la-estructura-de-un-contenedor-que-ingresaba-al-puerto-de-guayaquil/",
+  "agregado": "2026-12-26"
+ },
+ {
+  "id": "R-sfho5luw32ug3rl5l4ky",
+  "fecha": "2026-12",
+  "pais": "República Dominicana",
+  "pais_en": "Dominican Republic",
+  "modalidad": "Aéreo",
+  "destino": "EE.UU.",
+  "kg": null,
+  "desc_es": "La DNCD y el Ministerio Público hallan 18 tubos con presunta cocaína en una empresa de envíos del Distrito Nacional; salió de Punta Cana rumbo a Detroit. Peso pendiente del INACIF; vía aérea supuesta. Basado en resúmenes de prensa.",
+  "desc_en": "The DNCD and the Public Prosecutor's Office find 18 tubes of suspected cocaine at a courier company in the Distrito Nacional; it had left Punta Cana bound for Detroit. Weight pending from INACIF; air mode assumed. Based on press summaries.",
+  "fuente": "Diario Libre",
+  "url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/23/dncd-intercepta-tubos-con-presunta-cocaina-destinados-a-detroit/3757112",
+  "agregado": "2026-12-26"
  }
 ]

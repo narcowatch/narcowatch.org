@@ -444,6 +444,24 @@
   "metodo": "revisión editorial de la fuente enlazada"
  },
  {
+  "registro": "NW-DOM-2026-0007",
+  "estado": "basado_en_resumen",
+  "fuentes": [
+   "S-237745de6c"
+  ],
+  "fecha": "2026-12-26",
+  "metodo": "revisión editorial de la fuente enlazada"
+ },
+ {
+  "registro": "NW-ECU-2026-0003",
+  "estado": "basado_en_resumen",
+  "fuentes": [
+   "S-b853760bf2"
+  ],
+  "fecha": "2026-12-26",
+  "metodo": "revisión editorial de la fuente enlazada"
+ },
+ {
   "registro": "NW-ECU-2026-0001",
   "estado": "basado_en_resumen",
   "fuentes": [
@@ -477,6 +495,15 @@
    "S-417bb54894"
   ],
   "fecha": "2026-12-06",
+  "metodo": "revisión editorial de la fuente enlazada"
+ },
+ {
+  "registro": "NW-DOM-2026-0008",
+  "estado": "basado_en_resumen",
+  "fuentes": [
+   "S-69197b12b6"
+  ],
+  "fecha": "2026-12-26",
   "metodo": "revisión editorial de la fuente enlazada"
  },
  {

@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.23",
-  "generado": "2026-12-23T14:15:18.211Z",
+  "version": "2026.12.26",
+  "generado": "2026-12-26T12:25:21.633Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "incidents",
-  "registros": 54
+  "registros": 57
  },
  "data": [
   {
@@ -1793,6 +1793,82 @@
    "cuenta_en_estadisticas": true
   },
   {
+   "id": "NW-DOM-2026-0007",
+   "legacy_id": "R-cf0mvb42ns939jwpmgro",
+   "titulo_es": "1.300 kg de cocaína por vía marítima en República Dominicana",
+   "titulo_en": "1,300 kg of cocaine via maritime route in Dominican Republic",
+   "fecha_evento": "2026-12",
+   "fecha_publicacion": "2026-12-26",
+   "fecha_actualizacion": "2026-12-26",
+   "pais": "República Dominicana",
+   "iso3": "DOM",
+   "region": "Caribe",
+   "modalidad": "Marítimo",
+   "categoria": "incautacion",
+   "sustancia": "cocaína",
+   "cantidad": 1300,
+   "unidad": "kg",
+   "destino": "Sin informar",
+   "resumen_es": "La DNCD intercepta tres lanchas frente a Cabo Rojo (Pedernales) con 1.319 paquetes de presunta cocaína, unas 1,3 t; 13 detenidos. Apoyo de DEA y JIATF-Sur. Informado el 24 dic; peso exacto pendiente de INACIF. Basado en resúmenes de prensa",
+   "resumen_en": "The DNCD intercepts three boats off Cabo Rojo (Pedernales) with 1,319 packages of suspected cocaine, about 1.3 t; 13 arrested. Support from the DEA and JIATF-South. Reported on 24 Dec; exact weight pending from INACIF. Based on press summaries.",
+   "instituciones": [
+    "dea",
+    "jiatf-sur",
+    "dncd"
+   ],
+   "fuentes": [
+    "S-237745de6c"
+   ],
+   "verificacion": "basado_en_resumen",
+   "estado_editorial": "publicado",
+   "limitaciones_es": [
+    "Basado solo en resúmenes de prensa; no se pudo consultar la nota completa.",
+    "La fuente no informa el destino de la droga."
+   ],
+   "limitaciones_en": [
+    "Based only on press summaries; the full article could not be consulted.",
+    "The source does not report the drug's destination."
+   ],
+   "operaciones_relacionadas": [],
+   "cuenta_en_estadisticas": true
+  },
+  {
+   "id": "NW-ECU-2026-0003",
+   "legacy_id": "R-cp0icgoqaewuda1k70hw",
+   "titulo_es": "80 kg de cocaína por vía marítima en Ecuador",
+   "titulo_en": "80 kg of cocaine via maritime route in Ecuador",
+   "fecha_evento": "2026-12",
+   "fecha_publicacion": "2026-12-26",
+   "fecha_actualizacion": "2026-12-26",
+   "pais": "Ecuador",
+   "iso3": "ECU",
+   "region": "Sudamérica",
+   "modalidad": "Marítimo",
+   "categoria": "incautacion",
+   "sustancia": "cocaína",
+   "cantidad": 80,
+   "unidad": "kg",
+   "destino": "Sin informar",
+   "resumen_es": "La Policía halla 80 kg de cocaína en los parantes laterales de un contenedor que iba a entrar al puerto de Guayaquil (informado el 22 dic); un detenido. Vía marítima supuesta por ir a puerto. Basado en resúmenes de prensa.",
+   "resumen_en": "Police find 80 kg of cocaine in the side posts of a container about to enter the port of Guayaquil (reported on 22 Dec); one arrested. Maritime mode assumed because it was bound for the port. Based on press summaries.",
+   "instituciones": [],
+   "fuentes": [
+    "S-b853760bf2"
+   ],
+   "verificacion": "basado_en_resumen",
+   "estado_editorial": "publicado",
+   "limitaciones_es": [
+    "Basado solo en resúmenes de prensa; no se pudo consultar la nota completa.",
+    "La fuente no informa el destino de la droga."
+   ],
+   "limitaciones_en": [
+    "Based only on press summaries; the full article could not be consulted.",
+    "The source does not report the drug's destination."
+   ],
+   "operaciones_relacionadas": [],
+   "cuenta_en_estadisticas": true
+  },
+  {
    "id": "NW-ECU-2026-0001",
    "legacy_id": "R-csumx16cmljhbc29kkp1",
    "titulo_es": "1.078 kg de cocaína por vía marítima en Ecuador",
@@ -1926,6 +2002,44 @@
    ],
    "limitaciones_en": [
     "The source does not publish the weight."
+   ],
+   "operaciones_relacionadas": [],
+   "cuenta_en_estadisticas": true
+  },
+  {
+   "id": "NW-DOM-2026-0008",
+   "legacy_id": "R-sfho5luw32ug3rl5l4ky",
+   "titulo_es": "Incautación por vía aérea en República Dominicana (peso no publicado)",
+   "titulo_en": "Seizure via air route in Dominican Republic (weight not published)",
+   "fecha_evento": "2026-12",
+   "fecha_publicacion": "2026-12-26",
+   "fecha_actualizacion": "2026-12-26",
+   "pais": "República Dominicana",
+   "iso3": "DOM",
+   "region": "Caribe",
+   "modalidad": "Aéreo",
+   "categoria": "incautacion",
+   "sustancia": "cocaína",
+   "cantidad": null,
+   "unidad": null,
+   "destino": "EE.UU.",
+   "resumen_es": "La DNCD y el Ministerio Público hallan 18 tubos con presunta cocaína en una empresa de envíos del Distrito Nacional; salió de Punta Cana rumbo a Detroit. Peso pendiente del INACIF; vía aérea supuesta. Basado en resúmenes de prensa.",
+   "resumen_en": "The DNCD and the Public Prosecutor's Office find 18 tubes of suspected cocaine at a courier company in the Distrito Nacional; it had left Punta Cana bound for Detroit. Weight pending from INACIF; air mode assumed. Based on press summaries.",
+   "instituciones": [
+    "dncd"
+   ],
+   "fuentes": [
+    "S-69197b12b6"
+   ],
+   "verificacion": "basado_en_resumen",
+   "estado_editorial": "publicado",
+   "limitaciones_es": [
+    "La fuente no publica el peso.",
+    "Basado solo en resúmenes de prensa; no se pudo consultar la nota completa."
+   ],
+   "limitaciones_en": [
+    "The source does not publish the weight.",
+    "Based only on press summaries; the full article could not be consulted."
    ],
    "operaciones_relacionadas": [],
    "cuenta_en_estadisticas": true

@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.23",
-  "generado": "2026-12-23T14:15:18.211Z",
+  "version": "2026.12.26",
+  "generado": "2026-12-26T12:25:21.633Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "verification",
-  "registros": 54
+  "registros": 57
  },
  "data": [
   {
@@ -459,6 +459,24 @@
    "metodo": "revisión editorial de la fuente enlazada"
   },
   {
+   "registro": "NW-DOM-2026-0007",
+   "estado": "basado_en_resumen",
+   "fuentes": [
+    "S-237745de6c"
+   ],
+   "fecha": "2026-12-26",
+   "metodo": "revisión editorial de la fuente enlazada"
+  },
+  {
+   "registro": "NW-ECU-2026-0003",
+   "estado": "basado_en_resumen",
+   "fuentes": [
+    "S-b853760bf2"
+   ],
+   "fecha": "2026-12-26",
+   "metodo": "revisión editorial de la fuente enlazada"
+  },
+  {
    "registro": "NW-ECU-2026-0001",
    "estado": "basado_en_resumen",
    "fuentes": [
@@ -492,6 +510,15 @@
     "S-417bb54894"
    ],
    "fecha": "2026-12-06",
+   "metodo": "revisión editorial de la fuente enlazada"
+  },
+  {
+   "registro": "NW-DOM-2026-0008",
+   "estado": "basado_en_resumen",
+   "fuentes": [
+    "S-69197b12b6"
+   ],
+   "fecha": "2026-12-26",
    "metodo": "revisión editorial de la fuente enlazada"
   },
   {

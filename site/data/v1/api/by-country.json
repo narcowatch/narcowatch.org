@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.23",
-  "generado": "2026-12-23T14:15:18.211Z",
+  "version": "2026.12.26",
+  "generado": "2026-12-26T12:25:21.633Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -38,9 +38,9 @@
    "casos_sin_peso": 1
   },
   "DOM": {
-   "casos": 6,
-   "kg": 3935,
-   "casos_sin_peso": 3
+   "casos": 8,
+   "kg": 5235,
+   "casos_sin_peso": 4
   },
   "JAM": {
    "casos": 2,
@@ -98,8 +98,8 @@
    "casos_sin_peso": 0
   },
   "ECU": {
-   "casos": 2,
-   "kg": 2578,
+   "casos": 3,
+   "kg": 2658,
    "casos_sin_peso": 0
   },
   "PRI": {

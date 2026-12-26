@@ -378,6 +378,20 @@
   "nota_en": "Record added to the observatory."
  },
  {
+  "registro": "NW-DOM-2026-0007",
+  "fecha": "2026-12-26",
+  "tipo": "creacion",
+  "nota_es": "Registro incorporado al observatorio.",
+  "nota_en": "Record added to the observatory."
+ },
+ {
+  "registro": "NW-ECU-2026-0003",
+  "fecha": "2026-12-26",
+  "tipo": "creacion",
+  "nota_es": "Registro incorporado al observatorio.",
+  "nota_en": "Record added to the observatory."
+ },
+ {
   "registro": "NW-ECU-2026-0001",
   "fecha": "2026-12-06",
   "tipo": "creacion",
@@ -401,6 +415,13 @@
  {
   "registro": "NW-DOM-2026-0003",
   "fecha": "2026-12-06",
+  "tipo": "creacion",
+  "nota_es": "Registro incorporado al observatorio.",
+  "nota_en": "Record added to the observatory."
+ },
+ {
+  "registro": "NW-DOM-2026-0008",
+  "fecha": "2026-12-26",
   "tipo": "creacion",
   "nota_es": "Registro incorporado al observatorio.",
   "nota_en": "Record added to the observatory."

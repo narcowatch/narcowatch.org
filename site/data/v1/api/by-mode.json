@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.23",
-  "generado": "2026-12-23T14:15:18.211Z",
+  "version": "2026.12.26",
+  "generado": "2026-12-26T12:25:21.633Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -13,14 +13,14 @@
  },
  "datos": {
   "Marítimo": {
-   "casos": 27,
-   "kg": 54041.33,
+   "casos": 29,
+   "kg": 55421.33,
    "casos_sin_peso": 6
   },
   "Aéreo": {
-   "casos": 9,
+   "casos": 10,
    "kg": 6347.648,
-   "casos_sin_peso": 4
+   "casos_sin_peso": 5
   },
   "Terrestre": {
    "casos": 18,

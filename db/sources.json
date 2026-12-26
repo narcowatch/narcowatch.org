@@ -360,6 +360,14 @@
   "consultado": "2026-11"
  },
  {
+  "id": "S-237745de6c",
+  "nombre": "Infobae",
+  "url": "https://www.infobae.com/republica-dominicana/2026/12/24/incautan-1319-paquetes-de-presunta-cocaina-en-pedernales-arrestan-a-7-colombianos-4-dominicanos-y-2-haitianos/",
+  "dominio": "infobae.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
   "id": "S-23b29f67a1",
   "nombre": "FATF: Improving Global AML/CFT Compliance (October 2015)",
   "url": "https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/Fatf-compliance-october-2015.html",
@@ -1124,6 +1132,14 @@
   "nombre": "Breaking Belize News: Belizean authorities seize massive cocaine shipment in coordinated operation (Apr 2026)",
   "url": "https://www.breakingbelizenews.com/2026/04/11/belizean-authorities-seize-massive-cocaine-shipment-in-coordinated-operation/",
   "dominio": "breakingbelizenews.com",
+  "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-69197b12b6",
+  "nombre": "Diario Libre",
+  "url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/23/dncd-intercepta-tubos-con-presunta-cocaina-destinados-a-detroit/3757112",
+  "dominio": "diariolibre.com",
   "tipo": "prensa",
   "consultado": "2026-11"
  },
@@ -2069,6 +2085,14 @@
   "url": "https://www.aljazeera.com/video/newsfeed/2025/12/6/colombia-signs-peace-building-deal-in-qatar-with-clan-del-golfo-drug-gang",
   "dominio": "aljazeera.com",
   "tipo": "prensa",
+  "consultado": "2026-11"
+ },
+ {
+  "id": "S-b853760bf2",
+  "nombre": "Policía Nacional del Ecuador",
+  "url": "https://noticias.policia.gob.ec/policia-nacional-incauta-80-kilogramos-de-cocaina-ocultos-en-la-estructura-de-un-contenedor-que-ingresaba-al-puerto-de-guayaquil/",
+  "dominio": "noticias.policia.gob.ec",
+  "tipo": "oficial",
   "consultado": "2026-11"
  },
  {
