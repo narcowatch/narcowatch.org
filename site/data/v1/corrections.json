@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.26",
-  "generado": "2026-12-26T12:25:21.633Z",
+  "version": "2026.12.30",
+  "generado": "2026-12-30T12:27:01.704Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "corrections",
-  "registros": 2
+  "registros": 7
  },
  "data": [
   {
@@ -41,6 +41,76 @@
    "despues_en": "2025",
    "motivo_es": "Las 15 pistas neutralizadas en la Zona Binacional 1 corresponden a la operación Relámpago del Catatumbo de 2025 (nota original y milicia.mil.ve, 2025), no a 2026.",
    "motivo_en": "The 15 airstrips neutralized in Binational Zone 1 belong to the 2025 Relámpago del Catatumbo operation (original report and milicia.mil.ve, 2025), not to 2026."
+  },
+  {
+   "id": "C-20261229-sur0002-1-titulo",
+   "registro": "NW-SUR-2026-0002",
+   "fecha": "2026-12-29",
+   "accion": "corregir",
+   "campo": "titulo",
+   "campo_es": "Título",
+   "campo_en": "Title",
+   "antes": "500 kg de cocaína por vía terrestre en Surinam",
+   "despues_es": "575 kg de presuntas drogas por vía terrestre en Surinam",
+   "despues_en": "575 kg of suspected drugs via land route in Suriname",
+   "motivo_es": "El Ministerio Público de Surinam habla de presuntas drogas y no ha confirmado que sea cocaína.",
+   "motivo_en": "Suriname's Public Prosecution Service speaks of suspected drugs and has not confirmed that it is cocaine."
+  },
+  {
+   "id": "C-20261229-sur0002-2-resumen",
+   "registro": "NW-SUR-2026-0002",
+   "fecha": "2026-12-29",
+   "accion": "corregir",
+   "campo": "resumen",
+   "campo_es": "Resumen",
+   "campo_en": "Summary",
+   "antes": "La Policía halla el sábado 19 dic en una vivienda de Paramaribo más de 500 kg de cocaína, armas de fuego y vehículos; 8 detenidos. Otro reporte habla de casi 600 kg; se usa la cifra menor. Basado en resúmenes de prensa.",
+   "despues_es": "El 19 de diciembre, en Paramaribo, se hallaron presuntas drogas en una furgoneta en una vivienda y cinco armas de fuego en un puerto; hubo 8 detenidos. La Policía informó de 575 kg, destruidos el 22 de diciembre. Las autoridades no han confirmado el tipo de droga.",
+   "despues_en": "On 19 December, in Paramaribo, suspected drugs were found in a van at a house and five firearms at a port; 8 people were detained. Police reported 575 kg, destroyed on 22 December. The authorities have not confirmed the type of drug.",
+   "motivo_es": "Se corrigen los lugares del hallazgo, el peso y el tipo de droga, según el Ministerio Público y la Policía de Surinam.",
+   "motivo_en": "The places of the find, the weight and the type of drug are corrected, according to Suriname's Public Prosecution Service and Police."
+  },
+  {
+   "id": "C-20261229-sur0002-3-cantidad",
+   "registro": "NW-SUR-2026-0002",
+   "fecha": "2026-12-29",
+   "accion": "corregir",
+   "campo": "cantidad",
+   "campo_es": "Cantidad",
+   "campo_en": "Quantity",
+   "antes": 500,
+   "despues_es": "575",
+   "despues_en": "575",
+   "motivo_es": "La Policía de Surinam informó de 575 kg destruidos el 22 de diciembre; la cifra anterior era aproximada (más de 500 kg).",
+   "motivo_en": "Suriname's Police reported 575 kg destroyed on 22 December; the previous figure was approximate (more than 500 kg)."
+  },
+  {
+   "id": "C-20261229-sur0002-4-fuente",
+   "registro": "NW-SUR-2026-0002",
+   "fecha": "2026-12-29",
+   "accion": "corregir",
+   "campo": "fuente",
+   "campo_es": "Fuente agregada",
+   "campo_en": "Source added",
+   "antes": null,
+   "despues_es": "https://politie.sr/partij-van-575-kilo-drugs-vernietigd-te-kraka/",
+   "despues_en": "https://politie.sr/partij-van-575-kilo-drugs-vernietigd-te-kraka/",
+   "motivo_es": "Se agrega la fuente oficial del peso (Policía de Surinam).",
+   "motivo_en": "The official source for the weight (Suriname Police) is added."
+  },
+  {
+   "id": "C-20261229-sur0002-5-fuente",
+   "registro": "NW-SUR-2026-0002",
+   "fecha": "2026-12-29",
+   "accion": "corregir",
+   "campo": "fuente",
+   "campo_es": "Fuente agregada",
+   "campo_en": "Source added",
+   "antes": null,
+   "despues_es": "https://www.openbaarministerie.sr/nl/actueel/persbericht-acht-verdachten-aangehouden-meer-dan-500-kilo-vermoedelijke-drugs-en-vijf-wapens-aangetroffen.php",
+   "despues_en": "https://www.openbaarministerie.sr/nl/actueel/persbericht-acht-verdachten-aangehouden-meer-dan-500-kilo-vermoedelijke-drugs-en-vijf-wapens-aangetroffen.php",
+   "motivo_es": "Se agrega el comunicado del Ministerio Público sobre los lugares, las armas y el tipo de droga.",
+   "motivo_en": "The Public Prosecution Service's statement on the places, the weapons and the type of drug is added."
   }
  ]
 }

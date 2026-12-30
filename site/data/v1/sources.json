@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.26",
-  "generado": "2026-12-26T12:25:21.633Z",
+  "version": "2026.12.30",
+  "generado": "2026-12-30T12:27:01.704Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "sources",
-  "registros": 350
+  "registros": 352
  },
  "data": [
   {
@@ -1351,6 +1351,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-76d6d2c0c1",
+   "nombre": "politie.sr",
+   "url": "https://politie.sr/partij-van-575-kilo-drugs-vernietigd-te-kraka/",
+   "dominio": "politie.sr",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-77d3d2f78a",
    "nombre": "CBS News: The Cartel de los Soles is now officially a U.S.-designated terrorist organization, but is it a cartel?",
    "url": "https://www.cbsnews.com/news/venezuela-cartel-de-los-soles-us-designation-terrorist-organization-what-is-it/",
@@ -2548,6 +2556,14 @@
    "url": "https://www.senat.fr/fileadmin/Office_et_delegations/Outre-mer/ESSENTIEL_2025-V23_janvier_2025_V2.pdf",
    "dominio": "senat.fr",
    "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-e3675b2b6e",
+   "nombre": "openbaarministerie.sr",
+   "url": "https://www.openbaarministerie.sr/nl/actueel/persbericht-acht-verdachten-aangehouden-meer-dan-500-kilo-vermoedelijke-drugs-en-vijf-wapens-aangetroffen.php",
+   "dominio": "openbaarministerie.sr",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {

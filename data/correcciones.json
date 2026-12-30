@@ -20,5 +20,60 @@
   "valor_en": "2025",
   "motivo_es": "Las 15 pistas neutralizadas en la Zona Binacional 1 corresponden a la operación Relámpago del Catatumbo de 2025 (nota original y milicia.mil.ve, 2025), no a 2026.",
   "motivo_en": "The 15 airstrips neutralized in Binational Zone 1 belong to the 2025 Relámpago del Catatumbo operation (original report and milicia.mil.ve, 2025), not to 2026."
+ },
+ {
+  "id": "C-20261229-sur0002-1-titulo",
+  "registro": "NW-SUR-2026-0002",
+  "accion": "corregir",
+  "campo": "titulo",
+  "valor_es": "575 kg de presuntas drogas por vía terrestre en Surinam",
+  "valor_en": "575 kg of suspected drugs via land route in Suriname",
+  "motivo_es": "El Ministerio Público de Surinam habla de presuntas drogas y no ha confirmado que sea cocaína.",
+  "motivo_en": "Suriname's Public Prosecution Service speaks of suspected drugs and has not confirmed that it is cocaine.",
+  "fecha": "2026-12-29"
+ },
+ {
+  "id": "C-20261229-sur0002-2-resumen",
+  "registro": "NW-SUR-2026-0002",
+  "accion": "corregir",
+  "campo": "resumen",
+  "valor_es": "El 19 de diciembre, en Paramaribo, se hallaron presuntas drogas en una furgoneta en una vivienda y cinco armas de fuego en un puerto; hubo 8 detenidos. La Policía informó de 575 kg, destruidos el 22 de diciembre. Las autoridades no han confirmado el tipo de droga.",
+  "valor_en": "On 19 December, in Paramaribo, suspected drugs were found in a van at a house and five firearms at a port; 8 people were detained. Police reported 575 kg, destroyed on 22 December. The authorities have not confirmed the type of drug.",
+  "motivo_es": "Se corrigen los lugares del hallazgo, el peso y el tipo de droga, según el Ministerio Público y la Policía de Surinam.",
+  "motivo_en": "The places of the find, the weight and the type of drug are corrected, according to Suriname's Public Prosecution Service and Police.",
+  "fecha": "2026-12-29"
+ },
+ {
+  "id": "C-20261229-sur0002-3-cantidad",
+  "registro": "NW-SUR-2026-0002",
+  "accion": "corregir",
+  "campo": "cantidad",
+  "valor_es": "575",
+  "valor_en": "575",
+  "motivo_es": "La Policía de Surinam informó de 575 kg destruidos el 22 de diciembre; la cifra anterior era aproximada (más de 500 kg).",
+  "motivo_en": "Suriname's Police reported 575 kg destroyed on 22 December; the previous figure was approximate (more than 500 kg).",
+  "fecha": "2026-12-29"
+ },
+ {
+  "id": "C-20261229-sur0002-4-fuente",
+  "registro": "NW-SUR-2026-0002",
+  "accion": "corregir",
+  "campo": "fuente",
+  "valor_es": "https://politie.sr/partij-van-575-kilo-drugs-vernietigd-te-kraka/",
+  "valor_en": "https://politie.sr/partij-van-575-kilo-drugs-vernietigd-te-kraka/",
+  "motivo_es": "Se agrega la fuente oficial del peso (Policía de Surinam).",
+  "motivo_en": "The official source for the weight (Suriname Police) is added.",
+  "fecha": "2026-12-29"
+ },
+ {
+  "id": "C-20261229-sur0002-5-fuente",
+  "registro": "NW-SUR-2026-0002",
+  "accion": "corregir",
+  "campo": "fuente",
+  "valor_es": "https://www.openbaarministerie.sr/nl/actueel/persbericht-acht-verdachten-aangehouden-meer-dan-500-kilo-vermoedelijke-drugs-en-vijf-wapens-aangetroffen.php",
+  "valor_en": "https://www.openbaarministerie.sr/nl/actueel/persbericht-acht-verdachten-aangehouden-meer-dan-500-kilo-vermoedelijke-drugs-en-vijf-wapens-aangetroffen.php",
+  "motivo_es": "Se agrega el comunicado del Ministerio Público sobre los lugares, las armas y el tipo de droga.",
+  "motivo_en": "The Public Prosecution Service's statement on the places, the weapons and the type of drug is added.",
+  "fecha": "2026-12-29"
  }
 ]

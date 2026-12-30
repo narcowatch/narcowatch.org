@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.26",
-  "generado": "2026-12-26T12:25:21.633Z",
+  "version": "2026.12.30",
+  "generado": "2026-12-30T12:27:01.704Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -2047,28 +2047,30 @@
   {
    "id": "NW-SUR-2026-0002",
    "legacy_id": "R-tjrwlrpnxbpzc8erz2p2",
-   "titulo_es": "500 kg de cocaína por vía terrestre en Surinam",
-   "titulo_en": "500 kg of cocaine via land route in Suriname",
+   "titulo_es": "575 kg de presuntas drogas por vía terrestre en Surinam",
+   "titulo_en": "575 kg of suspected drugs via land route in Suriname",
    "fecha_evento": "2026-12",
    "fecha_publicacion": "2026-12-23",
-   "fecha_actualizacion": "2026-12-23",
+   "fecha_actualizacion": "2026-12-29",
    "pais": "Surinam",
    "iso3": "SUR",
    "region": "Guayanas",
    "modalidad": "Terrestre",
    "categoria": "incautacion",
    "sustancia": "cocaína",
-   "cantidad": 500,
+   "cantidad": 575,
    "unidad": "kg",
    "destino": "Sin informar",
-   "resumen_es": "La Policía halla el sábado 19 dic en una vivienda de Paramaribo más de 500 kg de cocaína, armas de fuego y vehículos; 8 detenidos. Otro reporte habla de casi 600 kg; se usa la cifra menor. Basado en resúmenes de prensa.",
-   "resumen_en": "Police find more than 500 kg of cocaine, firearms and vehicles in a house in Paramaribo on Saturday 19 Dec; 8 people detained. Another report speaks of almost 600 kg; the lower figure is used. Based on press summaries.",
+   "resumen_es": "El 19 de diciembre, en Paramaribo, se hallaron presuntas drogas en una furgoneta en una vivienda y cinco armas de fuego en un puerto; hubo 8 detenidos. La Policía informó de 575 kg, destruidos el 22 de diciembre. Las autoridades no han confirmado el tipo de droga.",
+   "resumen_en": "On 19 December, in Paramaribo, suspected drugs were found in a van at a house and five firearms at a port; 8 people were detained. Police reported 575 kg, destroyed on 22 December. The authorities have not confirmed the type of drug.",
    "instituciones": [],
    "fuentes": [
-    "S-ad5ff4fe14"
+    "S-ad5ff4fe14",
+    "S-76d6d2c0c1",
+    "S-e3675b2b6e"
    ],
    "verificacion": "basado_en_resumen",
-   "estado_editorial": "publicado",
+   "estado_editorial": "corregido",
    "limitaciones_es": [
     "Basado solo en resúmenes de prensa; no se pudo consultar la nota completa.",
     "Las fuentes difieren en la cifra; se usa la menor u oficial.",
