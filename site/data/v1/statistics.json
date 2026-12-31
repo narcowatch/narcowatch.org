@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.30",
-  "generado": "2026-12-30T12:27:01.704Z",
+  "version": "2026.12.31",
+  "generado": "2026-12-31T12:29:14.001Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "statistics",
-  "registros": 35
+  "registros": 37
  },
  "data": [
   {
@@ -417,6 +417,68 @@
     "S-16868ef030"
    ],
    "legacy_id": "R-7uhpqdk2avq6t2fssdb5"
+  },
+  {
+   "id": "ST-R-m8p813f7b2e7blt0342v",
+   "tipo": "pistas_reporte",
+   "pais": "Brasil",
+   "iso3": "BRA",
+   "fecha": "2026-12",
+   "lat": null,
+   "lon": null,
+   "valor": 1,
+   "unidad": "pistas",
+   "zona_es": "Aracaçá, Tierra Indígena Yanomami (Roraima)",
+   "zona_en": "Aracaçá, Yanomami Indigenous Land (Roraima)",
+   "accion_es": "Inutilizadas",
+   "accion_en": "Rendered unusable",
+   "periodo_es": "Balance de la operación",
+   "periodo_en": "Operation total",
+   "motivo": "Minería ilegal",
+   "motivo_en": "Illegal mining",
+   "narco": false,
+   "instituciones": [
+    "ff-aa-brasil"
+   ],
+   "agencias_es": "Comando Operacional Conjunto Catrimani II (Fuerzas Armadas de Brasil)",
+   "agencias_en": "Catrimani II Joint Operational Command (Brazilian Armed Forces)",
+   "operacion": "Flecha Noturna VIII",
+   "nota_es": "Del 7 al 18 dic. También inutilizó campamentos, balsas y motores (R$ 4,5 millones, cifra militar). La prensa solo la vincula a la minería, no al narcotráfico. Basado solo en resúmenes.",
+   "nota_en": "From 7 to 18 Dec. It also disabled camps, rafts and engines (R$ 4.5 million, military figure). The press links it only to mining, not to drug trafficking. Based only on summaries.",
+   "fuentes": [
+    "S-5dd0347e7a"
+   ],
+   "legacy_id": "R-m8p813f7b2e7blt0342v"
+  },
+  {
+   "id": "ST-R-q185vprxvikzfc7rf3ir",
+   "tipo": "pistas_reporte",
+   "pais": "Venezuela",
+   "iso3": "VEN",
+   "fecha": "2026",
+   "lat": null,
+   "lon": null,
+   "valor": 12,
+   "unidad": "pistas",
+   "zona_es": "Nacional (sin desglose por estado)",
+   "zona_en": "Nationwide (no breakdown by state)",
+   "accion_es": "Inhabilitadas",
+   "accion_en": "Disabled",
+   "periodo_es": "Acumulado del año (presentado en Viena, 16–19 nov 2026)",
+   "periodo_en": "Year-to-date total (presented in Vienna, 16–19 Nov 2026)",
+   "motivo": "Narcotráfico",
+   "motivo_en": "Drug trafficking",
+   "narco": true,
+   "instituciones": [],
+   "agencias_es": "Superintendencia Nacional Antidrogas (SNA)",
+   "agencias_en": "National Anti-Drug Superintendency (SNA)",
+   "operacion": "",
+   "nota_es": "También 17 aeronaves, 9 campamentos y 1 laboratorio. Cifra solo del Gobierno venezolano; puede incluir pistas ya registradas (Atabapo, Los Pijiguaos). Basado en resúmenes.",
+   "nota_en": "Also 17 aircraft, 9 camps and 1 laboratory. Figure from the Venezuelan government only; it may include airstrips already recorded (Atabapo, Los Pijiguaos). Based on summaries.",
+   "fuentes": [
+    "S-9411ec8e80"
+   ],
+   "legacy_id": "R-q185vprxvikzfc7rf3ir"
   },
   {
    "id": "ST-INC-PAN-2024",

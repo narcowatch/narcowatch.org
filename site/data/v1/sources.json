@@ -1,8 +1,8 @@
 {
  "meta": {
   "nombre": "NarcoWatch",
-  "version": "2026.12.30",
-  "generado": "2026-12-30T12:27:01.704Z",
+  "version": "2026.12.31",
+  "generado": "2026-12-31T12:29:14.001Z",
   "cobertura": [
    "2024-03",
    "2026-12"
@@ -11,7 +11,7 @@
   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
   "cita": "NarcoWatch (narcowatch.org)",
   "conjunto": "sources",
-  "registros": 352
+  "registros": 370
  },
  "data": [
   {
@@ -607,6 +607,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-3222e41444",
+   "nombre": "Latin Times (acuerdo aéreo Surinam–EE.UU.)",
+   "url": "https://www.latintimes.com/suriname-approves-us-air-interception-assistance-agreement-603100",
+   "dominio": "latintimes.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-3531bd9ffc",
    "nombre": "Ministry of Legal Affairs of Guyana: Laws of Guyana, Vol. 4 (Cap. 10:10)",
    "url": "https://mola.gov.gy//laws/Volume%204%20Cap.%2010.08%20-%2012.211696971083.pdf",
@@ -667,6 +675,14 @@
    "nombre": "CNN en Español: Honduras podrá derribar aeronaves que sospeche que transportan droga (Jan 2014)",
    "url": "https://cnnespanol.cnn.com/2014/01/18/honduras-podra-derribar-aeronaves-que-sospeche-que-transportan-droga",
    "dominio": "cnnespanol.cnn.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-4301765b30",
+   "nombre": "Noticiero Digital",
+   "url": "https://noticierodigital.com/2026/12/fanb-incauto-casi-67-kilos-de-marihuana-y-cocaina-en-costas-del-zulia/",
+   "dominio": "noticierodigital.com",
    "tipo": "prensa",
    "consultado": "2026-11"
   },
@@ -999,6 +1015,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-5cfef0fd55",
+   "nombre": "Metro Libre",
+   "url": "https://www.metrolibre.com/nacionales/aeronaval-decomisa-17-paquetes-de-presunta-droga-en-contenedor-con-destino-a-estados-unidos-JC28195369",
+   "dominio": "metrolibre.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-5d4ef3d7d6",
    "nombre": "U.S. Department of State: INCSR 2016, Eastern Caribbean (country report)",
    "url": "https://bco.wimp.bz/file_directory/files/drugs/20160620BureauOfInternationalNarcoticsLawEnforcementAffairs.pdf",
@@ -1011,6 +1035,14 @@
    "nombre": "Greater Belize Media: Home Affairs Ministry Disputes Drug Plane Report, Cites Inflated Figures",
    "url": "https://www.greaterbelize.com/home-affairs-ministry-disputes-drug-plane-report-cites-inflated-figures/",
    "dominio": "greaterbelize.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-5dd0347e7a",
+   "nombre": "AEROIN",
+   "url": "https://aeroin.net/operacao-flecha-noturna-viii-destroi-estruturas-ilegais-e-interdita-pista-clandestina-na-terra-yanomami/",
+   "dominio": "aeroin.net",
    "tipo": "prensa",
    "consultado": "2026-11"
   },
@@ -1535,6 +1567,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-879f5a822f",
+   "nombre": "Emisoras Unidas; AGN (2 jul 2026)",
+   "url": "https://emisorasunidas.com/nacional/2026/12/26/ejercito-guatemala-resultados-narcotrafico",
+   "dominio": "emisorasunidas.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-88504d13de",
    "nombre": "InSight Crime: Juan Orlando Hernández Drug Trafficking Conviction: 2026 Update",
    "url": "https://insightcrime.org/honduras-organized-crime-news/juan-orlando-hernandez/",
@@ -1563,6 +1603,22 @@
    "nombre": "Tico Times: Costa Rica's Massive Drug Raid Targets Cocaine Network to Europe (Jun 2025)",
    "url": "https://ticotimes.net/2025/06/11/costa-ricas-massive-drug-raid-targets-cocaine-network-to-europe",
    "dominio": "ticotimes.net",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-8ba0b76ba7",
+   "nombre": "Infobae; EFE (19 jun 2026)",
+   "url": "https://www.infobae.com/el-salvador/2026/12/25/el-salvador-registro-en-2026-sus-mayores-decomisos-de-droga-por-via-maritima-y-terrestre/",
+   "dominio": "infobae.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-8bac5222e9",
+   "nombre": "Crimesite (votación del acuerdo aéreo)",
+   "url": "https://crimesite.com/en/sr/surinaams-parlement-keurt-luchtruimverdrag-met-vs-goed-tegen-drugssmokkel-62823588",
+   "dominio": "crimesite.com",
    "tipo": "prensa",
    "consultado": "2026-11"
   },
@@ -1604,6 +1660,14 @@
    "url": "https://www.justice.gov/archive/ndic/pubs32/32788/32788p.pdf",
    "dominio": "justice.gov",
    "tipo": "oficial",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-8f99f5b886",
+   "nombre": "BNamericas (resumen del balance de InSight Crime)",
+   "url": "https://www.bnamericas.com/en/news/venezuelas-state-crime-ties-appear-intact-says-report",
+   "dominio": "bnamericas.com",
+   "tipo": "prensa",
    "consultado": "2026-11"
   },
   {
@@ -1660,6 +1724,14 @@
    "url": "https://www.crisisgroup.org/sites/default/files/2025-11/109-ecuador-organised-crime%20(1)_0.pdf",
    "dominio": "crisisgroup.org",
    "tipo": "analisis",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-9411ec8e80",
+   "nombre": "Radio Nacional de Venezuela (RNV)",
+   "url": "https://rnv.gob.ve/venezuela-presenta-en-viena-balance-antidrogas-2026/",
+   "dominio": "rnv.gob.ve",
+   "tipo": "oficial",
    "consultado": "2026-11"
   },
   {
@@ -1743,6 +1815,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-9bf812004e",
+   "nombre": "ABC Suriname (restricción de contactos)",
+   "url": "https://abcsuriname.com/om-legt-contactbeperking-op-aan-verdachten-drugszaak-bonistraat/",
+   "dominio": "abcsuriname.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-9d0c4c3a65",
    "nombre": "Diálogo Américas: FUSINA Destroys 28 Narco Airstrips in Honduras",
    "url": "https://dialogo-americas.com/articles/fusina-destroys-28-narco-airstrips-in-honduras/",
@@ -1783,6 +1863,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-9e9d21b201",
+   "nombre": "El Diario (Ecuador); Policía Nacional del Ecuador",
+   "url": "https://www.eldiario.ec/seguridad/policia-incauta-457-kilos-de-cocaina-en-el-puerto-de-posorja-cuyo-destino-era-reino-unido-28122026/",
+   "dominio": "eldiario.ec",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-9f12fcc279",
    "nombre": "OAS / CICAD: Regional Security System, Maritime Security and Control of Drug Trafficking Routes",
    "url": "https://www.oas.org/en/sms/cicad/maritime-narcotrafficking/docs/6.%20RSS_Mr.%20Sobers-ENG.pdf",
@@ -1803,6 +1891,22 @@
    "nombre": "Tico Times: Cocaine Seizures in Costa Rica Jump Nearly 50% in 2026 (Oct 2026)",
    "url": "https://ticotimes.net/2026/10/19/costa-rica-cocaine-seizures-2026",
    "dominio": "ticotimes.net",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-a1164952ed",
+   "nombre": "Diálogo Américas",
+   "url": "https://dialogo-americas.com/articles/honduras-leads-maritime-counterdrug-effort-during-operation-barracuda/",
+   "dominio": "dialogo-americas.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-a14a52d1f0",
+   "nombre": "Infobae (EFE)",
+   "url": "https://www.infobae.com/america/agencias/2026/12/28/la-policia-de-nicaragua-incauta-721-kilos-de-cocaina-y-arresta-a-un-costarricense/",
+   "dominio": "infobae.com",
    "tipo": "prensa",
    "consultado": "2026-11"
   },
@@ -2127,6 +2231,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-ba43741040",
+   "nombre": "Publimetro Colombia",
+   "url": "https://www.publimetro.co/noticias/2026/12/26/golpe-al-clan-del-golfo-en-choco-ejercito-desmantelo-megalaboratorio-con-capacidad-para-producir-cocaina-por-12000-millones/",
+   "dominio": "publimetro.co",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-ba9306b06b",
    "nombre": "Emisoras Unidas: Guatemala incauta 9,8 toneladas de cocaína en 2025 (Jan 2026)",
    "url": "https://emisorasunidas.com/nacional/2026/01/02/guatemala-cocaina-decomiso-droga-2025/",
@@ -2187,6 +2299,14 @@
    "nombre": "Baird Maritime",
    "url": "https://www.bairdmaritime.com/security/non-naval-security/coast-guard/coast-guard-pacific-cocaine-seizure",
    "dominio": "bairdmaritime.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-be7ae231d4",
+   "nombre": "INews Guyana (Hydronie)",
+   "url": "https://inewsguyana.com/narcotics-firearm-ammo-cash-found-during-police-operation-at-hydronie/",
+   "dominio": "inewsguyana.com",
    "tipo": "prensa",
    "consultado": "2026-11"
   },
@@ -2347,6 +2467,14 @@
    "nombre": "CNN: Petro arrives in Washington for key encounter with Trump (Feb 2026)",
    "url": "https://www.cnn.com/2026/02/02/americas/colombia-petro-president-trump-meeting-latam-intl",
    "dominio": "cnn.com",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-d2a0a600ab",
+   "nombre": "Infobae",
+   "url": "https://www.infobae.com/panama/2026/12/29/panama-suma-nuevos-operativos-antidrogas-en-aeropuerto-puertos-y-en-la-provincia-de-bocas-del-toro/",
+   "dominio": "infobae.com",
    "tipo": "prensa",
    "consultado": "2026-11"
   },
@@ -2687,6 +2815,14 @@
    "consultado": "2026-11"
   },
   {
+   "id": "S-efd62c50eb",
+   "nombre": "El Diario (Ecuador)",
+   "url": "https://www.eldiario.ec/seguridad/decomisan-112-68-kg-de-cocaina-en-el-puerto-de-posorja-la-droga-iba-oculta-en-fruta-hacia-los-paises-bajos-27122026/",
+   "dominio": "eldiario.ec",
+   "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
    "id": "S-f0026dfb7a",
    "nombre": "U.S. Department of State: 2014 INCSR, Trinidad and Tobago",
    "url": "https://2009-2017.state.gov/j/inl/rls/nrcrpt/2014/vol1/223080.htm",
@@ -2708,6 +2844,14 @@
    "url": "https://www.marineinsight.com/suriname-cocaine-seizure-semi-submersible/",
    "dominio": "marineinsight.com",
    "tipo": "prensa",
+   "consultado": "2026-11"
+  },
+  {
+   "id": "S-f215abf79a",
+   "nombre": "InSight Crime (balance de Venezuela, dic. 2026)",
+   "url": "https://insightcrime.org/news/gamechangers-2026-venezuela-new-management-hybrid-state/",
+   "dominio": "insightcrime.org",
+   "tipo": "analisis",
    "consultado": "2026-11"
   },
   {

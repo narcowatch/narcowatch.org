@@ -1084,5 +1084,147 @@
   "fuente": "Departamento de Justicia de EE.UU. (SDNY)",
   "url": "https://www.justice.gov/usao-sdny/pr/former-commissioner-royal-bahamas-police-force-arrested-connection-investigation-large",
   "agregado": "2026-12-23"
+ },
+ {
+  "id": "R-5qifab2su2nvq6tkewdk",
+  "fecha": "2026-12-26",
+  "orden": 1027,
+  "nombre_es": "Balance antidrogas del Ejército de Guatemala (2024–2026)",
+  "nombre_en": "Guatemalan Army counter-drug totals (2024–2026)",
+  "paises": [
+   "Guatemala"
+  ],
+  "agencias_es": [
+   "Ejército de Guatemala"
+  ],
+  "agencias_en": [
+   "Guatemalan Army"
+  ],
+  "zona_es": "Territorio nacional y aguas de Guatemala",
+  "zona_en": "National territory and waters of Guatemala",
+  "modalidad": "Sin precisar",
+  "res_es": "Acumulado desde ene 2024: 32.368 kg de cocaína (8.765 kg en 2026, a nov), 7 laboratorios y 15 pistas inhabilitadas (otro balance oficial cita 16). Incluye decomisos ya registrados. Cifra en duda: el 2 jul la agencia estatal AGN ya informaba de más de 34.000 kg desde ene 2024. Cifras solo del Ejército. Basado en resúmenes de prensa.",
+  "res_en": "Total since Jan 2024: 32,368 kg of cocaine (8,765 kg in 2026, as of Nov), 7 laboratories and 15 airstrips disabled (another official tally cites 16). Includes seizures already recorded. Figure in doubt: on 2 Jul the state agency AGN was already reporting more than 34,000 kg since Jan 2024. Figures from the Army only. Based on press summaries.",
+  "kg": 32368,
+  "fuente": "Emisoras Unidas; AGN (2 jul 2026)",
+  "url": "https://emisorasunidas.com/nacional/2026/12/26/ejercito-guatemala-resultados-narcotrafico",
+  "agregado": "2026-12-31"
+ },
+ {
+  "id": "R-ib6eqtaviyc3xs57fs60",
+  "fecha": "2026-12-27",
+  "orden": 1028,
+  "nombre_es": "Balance de decomisos del SENAN de Panamá (2026)",
+  "nombre_en": "Seizure totals of Panama's SENAN (2026)",
+  "paises": [
+   "Panamá"
+  ],
+  "agencias_es": [
+   "Servicio Nacional Aeronaval (SENAN)"
+  ],
+  "agencias_en": [
+   "National Aeronaval Service (SENAN)"
+  ],
+  "zona_es": "Aguas y puertos de Panamá",
+  "zona_en": "Waters and ports of Panama",
+  "modalidad": "Marítimo",
+  "res_es": "En 2026, a fines de diciembre: 66.220 paquetes de sustancias ilícitas en 111 operaciones (66.078 en 106 al 1 dic). Sin peso ni desglose de cocaína; incluye decomisos ya registrados. Cifra solo del SENAN. Basado en resúmenes de prensa.",
+  "res_en": "In 2026, as of late December: 66,220 packages of illicit substances in 111 operations (66,078 in 106 as of 1 Dec). No weight or cocaine breakdown; includes seizures already recorded. Figure from SENAN only. Based on press summaries.",
+  "kg": null,
+  "fuente": "Infobae",
+  "url": "https://www.infobae.com/panama/2026/12/29/panama-suma-nuevos-operativos-antidrogas-en-aeropuerto-puertos-y-en-la-provincia-de-bocas-del-toro/",
+  "agregado": "2026-12-31"
+ },
+ {
+  "id": "R-luqrdewai7s0famiue8b",
+  "fecha": "2026-12-25",
+  "orden": 1029,
+  "nombre_es": "Desmantelamiento de un laboratorio de cocaína en Unguía (Chocó)",
+  "nombre_en": "Dismantling of a cocaine laboratory in Unguía (Chocó)",
+  "paises": [
+   "Colombia",
+   "EE.UU."
+  ],
+  "agencias_es": [
+   "Ejército Nacional de Colombia (Séptima División, Brigada 17)",
+   "DEA",
+   "Comando Sur"
+  ],
+  "agencias_en": [
+   "Colombian National Army (Seventh Division, 17th Brigade)",
+   "DEA",
+   "Southern Command"
+  ],
+  "zona_es": "Zona rural de Unguía, Chocó (Colombia)",
+  "zona_en": "Rural area of Unguía, Chocó (Colombia)",
+  "modalidad": "Terrestre",
+  "res_es": "Más de 355 kg de cocaína, insumos y armas; sin detenidos. Atribuido al Clan del Golfo; capacidad estimada de 1,5 t, con salida por mar hacia Centroamérica, Norteamérica y Europa. Cifras del Gobierno colombiano. Basado solo en resúmenes de prensa.",
+  "res_en": "More than 355 kg of cocaine, precursors and weapons; no arrests. Attributed to the Clan del Golfo; estimated capacity of 1.5 t, shipped by sea to Central America, North America and Europe. Figures from the Colombian government. Based only on press summaries.",
+  "kg": 355,
+  "fuente": "Publimetro Colombia",
+  "url": "https://www.publimetro.co/noticias/2026/12/26/golpe-al-clan-del-golfo-en-choco-ejercito-desmantelo-megalaboratorio-con-capacidad-para-producir-cocaina-por-12000-millones/",
+  "agregado": "2026-12-31"
+ },
+ {
+  "id": "R-osqcs8n3xdgthb8a4ykm",
+  "fecha": "2026-12",
+  "orden": 1030,
+  "nombre_es": "Balance de decomisos de droga de El Salvador (2026)",
+  "nombre_en": "El Salvador drug seizure totals (2026)",
+  "paises": [
+   "El Salvador"
+  ],
+  "agencias_es": [
+   "Marina Nacional",
+   "Policía Nacional Civil",
+   "Ministerio de Justicia y Seguridad Pública"
+  ],
+  "agencias_en": [
+   "National Navy",
+   "National Civil Police",
+   "Ministry of Justice and Public Security"
+  ],
+  "zona_es": "Océano Pacífico y territorio salvadoreño",
+  "zona_en": "Pacific Ocean and Salvadoran territory",
+  "modalidad": "Sin precisar",
+  "res_es": "Mayores decomisos del país: 6,6 t de cocaína (feb) y 6,68 t (jun) en el Pacífico. Según el presidente (EFE, 19 jun), el país acumulaba 13,286 t de cocaína en 2026; total anual no confirmado. Cifras oficiales. Basado solo en resúmenes de prensa.",
+  "res_en": "The country's largest seizures: 6.6 t of cocaine (Feb) and 6.68 t (Jun) in the Pacific. According to the president (EFE, 19 Jun), the country had accumulated 13.286 t of cocaine in 2026; full-year total not confirmed. Official figures. Based only on press summaries.",
+  "kg": null,
+  "fuente": "Infobae; EFE (19 jun 2026)",
+  "url": "https://www.infobae.com/el-salvador/2026/12/25/el-salvador-registro-en-2026-sus-mayores-decomisos-de-droga-por-via-maritima-y-terrestre/",
+  "agregado": "2026-12-31"
+ },
+ {
+  "id": "R-zhmjpkn1x70p7izczyzh",
+  "fecha": "2026-09",
+  "orden": 1031,
+  "nombre_es": "Operación Barracuda (Honduras)",
+  "nombre_en": "Operation Barracuda (Honduras)",
+  "paises": [
+   "Honduras",
+   "Colombia",
+   "EE.UU."
+  ],
+  "agencias_es": [
+   "Fuerzas de seguridad de Honduras",
+   "Autoridades de Colombia",
+   "CBP",
+   "JIATF-Sur"
+  ],
+  "agencias_en": [
+   "Honduran security forces",
+   "Colombian authorities",
+   "CBP",
+   "JIATF-South"
+  ],
+  "zona_es": "Caribe hondureño",
+  "zona_en": "Honduran Caribbean",
+  "modalidad": "Marítimo",
+  "res_es": "Del 6 al 21 sep: 2.560 kg de presunta cocaína y 9 detenidos. Según la prensa, la cifra suma dos interdicciones, una de unos 1.661 kg. Retomada en un balance de prensa del 25 dic. Basado solo en resúmenes de las notas.",
+  "res_en": "From 6 to 21 Sep: 2,560 kg of suspected cocaine and 9 arrests. According to the press, the figure adds up two interdictions, one of about 1,661 kg. Cited again in a press round-up of 25 Dec. Based only on summaries of the reports.",
+  "kg": 2560,
+  "fuente": "Diálogo Américas",
+  "url": "https://dialogo-americas.com/articles/honduras-leads-maritime-counterdrug-effort-during-operation-barracuda/",
+  "agregado": "2026-12-31"
  }
 ]
